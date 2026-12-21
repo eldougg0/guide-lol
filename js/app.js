@@ -187,6 +187,7 @@
     if (!PK.sel) return;
     const id = PK.sel, role = PK.selRole;
     closePicker();
+    window.Lore?.leave();
     select(id, role);
   }
 
@@ -392,11 +393,11 @@
       touches: () => frame('touches', 'Les touches à connaître', `<p>${S.common.keysIntro}</p><ul class="keys">${S.common.keys.map(([a, bb]) => `<li><span>${a}</span><span>${T(bb)}</span></li>`).join('')}</ul><p class="tip">${S.common.keysTip}</p>`, 'Clavier AZERTY'),
       role: () => frame('role', tpl.whatTitle, tpl.what.map(p => `<p>${p}</p>`).join(''), 'Ton poste'),
       qui: () => {
-        if (!adv) return frame('qui', `Qui est ${name} ?`, `<p class="ident">${R(v.identity.deb)}</p>`, 'Identité');
+        if (!adv) return frame('qui', `Qui est ${name} ?`, `<p class="ident">${R(v.identity.deb)}</p><div class="lorebox" id="lorebox"></div>`, 'Identité');
         const sp = v.spikes;
         return frame('qui', `${name} : identité et win condition`, `<p class="ident">${R(v.identity.adv)}</p>
           <div class="spk"><div class="spk-s"><h3>Fenêtre de force</h3><p>${R(sp.strong)}</p></div><div class="spk-w"><h3>Fenêtre de faiblesse</h3><p>${R(sp.weak)}</p></div></div>
-          <h3>Power spikes</h3><ol class="spk-list">${sp.list.map(([q, x, it]) => `<li>${it ? slot(it, { name: false }) : '<span class="spk-dot" aria-hidden="true"></span>'}<div><b>${esc(q)}</b><span>${R(x)}</span></div></li>`).join('')}</ol>`, 'Identité');
+          <h3>Power spikes</h3><ol class="spk-list">${sp.list.map(([q, x, it]) => `<li>${it ? slot(it, { name: false }) : '<span class="spk-dot" aria-hidden="true"></span>'}<div><b>${esc(q)}</b><span>${R(x)}</span></div></li>`).join('')}</ol><div class="lorebox" id="lorebox"></div>`, 'Identité');
       },
       carte: () => frame('carte', tpl.map.title, `${tpl.map.intro.map(p => `<p>${p}</p>`).join('')}
         ${v?.route ? `<p class="champtip">➤ <b>Le chemin de ${name} :</b> ${R(v.route[L])}</p>` : ''}
@@ -460,6 +461,7 @@
     setupLexique();
     setupScrollSpy();
     navOverflow();
+    window.Lore?.box(S.champ.id);
     if (document.body.classList.contains('compact')) renderCompact();
   }
 
@@ -622,5 +624,6 @@
     });
   }
 
+  window.GuideApp = { select: id => select(id, S.role) };
   init();
 })();

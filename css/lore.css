@@ -1,0 +1,221 @@
+/* Lore de Runeterra : pages #/lore/... et encadré Lore des fiches. Couleur de région via --rc. */
+
+/* ---------- Bascule guide / Lore ---------- */
+body.lore-mode #hero,body.lore-mode #guide,body.lore-mode #compact,body.lore-mode #navlinks,body.lore-mode #compactBtn{display:none!important}
+body.lore-mode .lorenav{visibility:visible}
+#lore{display:block;min-height:70vh;padding-bottom:20px}
+#lore[hidden],.lorenav[hidden]{display:none}
+.lo-body{position:relative}
+.lo-sec{scroll-margin-top:calc(var(--bar) + 16px)}
+.lo-sec>h2{text-transform:none;letter-spacing:.04em}
+.lo-sec h3{text-transform:none;letter-spacing:.03em}
+.lo-body>.panel{border-color:color-mix(in srgb,var(--rc,#785A28) 45%,var(--gold4))}
+
+/* ---------- En-tête ---------- */
+.lo-head{position:relative;padding:34px 0 8px;max-width:1320px;margin:auto;padding-inline:24px}
+.lo-head-in{display:flex;align-items:center;gap:22px;margin-top:14px}
+.lo-head h1{margin:0;font:700 clamp(32px,4.6vw,58px)/1.05 var(--title);color:var(--gold1);letter-spacing:.03em;text-shadow:0 0 30px color-mix(in srgb,var(--rc) 45%,transparent)}
+.lo-head .kicker{color:var(--rc)}
+.lo-sub{margin:8px 0 0;font-size:18px;color:var(--txt2);max-width:70ch}
+.lo-head::after{content:"";display:block;height:2px;margin-top:22px;background:linear-gradient(90deg,var(--rc),color-mix(in srgb,var(--rc) 30%,transparent) 50%,transparent)}
+.crumbs{font-size:13px;color:var(--gr4)}
+.crumbs a{color:var(--gold2);text-decoration:none}
+.crumbs a:hover{color:var(--gold1);text-decoration:underline}
+.crumbs span{color:var(--txt2)}
+.lo-face{width:108px;height:108px;object-fit:cover;border:2px solid var(--rc);box-shadow:0 0 0 1px #000,0 0 24px color-mix(in srgb,var(--rc) 50%,transparent);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.lo-splash{position:absolute;left:0;right:0;top:var(--bar);height:min(520px,60vh);background-size:cover;background-position:right 20%;z-index:-1;opacity:.85;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);mask-image:linear-gradient(180deg,#000 55%,transparent)}
+.emb{flex:none;display:block}
+.lo-meta{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0}
+
+/* ---------- Sommaire de page ---------- */
+.lo-toc{position:sticky;top:var(--bar);z-index:5;display:flex;flex-wrap:wrap;gap:4px 18px;margin:18px 0 -10px;padding:10px 0;background:linear-gradient(180deg,#010A13f2,#010A13d9);border-bottom:1px solid var(--gold5)}
+.lo-toc a{font:700 12px var(--title);letter-spacing:.1em;text-transform:uppercase;color:var(--gr5);text-decoration:none}
+.lo-toc a:hover{color:var(--gold1)}
+
+/* ---------- Puces région / faction / type ---------- */
+.rchip,.fchip{display:inline-flex;align-items:center;gap:7px;padding:3px 12px 3px 6px;font:700 13px var(--sans);text-decoration:none;color:var(--gold1);background:linear-gradient(90deg,color-mix(in srgb,var(--rc) 22%,#010A13),#010A13);border:1px solid color-mix(in srgb,var(--rc) 60%,transparent);vertical-align:middle}
+.fchip{padding-left:12px;border-style:solid;border-left-width:3px}
+.fchip.none{--rc:#5B5A56;color:var(--gr5)}
+a.rchip:hover,a.fchip:hover{border-color:var(--rc);box-shadow:0 0 10px color-mix(in srgb,var(--rc) 45%,transparent)}
+.rchip.soon{opacity:.75}
+.rtype{display:inline-block;padding:1px 8px;font:700 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--tc);border:1px solid var(--tc);background:color-mix(in srgb,var(--tc) 14%,transparent)}
+
+/* ---------- Termes du lexique et liens champions ---------- */
+a.lx{color:inherit;text-decoration:underline dotted color-mix(in srgb,var(--hex2) 70%,transparent);text-underline-offset:3px;text-decoration-thickness:1px}
+a.lx:hover,a.lx:focus-visible{color:var(--hex1);text-decoration-style:solid}
+a.lx-ch{color:var(--gold1);text-decoration:none;border-bottom:1px solid var(--gold4)}
+a.lx-ch:hover{color:#fff;border-color:var(--gold1)}
+.lx-ch.soon{color:var(--txt2)}
+.tip-cat{display:block;margin-top:2px;font:700 10.5px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--hex2)}
+
+/* ---------- Portraits ---------- */
+.por{display:inline-flex;flex-direction:column;align-items:center;gap:5px;width:84px;text-align:center;text-decoration:none;color:var(--txt2);font-size:13px;line-height:1.2}
+.por img{width:64px;height:64px;object-fit:cover;border:2px solid var(--rc,#785A28);box-shadow:0 0 0 1px #000;transition:.15s}
+a.por:hover img{box-shadow:0 0 0 1px #000,0 0 14px var(--rc);transform:translateY(-2px)}
+a.por:hover{color:var(--gold1)}
+.por.soon img{filter:grayscale(.7) brightness(.75)}
+.por.soon span::after{content:" (à venir)";display:block;font-size:10.5px;color:var(--gr4)}
+.por .rtype{margin-top:2px;font-size:9.5px;padding:0 5px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:18px 12px}
+.pgrid.small{grid-template-columns:repeat(auto-fill,minmax(92px,1fr))}
+.pcard{display:flex;flex-direction:column;align-items:center;text-align:center;gap:3px}
+.pcard>small{font-size:12px;color:var(--gr5);line-height:1.3}
+.pcard .pfac{color:var(--hex2)}
+.pfiche{font-size:12px;color:var(--gold2)}
+
+/* ---------- Accueil ---------- */
+.concepts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
+.concept{padding:16px 18px;background:#010A1388;border:1px solid var(--gold5);border-top:2px solid var(--gold4)}
+.concept h3{margin:0 0 6px;font:700 18px var(--title);color:var(--gold1)}
+.concept p{margin:0}
+.epochs{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--gold4)}
+.epochs li{position:relative;margin:0 0 16px;padding-left:12px}
+.epochs li::before{content:"";position:absolute;left:-25px;top:7px;width:10px;height:10px;transform:rotate(45deg);background:var(--bg0);border:2px solid var(--gold2)}
+.epochs b{display:block;font:700 16px var(--title);color:var(--gold1)}
+.epochs span{display:block;color:var(--txt2)}
+.epochs small{display:block;font-size:13px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.tile{display:flex;flex-direction:column;gap:3px;padding:14px 16px;text-decoration:none;background:linear-gradient(180deg,#1E2328,#010A13);border:1px solid var(--gold4);transition:.15s}
+.tile b{font:700 15px var(--title);color:var(--gold1);letter-spacing:.03em}
+.tile span{font-size:13.5px;color:var(--txt)}
+.tile:hover{border-color:var(--gold2);box-shadow:0 0 14px #C8AA6E44;transform:translateY(-1px)}
+
+/* ---------- Carte ---------- */
+.rmap{display:block;width:100%;height:auto;max-height:640px;margin:14px 0 4px;border:1px solid var(--gold4);box-shadow:inset 0 0 0 1px #000,0 10px 30px #0008}
+.rmap.small{max-height:420px}
+.mreg path{transition:fill-opacity .15s,filter .15s}
+.mreg{cursor:default;outline:none}
+.mreg.on{cursor:pointer}
+.mreg.on:hover path,.mreg.on:focus-visible path{fill-opacity:.6;filter:drop-shadow(0 0 8px currentColor)}
+.mreg:not(.on):hover path,.mreg:focus-visible path{fill-opacity:.24}
+.mlab{font:700 15px var(--title);letter-spacing:.06em;text-anchor:middle;paint-order:stroke;stroke:#010A13;stroke-width:4px;pointer-events:none;opacity:.6}
+.mlab.on{font-size:19px;opacity:1}
+.mnote{font:italic 12px var(--sans);fill:var(--gr4);text-anchor:middle}
+.mnote[text-anchor=end]{text-anchor:end}
+
+/* ---------- Régions et factions ---------- */
+.rcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin-top:16px}
+.rcard{display:block;padding:14px 16px;text-decoration:none;color:var(--txt);background:linear-gradient(135deg,color-mix(in srgb,var(--rc) 14%,#0A1428),#010A13 70%);border:1px solid color-mix(in srgb,var(--rc) 50%,transparent);border-top:3px solid var(--rc);transition:.15s}
+a.rcard:hover{box-shadow:0 0 18px color-mix(in srgb,var(--rc) 40%,transparent);transform:translateY(-2px)}
+.rcard.soon{opacity:.6}
+.rc-h{display:flex;align-items:center;gap:10px}
+.rc-h b{display:block;font:700 18px var(--title);color:var(--gold1)}
+.rc-h small{color:var(--gr5)}
+.rcard p{margin:8px 0;font-size:14.5px}
+.rc-faces{display:flex;flex-wrap:wrap;gap:3px;margin-top:6px}
+.rc-faces img{width:30px;height:30px;border:1px solid #000;outline:1px solid var(--gold5)}
+.cols2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:4px 34px}
+.cols2 h3{margin-top:.6em;color:var(--rc,var(--gold2))}
+.lieux{padding-left:20px;margin:0}
+.lieux li{margin:.45em 0}
+.lieux li::marker{color:var(--rc,var(--hex2))}
+.fcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.fcard{display:block;padding:14px 16px;text-decoration:none;color:var(--txt);background:#010A13aa;border:1px solid var(--gold5);border-left:3px solid var(--rc,var(--gold2));transition:.15s}
+.fcard b{font:700 17px var(--title);color:var(--gold1)}
+.fcard p{margin:6px 0;font-size:14.5px}
+.fcard:hover{border-color:var(--gold4);box-shadow:0 0 14px #0008,0 0 10px color-mix(in srgb,var(--rc,#C8AA6E) 30%,transparent)}
+.rrel{display:grid;gap:12px}
+.rrel-r{display:grid;grid-template-columns:180px 1fr;gap:16px;align-items:start;padding-bottom:12px;border-bottom:1px solid #1E2328}
+.rrel-r p{margin:0}
+@media(max-width:640px){.rrel-r{grid-template-columns:1fr;gap:6px}}
+
+/* ---------- Page champion ---------- */
+.bio-part{display:grid;grid-template-columns:44px 1fr;gap:14px;margin:0 0 18px}
+.bio-part h3{margin:4px 0 4px;color:var(--gold1);font-family:var(--title)}
+.bio-part p{margin:0;max-width:85ch}
+.bio-n{display:grid;place-items:center;width:40px;height:44px;font:700 18px var(--title);color:#010A13;background:var(--rc);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.rels{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:12px}
+.rel{display:flex;gap:14px;align-items:flex-start;padding:12px;background:#010A1388;border:1px solid #1E2328;border-left:3px solid var(--tc)}
+.rel p{margin:6px 0 0;font-size:15px}
+.rel .note{display:block;margin-top:4px;font-size:12.5px}
+.rels.compact{grid-template-columns:1fr;gap:8px}
+.rels.compact .rel{padding:8px}
+.rels.compact .por{width:62px}
+.rels.compact .por img{width:46px;height:46px}
+.rels.compact p{font-size:14px}
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:14px}
+.nw{display:flex;flex-direction:column;padding:14px 16px;background:#010A1388;border:1px solid var(--gold5);border-top:2px solid var(--rc,var(--gold4))}
+.nw h3{margin:0;color:var(--gold1);font-family:var(--title)}
+.nw small{color:var(--gr5)}
+.nw p{flex:1;margin:8px 0 12px;font-size:15px}
+.nw .hx{align-self:flex-start}
+.short{margin:24px 0;border-color:var(--hex3);background:linear-gradient(180deg,#0A323Ccc,#010A13f2)}
+.short p{color:var(--txt2)}
+.flous{padding-left:20px}
+.flous li{margin:.5em 0}
+.flous li::marker{content:"? ";color:var(--gold3);font-weight:700}
+
+/* ---------- Chronologie ---------- */
+.chrono{display:grid;gap:10px}
+.ch-epo>h3{margin:18px 0 0;font:700 20px var(--title);color:var(--gold1)}
+.ch-epo>.note{margin:2px 0 10px}
+.ch-epo ol{list-style:none;margin:0;padding:0 0 0 22px;border-left:2px solid var(--gold5)}
+.ev{position:relative;display:flex;gap:10px;margin:0 0 14px;padding:12px 14px;background:#010A1388;border:1px solid #1E2328;scroll-margin-top:120px;transition:.3s}
+.ev::before{content:"";position:absolute;left:-30px;top:18px;width:12px;height:12px;transform:rotate(45deg);background:var(--bg0);border:2px solid var(--gold2)}
+.ev.hl{border-color:var(--hex2);box-shadow:0 0 18px #0AC8B955}
+.ev-dots{display:flex;flex-direction:column;gap:4px;padding-top:6px}
+.ev-dots i{width:6px;height:22px;border-radius:2px}
+.ev-b small{color:var(--hex2);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase}
+.ev-b b{display:block;font:700 17px var(--title);color:var(--gold1)}
+.ev-b p{margin:4px 0 8px}
+.ev-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.ev-faces{display:flex;gap:4px}
+.ev-faces img{width:30px;height:30px;border:1px solid var(--gold4);display:block}
+.ev-faces a:hover img{border-color:var(--gold1)}
+
+/* ---------- Lexique du Lore ---------- */
+.lexbar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:14px 0 10px}
+#lolexcount{color:var(--gr5);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.lexcat h3{margin-top:22px;color:var(--gold2)}
+.lexgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:8px 26px;margin:0}
+.lexgrid>div{padding:8px 10px;border-bottom:1px solid #1E2328;scroll-margin-top:120px}
+.lexgrid>div.hl{background:#0A323C88;outline:1px solid var(--hex2)}
+.lexgrid dt{font:700 15px var(--sans);color:var(--gold1)}
+.lexgrid dt small{margin-left:8px;font-weight:400;color:var(--gr4);font-size:12.5px}
+.lexgrid dd{margin:2px 0 0;font-size:14.5px}
+
+/* ---------- Graphe ---------- */
+.gbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin:12px 0}
+.glegend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--txt2);align-items:center}
+.glegend i{display:inline-block;width:20px;height:3px;margin-right:6px;vertical-align:middle}
+.glegend i.dash{background:repeating-linear-gradient(90deg,var(--gr5) 0 5px,transparent 5px 9px)}
+.gwrap{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:14px}
+.graph{display:block;width:100%;height:min(640px,72vh);background:radial-gradient(ellipse at 50% 40%,#0A1428,#010A13);border:1px solid var(--gold4);cursor:grab;touch-action:none;user-select:none}
+.graph:active{cursor:grabbing}
+.graph line{stroke-width:2.5;opacity:.75;transition:opacity .25s}
+.graph line.on{stroke-width:4;opacity:1}
+.graph line.dim{opacity:.08}
+.graph .gn{transition:opacity .25s}
+.graph .gn text{font:600 13px var(--sans);fill:var(--txt2);paint-order:stroke;stroke:#010A13;stroke-width:4px}
+.graph .gn:hover circle,.graph .gn:focus-visible circle{stroke-width:5}
+.graph .gn.focus circle{stroke:#F0E6D2;stroke-width:5}
+.graph .gn.focus text{fill:var(--gold1);font-size:15px}
+.graph .dim{opacity:.18}
+.graph .hide{display:none}
+.gside{max-height:min(640px,72vh);overflow:auto;padding:14px;background:#010A13cc;border:1px solid var(--gold5)}
+.gside h3{margin-top:10px}
+.gs-h{display:flex;align-items:center;gap:10px}
+.gside>p{font-size:14.5px}
+@media(max-width:980px){.gwrap{grid-template-columns:1fr}.gside{max-height:none}}
+
+/* ---------- Sources ---------- */
+.lo-src{margin:34px 0 10px;padding:16px 0 0;border-top:1px solid var(--gold5);font-size:13px;color:#7c7765}
+.lo-src h3{margin:0 0 6px;font-size:13px;letter-spacing:.14em;color:var(--gold4)}
+.lo-src ul{margin:0 0 8px;padding-left:18px}
+.lo-src a{color:var(--gr5)}
+.lo-src a:hover{color:var(--gold1)}
+
+/* ---------- Encadré Lore dans la fiche de jeu ---------- */
+.lorebox{--rc:#C8AA6E;position:relative;margin:24px 0 0;padding:16px 18px 18px;background:linear-gradient(135deg,color-mix(in srgb,var(--rc) 12%,#0A1428),#010A13 65%);border:1px solid color-mix(in srgb,var(--rc) 45%,var(--gold5));border-left:3px solid var(--rc)}
+.lorebox:empty{display:none}
+.lb-h{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:6px}
+.lb-h .kicker{margin:0 6px 0 0;color:var(--rc)}
+.lorebox>p{margin:6px 0 10px;max-width:90ch;color:var(--txt2)}
+.lb-links{display:flex;flex-wrap:wrap;align-items:flex-start;gap:6px 8px;margin:4px 0 14px}
+.lb-l{align-self:center;font:700 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gr5);margin-right:6px}
+.lb-links .por{width:78px}
+.lb-links .por img{width:52px;height:52px}
+.lb-go{min-height:42px}
+
+@media(max-width:640px){.lo-head-in{flex-direction:column;align-items:flex-start}.lo-face{width:84px;height:84px}}

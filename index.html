@@ -7,6 +7,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 2 58 17v30L32 62 6 47V17z' fill='%23010A13' stroke='%23C8AA6E' stroke-width='4'/%3E%3Cpath d='M32 14 44 32 32 50 20 32z' fill='%230AC8B9'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="css/client.css">
+<link rel="stylesheet" href="css/lore.css">
 </head>
 <body>
 
@@ -28,11 +29,13 @@
     <span class="playbtn-txt"><small>Champion</small><b id="pickName">Choisir</b></span>
   </button>
   <nav class="toptabs" id="navlinks" aria-label="Sections"></nav>
+  <nav class="toptabs lorenav" id="lorenav" aria-label="Lore" hidden></nav>
   <div class="topright">
     <div class="lvl" id="lvl" role="radiogroup" aria-label="Niveau du guide">
       <button role="radio" data-lvl="deb" aria-checked="true" title="Tout est expliqué, sans jargon">Débutant</button>
       <button role="radio" data-lvl="adv" aria-checked="false" title="Vocabulaire de joueur, matchups, builds, wave management">Avancé</button>
     </div>
+    <a class="hx sm" id="loreBtn" href="#/lore" aria-pressed="false"><span>Lore</span></a>
     <button class="hx" id="compactBtn" aria-pressed="false"><span>Mode compact</span></button>
   </div>
 </header>
@@ -44,6 +47,7 @@
 
 <main id="guide"><div class="w loading">Chargement des données…</div></main>
 <div id="compact"></div>
+<main id="lore" hidden></main>
 
 <footer class="foot">
   <div class="w">
@@ -78,5 +82,6 @@
 <script src="js/map.js"></script>
 <script src="js/compact.js"></script>
 <script src="js/app.js"></script>
+<script src="js/lore.js"></script>
 </body>
 </html>
