@@ -1,0 +1,81 @@
+{
+ "id": "Cassiopeia",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Cassiopeia, l'étreinte du serpent",
+ "roles": {
+  "mid": {
+   "intro": "Cassiopeia est une femme-serpent. Elle <b>empoisonne</b> les ennemis, puis enchaîne très vite un sort de crocs qui fait beaucoup de dégâts aux cibles empoisonnées. Particularité : elle n'a pas de jambes, donc <b>pas de bottes</b>.",
+   "spells": {
+    "P": {
+     "simple": "Tu ne peux pas acheter de bottes. À la place, tu cours plus vite à chaque niveau.",
+     "when": "N'achète jamais de bottes : prends un autre objet à la place.",
+     "short": "Auto : pas de bottes."
+    },
+    "A": {
+     "simple": "Tu fais exploser un nuage de poison sur une zone. Les ennemis touchés sont empoisonnés. Si tu touches un champion, tu cours plus vite.",
+     "when": "Pour empoisonner l'ennemi avant d'enchaîner les <kbd>E</kbd>. Vise un peu devant lui.",
+     "short": "Empoisonne une zone."
+    },
+    "Z": {
+     "simple": "Tu craches un nuage de poison qui ralentit, empoisonne, et empêche les ennemis d'utiliser leurs sauts.",
+     "when": "Contre un ennemi qui saute beaucoup (assassin), ou pour le ralentir pendant tes <kbd>E</kbd>.",
+     "short": "Ralentit et bloque les sauts."
+    },
+    "E": {
+     "simple": "Une morsure rapide sur une cible. Sur un ennemi <b>empoisonné</b>, elle fait beaucoup plus de dégâts, te soigne, et se recharge presque tout de suite.",
+     "when": "Après ton <kbd>A</kbd>, enchaîne les <kbd>E</kbd> le plus vite possible. Aussi pour donner le dernier coup aux sbires (ça te rend de la mana).",
+     "short": "Sur empoisonné : spamme E."
+    },
+    "R": {
+     "simple": "Un regard en éventail. Les ennemis qui te <b>regardent</b> sont transformés en pierre (étourdis). Les autres sont ralentis.",
+     "when": "Sur un ennemi qui fonce vers toi (il te regarde forcément) : il est pétrifié.",
+     "short": "Pétrifie ceux qui te regardent."
+    }
+   },
+   "order": "AEZEEREAEARAAZZRZZ",
+   "orderText": "<kbd>A</kbd> au niveau 1, puis <kbd>E</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Cassiopeia est une championne difficile à placer. Elle fait énormément de dégâts si tu restes à bonne distance.",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerTeleport"
+   ],
+   "planNotes": {
+    "1": "Donne le dernier coup aux sbires avec <kbd>E</kbd> : ça te rend de la mana.",
+    "5": "Après ton premier objet, Cassiopeia gagne presque tous les combats à 1 contre 1."
+   },
+   "combo": "<kbd>A</kbd> (poison) → <kbd>E</kbd> <kbd>E</kbd> <kbd>E</kbd>… Si l'ennemi fonce sur toi : <kbd>R</kbd> (pétrifié) puis <kbd>A</kbd> et les <kbd>E</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6657,
+     6653,
+     3116
+    ],
+    "boots": [],
+    "extra": [
+     3089,
+     3157
+    ],
+    "text": "Pas de bottes ! Commence par le <b>Bâton séculaire</b>, puis <b>Tourment de Liandry</b> et <b>Sceptre de Rylai</b> (tes sorts ralentissent)."
+   },
+   "runes": "Conquérant ou Comète arcanique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Cassiopeia n'a <b>aucun saut</b> et est lente. Mais son <kbd>R</kbd> pétrifie ceux qui foncent sur elle.",
+    "avoid": [
+     "Reste loin derrière tes sbires et ton équipe.",
+     "Balise dans la rivière vers 2:45."
+    ],
+    "late": [
+     "<kbd>R</kbd> sur l'ennemi qui fonce sur toi : il est pétrifié, puis recule.",
+     "<kbd>Z</kbd> pour bloquer ses sauts, Flash si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe et enchaîne <kbd>A</kbd> + <kbd>E</kbd> sur le plus proche. Garde <kbd>R</kbd> pour ceux qui foncent sur toi."
+   }
+  }
+ }
+}

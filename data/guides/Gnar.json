@@ -1,0 +1,79 @@
+{
+ "id": "Gnar",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Gnar, le chaînon manquant",
+ "roles": {
+  "top": {
+   "intro": "Gnar est une petite créature préhistorique qui se transforme en <b>gros monstre</b> quand sa barre de rage est pleine. Petit, il tape de loin et saute partout. Grand, il est solide et projette les ennemis contre les murs.",
+   "spells": {
+    "P": {
+     "simple": "Ta barre de <b>rage</b> se remplit en tapant. Pleine, tu deviens Méga Gnar pendant quelques secondes : plus solide, sorts différents. Puis tu redeviens petit.",
+     "when": "Regarde ta barre de rage : quand elle est presque pleine, prépare-toi à te transformer près de l'ennemi.",
+     "short": "Rage pleine = Méga Gnar."
+    },
+    "A": {
+     "simple": "Petit : un boomerang qui revient vers toi (rattrape-le). Grand : un rocher qui ralentit.",
+     "when": "Pour taper l'ennemi de loin et le ralentir.",
+     "short": "Boomerang / rocher."
+    },
+    "Z": {
+     "simple": "Petit : ta 3e attaque sur la même cible fait plus de dégâts. Grand : tu frappes devant toi et <b>étourdis</b>.",
+     "when": "Grand : sur l'ennemi pour l'étourdir.",
+     "short": "Grand : étourdit."
+    },
+    "E": {
+     "simple": "Petit : tu sautes, et tu peux rebondir sur une unité. Grand : tu sautes et retombes en faisant des dégâts.",
+     "when": "Pour fuir ou pour te placer.",
+     "short": "Saut."
+    },
+    "R": {
+     "simple": "Seulement en Méga Gnar : tu frappes autour de toi et tu <b>repousses</b> les ennemis. Contre un mur, ils sont étourdis.",
+     "when": "Quand plusieurs ennemis sont près d'un mur : repousse-les dedans.",
+     "short": "Repousse contre un mur."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Gnar demande de l'habitude : il faut gérer les deux formes.",
+   "planNotes": {
+    "1": "Petit Gnar tape de loin : tape l'ennemi quand il vient récolter un sbire."
+   },
+   "combo": "Remplis ta rage en tapant de loin → transforme-toi → <kbd>R</kbd> pour repousser contre un mur → <kbd>Z</kbd> (étourdi) → <kbd>A</kbd>.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3078,
+     3053,
+     3071
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3065,
+     3143
+    ],
+    "text": "<b>Force de la trinité</b>, puis des objets de <b>résistance</b> : <b>Gage de Sterak</b>, <b>Couperet noir</b>."
+   },
+   "runes": "Poigne de l'immortel ou Jeu de jambes : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Petit Gnar peut fuir en sautant. Méga Gnar est solide mais lent.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Attention à ta rage : la transformation arrive même si tu ne veux pas."
+    ],
+    "late": [
+     "Petit : <kbd>E</kbd> pour sauter loin (rebondis sur un sbire).",
+     "Grand : <kbd>R</kbd> pour repousser les poursuivants."
+    ],
+    "teamfight": "Attends d'avoir ta rage presque pleine, puis transforme-toi près des ennemis : <kbd>R</kbd> contre un mur."
+   }
+  }
+ }
+}

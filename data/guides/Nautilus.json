@@ -1,0 +1,79 @@
+{
+ "id": "Nautilus",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Nautilus, le titan des profondeurs",
+ "roles": {
+  "support": {
+   "intro": "Nautilus est un plongeur géant avec une ancre. Il <b>s'accroche</b> à un ennemi avec son ancre, enchaîne les contrôles, et son ultime <b>projette</b> une cible en l'air avec une onde.",
+   "spells": {
+    "P": {
+     "simple": "Ta 1re attaque sur un ennemi l'<b>immobilise</b> (pas plus souvent que toutes les quelques secondes sur la même cible).",
+     "when": "Juste après ton ancre.",
+     "short": "1re attaque immobilise."
+    },
+    "A": {
+     "simple": "Tu lances ton ancre : si elle touche un ennemi, vous êtes tirés l'un vers l'autre. Sur un mur, tu te tires vers le mur.",
+     "when": "Sur l'ADC ennemi, sans sbire devant.",
+     "short": "Ancre."
+    },
+    "Z": {
+     "simple": "Un bouclier, et tes attaques font des dégâts autour de toi.",
+     "when": "En combat.",
+     "short": "Bouclier."
+    },
+    "E": {
+     "simple": "Trois explosions autour de toi qui ralentissent.",
+     "when": "Après ton ancre.",
+     "short": "Explosions qui ralentissent."
+    },
+    "R": {
+     "simple": "Une onde qui avance vers un ennemi choisi et le <b>projette en l'air</b>, ainsi que les ennemis sur son chemin.",
+     "when": "Sur l'ennemi le plus dangereux.",
+     "short": "Projette une cible."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Nautilus est simple et très efficace.",
+   "planNotes": {
+    "2": "Au niveau 2, avec ton ancre et ton <kbd>E</kbd>, tu peux tuer l'ADC ennemi avec ton ADC."
+   },
+   "combo": "<kbd>A</kbd> (ancre) → attaque (immobilisé) → <kbd>E</kbd> → <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     3190,
+     3109,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3050,
+     4401
+    ],
+    "text": "Ton objet de support, puis des objets de <b>tank</b> : <b>Médaillon de l'Iron Solari</b>, <b>Vœu du chevalier</b>."
+   },
+   "runes": "Répercussion ou Poigne de l'immortel : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Nautilus est solide, mais son ancre est son seul moyen de bouger vite.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Ne fonce pas si ton ADC ne peut pas suivre."
+    ],
+    "late": [
+     "<kbd>A</kbd> sur un mur pour t'enfuir.",
+     "<kbd>R</kbd> sur le poursuivant."
+    ],
+    "teamfight": "Ancre sur l'ennemi le plus fragile, puis <kbd>R</kbd> sur un autre. Ton équipe suit."
+   }
+  }
+ }
+}

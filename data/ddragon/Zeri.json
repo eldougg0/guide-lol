@@ -1,0 +1,55 @@
+{
+ "id": "Zeri",
+ "key": "221",
+ "name": "Zeri",
+ "title": "Étincelle de Zaun",
+ "tags": [
+  "Marksman"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Zeri_0.jpg",
+ "loading": "img/loading/Zeri_0.jpg",
+ "passive": {
+  "name": "Batterie vivante",
+  "desc": "Les attaques de Zeri infligent des dégâts magiques et sont traitées comme des compétences. Se déplacer et lancer Rafale stocke de l'énergie dans le Paquetage ionique de Zeri. Lorsqu'elle est chargée à bloc, sa prochaine attaque inflige des dégâts supplémentaires.",
+  "img": "img/passive/ZeriP.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "ZeriQ",
+   "name": "Rafale",
+   "desc": "Rafale tire 7 balles qui infligent les dégâts d'attaque de Zeri au premier ennemi touché. Cette compétence est traitée comme une attaque.",
+   "cooldown": "0",
+   "cost": "0",
+   "img": "img/spell/ZeriQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "ZeriW",
+   "name": "Laser électrocuteur",
+   "desc": "Zeri lance une impulsion électrique qui ralentit et blesse le premier ennemi touché. Si l'impulsion touche un mur, elle se transforme en laser à longue portée.",
+   "cooldown": "12/11/10/9/8",
+   "cost": "50/60/70/80/90",
+   "img": "img/spell/ZeriW.png"
+  },
+  {
+   "key": "E",
+   "id": "ZeriE",
+   "name": "Charge ionique",
+   "desc": "Zeri effectue une courte ruée et renforce Rafale, qui devient perforante. Elle bondit par-dessus tous les obstacles qu'elle touche.",
+   "cooldown": "24/22.5/21/19.5/18",
+   "cost": "90/85/80/75/70",
+   "img": "img/spell/ZeriE.png"
+  },
+  {
+   "key": "R",
+   "id": "ZeriR",
+   "name": "Éruption électrique",
+   "desc": "Zeri provoque une nova d'électricité et se surcharge : elle inflige plus de dégâts et gagne un bonus cumulable en vitesse d'attaque qui s'actualise et augmente à chaque fois qu'elle touche un champion ennemi. Lorsque Zeri est surchargée, Rafale devient un triple tir plus rapide qui crée une chaîne d'éclairs entre les ennemis.",
+   "cooldown": "80/75/70",
+   "cost": "100",
+   "img": "img/spell/ZeriR.png"
+  }
+ ]
+}

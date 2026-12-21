@@ -1,0 +1,56 @@
+{
+ "id": "MissFortune",
+ "key": "21",
+ "name": "Miss Fortune",
+ "title": "Chasseuse de primes",
+ "tags": [
+  "Marksman",
+  "Mage"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/MissFortune_0.jpg",
+ "loading": "img/loading/MissFortune_0.jpg",
+ "passive": {
+  "name": "Cœur volage",
+  "desc": "Miss Fortune inflige des dégâts physiques supplémentaires quand elle attaque une nouvelle cible.",
+  "img": "img/passive/MissFortune_W.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "MissFortuneRicochetShot",
+   "name": "Doublé",
+   "desc": "Miss Fortune tire une balle sur une cible, blessant cette cible et celle qui se trouve derrière. Les deux coups peuvent aussi appliquer Cœur volage.",
+   "cooldown": "7/6/5/4/3",
+   "cost": "40",
+   "img": "img/spell/MissFortuneRicochetShot.png"
+  },
+  {
+   "key": "Z",
+   "id": "MissFortuneViciousStrikes",
+   "name": "Fanfaronne",
+   "desc": "Miss Fortune augmente passivement sa vitesse de déplacement quand elle n'est pas attaquée. Cette compétence peut être activée pour recevoir un bonus en vitesse d'attaque pendant un court instant. Quand cette compétence est en récupération, Cœur volage réduit le délai de récupération restant de Fanfaronne.",
+   "cooldown": "12",
+   "cost": "45",
+   "img": "img/spell/MissFortuneViciousStrikes.png"
+  },
+  {
+   "key": "E",
+   "id": "MissFortuneScattershot",
+   "name": "Pluie de balles",
+   "desc": "Miss Fortune révèle une zone avec une pluie de balles, infligeant des vagues de dégâts aux ennemis et les ralentissant.",
+   "cooldown": "18/17/16/15/14",
+   "cost": "80",
+   "img": "img/spell/MissFortuneScattershot.png"
+  },
+  {
+   "key": "R",
+   "id": "MissFortuneBulletTime",
+   "name": "Barrage de plomb",
+   "desc": "Miss Fortune déchaîne un déluge de balles dans un cône devant elle, infligeant d'importants dégâts aux ennemis. Chaque vague de Barrage de plomb peut infliger des coups critiques.",
+   "cooldown": "120/110/100",
+   "cost": "100",
+   "img": "img/spell/MissFortuneBulletTime.png"
+  }
+ ]
+}

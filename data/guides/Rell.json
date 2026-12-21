@@ -1,0 +1,78 @@
+{
+ "id": "Rell",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Rell, la vierge de fer",
+ "roles": {
+  "support": {
+   "intro": "Rell est une guerrière à cheval qui contrôle le métal. Elle <b>étourdit</b> les ennemis avec sa lance, <b>descend de cheval</b> en projetant les ennemis en l'air, et son ultime <b>attire</b> les ennemis autour d'elle.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques et sorts font des dégâts en plus et volent de l'armure et de la résistance.",
+     "when": "Automatique.",
+     "short": "Auto : vole la résistance."
+    },
+    "A": {
+     "simple": "Un coup de lance en ligne qui brise les boucliers et <b>étourdit</b>.",
+     "when": "Sur l'ennemi après ton <kbd>Z</kbd>.",
+     "short": "Lance qui étourdit."
+    },
+    "Z": {
+     "simple": "À cheval : tu sautes et retombes en <b>projetant</b> les ennemis, avec un gros bouclier. À pied : tu tapes plus vite et tu remontes à cheval.",
+     "when": "Pour commencer un combat.",
+     "short": "Saut qui projette."
+    },
+    "E": {
+     "simple": "Toi et un allié courez de plus en plus vite, encore plus vers l'ennemi.",
+     "when": "Pour arriver sur l'ennemi avec ton ADC.",
+     "short": "Course avec un allié."
+    },
+    "R": {
+     "simple": "Tu <b>attires</b> les ennemis autour de toi et les blesses.",
+     "when": "Au milieu de plusieurs ennemis.",
+     "short": "Attire autour."
+    }
+   },
+   "order": "ZAEZZRZAZARAAEEREE",
+   "orderText": "<kbd>Z</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "2": "Au niveau 2, attaque avec <kbd>Z</kbd> + <kbd>A</kbd> quand ton ADC peut taper."
+   },
+   "combo": "<kbd>E</kbd> (course) → <kbd>Z</kbd> (projette) → <kbd>A</kbd> (étourdi). Au niveau 6 : <kbd>R</kbd> au milieu.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     3190,
+     3109,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3050,
+     4401
+    ],
+    "text": "Ton objet de support, puis des objets de <b>tank</b> : <b>Iron Solari</b>, <b>Vœu du chevalier</b>."
+   },
+   "runes": "Gardien ou Répercussion : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Rell est solide mais lente à pied.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste près de ton ADC."
+    ],
+    "late": [
+     "<kbd>A</kbd> sur le poursuivant.",
+     "<kbd>E</kbd> pour courir plus vite."
+    ],
+    "teamfight": "<kbd>Z</kbd> au milieu des ennemis, <kbd>R</kbd>, puis <kbd>A</kbd>."
+   }
+  }
+ }
+}

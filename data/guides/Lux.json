@@ -1,0 +1,152 @@
+{
+ "id": "Lux",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Lux, la dame de lumière",
+ "roles": {
+  "mid": {
+   "intro": "Lux est une magicienne de lumière. Elle <b>immobilise</b> les ennemis avec une sphère, lance une zone qui ralentit, et tire un <b>énorme laser</b> très long.",
+   "spells": {
+    "P": {
+     "simple": "Tes sorts marquent l'ennemi. Ta prochaine attaque sur lui fait exploser la marque : dégâts en plus.",
+     "when": "Après un sort, attaque l'ennemi.",
+     "short": "Sort, puis attaque."
+    },
+    "A": {
+     "simple": "Une sphère en ligne qui <b>immobilise</b> les 2 premiers ennemis touchés.",
+     "when": "Pour attraper l'ennemi, puis enchaîner. Les sbires la bloquent.",
+     "short": "Immobilise 2 ennemis."
+    },
+    "Z": {
+     "simple": "Ta baguette part et revient : bouclier pour toi et les alliés touchés.",
+     "when": "Pour te protéger, ou protéger un allié.",
+     "short": "Bouclier aller-retour."
+    },
+    "E": {
+     "simple": "Une zone de lumière qui ralentit les ennemis. Rappuie pour la faire exploser.",
+     "when": "Pour tuer une vague, ou ralentir l'ennemi.",
+     "short": "Zone qui ralentit et explose."
+    },
+    "R": {
+     "simple": "Un énorme laser très long après un court délai.",
+     "when": "Sur un ennemi immobilisé par ton <kbd>A</kbd>, ou pour achever un ennemi loin.",
+     "short": "Laser géant."
+    }
+   },
+   "order": "EAZEEREAEARAAZZRZZ",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Lux est une mage simple et très populaire.",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerDot"
+   ],
+   "planNotes": {
+    "1": "Tue les vagues avec <kbd>E</kbd>, et tape l'ennemi quand il vient récolter.",
+    "6": "Ton <kbd>R</kbd> va très loin : aide les autres lignes de loin."
+   },
+   "combo": "<kbd>A</kbd> (immobilisé) → <kbd>E</kbd> → <kbd>R</kbd> → attaque.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3135,
+     3157
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Écho de Luden</b>, <b>Flamme-ombre</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Comète arcanique (arbre Sorcellerie).",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Lux est fragile et n'a aucun saut. Sa sphère est sa défense.",
+    "avoid": [
+     "Reste loin derrière tes sbires.",
+     "Balise dans la rivière vers 2:45."
+    ],
+    "late": [
+     "<kbd>A</kbd> sur le poursuivant pour l'immobiliser.",
+     "<kbd>Z</kbd> pour un bouclier, Flash si besoin."
+    ],
+    "teamfight": "Reste loin derrière ton équipe. <kbd>A</kbd> sur les ennemis qui foncent, <kbd>R</kbd> sur les ennemis immobilisés."
+   }
+  },
+  "support": {
+   "intro": "Lux est une magicienne de lumière. En support, elle immobilise l'ADC ennemi avec sa sphère et protège son équipe avec son bouclier.",
+   "spells": {
+    "P": {
+     "simple": "Tes sorts marquent l'ennemi. Ta prochaine attaque sur lui fait exploser la marque : dégâts en plus.",
+     "when": "Après un sort, attaque l'ennemi.",
+     "short": "Sort, puis attaque."
+    },
+    "A": {
+     "simple": "Une sphère en ligne qui <b>immobilise</b> les 2 premiers ennemis touchés.",
+     "when": "Pour attraper l'ennemi, puis enchaîner. Les sbires la bloquent.",
+     "short": "Immobilise 2 ennemis."
+    },
+    "Z": {
+     "simple": "Ta baguette part et revient : bouclier pour toi et les alliés touchés.",
+     "when": "Pour te protéger, ou protéger un allié.",
+     "short": "Bouclier aller-retour."
+    },
+    "E": {
+     "simple": "Une zone de lumière qui ralentit les ennemis. Rappuie pour la faire exploser.",
+     "when": "Pour tuer une vague, ou ralentir l'ennemi.",
+     "short": "Zone qui ralentit et explose."
+    },
+    "R": {
+     "simple": "Un énorme laser très long après un court délai.",
+     "when": "Sur un ennemi immobilisé par ton <kbd>A</kbd>, ou pour achever un ennemi loin.",
+     "short": "Laser géant."
+    }
+   },
+   "order": "EAZEEREAEARAAZZRZZ",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ADC ennemi avec <kbd>E</kbd>, sans tuer les sbires de ton ADC."
+   },
+   "combo": "<kbd>A</kbd> sur l'ADC ennemi (immobilisé) → <kbd>E</kbd> → ton ADC tape → <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Ton objet de support, puis des objets de <b>puissance</b> : <b>Écho de Luden</b>, <b>Flamme-ombre</b>."
+   },
+   "runes": "Comète arcanique (arbre Sorcellerie).",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Lux est fragile. Sa sphère arrête les poursuivants.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste derrière ton ADC."
+    ],
+    "late": [
+     "<kbd>A</kbd> sur le poursuivant.",
+     "<kbd>Z</kbd> pour protéger ton ADC et toi."
+    ],
+    "teamfight": "Reste loin derrière. <kbd>A</kbd> sur l'ennemi qui fonce, <kbd>Z</kbd> sur tes alliés."
+   }
+  }
+ }
+}

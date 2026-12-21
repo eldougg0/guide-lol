@@ -1,0 +1,152 @@
+{
+ "id": "Tristana",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Tristana, la canonnière yordle",
+ "roles": {
+  "adc": {
+   "intro": "Tristana est une petite yordle avec un gros canon. Sa <b>portée augmente</b> à chaque niveau, elle <b>saute</b> loin avec son canon, et elle colle une <b>bombe</b> qui explose sur l'ennemi ou sur une tour. Son ultime repousse un ennemi très loin.",
+   "spells": {
+    "P": {
+     "simple": "Ta portée d'attaque augmente à chaque niveau.",
+     "when": "En fin de partie, tu tapes de très loin : profites-en.",
+     "short": "Portée qui grandit."
+    },
+    "A": {
+     "simple": "Tu tapes beaucoup plus vite pendant quelques secondes.",
+     "when": "Au début d'un combat, ou pour détruire une tour vite.",
+     "short": "Tape très vite."
+    },
+    "Z": {
+     "simple": "Tu <b>sautes</b> loin et ralentis les ennemis à l'arrivée. Si tu participes à un kill (ou fais exploser ta bombe chargée), le saut se recharge.",
+     "when": "Pour fuir, ou pour finir un ennemi puis repartir.",
+     "short": "Grand saut (se recharge sur kill)."
+    },
+    "E": {
+     "simple": "Tu colles une bombe sur un ennemi ou une tour. Chaque attaque la charge, puis elle explose.",
+     "when": "Sur l'ADC ennemi, puis tape-le 4 fois. Sur une tour pour la détruire vite.",
+     "short": "Bombe à charger."
+    },
+    "R": {
+     "simple": "Un gros boulet qui <b>repousse</b> très loin l'ennemi touché et ceux autour.",
+     "when": "Pour repousser un ennemi qui te saute dessus, ou l'envoyer vers ta tour.",
+     "short": "Repousse loin."
+    }
+   },
+   "order": "EAZEEREAEARAAZZRZZ",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Tristana est une tireuse simple et très sûre.",
+   "planNotes": {
+    "1": "Colle ta bombe sur l'ADC ennemi quand il s'approche des sbires.",
+    "6": "Avec <kbd>A</kbd> et <kbd>E</kbd>, Tristana détruit les tours très vite : pousse dès que tu peux."
+   },
+   "combo": "<kbd>E</kbd> (bombe) → <kbd>A</kbd> → 4 attaques (explosion) → <kbd>R</kbd> pour achever ou repousser.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3032,
+     3031,
+     3036
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3046,
+     3026
+    ],
+    "text": "Des objets de <b>dégâts</b> et de <b>coups critiques</b> : <b>Flèches des Yun Tal</b>, <b>Lame d'infini</b>, <b>Salutations de Dominik</b>."
+   },
+   "runes": "Attaque soutenue ou Tempo mortel : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Tristana a un saut et un ultime qui repousse : elle se défend bien.",
+    "avoid": [
+     "Garde ton <kbd>Z</kbd> pour fuir si le jungler ennemi n'est pas visible.",
+     "Reste derrière ton support."
+    ],
+    "late": [
+     "<kbd>R</kbd> sur celui qui te saute dessus.",
+     "<kbd>Z</kbd> loin, Flash et Soins si besoin."
+    ],
+    "teamfight": "Reste derrière ton équipe et tape le plus proche. <kbd>R</kbd> pour repousser celui qui fonce sur toi."
+   }
+  },
+  "mid": {
+   "intro": "Tristana est une petite yordle avec un gros canon. Au mid, elle colle sa bombe sur l'ennemi, saute pour finir, et détruit les tours très vite.",
+   "spells": {
+    "P": {
+     "simple": "Ta portée d'attaque augmente à chaque niveau.",
+     "when": "En fin de partie, tu tapes de très loin : profites-en.",
+     "short": "Portée qui grandit."
+    },
+    "A": {
+     "simple": "Tu tapes beaucoup plus vite pendant quelques secondes.",
+     "when": "Au début d'un combat, ou pour détruire une tour vite.",
+     "short": "Tape très vite."
+    },
+    "Z": {
+     "simple": "Tu <b>sautes</b> loin et ralentis les ennemis à l'arrivée. Si tu participes à un kill (ou fais exploser ta bombe chargée), le saut se recharge.",
+     "when": "Pour fuir, ou pour finir un ennemi puis repartir.",
+     "short": "Grand saut (se recharge sur kill)."
+    },
+    "E": {
+     "simple": "Tu colles une bombe sur un ennemi ou une tour. Chaque attaque la charge, puis elle explose.",
+     "when": "Sur l'ADC ennemi, puis tape-le 4 fois. Sur une tour pour la détruire vite.",
+     "short": "Bombe à charger."
+    },
+    "R": {
+     "simple": "Un gros boulet qui <b>repousse</b> très loin l'ennemi touché et ceux autour.",
+     "when": "Pour repousser un ennemi qui te saute dessus, ou l'envoyer vers ta tour.",
+     "short": "Repousse loin."
+    }
+   },
+   "order": "EAZEEREAEARAAZZRZZ",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerDot"
+   ],
+   "planNotes": {
+    "1": "Colle ta bombe sur la vague ou l'ennemi pour pousser vite."
+   },
+   "combo": "<kbd>E</kbd> (bombe) → <kbd>A</kbd> → attaques → <kbd>Z</kbd> pour finir → <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3032,
+     3031,
+     3036
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3046,
+     3026
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Flèches des Yun Tal</b>, <b>Lame d'infini</b>."
+   },
+   "runes": "Attaque soutenue ou Électrocution : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Tristana peut fuir en sautant.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Garde <kbd>Z</kbd> pour fuir."
+    ],
+    "late": [
+     "<kbd>R</kbd> sur le poursuivant.",
+     "<kbd>Z</kbd> loin."
+    ],
+    "teamfight": "Reste derrière ton équipe. <kbd>R</kbd> sur celui qui fonce sur toi."
+   }
+  }
+ }
+}

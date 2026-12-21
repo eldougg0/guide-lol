@@ -1,0 +1,79 @@
+{
+ "id": "KogMaw",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Kog'Maw, la gueule des abysses",
+ "roles": {
+  "adc": {
+   "intro": "Kog'Maw est une créature du Néant qui crache de l'acide. Son <kbd>Z</kbd> lui donne une <b>énorme portée</b> pendant quelques secondes : il fait fondre même les tanks. Mais il est très lent et fragile.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu meurs, tu exploses après quelques secondes en blessant les ennemis autour.",
+     "when": "Même mort, cours vers les ennemis pour exploser sur eux.",
+     "short": "Mort : explose."
+    },
+    "A": {
+     "simple": "Un crachat qui réduit l'armure et la résistance de l'ennemi. Passif : tu tapes plus vite.",
+     "when": "Sur l'ennemi au début d'un combat.",
+     "short": "Crachat qui affaiblit."
+    },
+    "Z": {
+     "simple": "Pendant quelques secondes, tes attaques portent <b>beaucoup plus loin</b> et font des dégâts selon la vie de la cible.",
+     "when": "Au début de chaque combat : tu tapes de très loin.",
+     "short": "Énorme portée."
+    },
+    "E": {
+     "simple": "Une flaque d'acide en ligne qui ralentit.",
+     "when": "Sur un ennemi qui fonce vers toi, ou pour tuer une vague.",
+     "short": "Flaque qui ralentit."
+    },
+    "R": {
+     "simple": "Une explosion d'acide très lointaine sur une zone. Plus de dégâts sur les ennemis blessés.",
+     "when": "Pour finir un ennemi qui fuit, ou taper de loin. Chaque lancer coûte plus de mana.",
+     "short": "Artillerie lointaine."
+    }
+   },
+   "order": "ZAEZZRZAZARAAEEREE",
+   "orderText": "<kbd>Z</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Kog'Maw est simple à jouer, mais il a besoin que son équipe le protège.",
+   "planNotes": {
+    "1": "Kog'Maw est faible au début : récolte et reste près de ton support.",
+    "7": "En fin de partie, avec ses objets, Kog'Maw fait fondre tout le monde. Reste derrière tes alliés."
+   },
+   "combo": "<kbd>Z</kbd> (portée) → <kbd>A</kbd> → attaques. Si un ennemi fonce : <kbd>E</kbd>. Pour achever : <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3153,
+     3124,
+     3085
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3091,
+     3026
+    ],
+    "text": "Des objets de <b>vitesse d'attaque</b> : <b>Lame du roi déchu</b>, <b>Lame enragée de Guinsoo</b>, <b>Ouragan de Runaan</b>."
+   },
+   "runes": "Attaque soutenue (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Kog'Maw est très lent et sans saut. Il dépend de son équipe.",
+    "avoid": [
+     "Reste derrière ton support et tes alliés.",
+     "Ne t'avance jamais seul."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour ralentir le poursuivant.",
+     "Flash et Soins si tu vas mourir."
+    ],
+    "teamfight": "Reste tout derrière ton équipe et tape le plus proche avec <kbd>Z</kbd>. Ne cherche pas loin."
+   }
+  }
+ }
+}

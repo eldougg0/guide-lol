@@ -1,0 +1,80 @@
+{
+ "id": "Blitzcrank",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Blitzcrank, le golem à vapeur",
+ "roles": {
+  "support": {
+   "intro": "Blitzcrank est un gros robot avec un bras qui s'étire. Son sort le plus célèbre : il <b>attrape</b> un ennemi de loin et le tire jusqu'à lui. Un seul bon grappin peut gagner une partie.",
+   "spells": {
+    "P": {
+     "simple": "Quand ta vie devient basse, tu gagnes un bouclier qui dépend de ta mana.",
+     "when": "Automatique. Il te sauve souvent quand on te tape dessus.",
+     "short": "Auto : bouclier quand ta vie baisse."
+    },
+    "A": {
+     "simple": "Tu lances ta main en ligne droite. Le premier ennemi touché est <b>tiré</b> jusqu'à toi et étourdi un instant.",
+     "when": "Vise l'ADC ennemi quand il n'y a <b>pas de sbire</b> entre vous (les sbires bloquent). Mieux : depuis un buisson, pour qu'il ne te voie pas.",
+     "short": "Tire l'ennemi à toi (sans sbire devant)."
+    },
+    "Z": {
+     "simple": "Tu cours beaucoup plus vite et tapes plus vite pendant quelques secondes.",
+     "when": "Pour te rapprocher et viser ton grappin de plus près, ou pour fuir.",
+     "short": "Cours plus vite."
+    },
+    "E": {
+     "simple": "Ta prochaine attaque <b>projette l'ennemi en l'air</b>.",
+     "when": "Juste après un grappin réussi, pour le garder près de toi encore un peu.",
+     "short": "Après le grappin : projette."
+    },
+    "R": {
+     "simple": "Tu crées une décharge électrique autour de toi : dégâts et <b>silence</b> (les ennemis ne peuvent plus lancer de sorts).",
+     "when": "Après ton combo, pour empêcher l'ennemi de fuir avec un sort. Ou sur plusieurs ennemis groupés.",
+     "short": "Silence autour de toi."
+    }
+   },
+   "order": "AEZAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Blitzcrank est simple à comprendre, et très fort quand tu vises bien.",
+   "planNotes": {
+    "1": "Tiens-toi dans un buisson de la ligne : l'ADC ennemi a peur de s'approcher de ses sbires.",
+    "6": "Un grappin réussi sur un ennemi isolé avant le Dragon, et le combat est gagné d'avance."
+   },
+   "combo": "<kbd>A</kbd> (grappin) → <kbd>E</kbd> (projeté) → <kbd>R</kbd> (silence). Ton ADC tape pendant ce temps.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     3190,
+     3109,
+     3050
+    ],
+    "boots": [
+     3111,
+     3047
+    ],
+    "extra": [
+     3075,
+     6665
+    ],
+    "text": "Ton objet de support, puis des objets de <b>tank</b> : <b>Médaillon de l'Iron Solari</b>, <b>Vœu du chevalier</b>, <b>Convergence de Zeke</b>."
+   },
+   "runes": "Répercussion ou Gardien : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Blitzcrank est solide mais lent. Ton grappin peut aussi servir à <b>sauver</b> ton ADC : tire l'ennemi qui le poursuit loin de lui.",
+    "avoid": [
+     "Ne lance pas un grappin dans le vide quand le jungler ennemi n'est pas visible.",
+     "Balise dans la rivière vers 2:15."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour courir, <kbd>R</kbd> pour empêcher les ennemis de lancer leurs sorts.",
+     "<kbd>E</kbd> sur celui qui colle ton ADC."
+    ],
+    "teamfight": "Cherche un grappin sur un ennemi fragile qui est mal placé. Pas sur le tank : tu le ramènerais au milieu de ton équipe pour rien."
+   }
+  }
+ }
+}

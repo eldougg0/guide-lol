@@ -1,0 +1,80 @@
+{
+ "id": "Thresh",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Thresh, le geôlier implacable",
+ "roles": {
+  "support": {
+   "intro": "Thresh est un geôlier spectral. Il <b>attrape</b> un ennemi avec sa faux et peut se tirer jusqu'à lui, lance une <b>lanterne</b> que ses alliés cliquent pour venir vers lui, balaye pour repousser, et son ultime crée une <b>prison</b> de murs.",
+   "spells": {
+    "P": {
+     "simple": "Ramasse les âmes (petites lanternes vertes) des ennemis morts près de toi : armure et puissance pour toujours.",
+     "when": "Marche près des âmes pour les ramasser.",
+     "short": "Âmes = plus fort."
+    },
+    "A": {
+     "simple": "Ta faux attrape le premier ennemi touché et le tire vers toi. Rappuie pour <b>te</b> tirer jusqu'à lui.",
+     "when": "Sur l'ADC ennemi quand il n'y a pas de sbire devant.",
+     "short": "Attrape."
+    },
+    "Z": {
+     "simple": "Une lanterne : les alliés qui la <b>cliquent</b> sont tirés vers toi. Elle donne aussi un bouclier.",
+     "when": "Pour sauver un allié en danger, ou ramener un allié vers un combat.",
+     "short": "Lanterne de secours."
+    },
+    "E": {
+     "simple": "Tu balayes avec ta chaîne : les ennemis sont <b>repoussés</b> dans la direction choisie et ralentis.",
+     "when": "Vers toi pour ramener l'ennemi, ou au loin pour le repousser.",
+     "short": "Balaye."
+    },
+    "R": {
+     "simple": "Une prison de 5 murs autour de toi. Les ennemis qui traversent un mur sont très ralentis.",
+     "when": "Quand plusieurs ennemis sont autour de toi.",
+     "short": "Prison."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Thresh est un support difficile, mais très fort quand on le maîtrise.",
+   "planNotes": {
+    "1": "Attrape l'ADC ennemi avec <kbd>A</kbd> quand il n'y a pas de sbire devant lui.",
+    "5": "Ramasse les âmes : elles te rendent plus solide."
+   },
+   "combo": "<kbd>A</kbd> (attrapé) → rappuie (tu y vas) → <kbd>E</kbd> (ramené) → <kbd>R</kbd>. <kbd>Z</kbd> pour faire venir ton ADC.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     3190,
+     3109,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3050,
+     4401
+    ],
+    "text": "Ton objet de support, puis des objets de <b>tank</b> : <b>Iron Solari</b>, <b>Vœu du chevalier</b>."
+   },
+   "runes": "Gardien ou Répercussion : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Thresh peut sauver son ADC avec sa lanterne.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste près de ton ADC."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour ramener ton ADC vers toi.",
+     "<kbd>E</kbd> pour repousser le poursuivant."
+    ],
+    "teamfight": "<kbd>A</kbd> sur un ennemi fragile, puis <kbd>Z</kbd> pour amener un allié."
+   }
+  }
+ }
+}

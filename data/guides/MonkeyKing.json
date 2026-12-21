@@ -1,0 +1,154 @@
+{
+ "id": "MonkeyKing",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Wukong, le roi des singes",
+ "roles": {
+  "top": {
+   "intro": "Wukong est un singe guerrier avec un bâton. Il devient <b>invisible</b> en laissant un <b>clone</b> derrière lui, fonce sur l'ennemi, et son ultime fait tournoyer son bâton pour <b>projeter</b> tous les ennemis autour.",
+   "spells": {
+    "P": {
+     "simple": "En combat, tu gagnes de l'armure et tu te soignes un peu.",
+     "when": "Automatique.",
+     "short": "Auto : armure en combat."
+    },
+    "A": {
+     "simple": "Ta prochaine attaque porte plus loin, fait plus mal et réduit l'armure.",
+     "when": "Juste après une attaque.",
+     "short": "Attaque renforcée."
+    },
+    "Z": {
+     "simple": "Tu deviens invisible et fais une petite ruée. Un clone reste à ta place et attaque.",
+     "when": "Pour tromper l'ennemi ou esquiver un sort.",
+     "short": "Invisible + clone."
+    },
+    "E": {
+     "simple": "Tu fonces sur un ennemi. Des images de toi tapent les ennemis proches.",
+     "when": "Pour aller sur l'ennemi.",
+     "short": "Fonce sur l'ennemi."
+    },
+    "R": {
+     "simple": "Tu fais tournoyer ton bâton : les ennemis autour sont <b>projetés en l'air</b>. Tu peux le relancer une fois.",
+     "when": "Au milieu de plusieurs ennemis.",
+     "short": "Tourne et projette."
+    }
+   },
+   "order": "EAZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>E</kbd> au niveau 1, puis <kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ennemi avec <kbd>E</kbd> + <kbd>A</kbd> quand il vient récolter."
+   },
+   "combo": "<kbd>E</kbd> (fonce) → <kbd>A</kbd> → attaques. Au niveau 6 : <kbd>E</kbd> → <kbd>R</kbd> → <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3071,
+     3053,
+     6333
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3742,
+     3814
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Couperet noir</b>, <b>Gage de Sterak</b>, <b>Danse de la mort</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Wukong peut tromper ses poursuivants avec son clone.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour devenir invisible et fuir.",
+     "<kbd>R</kbd> pour projeter les poursuivants."
+    ],
+    "teamfight": "Attends que les ennemis se groupent, puis <kbd>E</kbd> au milieu et <kbd>R</kbd> deux fois."
+   }
+  },
+  "jungle": {
+   "intro": "Wukong est un singe guerrier avec un bâton. En jungle, il arrive invisible en gank et projette les ennemis avec son ultime.",
+   "spells": {
+    "P": {
+     "simple": "En combat, tu gagnes de l'armure et tu te soignes un peu.",
+     "when": "Automatique.",
+     "short": "Auto : armure en combat."
+    },
+    "A": {
+     "simple": "Ta prochaine attaque porte plus loin, fait plus mal et réduit l'armure.",
+     "when": "Juste après une attaque.",
+     "short": "Attaque renforcée."
+    },
+    "Z": {
+     "simple": "Tu deviens invisible et fais une petite ruée. Un clone reste à ta place et attaque.",
+     "when": "Pour tromper l'ennemi ou esquiver un sort.",
+     "short": "Invisible + clone."
+    },
+    "E": {
+     "simple": "Tu fonces sur un ennemi. Des images de toi tapent les ennemis proches.",
+     "when": "Pour aller sur l'ennemi.",
+     "short": "Fonce sur l'ennemi."
+    },
+    "R": {
+     "simple": "Tu fais tournoyer ton bâton : les ennemis autour sont <b>projetés en l'air</b>. Tu peux le relancer une fois.",
+     "when": "Au milieu de plusieurs ennemis.",
+     "short": "Tourne et projette."
+    }
+   },
+   "order": "EAZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>E</kbd> au niveau 1, puis <kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "mapNotes": {
+    "1": "<kbd>E</kbd>, <kbd>A</kbd>, attaques.",
+    "3": "<kbd>E</kbd> touche tout le groupe.",
+    "7": "<kbd>E</kbd> sur le crabe."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>E</kbd>, <kbd>A</kbd>, attaques.",
+    "4": "En gank : <kbd>Z</kbd> pour arriver invisible, puis <kbd>E</kbd>."
+   },
+   "combo": "<kbd>E</kbd> → <kbd>A</kbd> → attaques. Au niveau 6 : <kbd>E</kbd> → <kbd>R</kbd> → <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3071,
+     3053,
+     6333
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3742,
+     3814
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Couperet noir</b>, <b>Gage de Sterak</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Wukong peut tromper avec son clone.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "En fin de partie, reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour devenir invisible.",
+     "<kbd>R</kbd> pour projeter."
+    ],
+    "teamfight": "<kbd>E</kbd> au milieu des ennemis groupés, puis <kbd>R</kbd> deux fois."
+   }
+  }
+ }
+}

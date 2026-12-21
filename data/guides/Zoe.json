@@ -1,0 +1,78 @@
+{
+ "id": "Zoe",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Zoé, l'aspect du crépuscule",
+ "roles": {
+  "mid": {
+   "intro": "Zoé est une petite fille cosmique. Elle lance une étoile qui fait <b>beaucoup plus mal</b> si elle parcourt une longue distance, <b>endort</b> les ennemis avec une bulle, et ramasse les sorts d'invocateur que les ennemis laissent tomber.",
+   "spells": {
+    "P": {
+     "simple": "Après un sort, ta prochaine attaque fait plus de dégâts.",
+     "when": "Alterne sort et attaque.",
+     "short": "Sort, puis attaque."
+    },
+    "A": {
+     "simple": "Tu lances une étoile. Rappuie pour la <b>rediriger</b> : plus elle parcourt de distance, plus elle fait mal.",
+     "when": "Lance-la derrière toi, puis redirige-la vers l'ennemi : énormes dégâts.",
+     "short": "Étoile : plus loin = plus fort."
+    },
+    "Z": {
+     "simple": "Tu ramasses les morceaux de sorts d'invocateur et d'objets que les ennemis ont utilisés, et tu peux les utiliser une fois.",
+     "when": "Marche sur les morceaux brillants au sol.",
+     "short": "Ramasse les sorts ennemis."
+    },
+    "E": {
+     "simple": "Une bulle qui rend l'ennemi somnolent, puis l'<b>endort</b>. Elle traverse les murs. Le premier coup qui le réveille fait double dégâts.",
+     "when": "En premier, puis ton étoile sur l'ennemi endormi.",
+     "short": "Endort."
+    },
+    "R": {
+     "simple": "Tu te téléportes un court instant, puis tu reviens à ta place.",
+     "when": "Pour lancer ton étoile de plus loin, ou esquiver.",
+     "short": "Téléporte et revient."
+    }
+   },
+   "order": "EAZEEREAEARAAZZRZZ",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Zoé est une championne difficile à viser.",
+   "planNotes": {
+    "1": "Tape l'ennemi de loin avec ton étoile, et ramasse les sorts qu'il utilise."
+   },
+   "combo": "<kbd>E</kbd> (endormi) → <kbd>A</kbd> lancé derrière toi → redirige vers lui → attaque.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Écho de Luden</b>, <b>Flamme-ombre</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Électrocution (arbre Domination).",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Zoé est fragile et n'a pas de vrai saut.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Reste loin derrière tes sbires."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur le poursuivant pour l'endormir.",
+     "Flash si besoin."
+    ],
+    "teamfight": "Reste loin. <kbd>E</kbd> sur un ennemi fragile, puis ton étoile."
+   }
+  }
+ }
+}

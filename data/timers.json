@@ -1,0 +1,27 @@
+{
+ "_comment": "Timers vérifiés à la main. Mets à jour 'patch' et 'checked' quand tu les revérifies. 'hl' = ligne surlignée (importante) pour ces rôles.",
+ "patch": "26.24",
+ "checked": "2026-12-20",
+ "list": [
+  {"id": "buffs", "name": "Les 2 buffs (Red et Blue)", "spawn": "0:55", "respawn": "5 min", "hl": ["jungle"]},
+  {"id": "small", "name": "Petits camps (Raptors, Loups : 0:55 · Krugs, Gromp : 1:07)", "spawn": "0:55 à 1:07", "respawn": "2 min 15", "hl": ["jungle"]},
+  {"id": "scut", "name": "Crabe (Carapateur)", "spawn": "2:55", "respawn": "2 min 30", "hl": ["jungle"]},
+  {"id": "drag", "name": "Dragon", "spawn": "5:00", "respawn": "5 min", "hl": ["jungle", "adc", "support", "mid"]},
+  {"id": "grubs", "name": "Larves du Néant", "spawn": "8:00", "respawn": "partent à 14:45", "hl": ["jungle", "top"]},
+  {"id": "plates", "name": "Plaques des tours extérieures", "spawn": "dès le début", "respawn": "tombent à 14:00", "hl": ["top", "mid", "adc", "support"]},
+  {"id": "herald", "name": "Héraut", "spawn": "15:00", "respawn": "part à 19:45", "hl": ["jungle", "top"]},
+  {"id": "baron", "name": "Baron Nashor", "spawn": "20:00", "respawn": "6 min", "hl": ["jungle", "top", "mid", "adc", "support"]},
+  {"id": "elder", "name": "Dragon ancestral", "spawn": "après l'Âme", "respawn": "6 min", "hl": []}
+ ],
+ "notes": {
+  "buffs": "Ils donnent un bonus à celui qui les tue. Reprends-les dès qu'ils reviennent.",
+  "small": "La source principale d'XP du jungler. Il repasse dessus en boucle.",
+  "scut": "Un dans chaque rivière. Donne de la vue et de la vitesse dans la rivière.",
+  "drag": "Gros monstre de la rivière du bas. Bonus permanent pour toute l'équipe. 4 Dragons = l'Âme du Dragon.",
+  "grubs": "Petits vers dans le nid en haut. Bonus pour casser les tours.",
+  "plates": "Casser une plaque de tour donne de l'or. Après 14:00, les plaques disparaissent.",
+  "herald": "On le tue, puis on l'invoque pour qu'il fonce sur une tour.",
+  "baron": "Le plus gros. À faire uniquement à 5, quand l'équipe ennemie est loin ou morte.",
+  "elder": "Apparaît quand une équipe a l'Âme. Bonus énorme qui peut finir la partie."
+ }
+}

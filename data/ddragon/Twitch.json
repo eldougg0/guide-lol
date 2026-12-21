@@ -1,0 +1,56 @@
+{
+ "id": "Twitch",
+ "key": "29",
+ "name": "Twitch",
+ "title": "Semeur de peste",
+ "tags": [
+  "Marksman",
+  "Assassin"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Twitch_0.jpg",
+ "loading": "img/loading/Twitch_0.jpg",
+ "passive": {
+  "name": "Venin mortel",
+  "desc": "Les attaques de base de Twitch contaminent sa cible %i:OnHit% à l'impact, lui infligeant des dégâts bruts chaque seconde.",
+  "img": "img/passive/Twitch_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "TwitchHideInShadows",
+   "name": "Embuscade",
+   "desc": "Twitch se camoufle pendant un court instant et sa vitesse de déplacement est augmentée. Quand il quitte son camouflage, sa vitesse d'attaque est augmentée pendant un court instant. Quand un champion ennemi affecté par Venin mortel meurt, le délai de récupération d'Embuscade prend fin.",
+   "cooldown": "16",
+   "cost": "40",
+   "img": "img/spell/TwitchHideInShadows.png"
+  },
+  {
+   "key": "Z",
+   "id": "TwitchVenomCask",
+   "name": "Dose de venin",
+   "desc": "Twitch projette une dose de venin qui explose sur une zone, ralentissant les cibles et leur infligeant Venin mortel.",
+   "cooldown": "13/12/11/10/9",
+   "cost": "70",
+   "img": "img/spell/TwitchVenomCask.png"
+  },
+  {
+   "key": "E",
+   "id": "TwitchExpunge",
+   "name": "Contamination",
+   "desc": "Twitch contamine encore plus les ennemis empoisonnés avec de terribles maladies.",
+   "cooldown": "12/11/10/9/8",
+   "cost": "50/60/70/80/90",
+   "img": "img/spell/TwitchExpunge.png"
+  },
+  {
+   "key": "R",
+   "id": "TwitchFullAutomatic",
+   "name": "Panique",
+   "desc": "Twitch libère toute la puissance de son arbalète, tirant des carreaux à longue portée qui transpercent tous les ennemis touchés.",
+   "cooldown": "90",
+   "cost": "100",
+   "img": "img/spell/TwitchFullAutomatic.png"
+  }
+ ]
+}

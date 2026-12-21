@@ -1,0 +1,148 @@
+{
+ "id": "Mel",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Mel, l'âme reflétée",
+ "roles": {
+  "mid": {
+   "intro": "Mel est une magicienne qui tire des <b>salves de projectiles</b> lumineux. Elle peut <b>renvoyer</b> les projectiles ennemis, immobiliser avec un orbe, et son ultime frappe tous les ennemis qu'elle a marqués, <b>partout sur la carte</b>.",
+   "spells": {
+    "P": {
+     "simple": "Après chaque sort, ta prochaine attaque tire des projectiles en plus. Tes dégâts marquent les ennemis (« Accablement ») : avec assez de marques, ils peuvent être achevés d'un coup.",
+     "when": "Alterne sort et attaque, et accumule les marques sur l'ennemi.",
+     "short": "Marques : achève les ennemis."
+    },
+    "A": {
+     "simple": "Une salve de projectiles sur une zone. Toucher un champion réduit son délai.",
+     "when": "Sur les sbires et sur l'ennemi.",
+     "short": "Salve sur une zone."
+    },
+    "Z": {
+     "simple": "Une onde qui <b>détruit</b> les projectiles ennemis et les renvoie, avec un bouclier et de la vitesse.",
+     "when": "Quand un sort ennemi (projectile) arrive sur toi.",
+     "short": "Renvoie les projectiles."
+    },
+    "E": {
+     "simple": "Un orbe qui <b>immobilise</b> les ennemis touchés au centre, et ralentit et blesse ceux autour.",
+     "when": "Pour attraper l'ennemi avant ta salve.",
+     "short": "Orbe qui immobilise."
+    },
+    "R": {
+     "simple": "Tu frappes <b>tous les ennemis marqués</b> par tes dégâts, peu importe où ils sont. Plus ils ont de marques, plus ça fait mal.",
+     "when": "Quand plusieurs ennemis ont beaucoup de marques.",
+     "short": "Frappe tous les marqués."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Mel est une championne récente : ce guide décrit son kit d'après les données officielles.",
+   "planNotes": {
+    "1": "Tue les vagues avec <kbd>A</kbd>, et garde ton <kbd>Z</kbd> pour renvoyer le sort de l'ennemi."
+   },
+   "combo": "<kbd>E</kbd> (immobilisé) → <kbd>A</kbd> (salve) → attaque → <kbd>R</kbd> quand les ennemis ont beaucoup de marques.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Écho de Luden</b>, <b>Flamme-ombre</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Comète arcanique ou Électrocution : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Mel est fragile et sans saut. Son <kbd>Z</kbd> renvoie les sorts.",
+    "avoid": [
+     "Reste loin derrière tes sbires.",
+     "Balise dans la rivière vers 2:45."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour immobiliser le poursuivant.",
+     "<kbd>Z</kbd> pour courir plus vite, Flash si besoin."
+    ],
+    "teamfight": "Reste derrière ton équipe. <kbd>Z</kbd> sur les sorts ennemis, <kbd>R</kbd> quand plusieurs ennemis ont tes marques."
+   }
+  },
+  "support": {
+   "intro": "Mel est une magicienne qui tire des salves de projectiles. En support, elle immobilise l'ADC ennemi et renvoie les sorts ennemis.",
+   "spells": {
+    "P": {
+     "simple": "Après chaque sort, ta prochaine attaque tire des projectiles en plus. Tes dégâts marquent les ennemis (« Accablement ») : avec assez de marques, ils peuvent être achevés d'un coup.",
+     "when": "Alterne sort et attaque, et accumule les marques sur l'ennemi.",
+     "short": "Marques : achève les ennemis."
+    },
+    "A": {
+     "simple": "Une salve de projectiles sur une zone. Toucher un champion réduit son délai.",
+     "when": "Sur les sbires et sur l'ennemi.",
+     "short": "Salve sur une zone."
+    },
+    "Z": {
+     "simple": "Une onde qui <b>détruit</b> les projectiles ennemis et les renvoie, avec un bouclier et de la vitesse.",
+     "when": "Quand un sort ennemi (projectile) arrive sur toi.",
+     "short": "Renvoie les projectiles."
+    },
+    "E": {
+     "simple": "Un orbe qui <b>immobilise</b> les ennemis touchés au centre, et ralentit et blesse ceux autour.",
+     "when": "Pour attraper l'ennemi avant ta salve.",
+     "short": "Orbe qui immobilise."
+    },
+    "R": {
+     "simple": "Tu frappes <b>tous les ennemis marqués</b> par tes dégâts, peu importe où ils sont. Plus ils ont de marques, plus ça fait mal.",
+     "when": "Quand plusieurs ennemis ont beaucoup de marques.",
+     "short": "Frappe tous les marqués."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Mel est une championne récente : ce guide décrit son kit d'après les données officielles.",
+   "planNotes": {
+    "1": "Tape l'ADC ennemi, sans tuer les sbires de ton ADC."
+   },
+   "combo": "<kbd>E</kbd> sur l'ADC ennemi (immobilisé) → <kbd>A</kbd> → ton ADC tape.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3165
+    ],
+    "text": "Ton objet de support, puis des objets de <b>puissance</b> : <b>Écho de Luden</b>, <b>Flamme-ombre</b>."
+   },
+   "runes": "Comète arcanique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Mel est fragile. Son <kbd>Z</kbd> renvoie les sorts.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste derrière ton ADC."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur le poursuivant.",
+     "<kbd>Z</kbd> pour renvoyer son sort."
+    ],
+    "teamfight": "Reste loin derrière. <kbd>E</kbd> sur l'ennemi qui fonce, <kbd>R</kbd> sur les marqués."
+   }
+  }
+ }
+}

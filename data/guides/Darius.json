@@ -1,0 +1,79 @@
+{
+ "id": "Darius",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Darius, la main de Noxus",
+ "roles": {
+  "top": {
+   "intro": "Darius est un général avec une grande hache. Il fait <b>saigner</b> ses ennemis, les tire vers lui, et les achève avec une guillotine. En duel, c'est un des plus forts du jeu.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques et sorts font saigner l'ennemi (jusqu'à 5 fois). À 5 saignements, tu deviens beaucoup plus fort pendant quelques secondes.",
+     "when": "Reste collé à l'ennemi et tape-le pour atteindre 5 saignements.",
+     "short": "5 saignements = puissance."
+    },
+    "A": {
+     "simple": "Tu fais tourner ta hache autour de toi. Les ennemis touchés par la <b>lame</b> (le bord) prennent plus de dégâts et te soignent.",
+     "when": "Recule un peu pour que l'ennemi soit au bord de la hache, pas collé à toi.",
+     "short": "Tourne : vise avec le bord."
+    },
+    "Z": {
+     "simple": "Ta prochaine attaque fait plus de dégâts et ralentit beaucoup.",
+     "when": "Juste après une attaque, pour ralentir un ennemi qui fuit.",
+     "short": "Ralentit fort."
+    },
+    "E": {
+     "simple": "Tu tires les ennemis devant toi vers toi. Passif : ton armure ignore une partie de celle de l'ennemi.",
+     "when": "Quand l'ennemi essaie de fuir : tu le ramènes. Puis <kbd>Z</kbd>.",
+     "short": "Tire l'ennemi vers toi."
+    },
+    "R": {
+     "simple": "Tu sautes sur un ennemi et l'écrases avec ta hache. Plus il saigne, plus ça fait mal. S'il meurt, tu peux relancer le sort.",
+     "when": "Pour <b>achever</b> un ennemi qui a peu de vie et beaucoup de saignements. En combat, si ça tue, enchaîne sur le suivant.",
+     "short": "Achève : peut se relancer."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Darius est simple et très fort au top.",
+   "planNotes": {
+    "2": "Au niveau 2 ou 3, avec <kbd>E</kbd> et <kbd>Z</kbd>, tu peux tuer beaucoup d'adversaires. Si l'ennemi a moins de vie que toi, attaque."
+   },
+   "combo": "<kbd>E</kbd> (tu le tires) → <kbd>Z</kbd> (ralenti) → <kbd>A</kbd> avec le bord → attaques jusqu'à 5 saignements → <kbd>R</kbd> pour achever.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     6631,
+     3742,
+     3053
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3071,
+     3065
+    ],
+    "text": "Des objets de <b>dégâts</b> et de résistance : <b>Estropieur</b>, <b>Plaque du mort</b>, puis <b>Gage de Sterak</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Darius est très fort en duel, mais <b>lent</b> : contre des ennemis qui tapent de loin et le ralentissent, il souffre.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin si le jungler ennemi n'est pas visible."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour ramener celui qui te bloque, puis recule.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Ne fonce pas en premier. Attends que les ennemis entrent dans le combat, puis va chercher le plus proche : 5 saignements, et <kbd>R</kbd> en chaîne."
+   }
+  }
+ }
+}

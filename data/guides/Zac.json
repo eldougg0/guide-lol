@@ -1,0 +1,225 @@
+{
+ "id": "Zac",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Zac, l'arme secrète",
+ "roles": {
+  "jungle": {
+   "intro": "Zac est une créature en gelée. Il <b>bondit</b> de très loin sur les ennemis, perd des morceaux de lui qu'il ramasse pour se soigner, et son ultime le fait <b>rebondir</b> 4 fois en projetant les ennemis.",
+   "spells": {
+    "P": {
+     "simple": "Quand tes sorts touchent, des morceaux de gelée tombent : ramasse-les pour te <b>soigner</b>. Quand tu meurs, tu te sépares et peux te reconstituer si les ennemis ne détruisent pas tes morceaux.",
+     "when": "Marche sur tes morceaux.",
+     "short": "Morceaux = soin."
+    },
+    "A": {
+     "simple": "Tu étends un bras et attrapes un ennemi. Si tu attaques ensuite un autre ennemi, tu les <b>cognes</b> l'un contre l'autre.",
+     "when": "Sur l'ennemi, puis tape un autre.",
+     "short": "Attrape."
+    },
+    "Z": {
+     "simple": "Tu exploses autour de toi : dégâts selon la vie des ennemis.",
+     "when": "Sur les camps et en combat.",
+     "short": "Explosion."
+    },
+    "E": {
+     "simple": "Maintiens pour prendre de l'élan, puis relâche : tu <b>bondis très loin</b> et projettes les ennemis à l'arrivée.",
+     "when": "Pour arriver en gank par-dessus un mur ou depuis un buisson.",
+     "short": "Grand bond."
+    },
+    "R": {
+     "simple": "Tu rebondis 4 fois : les ennemis touchés sont projetés en l'air et ralentis.",
+     "when": "Au milieu des ennemis.",
+     "short": "Rebonds."
+    }
+   },
+   "order": "ZEAZZRZEZEREEAARAA",
+   "orderText": "<kbd>Z</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>A</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Zac est un tank simple.",
+   "mapNotes": {
+    "1": "<kbd>Z</kbd>, attaques.",
+    "3": "<kbd>Z</kbd> sur le groupe.",
+    "7": "<kbd>E</kbd> pour bondir."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>Z</kbd>, attaques, ramasse tes morceaux.",
+    "4": "En gank : <kbd>E</kbd> de loin, par-dessus un mur."
+   },
+   "combo": "<kbd>E</kbd> (bond) → <kbd>A</kbd> → <kbd>Z</kbd>.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3084,
+     6665,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3065,
+     4401
+    ],
+    "text": "Des objets de <b>tank</b> : <b>Cœuracier</b>, <b>Jak'Sho</b>."
+   },
+   "runes": "Poigne de l'immortel ou Répercussion : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Zac est solide.",
+    "avoid": [
+     "Regarde la mini-carte.",
+     "Reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>E</kbd> loin.",
+     "Ramasse tes morceaux."
+    ],
+    "teamfight": "<kbd>E</kbd> sur plusieurs ennemis."
+   }
+  },
+  "top": {
+   "intro": "Zac est une créature en gelée. Au top, il est solide et se soigne.",
+   "spells": {
+    "P": {
+     "simple": "Quand tes sorts touchent, des morceaux de gelée tombent : ramasse-les pour te <b>soigner</b>. Quand tu meurs, tu te sépares et peux te reconstituer si les ennemis ne détruisent pas tes morceaux.",
+     "when": "Marche sur tes morceaux.",
+     "short": "Morceaux = soin."
+    },
+    "A": {
+     "simple": "Tu étends un bras et attrapes un ennemi. Si tu attaques ensuite un autre ennemi, tu les <b>cognes</b> l'un contre l'autre.",
+     "when": "Sur l'ennemi, puis tape un autre.",
+     "short": "Attrape."
+    },
+    "Z": {
+     "simple": "Tu exploses autour de toi : dégâts selon la vie des ennemis.",
+     "when": "Sur les camps et en combat.",
+     "short": "Explosion."
+    },
+    "E": {
+     "simple": "Maintiens pour prendre de l'élan, puis relâche : tu <b>bondis très loin</b> et projettes les ennemis à l'arrivée.",
+     "when": "Pour arriver en gank par-dessus un mur ou depuis un buisson.",
+     "short": "Grand bond."
+    },
+    "R": {
+     "simple": "Tu rebondis 4 fois : les ennemis touchés sont projetés en l'air et ralentis.",
+     "when": "Au milieu des ennemis.",
+     "short": "Rebonds."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Ramasse tes morceaux pour te soigner."
+   },
+   "combo": "<kbd>E</kbd> → <kbd>A</kbd> → <kbd>Z</kbd>.",
+   "build": {
+    "start": [
+     1054,
+     2003
+    ],
+    "core": [
+     3084,
+     6665,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3065,
+     4401
+    ],
+    "text": "Des objets de <b>tank</b>."
+   },
+   "runes": "Poigne de l'immortel : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Zac est solide.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin."
+    ],
+    "late": [
+     "<kbd>E</kbd> loin.",
+     "Ramasse tes morceaux."
+    ],
+    "teamfight": "<kbd>E</kbd> sur plusieurs ennemis."
+   }
+  },
+  "support": {
+   "intro": "Zac est une créature en gelée. En support, il bondit sur l'ADC ennemi.",
+   "spells": {
+    "P": {
+     "simple": "Quand tes sorts touchent, des morceaux de gelée tombent : ramasse-les pour te <b>soigner</b>. Quand tu meurs, tu te sépares et peux te reconstituer si les ennemis ne détruisent pas tes morceaux.",
+     "when": "Marche sur tes morceaux.",
+     "short": "Morceaux = soin."
+    },
+    "A": {
+     "simple": "Tu étends un bras et attrapes un ennemi. Si tu attaques ensuite un autre ennemi, tu les <b>cognes</b> l'un contre l'autre.",
+     "when": "Sur l'ennemi, puis tape un autre.",
+     "short": "Attrape."
+    },
+    "Z": {
+     "simple": "Tu exploses autour de toi : dégâts selon la vie des ennemis.",
+     "when": "Sur les camps et en combat.",
+     "short": "Explosion."
+    },
+    "E": {
+     "simple": "Maintiens pour prendre de l'élan, puis relâche : tu <b>bondis très loin</b> et projettes les ennemis à l'arrivée.",
+     "when": "Pour arriver en gank par-dessus un mur ou depuis un buisson.",
+     "short": "Grand bond."
+    },
+    "R": {
+     "simple": "Tu rebondis 4 fois : les ennemis touchés sont projetés en l'air et ralentis.",
+     "when": "Au milieu des ennemis.",
+     "short": "Rebonds."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Bondis sur l'ADC ennemi quand ton ADC peut suivre."
+   },
+   "combo": "<kbd>E</kbd> sur l'ADC ennemi → <kbd>A</kbd>.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     3190,
+     3084,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3065,
+     4401
+    ],
+    "text": "Ton objet de support, puis des objets de <b>tank</b>."
+   },
+   "runes": "Poigne de l'immortel : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Zac est solide.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste près de ton ADC."
+    ],
+    "late": [
+     "<kbd>E</kbd> loin.",
+     "<kbd>A</kbd> sur le poursuivant."
+    ],
+    "teamfight": "<kbd>E</kbd> sur plusieurs ennemis."
+   }
+  }
+ }
+}

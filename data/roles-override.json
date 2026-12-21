@@ -1,0 +1,7 @@
+{
+ "_comment": "Corrections manuelles des rôles. Clé = id Data Dragon du champion. Valeur = rôles dans l'ordre (le premier est présélectionné). Rôles possibles : top, jungle, mid, adc, support. Ce fichier est prioritaire sur Meraki Analytics.",
+ "Trundle": ["jungle", "top"],
+ "Pyke": ["support", "mid"],
+ "Locke": ["mid"],
+ "Zaahen": ["top"]
+}

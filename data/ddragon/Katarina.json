@@ -1,0 +1,56 @@
+{
+ "id": "Katarina",
+ "key": "55",
+ "name": "Katarina",
+ "title": "Lame sinistre",
+ "tags": [
+  "Assassin",
+  "Mage"
+ ],
+ "partype": "Aucune",
+ "splash": "img/splash/Katarina_0.jpg",
+ "loading": "img/loading/Katarina_0.jpg",
+ "passive": {
+  "name": "Voracité",
+  "desc": "Les délais de récupération des compétences de Katarina sont grandement réduits quand un champion qu'elle a blessé récemment meurt. Si Katarina ramasse une dague, elle s'en sert pour frapper tous les ennemis proches, infligeant des dégâts magiques.",
+  "img": "img/passive/Katarina_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "KatarinaQ",
+   "name": "Lame rebondissante",
+   "desc": "Katarina lance une dague sur une cible. La dague rebondit ensuite sur les ennemis proches avant de tomber au sol.",
+   "cooldown": "11/10/9/8/7",
+   "cost": "0",
+   "img": "img/spell/KatarinaQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "KatarinaW",
+   "name": "Préparation",
+   "desc": "Katarina augmente sa vitesse de déplacement et lance une dague dans les airs.",
+   "cooldown": "15/14/13/12/11",
+   "cost": "0",
+   "img": "img/spell/KatarinaW.png"
+  },
+  {
+   "key": "E",
+   "id": "KatarinaEWrapper",
+   "name": "Shunpo",
+   "desc": "Katarina se téléporte près de sa cible. S'il s'agit d'un ennemi, elle le frappe. Sinon, elle frappe l'ennemi le plus proche.",
+   "cooldown": "12/11/10/9/8",
+   "cost": "0",
+   "img": "img/spell/KatarinaEWrapper.png"
+  },
+  {
+   "key": "R",
+   "id": "KatarinaR",
+   "name": "Lotus mortel",
+   "desc": "Katarina tournoie et projette rapidement des couteaux sur les trois champions ennemis les plus proches, infligeant d'énormes dégâts sur la durée de la canalisation.",
+   "cooldown": "75/60/45",
+   "cost": "0",
+   "img": "img/spell/KatarinaR.png"
+  }
+ ]
+}

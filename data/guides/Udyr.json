@@ -1,0 +1,155 @@
+{
+ "id": "Udyr",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Udyr, le gardien des esprits",
+ "roles": {
+  "jungle": {
+   "intro": "Udyr est un chaman qui change de <b>posture</b> (esprit animal) avec chacun de ses 4 sorts. Il n'a pas d'ultime classique : tous ses sorts montent jusqu'au rang 6.",
+   "spells": {
+    "P": {
+     "simple": "Chaque sort te met dans une <b>posture</b>. Changer de posture rend tes 2 prochaines attaques plus rapides. Relancer un sort l'améliore un moment.",
+     "when": "Change de posture souvent.",
+     "short": "Postures."
+    },
+    "A": {
+     "simple": "Griffe : tes 2 prochaines attaques font plus de dégâts. Relancé : encore plus fort, avec des éclairs.",
+     "when": "Pour taper fort sur un ennemi.",
+     "short": "Dégâts."
+    },
+    "Z": {
+     "simple": "Carapace : un bouclier et tes 2 prochaines attaques te soignent. Relancé : bouclier plus gros.",
+     "when": "Quand tu prends des dégâts.",
+     "short": "Bouclier + soin."
+    },
+    "E": {
+     "simple": "Sabot : tu cours plus vite, et ta 1re attaque sur chaque ennemi l'<b>étourdit</b>. Relancé : tu ignores les ralentissements.",
+     "when": "Pour arriver en gank.",
+     "short": "Vitesse + étourdit."
+    },
+    "R": {
+     "simple": "Ailes : une tempête autour de toi qui blesse et ralentit. Relancé : elle part en avant.",
+     "when": "Sur les camps et en combat.",
+     "short": "Tempête autour."
+    }
+   },
+   "order": "AZRRERRRRAAAAAZZZZ",
+   "orderText": "Udyr n'a pas de vrai ultime : ses 4 sorts montent jusqu'au rang 6. Simple : monte <kbd>R</kbd> (tempête) ou <kbd>A</kbd> en premier, et prends 1 point dans <kbd>E</kbd> tôt pour étourdir.",
+   "hero": "Udyr est un jungler simple à jouer, mais différent : pas d'ultime, 4 postures.",
+   "mapNotes": {
+    "1": "<kbd>R</kbd>, attaques.",
+    "3": "<kbd>R</kbd> sur le groupe.",
+    "7": "<kbd>E</kbd> pour l'étourdir."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>R</kbd>, attaques, <kbd>Z</kbd> pour te soigner.",
+    "4": "En gank : <kbd>E</kbd> pour courir et étourdir."
+   },
+   "combo": "<kbd>E</kbd> (étourdi) → <kbd>R</kbd> → <kbd>A</kbd> → <kbd>Z</kbd>.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3078,
+     6665,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3065,
+     4401
+    ],
+    "text": "<b>Force de la trinité</b>, puis des objets de <b>tank</b>."
+   },
+   "runes": "Conquérant ou Rush phasique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Udyr est solide et rapide avec son <kbd>E</kbd>.",
+    "avoid": [
+     "Regarde la mini-carte.",
+     "Reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour courir.",
+     "<kbd>Z</kbd> pour le bouclier."
+    ],
+    "teamfight": "<kbd>E</kbd> sur le tireur ennemi."
+   }
+  },
+  "top": {
+   "intro": "Udyr est un chaman qui change de posture. Au top, il est solide et rapide.",
+   "spells": {
+    "P": {
+     "simple": "Chaque sort te met dans une <b>posture</b>. Changer de posture rend tes 2 prochaines attaques plus rapides. Relancer un sort l'améliore un moment.",
+     "when": "Change de posture souvent.",
+     "short": "Postures."
+    },
+    "A": {
+     "simple": "Griffe : tes 2 prochaines attaques font plus de dégâts. Relancé : encore plus fort, avec des éclairs.",
+     "when": "Pour taper fort sur un ennemi.",
+     "short": "Dégâts."
+    },
+    "Z": {
+     "simple": "Carapace : un bouclier et tes 2 prochaines attaques te soignent. Relancé : bouclier plus gros.",
+     "when": "Quand tu prends des dégâts.",
+     "short": "Bouclier + soin."
+    },
+    "E": {
+     "simple": "Sabot : tu cours plus vite, et ta 1re attaque sur chaque ennemi l'<b>étourdit</b>. Relancé : tu ignores les ralentissements.",
+     "when": "Pour arriver en gank.",
+     "short": "Vitesse + étourdit."
+    },
+    "R": {
+     "simple": "Ailes : une tempête autour de toi qui blesse et ralentit. Relancé : elle part en avant.",
+     "when": "Sur les camps et en combat.",
+     "short": "Tempête autour."
+    }
+   },
+   "order": "AZRRERRRRAAAAAZZZZ",
+   "orderText": "Udyr n'a pas de vrai ultime : ses 4 sorts montent jusqu'au rang 6. Monte <kbd>R</kbd> ou <kbd>A</kbd> en premier.",
+   "planNotes": {
+    "1": "Tape l'ennemi quand il vient récolter."
+   },
+   "combo": "<kbd>E</kbd> → <kbd>R</kbd> → <kbd>A</kbd> → <kbd>Z</kbd>.",
+   "build": {
+    "start": [
+     1054,
+     2003
+    ],
+    "core": [
+     3078,
+     6665,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3065,
+     4401
+    ],
+    "text": "<b>Force de la trinité</b>, puis des objets de <b>tank</b>."
+   },
+   "runes": "Conquérant : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Udyr est solide.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour courir.",
+     "<kbd>Z</kbd> pour le bouclier."
+    ],
+    "teamfight": "<kbd>E</kbd> sur le tireur ennemi."
+   }
+  }
+ }
+}

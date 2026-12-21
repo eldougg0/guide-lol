@@ -1,0 +1,82 @@
+{
+ "id": "Akshan",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Akshan, la sentinelle rebelle",
+ "roles": {
+  "mid": {
+   "intro": "Akshan est un tireur avec un grappin et un boomerang. Il tire deux fois quand il le peut, se balance autour des murs et peut même <b>ressusciter</b> un allié s'il tue l'ennemi qui l'a tué.",
+   "spells": {
+    "P": {
+     "simple": "Tous les 3 coups (attaques ou sorts) sur un ennemi, tu fais des dégâts en plus et tu gagnes un bouclier. Ton attaque normale tire aussi deux balles quand elle est prête.",
+     "when": "Automatique : enchaîne attaques et sorts sur la même cible pour déclencher le 3e coup.",
+     "short": "Auto : 3 coups = bonus + bouclier."
+    },
+    "A": {
+     "simple": "Tu lances un boomerang qui fait des dégâts à l'aller et au retour.",
+     "when": "Pour récolter plusieurs sbires et toucher l'ennemi en même temps. Il porte plus loin à chaque ennemi touché.",
+     "short": "Boomerang aller-retour."
+    },
+    "Z": {
+     "simple": "Les ennemis qui tuent tes alliés sont marqués. Si tu tues un ennemi marqué, tes alliés tués par lui <b>ressuscitent</b>. Actif : tu deviens invisible et cours plus vite vers les ennemis marqués.",
+     "when": "Quand un allié meurt, regarde qui l'a tué : si tu peux tuer cet ennemi sans risque, ton allié revient.",
+     "short": "Tue celui qui a tué ton allié : il revient."
+    },
+    "E": {
+     "simple": "Tu lances un grappin sur un mur et tu tournes autour en tirant sur l'ennemi le plus proche. Rappuie pour te lâcher.",
+     "when": "Pour poursuivre ou fuir en te balançant autour d'un mur. Lâche-toi (<kbd>E</kbd>) dans la bonne direction.",
+     "short": "Grappin sur un mur, tu tires en tournant."
+    },
+    "R": {
+     "simple": "Tu vises un ennemi et charges des balles, puis tu les tires toutes. Plus l'ennemi a peu de vie, plus chaque balle fait mal.",
+     "when": "Pour <b>achever</b> un ennemi blessé qui fuit, de loin.",
+     "short": "Achève de loin un ennemi blessé."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerDot"
+   ],
+   "planNotes": {
+    "1": "Tes attaques tirent deux balles quand elles sont prêtes : utilise-les sur l'ennemi quand il s'approche.",
+    "6": "Quand un allié meurt dans un combat, regarde si tu peux tuer son tueur pour le ressusciter."
+   },
+   "combo": "<kbd>A</kbd> (boomerang) → 2 attaques pour déclencher ton passif → <kbd>E</kbd> sur un mur pour le poursuivre → <kbd>R</kbd> s'il fuit avec peu de vie.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3087,
+     6676,
+     3031
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3046,
+     3026
+    ],
+    "text": "Des objets de <b>dégâts d'attaque</b> et de <b>vitesse d'attaque</b> : <b>Poignard de Statikk</b>, <b>Percepteur</b> (achève les ennemis presque morts), puis <b>Lame d'infini</b>."
+   },
+   "runes": "Conquérant ou Attaque soutenue : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Akshan est fragile, mais son grappin (<kbd>E</kbd>) lui permet de fuir s'il y a un mur proche.",
+    "avoid": [
+     "Joue près des murs : ils te servent pour ton grappin.",
+     "Balise dans la rivière vers 2:45."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur un mur et lâche-toi vers ta tour.",
+     "Flash (<kbd>D</kbd>/<kbd>F</kbd>) si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe et tire sur l'ennemi le plus proche. Garde ton <kbd>R</kbd> pour achever un fuyard, et ton <kbd>Z</kbd> pour ressusciter un allié."
+   }
+  }
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "id": "Zed",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Zed, le maître des ombres",
+ "roles": {
+  "mid": {
+   "intro": "Zed est un ninja qui crée des <b>ombres</b>. Ses ombres copient ses sorts, et il peut <b>échanger de place</b> avec elles. Son ultime le rend intouchable, le fait foncer sur un ennemi, et pose une marque qui <b>explose</b> après 3 secondes.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques font des dégâts en plus aux ennemis presque morts.",
+     "when": "Automatique.",
+     "short": "Bonus sur les blessés."
+    },
+    "A": {
+     "simple": "Toi et tes ombres lancez des shurikens en ligne.",
+     "when": "Sur l'ennemi, avec une ombre à côté de lui.",
+     "short": "Shurikens."
+    },
+    "Z": {
+     "simple": "Tu poses une ombre. Rappuie pour échanger de place avec elle.",
+     "when": "Pour attaquer de loin, ou pour fuir.",
+     "short": "Ombre + échange."
+    },
+    "E": {
+     "simple": "Toi et tes ombres frappez autour. Ralentit.",
+     "when": "Sur l'ennemi.",
+     "short": "Taillade."
+    },
+    "R": {
+     "simple": "Tu deviens intouchable et fonces sur un ennemi. Une ombre reste derrière toi. La marque explose après 3 s.",
+     "when": "Sur un ennemi fragile. Rappuie pour revenir à l'ombre.",
+     "short": "Marque mortelle."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Zed est un champion difficile.",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerDot"
+   ],
+   "planNotes": {
+    "1": "Tape l'ennemi avec <kbd>Z</kbd> + <kbd>A</kbd>.",
+    "6": "Au niveau 6, va aider les lignes : <kbd>R</kbd> sur un ennemi fragile."
+   },
+   "combo": "<kbd>Z</kbd> → <kbd>E</kbd> → <kbd>A</kbd>. Au niveau 6 : <kbd>R</kbd> → <kbd>E</kbd> → <kbd>A</kbd> → attaques.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3142,
+     6692,
+     3814
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     6694,
+     3156
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Lame spectrale de Youmuu</b>, <b>Éclipse</b>, <b>Manteau de la nuit</b>."
+   },
+   "runes": "Électrocution (arbre Domination).",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Zed est fragile.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Garde ton ombre pour fuir."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour échanger de place.",
+     "Flash si besoin."
+    ],
+    "teamfight": "Attends que les ennemis lancent leurs contrôles, puis <kbd>R</kbd> sur le plus fragile."
+   }
+  },
+  "jungle": {
+   "intro": "Zed est un ninja qui crée des ombres. En jungle, il surprend l'ennemi avec ses ombres et son ultime.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques font des dégâts en plus aux ennemis presque morts.",
+     "when": "Automatique.",
+     "short": "Bonus sur les blessés."
+    },
+    "A": {
+     "simple": "Toi et tes ombres lancez des shurikens en ligne.",
+     "when": "Sur l'ennemi, avec une ombre à côté de lui.",
+     "short": "Shurikens."
+    },
+    "Z": {
+     "simple": "Tu poses une ombre. Rappuie pour échanger de place avec elle.",
+     "when": "Pour attaquer de loin, ou pour fuir.",
+     "short": "Ombre + échange."
+    },
+    "E": {
+     "simple": "Toi et tes ombres frappez autour. Ralentit.",
+     "when": "Sur l'ennemi.",
+     "short": "Taillade."
+    },
+    "R": {
+     "simple": "Tu deviens intouchable et fonces sur un ennemi. Une ombre reste derrière toi. La marque explose après 3 s.",
+     "when": "Sur un ennemi fragile. Rappuie pour revenir à l'ombre.",
+     "short": "Marque mortelle."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Zed est un champion difficile.",
+   "mapNotes": {
+    "1": "<kbd>A</kbd>, <kbd>E</kbd>.",
+    "3": "<kbd>E</kbd> sur le groupe.",
+    "7": "<kbd>A</kbd>."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>A</kbd>, <kbd>E</kbd>.",
+    "4": "En gank : <kbd>Z</kbd> puis échange de place."
+   },
+   "combo": "<kbd>Z</kbd> → <kbd>E</kbd> → <kbd>A</kbd>.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3142,
+     6692,
+     3814
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     6694,
+     3156
+    ],
+    "text": "Des objets de <b>dégâts</b>."
+   },
+   "runes": "Électrocution (arbre Domination).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Zed est fragile.",
+    "avoid": [
+     "Regarde la mini-carte.",
+     "Reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour échanger de place.",
+     "Flash si besoin."
+    ],
+    "teamfight": "<kbd>R</kbd> sur le plus fragile."
+   }
+  }
+ }
+}

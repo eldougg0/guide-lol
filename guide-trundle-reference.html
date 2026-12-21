@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="fr" style="color-scheme:dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide Trundle jungle</title>
+<meta name="claude:search" content="Guide pour grand débutant de League of Legends qui veut jouer Trundle en jungle, en français, habillé dans le style du client du jeu : fond bleu nuit, cadres dorés, boutons hextech. Une carte façon mini-carte montre les camps de monstres numérotés dans l'ordre à faire, côté bleu ou rouge, avec une légende. Il explique aussi les bases du jeu, les touches, les sorts, une partie étape par étape, et contient un lexique complet et filtrable de tous les termes de LoL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#010a13;--panel:#0a1428;--panel2:#091428;--gold:#c8aa6e;--gold2:#785a28;--gold3:#f0e6d2;--ink:#cdbe91;--txt:#a09b8c;--hex:#0ac8b9;--hex2:#005a82;--line:#463714}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg) radial-gradient(ellipse at 50% -10%,#0a2a3d 0,transparent 60%) no-repeat;color:var(--txt);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;color:var(--gold3);line-height:1.1;margin:0 0 .5em}
+h2{font-size:clamp(24px,3.6vw,34px);letter-spacing:.04em;text-transform:uppercase;color:var(--gold)}
+h3{font-size:18px;margin:1.3em 0 .35em;letter-spacing:.03em}
+p,li{max-width:72ch}
+b,strong{color:var(--gold3)}
+a{color:var(--hex)}
+.w{max-width:1240px;margin:auto;padding:0 16px}
+kbd{display:inline-block;min-width:26px;padding:1px 7px;border:1px solid var(--gold2);border-radius:3px;font:800 14px Figtree,sans-serif;text-align:center;background:#1e2328;color:var(--gold3);box-shadow:inset 0 -2px 0 #000}
+.scroll{overflow-x:auto}html{scroll-padding-top:70px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.frame{position:relative;background:linear-gradient(180deg,var(--panel),#010a13);border:2px solid var(--gold2);padding:28px clamp(16px,3vw,34px);margin:26px 0;box-shadow:inset 0 0 0 1px #000,0 0 22px #000a}
+.frame::before,.frame::after{content:"";position:absolute;width:14px;height:14px;border:2px solid var(--gold);transform:rotate(45deg);background:var(--bg);top:-9px}
+.frame::before{left:-9px}.frame::after{right:-9px}
+.frame>h2:first-child{border-bottom:1px solid var(--line);padding-bottom:12px}
+.tip{border:1px solid var(--hex2);background:#00283a66;padding:10px 14px;margin:18px 0;max-width:72ch;color:#c8d8d8}
+.tip b{color:var(--hex)}
+.note{color:#7c7765;font-size:14.5px;margin-top:10px}
+.btn{font:700 15px Cinzel,serif;letter-spacing:.06em;text-transform:uppercase;min-height:46px;padding:0 20px;color:var(--gold3);background:#1e2328;border:2px solid var(--gold2);cursor:pointer;transition:.15s}
+.btn:hover{border-color:var(--gold);color:#fff;box-shadow:0 0 12px #c8aa6e55}
+.btn[aria-pressed=true]{background:linear-gradient(#0a323c,#005a82);border-color:var(--hex);color:#e8fffd;box-shadow:0 0 14px #0ac8b955}
+.btn:focus-visible{outline:2px solid var(--hex);outline-offset:3px}
+</style>
+
+<style>
+.top{border-bottom:2px solid var(--gold2);background:linear-gradient(#010a13,#0a1428)}
+.top .w{display:flex;align-items:center;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.crest{width:54px;height:54px;flex:none}
+.top .t{font:900 clamp(22px,4vw,34px)/1.05 Cinzel,serif;color:var(--gold3);letter-spacing:.05em;text-transform:uppercase}
+.top .s{font:600 13px Figtree,sans-serif;color:var(--gold);letter-spacing:.12em;text-transform:uppercase}
+nav{position:sticky;top:0;z-index:9;background:#010a13f2;border-bottom:1px solid var(--line)}
+nav .w{display:flex;gap:2px;overflow-x:auto;white-space:nowrap}
+nav a{flex:none;color:var(--ink);text-decoration:none;font:700 13px Cinzel,serif;letter-spacing:.08em;text-transform:uppercase;padding:14px 12px;border-bottom:2px solid transparent}
+nav a:hover{color:var(--gold3);border-bottom-color:var(--gold)}
+.hero{padding:34px 0 0}
+.hero p{font-size:18.5px;color:#c7c2b0}
+.jobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:22px}
+.jobs div{border:1px solid var(--gold2);background:#0a142899;padding:16px 18px}
+.jobs b{display:block;font:700 17px Cinzel,serif;color:var(--gold);margin-bottom:4px}
+.jobs span{font-size:15.5px}
+</style>
+<div class="top"><div class="w">
+  <svg class="crest" viewBox="0 0 60 60" aria-hidden="true"><path d="M30 3 54 15v30L30 57 6 45V15z" fill="#0a1428" stroke="#c8aa6e" stroke-width="2.5"/><path d="M30 12 45 20v20L30 48 15 40V20z" fill="none" stroke="#785a28" stroke-width="1.5"/><path d="M22 36 30 18l8 18-8-5z" fill="#0ac8b9"/></svg>
+  <div><div class="s">Guide jungle · débutant</div><div class="t">Trundle, le roi des trolls</div></div>
+</div></div>
+<nav aria-label="Sections"><div class="w">
+  <a href="#bases">Bases</a><a href="#touches">Touches</a><a href="#jungle">Le jungle</a><a href="#carte">Carte</a><a href="#heures">Timers</a><a href="#sorts">Sorts</a><a href="#partie">Ta partie</a><a href="#achats">Boutique</a><a href="#retard">Retard d'XP</a><a href="#late">1 contre 2</a><a href="#conseils">Conseils</a><a href="#lexique">Lexique</a>
+</div></nav>
+
+<div class="w hero">
+  <p>Tu as commencé il y a deux jours, et c'est normal d'être perdu : LoL est un jeu très chargé. Bonne nouvelle, tu as choisi un champion simple et solide. Ce guide t'explique tout depuis le début. Chaque mot bizarre est expliqué dans le <a href="#lexique">lexique</a> en bas de page.</p>
+  <div class="jobs">
+    <div><b>Mission 1 : tuer des monstres</b><span>C'est comme ça que tu gagnes des niveaux. Si tu ne sais pas quoi faire, va tuer un monstre.</span></div>
+    <div><b>Mission 2 : aider tes alliés</b><span>De temps en temps, tu vas dans une ligne pour surprendre un ennemi avec ton allié.</span></div>
+    <div><b>Mission 3 : ne pas mourir bêtement</b><span>Mort = tu ne gagnes rien pendant ce temps. Dans le doute, recule.</span></div>
+  </div>
+</div>
+
+<style>
+.basics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:4px 34px}
+.basics p{margin:.2em 0 1em}
+.basics h3{color:var(--gold);margin-top:.8em}
+</style>
+<section id="bases" class="w"><div class="frame">
+  <h2>Les bases de LoL en 2 minutes</h2>
+  <div class="basics">
+    <div><h3>Le but du jeu</h3><p>Deux équipes de 5. Il faut détruire le <b>Nexus</b> adverse, le gros cristal au fond de leur base. Pour y arriver, on casse les tours une par une. Tuer des ennemis aide, mais ce n'est pas le but en soi.</p></div>
+    <div><h3>La carte</h3><p>Trois chemins (les <b>lignes</b> ou <b>lanes</b>) : en haut (top), au milieu (mid) et en bas (bot). Entre les lignes, la <b>jungle</b>, pleine de monstres neutres. Une <b>rivière</b> coupe la carte en deux en diagonale.</p></div>
+    <div><h3>Les 5 rôles</h3><p>Top, Mid, ADC et Support (les deux en bas), et toi : <b>Jungle</b>. Chacun a sa place sur la carte. Toi, tu te balades dans la jungle et tu aides les autres.</p></div>
+    <div><h3>Niveaux et or</h3><p>Tuer des monstres, des sbires (les petits soldats qui marchent dans les lignes) ou des ennemis donne de l'<b>XP</b> (pour monter de niveau, max 18) et de l'<b>or</b> (pour acheter des objets). Plus de niveaux et d'objets = plus fort.</p></div>
+    <div><h3>Les tours</h3><p>Une tour ennemie tape <b>très</b> fort. Au début, ne rentre jamais sous une tour ennemie, même pour finir un ennemi presque mort. C'est la mort n°1 des débutants.</p></div>
+    <div><h3>Mourir</h3><p>Tu réapparais dans ta base après un temps d'attente, qui s'allonge au fil de la partie. Pendant ce temps, tu ne gagnes rien et l'ennemi gagne de l'or grâce à toi.</p></div>
+  </div>
+</div></section>
+
+<style>
+.keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:2px 34px;padding:0;list-style:none;margin:0}
+.keys li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line);align-items:center}
+</style>
+<section id="touches" class="w"><div class="frame">
+  <h2>Les touches à connaître</h2>
+  <p>Sur un clavier français (AZERTY), les sorts sont sur <kbd>A</kbd> <kbd>Z</kbd> <kbd>E</kbd> <kbd>R</kbd>. Dans les guides anglais, ils s'appellent Q, W, E, R : ce sont les mêmes touches, à la même place sur le clavier.</p>
+  <ul class="keys">
+    <li><span><kbd>Clic droit</kbd></span><span>Se déplacer, et attaquer ce que tu cliques.</span></li>
+    <li><span><kbd>A</kbd> <kbd>Z</kbd> <kbd>E</kbd> <kbd>R</kbd></span><span>Tes 4 sorts (R = ton sort ultime, dispo au niveau 6).</span></li>
+    <li><span><kbd>D</kbd> <kbd>F</kbd></span><span>Tes 2 sorts d'invocateur : <b>Châtiment</b> et <b>Saut éclair</b> (Flash).</span></li>
+    <li><span><kbd>B</kbd></span><span>Retour à la base (8 secondes immobile, ne le fais pas devant un ennemi).</span></li>
+    <li><span><kbd>P</kbd></span><span>La boutique (seulement quand tu es dans ta base).</span></li>
+    <li><span><kbd>Espace</kbd></span><span>Recentrer la caméra sur toi. Garde-le enfoncé si tu es perdu.</span></li>
+    <li><span><kbd>Tab</kbd></span><span>Tableau des scores : niveaux de chacun, objets, et heures de retour des monstres.</span></li>
+    <li><span><kbd>4</kbd></span><span>Poser une <b>balise</b> (ward) : un petit œil qui te donne la vue sur une zone.</span></li>
+    <li><span><kbd>1</kbd> <kbd>2</kbd>…</span><span>Utiliser un objet (par exemple boire une potion).</span></li>
+    <li><span><kbd>Alt</kbd> + clic</span><span>Faire un signal (ping) sur la carte pour prévenir ton équipe.</span></li>
+  </ul>
+  <p class="tip"><b>Astuce :</b> dans les paramètres du jeu, cherche l'option d'affichage des timers de la jungle et mets-la en mode le plus détaillé. Tu verras directement sur la mini-carte quand tes monstres reviennent.</p>
+</div></section>
+
+<section id="jungle" class="w"><div class="frame">
+  <h2>C'est quoi, jouer jungle ?</h2>
+  <p>Les autres joueurs restent dans leur ligne et tuent des sbires. Toi, tu n'as pas de ligne : tu gagnes ton XP et ton or en tuant les <b>monstres de la jungle</b>, regroupés par petits groupes qu'on appelle des <b>camps</b>.</p>
+  <p>Quand un camp est mort, il revient au bout d'un moment. Ta partie, c'est une boucle : <b>tuer tes camps → aider une ligne → retourner tuer tes camps quand ils sont revenus</b>. Et de temps en temps, avec ton équipe, tu tues les gros monstres (Dragon, Baron…) qui donnent des bonus à toute l'équipe.</p>
+  <p>Tu as un sort spécial, le <b>Châtiment</b> (<kbd>D</kbd> ou <kbd>F</kbd>), qui fait de gros dégâts aux monstres. Et un <b>familier</b>, un petit animal que tu achètes au début : il t'aide à tuer les monstres et devient plus fort pendant la partie.</p>
+</div></section>
+
+<style>
+.mapgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:30px;align-items:start}
+@media(max-width:860px){.mapgrid{grid-template-columns:minmax(0,1fr)}}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 14px}
+.mm{border:3px solid var(--gold2);outline:1px solid var(--gold);outline-offset:3px;background:#0e2216;padding:0;margin:6px;aspect-ratio:1/1}
+#map{width:100%;height:100%;aspect-ratio:1/1;display:block}
+#map text{font-family:Figtree,sans-serif}
+ol.leg{padding:0;margin:0;list-style:none}
+ol.leg li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start;padding:11px 0;border-bottom:1px solid var(--line)}
+.num{width:34px;height:34px;transform:rotate(45deg);display:grid;place-items:center;background:linear-gradient(#f0e6d2,#c8aa6e);border:2px solid #463714;margin:3px}
+.num span{transform:rotate(-45deg);font-weight:900;color:#010a13}
+.leg strong{font-family:Cinzel,serif}
+.leg small{display:block;color:var(--txt);font-size:15px}
+.icons{display:flex;flex-wrap:wrap;gap:10px 18px;margin:18px 0 0;padding:0;list-style:none;font-size:14.5px}
+.icons li{display:flex;align-items:center;gap:8px}
+.dot{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:10px;font-weight:800;color:#fff;border:2px solid #c8aa6e}
+</style>
+<section id="carte" class="w"><div class="frame">
+  <h2>La carte : quels monstres, dans quel ordre</h2>
+  <p>Au début de la partie, tu fais le <b>tour complet de ta jungle</b> : les 6 camps de ton côté, dans l'ordre des numéros, puis le crabe dans la rivière. Ça s'appelle un <b>full clear</b>. Tu finis niveau 4, avec tes 3 premiers sorts, vers 3 minutes de jeu.</p>
+  <p><b>De quel côté es-tu ?</b> Regarde où est ta base sur la mini-carte : en bas à gauche, tu es côté bleu. En haut à droite, côté rouge.</p>
+  <div class="mapgrid">
+    <div>
+      <div class="tabs" role="group" aria-label="Côté de la carte">
+        <button class="btn" id="sb" aria-pressed="true">Base en bas à gauche</button>
+        <button class="btn" id="sr" aria-pressed="false">Base en haut à droite</button>
+      </div>
+      <div class="mm"><svg id="map" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" viewBox="0 0 100 100" role="img" aria-label="Carte de la Faille avec les camps numérotés"></svg></div>
+      <ul class="icons" id="icons"></ul>
+      <p class="note">Carte simplifiée : les positions sont approximatives, mais l'ordre et les côtés sont justes. Les ronds pâles sont les camps de l'équipe adverse, n'y va pas pour l'instant.</p>
+    </div>
+    <div>
+      <h3 style="margin-top:0;color:var(--gold)">Légende du chemin</h3>
+      <ol class="leg" id="leg"></ol>
+    </div>
+  </div>
+  <p class="tip"><b>Pour t'entraîner :</b> lance l'<b>outil d'entraînement</b> (Practice Tool, dans le menu « Jouer »). Tu peux y faire ce chemin seul, sans pression, autant de fois que tu veux. Fais-le 5 ou 6 fois et tu le connaîtras par cœur.</p>
+</div></section>
+
+<style>
+.tt{width:100%;border-collapse:collapse;font-size:16px}
+.tt th,.tt td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line)}
+.tt th{color:var(--gold);font:700 13px Cinzel,serif;letter-spacing:.06em;text-transform:uppercase;background:#1e2328}
+.tt td:nth-child(2),.tt td:nth-child(3){font-weight:800;color:var(--hex);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tt td:first-child{color:var(--gold3);font-weight:600}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--gold)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<section id="heures" class="w"><div class="frame">
+  <h2>Les heures à retenir</h2>
+  <p>Le chrono de la partie est en haut à droite de ton écran. Pas besoin de tout apprendre d'un coup : retiens d'abord les deux premières lignes.</p>
+  <div class="scroll">
+  <table class="tt stack">
+    <thead><tr><th>Monstre</th><th>Arrive à</th><th>Revient après</th><th>En clair</th></tr></thead>
+    <tbody>
+      <tr><td>Les 2 buffs (Red et Blue)</td><td>0:55</td><td>5 min</td><td>Ils te donnent un bonus. Reprends-les dès qu'ils reviennent.</td></tr>
+      <tr><td>Petits camps (Raptors, Loups, Krugs, Gromp)</td><td>0:55 à 1:07</td><td>2 min 15</td><td>Ta source principale d'XP. Repasse dessus en boucle.</td></tr>
+      <tr><td>Crabe (Carapateur)</td><td>2:55</td><td>2 min 30</td><td>Un dans chaque rivière. Le dernier de ton premier tour.</td></tr>
+      <tr><td>Dragon</td><td>5:00</td><td>5 min</td><td>Gros monstre en bas. À faire avec ton équipe, pas seul au début.</td></tr>
+      <tr><td>Larves du Néant</td><td>8:00</td><td></td><td>Petits vers en haut. Bonus pour casser les tours.</td></tr>
+      <tr><td>Héraut</td><td>15:00</td><td></td><td>Tu le tues, puis tu l'invoques pour qu'il fonce sur une tour.</td></tr>
+      <tr><td>Baron Nashor</td><td>20:00</td><td></td><td>Le plus gros. À faire uniquement à 5, quand l'équipe ennemie est loin ou morte.</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div></section>
+
+<style>
+.spells{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px}
+.spells article{border:1px solid var(--gold2);background:#010a13aa;padding:16px}
+.spells article h3{margin:0 0 .4em;display:flex;gap:12px;align-items:center;font-size:17px}
+.k{flex:none;width:44px;height:44px;display:grid;place-items:center;background:linear-gradient(135deg,#0a323c,#091428);border:2px solid var(--gold);color:var(--hex);font:900 15px Figtree,sans-serif;box-shadow:inset 0 0 10px #0ac8b944}
+.spells p{margin:.3em 0;font-size:16px}
+.spells .when{color:#c7c2b0}
+.order{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
+.order span{min-width:50px;padding:6px 6px;text-align:center;font-weight:800;border:1px solid var(--gold2);font-size:13px;background:#1e2328;color:var(--ink)}
+.order .q{background:linear-gradient(#0a323c,#005a82);color:#e8fffd;border-color:var(--hex)}.order .r{background:linear-gradient(#785a28,#c8aa6e);color:#010a13;border-color:var(--gold3)}
+</style>
+<section id="sorts" class="w"><div class="frame">
+  <h2>Les sorts de Trundle, simplement</h2>
+  <p>Trundle est un troll avec une massue. Il est simple : il tape, il se soigne, et il bloque les ennemis avec un pilier de glace.</p>
+  <div class="spells">
+    <article><h3><span class="k">P</span>Passif : Tribut du roi</h3><p>Rien à faire, c'est automatique : quand un monstre ou un ennemi meurt près de toi, tu récupères de la vie.</p><p class="when">C'est pour ça que tu tiens bien dans la jungle.</p></article>
+    <article><h3><span class="k">A</span>Morsure</h3><p>Ta prochaine attaque fait plus de dégâts, ralentit un peu la cible et te rend plus fort quelques secondes.</p><p class="when"><b>Quand :</b> tout le temps. Tape une fois le monstre, puis appuie sur <kbd>A</kbd> : tu tapes deux fois très vite. Dès qu'il est rechargé, recommence.</p></article>
+    <article><h3><span class="k">Z</span>Royaume gelé</h3><p>Tu poses une flaque de glace par terre. Dedans, tu tapes plus vite, tu cours plus vite et tu te soignes mieux.</p><p class="when"><b>Quand :</b> sur <b>chaque camp</b>, avant de taper, et reste dedans. Aussi pour courir plus vite vers un allié.</p></article>
+    <article><h3><span class="k">E</span>Pilier de glace</h3><p>Tu fais sortir un pilier du sol. Il bloque le chemin et ralentit les ennemis autour.</p><p class="when"><b>Quand :</b> pour empêcher un ennemi de s'enfuir. Vise <b>derrière lui</b> (du côté de sa tour), pas sur toi. Il se fera pousser vers toi.</p></article>
+    <article><h3><span class="k">R</span>Soumission (niveau 6)</h3><p>Tu voles de la vie et de la résistance à un champion ennemi. Lui devient faible, toi tu deviens très solide.</p><p class="when"><b>Quand :</b> dans un combat, sur l'ennemi <b>le plus gros et le plus résistant</b>. Pas sur un petit ennemi fragile.</p></article>
+    <article><h3><span class="k">D/F</span>Châtiment</h3><p>Gros dégâts directs sur un monstre.</p><p class="when"><b>Quand :</b> au début, sur ton premier buff pour aller plus vite. Ensuite, garde-le pour le crabe et les gros monstres (Dragon…). Utilise-le quand la vie du monstre est presque finie, pour être sûr que l'ennemi ne te le vole pas.</p></article>
+  </div>
+  <h3>Quel sort améliorer à chaque niveau ?</h3>
+  <p>À chaque niveau, un petit <b>+</b> apparaît sur tes sorts. Suis simplement cette liste : <kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).</p>
+  <div class="order" aria-label="Ordre des sorts du niveau 1 à 18" id="order"></div>
+</div></section>
+
+<style>
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--gold2)}
+.tl li{position:relative;padding:0 0 22px 24px;max-width:none}
+.tl li::before{content:"";position:absolute;left:-8px;top:7px;width:12px;height:12px;transform:rotate(45deg);background:var(--bg);border:2px solid var(--hex)}
+.tl time{display:block;font:700 17px Cinzel,serif;color:var(--gold)}
+.tl p{margin:.2em 0;max-width:72ch}
+</style>
+<section id="partie" class="w"><div class="frame">
+  <h2>Ta partie, étape par étape</h2>
+  <ol class="tl">
+    <li><time>0:00 — dans la base</time><p>Ouvre la boutique (<kbd>P</kbd>), achète le <b>familier de jungle</b> (proposé en premier dans l'onglet recommandé) et une <b>potion</b>. Va ensuite devant ton camp n°1 (le Red) et attends qu'il apparaisse.</p></li>
+    <li><time>0:55 → environ 3:00 — ton premier tour</time><p>Fais les camps 1 à 6 de la carte, dans l'ordre. Sur chaque camp : <kbd>Z</kbd> par terre, tu tapes, <kbd>A</kbd>, tu restes dans ta glace. Si ta vie descend, bois ta potion. Ne t'arrête nulle part entre deux camps.</p></li>
+    <li><time>Environ 3:00 — niveau 4</time><p>Va tuer le crabe (n°7). Si, en chemin, tu vois un ennemi très avancé dans une ligne et presque mort, tu peux aller aider ton allié (c'est un <b>gank</b>, voir plus bas).</p></li>
+    <li><time>Après le crabe</time><p>Appuie sur <kbd>B</kbd> dans un coin tranquille pour rentrer à la base. Achète ce que tu peux, puis <b>retourne tuer tes camps</b> : ils réapparaissent 2 min 15 après les avoir tués.</p></li>
+    <li><time>De 4:00 à 14:00 — la boucle</time><p>Tes camps → un gank si une occasion se présente → tes camps → la base quand tu as de l'or ou peu de vie. Quand ton équipe va au Dragon (5:00) ou aux Larves (8:00), va avec eux.</p></li>
+    <li><time>Vers 14:30</time><p>Ton familier a fini de grandir. Ton Châtiment est plus fort et les gros monstres te rapportent plus. Héraut à 15:00.</p></li>
+    <li><time>Après 20:00 — fin de partie</time><p>Les combats se font souvent à 5 contre 5. <b>Reste près de ton équipe.</b> Continue à prendre tes camps proches entre deux combats.</p></li>
+  </ol>
+  <h3>Faire un gank, concrètement</h3>
+  <p>1. Choisis un ennemi loin de sa tour et avec peu de vie. 2. Approche par la jungle ou un buisson, pour qu'il ne te voie pas. 3. Fais un ping à ton allié (<kbd>Alt</kbd> + clic sur l'ennemi). 4. Arrive avec <kbd>Z</kbd> pour courir vite, pose le pilier <kbd>E</kbd> derrière l'ennemi, puis tape avec <kbd>A</kbd>. 5. Qu'il meure ou pas, <b>retourne dans ta jungle</b> tout de suite.</p>
+</div></section>
+
+<section id="achats" class="w"><div class="frame">
+  <h2>La boutique : quoi acheter ?</h2>
+  <p><b>Le plus simple pour débuter :</b> utilise l'onglet <b>« Recommandé »</b> de la boutique. Le jeu te propose automatiquement de bons objets pour Trundle. Achète dans l'ordre affiché et tu ne te tromperas pas.</p>
+  <p>Si tu veux savoir ce que tu achètes : d'abord un objet qui fait des dégâts (la <b>Force de la Trinité</b> ou la <b>Lame du roi déchu</b>), ensuite des objets qui te rendent <b>résistant</b> (beaucoup de vie et d'armure), parce que Trundle doit rester en vie au milieu du combat.</p>
+  <p><b>Les runes</b> (choisies avant la partie) : prends la page recommandée par le jeu pour Trundle jungle. Tu les comprendras plus tard.</p>
+  <p class="tip"><b>Toujours :</b> rachète des potions si tu en as utilisé, et une balise de contrôle (petit œil rose) quand tu as de l'or en trop.</p>
+</div></section>
+
+<style>
+#causes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0 34px}
+.cause{display:grid;gap:4px;padding:14px 0;border-bottom:1px solid var(--line)}
+.cause h3{margin:0;font-size:16.5px;color:#e84057}
+.cause p{margin:0;color:#c7c2b0}
+.cause p::before{content:"➤ ";color:var(--hex)}
+</style>
+<section id="retard" class="w"><div class="frame">
+  <h2>Pourquoi tu as moins de niveaux que les autres</h2>
+  <p>C'est le problème n°1 de tous les junglers débutants, ne t'inquiète pas. Souvent, ce n'est pas que tu tues les monstres trop lentement : c'est que tu passes trop de temps à <b>ne rien tuer</b>. Voici les erreurs les plus courantes.</p>
+  <div id="causes"></div>
+</div></section>
+
+<section id="late" class="w"><div class="frame">
+  <h2>Quand ils sont 2 contre toi</h2>
+  <p>Trundle est très fort en <b>1 contre 1</b>, mais à 1 contre 2 il perd presque toujours, surtout s'il a moins de niveaux qu'eux. Le meilleur moyen de gagner ce combat, c'est de <b>ne pas le faire</b>.</p>
+  <h3>Pour éviter le piège</h3>
+  <ul>
+    <li>Regarde la <b>mini-carte</b> (en bas à droite) avant d'avancer seul. Si tu ne vois pas plusieurs ennemis, ils sont peut-être cachés près de toi.</li>
+    <li>En fin de partie, <b>reste avec ton équipe</b>. Ne pars pas seul dans la jungle ennemie.</li>
+    <li>Pose des balises (<kbd>4</kbd>) pour voir arriver les ennemis.</li>
+  </ul>
+  <h3>Si c'est trop tard et qu'ils sont deux sur toi</h3>
+  <ul>
+    <li>Pose le <b>pilier</b> (<kbd>E</kbd>) entre toi et eux, puis <b>fuis</b>. Si tu as Flash (<kbd>D</kbd>/<kbd>F</kbd>), c'est le moment de l'utiliser.</li>
+    <li>Si tu dois vraiment te battre : <kbd>R</kbd> sur le plus gros des deux, <kbd>Z</kbd> par terre, et reste dedans.</li>
+    <li>Fuir n'est pas une honte. Un mort, ça leur donne de l'or et du temps pour prendre un objectif.</li>
+  </ul>
+  <h3>Dans un grand combat à 5 contre 5</h3>
+  <p>Ne rentre pas en premier tout seul. Attends que le combat commence, puis <kbd>R</kbd> sur leur ennemi le plus résistant, et utilise le pilier pour empêcher un ennemi de fuir.</p>
+</div></section>
+
+<style>
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:8px 34px}
+.tips h3{color:var(--gold)}
+.tips ul{padding-left:20px;margin:0}
+.tips li{margin:.4em 0}
+.tips li::marker{color:var(--hex)}
+</style>
+<section id="conseils" class="w"><div class="frame">
+  <h2>Conseils pour tes premières semaines</h2>
+  <div class="tips">
+    <div><h3>Pour apprendre sans stress</h3><ul>
+      <li>Joue d'abord contre des <b>bots</b> (Coop vs IA) pour apprendre ton chemin et tes sorts tranquillement.</li>
+      <li>Fais ton chemin dans l'<b>outil d'entraînement</b> jusqu'à le connaître par cœur.</li>
+      <li>Garde <b>un seul champion</b> (Trundle) pendant un moment. C'est ce que tu fais, c'est parfait.</li>
+      <li>À chaque partie, concentre-toi sur <b>une seule chose</b> (par exemple : « ce soir, je ne rate pas mon premier tour de jungle »).</li>
+      <li>Tu perdras beaucoup au début, c'est normal. Les classées (ranked) ne s'ouvrent qu'au niveau 30, tu as le temps.</li>
+    </ul></div>
+    <div><h3>Les bons réflexes</h3><ul>
+      <li>Jette un œil à la <b>mini-carte</b> très souvent. C'est là que tu vois les ennemis arriver.</li>
+      <li>Avant de bouger, demande-toi : « qu'est-ce que je vais faire en arrivant ? ». Si tu ne sais pas, va tuer un camp.</li>
+      <li>Après un gank, réussi ou non, retourne dans ta jungle.</li>
+      <li>Rentre à la base (<kbd>B</kbd>) quand tu as peu de vie ou beaucoup d'or, dans un endroit sûr.</li>
+      <li>Appuie sur <kbd>Tab</kbd> de temps en temps pour comparer ton niveau à celui du jungler ennemi.</li>
+    </ul></div>
+    <div><h3>Les erreurs classiques de débutant</h3><ul>
+      <li>Poursuivre un ennemi sous sa tour.</li>
+      <li>Tuer les sbires de tes alliés dans leur ligne : c'est <b>leur</b> XP, laisse-les.</li>
+      <li>Rester dans une ligne à attendre « le bon moment » pendant une minute.</li>
+      <li>Aller au Dragon ou au Baron tout seul.</li>
+      <li>Oublier de racheter des potions et des balises.</li>
+    </ul></div>
+    <div><h3>Le bon état d'esprit</h3><ul>
+      <li>Si des joueurs t'insultent, coupe le chat : tape <b>/mute all</b> dans la fenêtre de discussion. Ça change tout.</li>
+      <li>Ne réponds jamais aux critiques en partie. Concentre-toi sur ton jeu.</li>
+      <li>Tu ne peux pas être partout. Aide la ligne la plus proche, pas celle qui crie le plus fort.</li>
+      <li>Une partie perdue n'est pas grave. Une partie où tu as appris un truc, c'est une victoire.</li>
+      <li>Fais des pauses. Après 2 défaites d'affilée, arrête-toi un moment.</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<style>
+.lexbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:6px 0 18px}
+.lexbar input{flex:1 1 240px;min-height:46px;font:16px Figtree,sans-serif;color:var(--gold3);background:#010a13;border:2px solid var(--gold2);padding:0 14px}
+.lexbar input:focus{outline:none;border-color:var(--hex);box-shadow:0 0 10px #0ac8b955}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips .btn{min-height:40px;font-size:12px;padding:0 12px}
+.lexcat h3{color:var(--gold);border-bottom:1px solid var(--line);padding-bottom:6px;margin-top:1.6em}
+.lexgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 30px;margin:0}
+.lexgrid div{padding:9px 0;border-bottom:1px solid #1e2328}
+.lexgrid dt{font-weight:800;color:var(--hex)}
+.lexgrid dt small{color:#7c7765;font-weight:600;margin-left:6px}
+.lexgrid dd{margin:2px 0 0;font-size:15.5px;color:#c7c2b0}
+#lexcount{color:#7c7765;font-size:14px}
+</style>
+<section id="lexique" class="w"><div class="frame">
+  <h2>Le lexique de LoL</h2>
+  <p>Les joueurs parlent en abrégé et souvent en anglais. Voici tous les mots que tu vas croiser en partie, dans le chat ou dans les guides. Tape un mot pour le retrouver, ou filtre par thème.</p>
+  <div class="lexbar">
+    <input id="lexq" type="search" placeholder="Chercher un mot (ex : gank, CC, prio…)" aria-label="Chercher dans le lexique">
+    <span id="lexcount"></span>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Thèmes"></div>
+  <div id="lexout"></div>
+</div></section>
+
+<div class="w"><p class="note" style="text-align:center;padding:10px 0 40px">Guide non officiel, inspiré du style du client League of Legends. League of Legends est un jeu de Riot Games.</p></div>
+
+<script>
+{
+const C={
+ red:{c:'#c8352e',t:'R',n:'Red (Brambleback)'},blue:{c:'#2f7fe0',t:'B',n:'Blue (Sentinelle)'},krug:{c:'#8a6a4a',t:'K',n:'Krugs'},
+ rap:{c:'#e08a2a',t:'Rp',n:'Raptors'},wolf:{c:'#7c8a96',t:'L',n:'Loups'},gromp:{c:'#3aa05a',t:'G',n:'Gromp'},
+ scut:{c:'#0ac8b9',t:'C',n:'Crabe (Carapateur)'},drag:{c:'#d9502b',t:'D',n:'Dragon'},baron:{c:'#8a4fc0',t:'N',n:'Nid du Baron (Larves, Héraut, Baron)'}
+};
+const P={red:[52,74],krug:[57,83],rap:[46,63],wolf:[25,57],blue:[26,47],gromp:[15,42]};
+const mir=([x,y])=>[100-x,100-y];
+const camps=[];
+for(const k in P){camps.push({k,s:'b',p:P[k]});camps.push({k,s:'r',p:mir(P[k])})}
+camps.push({k:'scut',s:'t',p:[28,31]},{k:'scut',s:'d',p:[72,69]},{k:'baron',s:'t',p:[39,31]},{k:'drag',s:'d',p:[61,69]});
+const T=['Ton buff rouge, ton premier camp. Utilise ton Châtiment dessus. Le buff rouge fait brûler et ralentir ceux que tu tapes.','Les Krugs, des golems de pierre, juste à côté. Quand le gros meurt, il se coupe en petits : tue-les tous.','Les Raptors, six oiseaux. Pose ta glace au milieu du groupe.','Les Loups, trois loups. Traverse ta jungle pour y aller.','Ton buff bleu. Il te redonne de la mana plus vite et recharge tes sorts plus vite.','Le Gromp, un gros crapaud. Il tape fort au début : reste dans ta glace. Tu devrais être niveau 4.','Le crabe, dans la rivière (il arrive à 2:55). Il court partout : ralentis-le avec ton pilier. Une fois tué, il donne de la vue et de la vitesse dans la rivière.'];
+const paths={b:[['b','red'],['b','krug'],['b','rap'],['b','wolf'],['b','blue'],['b','gromp'],['t','scut']],r:[['r','red'],['r','krug'],['r','rap'],['r','wolf'],['r','blue'],['r','gromp'],['d','scut']]};
+const map=document.getElementById('map'),leg=document.getElementById('leg');
+const find=(s,k)=>camps.find(c=>c.s===s&&c.k===k);
+function base(side){
+ return `<rect width="100" height="100" fill="#0e2216"/>
+ <circle cx="50" cy="50" r="48" fill="#1d3b27" opacity=".6"/>
+ <path d="M0 6 L6 0 L100 94 L94 100 Z" fill="#123d55"/>
+ <g fill="none" stroke="#5c5235" stroke-width="3.4" stroke-linecap="round"><path d="M8 92 L8 8 L92 8"/><path d="M8 92 L92 92 L92 8"/><path d="M12 88 L88 12"/></g>
+ <circle cx="6" cy="94" r="9.5" fill="#0b3a6e" stroke="#2f7fe0" stroke-width="1"/><circle cx="94" cy="6" r="9.5" fill="#5a1414" stroke="#c8352e" stroke-width="1"/>
+ <text x="2.5" y="86" font-size="3.2" fill="#f0e6d2" font-weight="800">${side==='b'?'TA BASE':'ENNEMI'}</text>
+ <text x="${side==='r'?78:80}" y="17.5" font-size="3.2" fill="#f0e6d2" font-weight="800">${side==='r'?'TA BASE':'ENNEMI'}</text>
+ <g font-size="2.6" fill="#c8aa6e" font-weight="700">
+  <text x="2" y="50" transform="rotate(-90 4 50)">TOP</text><text x="45" y="97.6">BOT</text><text x="41" y="47" transform="rotate(-45 46 50)">MID</text>
+  <text x="34" y="18" transform="rotate(45 38 18)" fill="#5fd7f0">RIVIÈRE</text></g>`;
+}
+function icon(c,dim){const m=C[c.k];return `<g opacity="${dim?0.35:1}"><circle cx="${c.p[0]}" cy="${c.p[1]}" r="3.2" fill="${m.c}" stroke="#c8aa6e" stroke-width=".7"/><text x="${c.p[0]}" y="${c.p[1]+1.05}" font-size="${m.t.length>1?2.3:2.9}" text-anchor="middle" fill="#fff" font-weight="800">${m.t}</text></g>`}
+function draw(side){
+ const r=paths[side].map(([s,k])=>find(s,k));
+ let s=base(side);
+ for(let i=0;i<r.length-1;i++){const [a,b]=[r[i].p,r[i+1].p];const dx=b[0]-a[0],dy=b[1]-a[1],L=Math.hypot(dx,dy),ux=dx/L,uy=dy/L;
+  s+=`<line x1="${a[0]+ux*4}" y1="${a[1]+uy*4}" x2="${b[0]-ux*4.6}" y2="${b[1]-uy*4.6}" stroke="#f0e6d2" stroke-width=".9" stroke-dasharray="2 1.2"/>`;const ex=b[0]-ux*4.6,ey=b[1]-uy*4.6,px=-uy,py=ux;s+=`<polygon points="${ex+ux*1.6},${ey+uy*1.6} ${ex+px*1.1},${ey+py*1.1} ${ex-px*1.1},${ey-py*1.1}" fill="#f0e6d2"/>`}
+ const mine=c=>c.s===side||c===r[6]||c.k==='drag'||c.k==='baron';
+ camps.forEach(c=>{s+=icon(c,!mine(c))});
+ r.forEach((c,i)=>{const x=c.p[0]+3.2,y=c.p[1]-3.2;s+=`<rect x="${x-2}" y="${y-2}" width="4" height="4" transform="rotate(45 ${x} ${y})" fill="#f0e6d2" stroke="#463714" stroke-width=".5"/><text x="${x}" y="${y+.95}" font-size="2.6" text-anchor="middle" font-weight="900" fill="#010a13">${i+1}</text>`});
+ map.innerHTML=s;
+ leg.innerHTML=r.map((c,i)=>`<li><span class="num"><span>${i+1}</span></span><div><strong style="color:${C[c.k].c}">${C[c.k].n}</strong><small>${T[i]}</small></div></li>`).join('');
+ document.getElementById('sb').setAttribute('aria-pressed',side==='b');
+ document.getElementById('sr').setAttribute('aria-pressed',side==='r');
+ try{localStorage.setItem('trundle-side',side)}catch(e){}
+}
+document.getElementById('icons').innerHTML=Object.values(C).map(m=>`<li><span class="dot" style="background:${m.c}">${m.t}</span>${m.n}</li>`).join('');
+document.getElementById('sb').addEventListener('click',()=>draw('b'));
+document.getElementById('sr').addEventListener('click',()=>draw('r'));
+let side='b';try{side=localStorage.getItem('trundle-side')||'b'}catch(e){}
+draw(side==='r'?'r':'b');
+
+const ord=['A','Z','E','A','A','R','A','Z','A','Z','R','Z','Z','E','E','R','E','E'];
+document.getElementById('order').innerHTML=ord.map((x,i)=>`<span class="${x==='A'?'q':x==='R'?'r':''}" title="Niveau ${i+1}">niv ${i+1}<br>${x}</span>`).join('');
+
+const causes=[
+ ['Tu restes trop longtemps dans une ligne','Après avoir aidé un allié, retourne tout de suite tuer un camp. Une minute à attendre en ligne, c\'est presque un tour de jungle perdu.'],
+ ['Tu oublies de refaire tes camps','Tes camps reviennent 2 min 15 après les avoir tués (5 min pour les buffs). Appuie sur Tab pour voir dans combien de temps ils reviennent, et repasse dessus.'],
+ ['Tu vas aider trop tôt','Au début, fais d\'abord tes 6 camps et le crabe. Tu arrives niveau 4 avec tes 3 sorts, beaucoup plus fort pour aider.'],
+ ['Tu meurs souvent','Chaque mort, c\'est du temps sans rien gagner. Ne poursuis pas sous une tour, et recule quand tu vois plusieurs ennemis.'],
+ ['L\'ennemi vient te voler tes monstres','Pose une balise (touche 4) à l\'entrée de ta jungle pour le voir arriver. S\'il est chez toi, va chez lui de l\'autre côté.'],
+ ['Tu tues tes camps lentement','Glace (Z) par terre à chaque fois, frappe puis A, et reste dans ta glace. Utilise Châtiment sur les buffs.'],
+ ['Tu prends les sbires de tes alliés','Laisse les sbires à tes alliés en ligne : tu les ralentis, et toi tu y gagnes peu. Ton XP, c\'est la jungle.']
+];
+document.getElementById('causes').innerHTML=causes.map(([a,b])=>`<div class="cause"><h3>${a}</h3><p>${b}</p></div>`).join('');
+
+/* Lexique : [catégorie, terme, variante, explication] */
+const L=[
+['Le jeu','Faille de l\'invocateur','Summoner\'s Rift','La carte classique en 5 contre 5, celle sur laquelle tu joues.'],
+['Le jeu','Nexus','','Le gros cristal au fond de chaque base. Le détruire = gagner la partie.'],
+['Le jeu','Tour','tourelle, turret','Bâtiment qui défend une ligne et tape très fort. Il y en a 3 par ligne, plus 2 devant le Nexus.'],
+['Le jeu','Inhibiteur','inhib','Bâtiment au bout de chaque ligne, dans la base. Détruit, il fait apparaître des super sbires chez l\'ennemi. Il réapparaît après quelques minutes.'],
+['Le jeu','Sbires','minions, creeps','Les petits soldats qui avancent tout seuls dans les lignes.'],
+['Le jeu','Super sbire','super minion','Gros sbire très résistant qui apparaît quand un inhibiteur adverse est détruit.'],
+['Le jeu','Vague','wave','Un groupe de sbires qui arrive en même temps dans une ligne.'],
+['Le jeu','Ligne','lane','Un des trois chemins : top (haut), mid (milieu), bot (bas).'],
+['Le jeu','Jungle','jgl','La zone entre les lignes, avec les monstres neutres. Et aussi ton rôle.'],
+['Le jeu','Rivière','river','Le cours d\'eau en diagonale qui sépare les deux moitiés de la carte.'],
+['Le jeu','Fontaine','fountain','Le point de départ dans ta base, qui te soigne et tue les ennemis qui s\'approchent.'],
+['Le jeu','Buisson','brush, bush','Zone d\'herbe haute : on ne te voit pas quand tu es dedans (sauf avec une balise).'],
+['Le jeu','Brouillard de guerre','fog','Les zones de la carte que ton équipe ne voit pas.'],
+['Le jeu','Mini-carte','minimap','La petite carte en bas à droite de l\'écran.'],
+['Le jeu','Champion','champ','Le personnage que tu joues. Toi, c\'est Trundle.'],
+['Le jeu','Invocateur','summoner','Toi, le joueur. Ton pseudo s\'appelle ton nom d\'invocateur.'],
+['Le jeu','PV','HP, vie','Points de vie. À zéro, tu meurs.'],
+['Le jeu','Mana','MP','L\'énergie bleue qui sert à lancer tes sorts.'],
+['Le jeu','XP','expérience','Ce qui te fait monter de niveau (max 18).'],
+['Le jeu','Or','gold, PO','La monnaie pour acheter des objets.'],
+['Le jeu','Respawn','réapparition','Quand tu réapparais dans ta base après une mort. Le temps d\'attente s\'appelle le death timer.'],
+['Le jeu','Cooldown','CD, recharge','Le temps d\'attente avant de pouvoir réutiliser un sort.'],
+['Le jeu','Runes','','Petits bonus choisis avant la partie.'],
+['Le jeu','Sorts d\'invocateur','summs','Les 2 sorts sur D et F (Flash, Châtiment, Embrasement, Téléportation…).'],
+['Le jeu','Patch','','Mise à jour du jeu, environ toutes les deux semaines.'],
+['Le jeu','Méta','meta','Les champions et stratégies les plus forts du moment.'],
+['Le jeu','Normale, Classée, ARAM, Coop vs IA','ranked','Les modes de jeu. Normale : sans enjeu. Classée : compte pour ton rang. ARAM : une seule ligne, champions au hasard. Coop vs IA : contre des bots.'],
+['Le jeu','Rang','elo, tier','Ton niveau en classée : Fer, Bronze, Argent, Or, Platine, Émeraude, Diamant, Maître, Grand Maître, Challenger.'],
+['Le jeu','LP','League Points','Les points que tu gagnes ou perds à chaque partie classée.'],
+['Le jeu','Remake','','Annuler une partie au début quand un joueur ne s\'est jamais connecté.'],
+['Le jeu','Surrender','ff, /ff','Voter pour abandonner la partie (possible à partir de 15 minutes, ou plus tôt à l\'unanimité).'],
+
+['Rôles','Top','toplaner','Le joueur de la ligne du haut. Souvent un combattant solide.'],
+['Rôles','Jungler','jgl, jungle','Toi : tu farmes la jungle et tu aides les lignes.'],
+['Rôles','Mid','midlaner','Le joueur de la ligne du milieu. Souvent un mage ou un assassin.'],
+['Rôles','ADC','AD carry, bot, marksman','Le tireur de la ligne du bas. Fragile mais fait énormément de dégâts en fin de partie.'],
+['Rôles','Support','supp, sup','Accompagne l\'ADC. Protège, soigne, pose des balises.'],
+['Rôles','Botlane','bot','Le duo du bas : ADC et support.'],
+['Rôles','Carry','','Le joueur qui fait gagner son équipe grâce à ses dégâts. « Carry » une partie = la faire gagner.'],
+['Rôles','Tank','','Champion très résistant qui encaisse les coups pour l\'équipe.'],
+['Rôles','Bruiser','combattant, fighter','Mélange de dégâts et de résistance. Trundle en est un.'],
+['Rôles','Assassin','','Champion qui tue très vite une cible fragile puis s\'enfuit.'],
+['Rôles','Mage','AP','Champion qui fait des dégâts avec ses sorts.'],
+['Rôles','Enchanteur','enchanter','Support qui soigne et protège ses alliés.'],
+
+['Jungle','Camp','','Un groupe de monstres neutres dans la jungle.'],
+['Jungle','Buff','red, blue','Les deux camps spéciaux : le Red (brûlure et ralentissement) et le Blue (mana et recharge plus rapide).'],
+['Jungle','Clear','full clear','Tuer un camp / tuer tous les camps de sa jungle d\'affilée.'],
+['Jungle','Pathing','chemin','L\'ordre dans lequel tu fais tes camps.'],
+['Jungle','Leash','','Quand un allié tape ton premier camp avec toi au début, pour t\'aider.'],
+['Jungle','Smite','Châtiment','Le sort qui fait de gros dégâts aux monstres.'],
+['Jungle','Familier','pet, compagnon','L\'animal que tu achètes au début. Il grandit pendant la partie et renforce ton Châtiment.'],
+['Jungle','Gank','','Aller surprendre un ennemi dans une ligne pour aider ton allié.'],
+['Jungle','Contre-gank','counter gank','Arriver pendant le gank du jungler adverse pour le punir.'],
+['Jungle','Invade','invasion','Aller dans la jungle ennemie pour voler ses camps ou le surprendre.'],
+['Jungle','Counter-jungle','','Voler régulièrement les camps du jungler adverse.'],
+['Jungle','Crabe','scuttle, Carapateur','Le monstre de la rivière. Donne de la vue et de la vitesse.'],
+['Jungle','Drake','Dragon, drag','Le gros monstre de la rivière du bas. Chaque Dragon donne un bonus permanent à l\'équipe.'],
+['Jungle','Âme du Dragon','soul','Bonus très fort obtenu après 4 Dragons tués par la même équipe.'],
+['Jungle','Dragon ancestral','Elder','Dragon qui apparaît après l\'Âme. Donne un bonus énorme qui peut finir la partie.'],
+['Jungle','Larves du Néant','grubs, voidgrubs','Petits monstres en haut. Bonus contre les tours.'],
+['Jungle','Héraut','Herald, Rift','Monstre qu\'on invoque ensuite pour qu\'il fonce sur une tour.'],
+['Jungle','Baron','Nash, Nashor','Le plus gros monstre. Donne un bonus puissant à toute l\'équipe pour pousser.'],
+['Jungle','Steal','vol, voler','Prendre un objectif à l\'ennemi au dernier moment, souvent avec le Châtiment.'],
+['Jungle','Timer','','L\'heure de réapparition d\'un camp ou d\'un objectif.'],
+['Jungle','Track','tracking','Deviner où se trouve le jungler adverse.'],
+['Jungle','Objectif','obj','Dragon, Larves, Héraut, Baron, et aussi les tours.'],
+
+['Combat','AA','auto, auto-attaque','L\'attaque de base, le coup normal du clic droit.'],
+['Combat','Sort','spell, skill','Une compétence sur A, Z, E ou R.'],
+['Combat','Ult','ulti, R','Le sort ultime, le plus puissant, sur R.'],
+['Combat','Skillshot','','Un sort qu\'il faut viser et qui peut rater.'],
+['Combat','CC','crowd control, contrôle','Tout ce qui gêne un ennemi : ralentissement (slow), étourdissement (stun), immobilisation (root), projection (knock-up), silence.'],
+['Combat','Slow','ralentissement','L\'ennemi se déplace moins vite.'],
+['Combat','Stun','étourdissement','L\'ennemi ne peut plus rien faire pendant un moment.'],
+['Combat','Root','snare, immobilisation','L\'ennemi ne peut plus bouger mais peut attaquer.'],
+['Combat','Knock-up','projection','L\'ennemi est projeté en l\'air. Le pilier de Trundle repousse les ennemis.'],
+['Combat','Burst','','Faire beaucoup de dégâts en très peu de temps.'],
+['Combat','Poke','','Faire des dégâts de loin, petit à petit, sans s\'engager.'],
+['Combat','Sustain','','Capacité à récupérer de la vie et à tenir longtemps.'],
+['Combat','Kite','','Taper en reculant, pour garder ses distances ou attirer un monstre.'],
+['Combat','Trade','échange','Petit échange de coups entre deux joueurs.'],
+['Combat','All-in','','Tout donner pour tuer l\'ennemi, sans retenue.'],
+['Combat','Engage','engager','Lancer le combat.'],
+['Combat','Disengage','désengager','Sortir d\'un combat ou empêcher l\'ennemi de l\'engager.'],
+['Combat','Dive','plonger','Aller tuer un ennemi sous sa propre tour.'],
+['Combat','Peel','','Protéger un allié (souvent l\'ADC) en repoussant ceux qui l\'attaquent.'],
+['Combat','Focus','','Taper tous ensemble la même cible.'],
+['Combat','Combo','','Enchaînement de sorts dans un ordre précis.'],
+['Combat','Shield','bouclier','Une protection temporaire qui absorbe des dégâts.'],
+['Combat','Teamfight','TF','Grand combat entre plusieurs joueurs des deux équipes.'],
+['Combat','Skirmish','escarmouche','Petit combat à 2 ou 3 contre 2 ou 3.'],
+['Combat','1v1','duel','Combat à un contre un. Le point fort de Trundle.'],
+['Combat','Flank','','Arriver par le côté ou par derrière dans un combat.'],
+['Combat','Outplay','','Gagner un combat qu\'on aurait dû perdre grâce à une belle action.'],
+['Combat','Kill','frag','Tuer un champion ennemi.'],
+['Combat','Assist','assistance','Avoir aidé à tuer un ennemi sans donner le dernier coup.'],
+['Combat','KDA','','Tes stats : Kills / Deaths (morts) / Assists.'],
+['Combat','First blood','FB','Le premier kill de la partie. Donne un bonus d\'or.'],
+['Combat','Shutdown','','Prime en or pour avoir tué un ennemi qui avait fait plusieurs kills.'],
+['Combat','Ace','','Toute l\'équipe adverse est morte en même temps.'],
+['Combat','Double, triple, quadra, penta','','2, 3, 4 ou 5 kills enchaînés par le même joueur.'],
+['Combat','Execute','','Mort causée par une tour, un sbire ou un monstre, sans qu\'un champion ennemi donne le dernier coup.'],
+
+['Stratégie','Macro','','La stratégie globale : où aller sur la carte, quel objectif prendre.'],
+['Stratégie','Micro','','La maîtrise de ton champion : visée, déplacements, combos.'],
+['Stratégie','Prio','priorité','Une ligne « a la prio » quand ses sbires poussent vers la tour ennemie : ton allié peut alors bouger pour t\'aider.'],
+['Stratégie','Push','pousser','Tuer les sbires vite pour amener la vague vers la tour ennemie.'],
+['Stratégie','Freeze','','Garder la vague près de sa propre tour, pour être en sécurité.'],
+['Stratégie','Split push','split','Pousser seul une ligne loin de son équipe pour casser des tours.'],
+['Stratégie','Rotate','rotation','Changer de ligne ou de zone pour aider ailleurs.'],
+['Stratégie','Group','regrouper','Toute l\'équipe se rassemble, souvent au milieu en fin de partie.'],
+['Stratégie','Siege','siège','Rester devant une tour ennemie et l\'abîmer petit à petit.'],
+['Stratégie','Back','recall, base','Rentrer à la base avec B.'],
+['Stratégie','Reset','','Rentrer à la base pour se soigner et acheter, puis repartir.'],
+['Stratégie','Tempo','','Avoir de l\'avance dans le timing : être le premier sur place.'],
+['Stratégie','Snowball','effet boule de neige','Utiliser une avance pour en prendre encore plus, et ainsi de suite.'],
+['Stratégie','Throw','','Perdre bêtement une partie qu\'on était en train de gagner.'],
+['Stratégie','Comeback','','Revenir dans une partie qu\'on était en train de perdre.'],
+['Stratégie','Early, mid, late game','','Début de partie (0 à 14 min), milieu (14 à 25 min), fin (après 25 min).'],
+['Stratégie','Power spike','','Moment où ton champion devient soudain plus fort (niveau 6, un objet terminé…).'],
+['Stratégie','Scaling','scale','Un champion qui « scale » devient très fort en fin de partie.'],
+['Stratégie','Lead','avance','Avoir plus d\'or, de niveaux ou de kills que l\'adversaire.'],
+['Stratégie','Bait','appât','Attirer l\'ennemi dans un piège.'],
+
+['Vision','Ward','balise','Objet qui donne la vue sur une zone (touche 4).'],
+['Vision','Balise de contrôle','pink, control ward','Balise rose qu\'on achète, qui révèle les balises ennemies et reste sur place.'],
+['Vision','Trinket','babiole','Ton objet gratuit de vision, sur la touche 4.'],
+['Vision','Deward','sweep','Détruire les balises ennemies.'],
+['Vision','Vision','','Ce que ton équipe peut voir sur la carte. Plus tu en as, moins tu te fais surprendre.'],
+
+['Objets et stats','Build','stuff','La liste d\'objets que tu achètes pendant la partie.'],
+['Objets et stats','Item','objet','Ce que tu achètes à la boutique.'],
+['Objets et stats','Starter','','L\'objet de départ (pour toi, le familier).'],
+['Objets et stats','Composant','','Petit objet qui sert à fabriquer un gros objet.'],
+['Objets et stats','Pots','potions','Les potions de soin.'],
+['Objets et stats','AD','dégâts d\'attaque','La puissance de tes attaques physiques. Trundle joue avec de l\'AD.'],
+['Objets et stats','AP','puissance','La puissance des sorts magiques.'],
+['Objets et stats','Armure','armor','Réduit les dégâts physiques reçus.'],
+['Objets et stats','RM','MR, résistance magique','Réduit les dégâts magiques reçus.'],
+['Objets et stats','AS','vitesse d\'attaque','Le nombre d\'attaques par seconde.'],
+['Objets et stats','Crit','coup critique','Attaque qui fait des dégâts doublés (ou plus).'],
+['Objets et stats','Vol de vie','lifesteal','Tu te soignes d\'une partie des dégâts que tu fais avec tes attaques.'],
+['Objets et stats','Omnivampirisme','omnivamp','Comme le vol de vie, mais avec tous tes dégâts.'],
+['Objets et stats','Hâte','haste, CDR','Réduit le temps de recharge de tes sorts.'],
+['Objets et stats','Létalité, pénétration','lethality, pen','Ignore une partie de l\'armure ou de la résistance de l\'ennemi.'],
+['Objets et stats','MS','vitesse de déplacement','La vitesse à laquelle tu cours.'],
+['Objets et stats','Anti-heal','blessure grave','Réduit les soins de l\'ennemi.'],
+
+['Chat et argot','gg','good game','« Bien joué » en fin de partie. gg wp = good game, well played.'],
+['Chat et argot','Ping','','Signal sur la carte (Alt + clic) : danger, en route, aide…'],
+['Chat et argot','?','ping point d\'interrogation','Souvent utilisé pour se moquer. Ignore-le.'],
+['Chat et argot','AFK','away from keyboard','Un joueur absent, qui ne joue plus.'],
+['Chat et argot','Feed','feeder','Mourir beaucoup, ce qui rend l\'ennemi plus fort.'],
+['Chat et argot','Int','inting','Mourir exprès ou jouer volontairement mal.'],
+['Chat et argot','Tilt','tilté','Être énervé et mal jouer à cause de ça.'],
+['Chat et argot','Mute','/mute all','Couper le chat d\'un ou de tous les joueurs.'],
+['Chat et argot','Report','signaler','Signaler un joueur toxique en fin de partie.'],
+['Chat et argot','Toxique','toxic','Joueur qui insulte ou démoralise les autres.'],
+['Chat et argot','Main','','Ton champion ou rôle préféré. « Je main Trundle ».'],
+['Chat et argot','OTP','one trick pony','Joueur qui ne joue qu\'un seul champion.'],
+['Chat et argot','Smurf','','Joueur expérimenté qui joue sur un nouveau compte, contre des débutants.'],
+['Chat et argot','Jungle gap','gap','Moquerie qui veut dire « notre jungler est moins bon que le leur ». Ne le prends pas mal.'],
+['Chat et argot','KS','kill steal','Donner le dernier coup sur un ennemi qu\'un allié avait presque tué.'],
+['Chat et argot','CS','creep score','Le nombre de sbires et de monstres tués.'],
+['Chat et argot','Noob','newbie','Débutant. Tout le monde l\'a été.'],
+['Chat et argot','ez','easy','« Facile », souvent dit pour provoquer. Ignore.'],
+['Chat et argot','np','no problem','« Pas de souci ».'],
+['Chat et argot','omw','on my way','« J\'arrive ».'],
+['Chat et argot','mia','missing, ss','L\'adversaire de ligne a disparu : attention, il arrive peut-être.'],
+['Chat et argot','b','back','« Rentre à la base » ou « je rentre ».'],
+['Chat et argot','Cheese','','Stratégie surprise inhabituelle.']
+];
+const cats=['Tous',...new Set(L.map(x=>x[0]))];
+let cat='Tous';
+const chips=document.getElementById('chips'),out=document.getElementById('lexout'),q=document.getElementById('lexq'),cnt=document.getElementById('lexcount');
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+function renderLex(){
+ const t=norm(q.value.trim());
+ const rows=L.filter(x=>(cat==='Tous'||x[0]===cat)&&(!t||norm(x[1]+' '+x[2]+' '+x[3]).includes(t)));
+ cnt.textContent=rows.length+' mot'+(rows.length>1?'s':'');
+ const by={};rows.forEach(x=>(by[x[0]]=by[x[0]]||[]).push(x));
+ out.innerHTML=Object.keys(by).map(c=>`<div class="lexcat"><h3>${c}</h3><dl class="lexgrid">${by[c].map(x=>`<div><dt>${x[1]}${x[2]?`<small>${x[2]}</small>`:''}</dt><dd>${x[3]}</dd></div>`).join('')}</dl></div>`).join('')||'<p>Aucun mot trouvé.</p>';
+ chips.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===cat));
+}
+chips.innerHTML=cats.map(c=>`<button class="btn" data-c="${c}" aria-pressed="false">${c}</button>`).join('');
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;renderLex()}});
+q.addEventListener('input',renderLex);
+renderLex();
+addEventListener('claude:export',e=>e.detail.setRows('#lexout',L.map(x=>({'Thème':x[0],'Terme':x[1],'Aussi appelé':x[2],'Explication':x[3]}))));
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

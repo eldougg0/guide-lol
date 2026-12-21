@@ -1,0 +1,83 @@
+{
+ "id": "Elise",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Elise, la reine araignée",
+ "roles": {
+  "jungle": {
+   "intro": "Elise peut se transformer en <b>araignée</b> à tout moment avec <kbd>R</kbd> (dès le niveau 1). En humaine, elle lance des sorts de loin. En araignée, elle mord et saute. Chaque forme a ses propres sorts <kbd>A</kbd> <kbd>Z</kbd> <kbd>E</kbd>.",
+   "spells": {
+    "P": {
+     "simple": "En humaine, tes sorts préparent des petites araignées. En araignée, elles sortent et attaquent avec toi.",
+     "when": "Lance tes sorts humains, puis passe en araignée pour avoir tes petites araignées.",
+     "short": "Sorts humains = araignées pour la forme araignée."
+    },
+    "A": {
+     "simple": "Humaine : une toxine qui fait plus de dégâts si l'ennemi a beaucoup de vie. Araignée : une morsure qui fait plus de dégâts si l'ennemi a peu de vie.",
+     "when": "Toxine au début du combat, morsure pour finir.",
+     "short": "Humaine : début. Araignée : fin."
+    },
+    "Z": {
+     "simple": "Humaine : une araignée explosive qui court vers une zone. Araignée : tu tapes plus vite, toi et tes araignées.",
+     "when": "L'explosive sur les camps et l'ennemi, puis la frénésie en araignée.",
+     "short": "Explosive, puis frénésie."
+    },
+    "E": {
+     "simple": "Humaine : un <b>cocon</b> en ligne droite qui <b>étourdit</b> le premier ennemi touché. Araignée : tu montes dans les airs (intouchable), puis tu redescends sur un ennemi.",
+     "when": "Le cocon pour attraper (les sbires le bloquent). La descente pour sauter sur l'ennemi ou esquiver un sort.",
+     "short": "Cocon étourdissant / saut."
+    },
+    "R": {
+     "simple": "Tu changes de forme (humaine ↔ araignée). Disponible dès le niveau 1.",
+     "when": "Combo de base : tous tes sorts humains, puis <kbd>R</kbd> et tous tes sorts araignée.",
+     "short": "Change de forme."
+    }
+   },
+   "order": "ZAEAARAZAZRZZEEREE",
+   "orderText": "Ton <kbd>R</kbd> (changer de forme) est disponible dès le niveau 1, sans point. Il monte aux niveaux 6, 11 et 16. Monte <kbd>A</kbd> en premier, puis <kbd>Z</kbd>, puis <kbd>E</kbd>.",
+   "hero": "Attention : Elise est une championne difficile, avec 7 sorts à connaître. Garde-la pour plus tard si tu débutes.",
+   "mapNotes": {
+    "1": "Humaine : <kbd>Z</kbd> et <kbd>A</kbd>, puis <kbd>R</kbd> en araignée, <kbd>A</kbd> et <kbd>Z</kbd>.",
+    "7": "Fais le même enchaînement sur le crabe."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : sorts humains, puis <kbd>R</kbd> et sorts araignée. Elise est très forte dès le niveau 3 pour aller aider.",
+    "4": "Elise est faite pour le début de partie : aide beaucoup tes lignes avant 15:00."
+   },
+   "combo": "Humaine : <kbd>E</kbd> (cocon) → <kbd>Z</kbd> → <kbd>A</kbd>. Puis <kbd>R</kbd> (araignée) → <kbd>E</kbd> (saut sur lui) → <kbd>A</kbd> → <kbd>Z</kbd>.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     6653,
+     3157,
+     4645
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3089,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Tourment de Liandry</b>, <b>Sablier de Zhonya</b>, <b>Flamme-ombre</b>."
+   },
+   "runes": "Électrocution ou Moisson noire : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Elise est forte au début mais fragile. En araignée, elle peut monter dans les airs pour esquiver.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "En fin de partie, reste avec ton équipe."
+    ],
+    "late": [
+     "Araignée : <kbd>E</kbd> (tu montes, intouchable), puis redescends loin des ennemis.",
+     "Cocon (<kbd>E</kbd> humaine) sur le poursuivant, Flash si besoin."
+    ],
+    "teamfight": "Reste derrière tes alliés solides. Cocon sur un ennemi fragile, puis toute la combo."
+   }
+  }
+ }
+}

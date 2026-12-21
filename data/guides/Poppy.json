@@ -1,0 +1,154 @@
+{
+ "id": "Poppy",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Poppy, la gardienne au marteau",
+ "roles": {
+  "top": {
+   "intro": "Poppy est une petite guerrière avec un énorme marteau. Elle <b>pousse les ennemis contre les murs</b> pour les étourdir, empêche les sauts autour d'elle, et son ultime peut <b>envoyer un ennemi très loin</b>.",
+   "spells": {
+    "P": {
+     "simple": "Régulièrement, ta prochaine attaque lance ton bouclier. Ramasse-le pour un bouclier.",
+     "when": "Ramasse ton bouclier après l'avoir lancé.",
+     "short": "Bouclier à ramasser."
+    },
+    "A": {
+     "simple": "Tu frappes le sol : dégâts, puis la zone explose et ralentit.",
+     "when": "Sur l'ennemi et les sbires.",
+     "short": "Frappe qui ralentit."
+    },
+    "Z": {
+     "simple": "Tu cours plus vite. Activé : les ennemis autour ne peuvent plus <b>sauter</b> (ça les arrête).",
+     "when": "Contre un ennemi qui saute pour fuir ou attaquer.",
+     "short": "Bloque les sauts."
+    },
+    "E": {
+     "simple": "Tu fonces sur un ennemi et le pousses. S'il touche un <b>mur</b>, il est <b>étourdi</b>.",
+     "when": "Quand l'ennemi est près d'un mur.",
+     "short": "Pousse contre un mur."
+    },
+    "R": {
+     "simple": "Maintiens pour charger, puis frappe : les ennemis sont envoyés <b>très loin</b> vers leur base.",
+     "when": "Pour éloigner un ennemi dangereux de ton équipe.",
+     "short": "Envoie très loin."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ennemi quand il vient récolter, et pousse-le contre un mur."
+   },
+   "combo": "<kbd>E</kbd> contre un mur (étourdi) → <kbd>A</kbd> → attaques.",
+   "build": {
+    "start": [
+     1054,
+     2003
+    ],
+    "core": [
+     3078,
+     3071,
+     3053
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3065,
+     3143
+    ],
+    "text": "<b>Force de la trinité</b>, puis <b>Couperet noir</b> et <b>Gage de Sterak</b>. Contre une équipe forte, prends des objets de tank."
+   },
+   "runes": "Poigne de l'immortel (arbre Volonté).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Poppy est solide.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour courir plus vite.",
+     "<kbd>R</kbd> pour envoyer le poursuivant loin."
+    ],
+    "teamfight": "Reste près de ton tireur. <kbd>Z</kbd> contre ceux qui sautent sur lui."
+   }
+  },
+  "jungle": {
+   "intro": "Poppy est une petite guerrière avec un énorme marteau. En jungle, elle pousse les ennemis contre les murs en gank, et bloque les sauts.",
+   "spells": {
+    "P": {
+     "simple": "Régulièrement, ta prochaine attaque lance ton bouclier. Ramasse-le pour un bouclier.",
+     "when": "Ramasse ton bouclier après l'avoir lancé.",
+     "short": "Bouclier à ramasser."
+    },
+    "A": {
+     "simple": "Tu frappes le sol : dégâts, puis la zone explose et ralentit.",
+     "when": "Sur l'ennemi et les sbires.",
+     "short": "Frappe qui ralentit."
+    },
+    "Z": {
+     "simple": "Tu cours plus vite. Activé : les ennemis autour ne peuvent plus <b>sauter</b> (ça les arrête).",
+     "when": "Contre un ennemi qui saute pour fuir ou attaquer.",
+     "short": "Bloque les sauts."
+    },
+    "E": {
+     "simple": "Tu fonces sur un ennemi et le pousses. S'il touche un <b>mur</b>, il est <b>étourdi</b>.",
+     "when": "Quand l'ennemi est près d'un mur.",
+     "short": "Pousse contre un mur."
+    },
+    "R": {
+     "simple": "Maintiens pour charger, puis frappe : les ennemis sont envoyés <b>très loin</b> vers leur base.",
+     "when": "Pour éloigner un ennemi dangereux de ton équipe.",
+     "short": "Envoie très loin."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "mapNotes": {
+    "1": "<kbd>A</kbd>, puis attaques.",
+    "3": "<kbd>A</kbd> sur le groupe.",
+    "7": "<kbd>E</kbd> pour pousser le crabe."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>A</kbd>, <kbd>E</kbd>, attaques.",
+    "4": "En gank : pousse l'ennemi contre un mur avec <kbd>E</kbd>."
+   },
+   "combo": "<kbd>E</kbd> contre un mur (étourdi) → <kbd>A</kbd> → attaques.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3071,
+     6665,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3065,
+     3143
+    ],
+    "text": "<b>Couperet noir</b>, puis des objets de <b>tank</b> : <b>Jak'Sho</b>, <b>Cotte épineuse</b>."
+   },
+   "runes": "Poigne de l'immortel (arbre Volonté).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Poppy est solide.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "En fin de partie, reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour courir plus vite.",
+     "<kbd>R</kbd> pour envoyer le poursuivant loin."
+    ],
+    "teamfight": "Reste près de ton tireur. <kbd>Z</kbd> contre ceux qui sautent sur lui."
+   }
+  }
+ }
+}

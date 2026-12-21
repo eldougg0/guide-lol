@@ -1,0 +1,56 @@
+{
+ "id": "Lulu",
+ "key": "117",
+ "name": "Lulu",
+ "title": "Sorcière féérique",
+ "tags": [
+  "Support",
+  "Mage"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Lulu_0.jpg",
+ "loading": "img/loading/Lulu_0.jpg",
+ "passive": {
+  "name": "Pix, le Compagnon féérique",
+  "desc": "Pix tire des projectiles magiques quand le champion qu'il suit attaque une autre unité ennemie. Ces tirs sont guidés, mais ils peuvent être interceptés par d'autres unités.",
+  "img": "img/passive/Lulu_PixFaerieCompanion.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "LuluQ",
+   "name": "Duo éclatant",
+   "desc": "Pix et Lulu tirent chacun un projectile magique qui blesse et ralentit grandement les ennemis touchés.",
+   "cooldown": "7",
+   "cost": "50/55/60/65/70",
+   "img": "img/spell/LuluQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "LuluW",
+   "name": "Fantaisie",
+   "desc": "Si le sort est lancé sur un allié, il augmente temporairement ses vitesses de déplacement et d'attaque. S'il est lancé sur un ennemi, il le transforme en une petite bête adorable qui ne peut ni attaquer, ni lancer de sorts.",
+   "cooldown": "18",
+   "cost": "65",
+   "img": "img/spell/LuluW.png"
+  },
+  {
+   "key": "E",
+   "id": "LuluE",
+   "name": "Pix à la rescousse !",
+   "desc": "Sort lancé sur un allié : ordonne à Pix de rejoindre un allié et de le protéger, après quoi Pix le suit et l'aide à attaquer. Sort lancé sur un ennemi : ordonne à Pix de foncer sur un ennemi et de le blesser, après quoi Pix le suit et vous confère la vision de cet ennemi.",
+   "cooldown": "10/9.5/9/8.5/8",
+   "cost": "60/65/70/75/80",
+   "img": "img/spell/LuluE.png"
+  },
+  {
+   "key": "R",
+   "id": "LuluR",
+   "name": "Croissance prodigieuse",
+   "desc": "Lulu fait grandir un allié, projetant en l'air les ennemis proches et lui conférant de nombreux PV supplémentaires. Pendant les quelques secondes qui suivent, cet allié bénéficie d'un halo qui ralentit les ennemis proches.",
+   "cooldown": "120/100/80",
+   "cost": "100",
+   "img": "img/spell/LuluR.png"
+  }
+ ]
+}

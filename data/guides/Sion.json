@@ -1,0 +1,79 @@
+{
+ "id": "Sion",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Sion, le colosse mort-vivant",
+ "roles": {
+  "top": {
+   "intro": "Sion est un guerrier mort-vivant énorme. Il <b>charge un gros coup</b> qui projette les ennemis, fonce sur la carte de façon <b>imparable</b>, et quand il meurt, il revient à la vie un court instant.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu meurs, tu reviens à la vie quelques secondes : tu tapes très vite et tu te soignes, mais ta vie baisse vite.",
+     "when": "Après ta mort, continue à taper l'ennemi le plus proche.",
+     "short": "Revient à la vie un instant."
+    },
+    "A": {
+     "simple": "Maintiens pour charger un gros coup devant toi. Chargé assez longtemps, il <b>projette en l'air</b> et étourdit.",
+     "when": "Charge-le sur la vague, ou sur l'ennemi bloqué.",
+     "short": "Coup chargé qui projette."
+    },
+    "Z": {
+     "simple": "Un bouclier. Après 3 secondes, rappuie pour le faire exploser. Tuer des ennemis te donne de la vie pour toujours.",
+     "when": "Pendant les échanges. Tue des sbires pour grandir.",
+     "short": "Bouclier qui explose."
+    },
+    "E": {
+     "simple": "Une onde qui ralentit et réduit l'armure. Si elle touche un sbire, il est projeté sur les ennemis derrière.",
+     "when": "Avant ton <kbd>A</kbd>, pour ralentir l'ennemi.",
+     "short": "Onde qui ralentit."
+    },
+    "R": {
+     "simple": "Tu fonces en ligne en accélérant : rien ne peut t'arrêter. Le premier ennemi touché est projeté.",
+     "when": "Pour arriver sur un combat de loin.",
+     "short": "Charge imparable."
+    }
+   },
+   "order": "AEZAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Sion est un tank simple et très solide.",
+   "planNotes": {
+    "1": "Tue les sbires avec <kbd>Z</kbd> et <kbd>A</kbd> : chaque kill te donne de la vie pour toujours."
+   },
+   "combo": "<kbd>E</kbd> (ralenti) → <kbd>A</kbd> chargé (projeté) → <kbd>Z</kbd>.",
+   "build": {
+    "start": [
+     1054,
+     2003
+    ],
+    "core": [
+     3084,
+     6665,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3065,
+     3143
+    ],
+    "text": "Des objets de <b>tank</b> avec beaucoup de vie : <b>Cœuracier</b>, <b>Jak'Sho</b>, <b>Cotte épineuse</b>."
+   },
+   "runes": "Poigne de l'immortel (arbre Volonté).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Sion est très solide mais lent.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour le bouclier.",
+     "<kbd>R</kbd> pour foncer loin."
+    ],
+    "teamfight": "<kbd>R</kbd> vers les ennemis, puis <kbd>A</kbd> chargé au milieu."
+   }
+  }
+ }
+}

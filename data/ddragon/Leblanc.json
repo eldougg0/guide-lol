@@ -1,0 +1,56 @@
+{
+ "id": "Leblanc",
+ "key": "7",
+ "name": "LeBlanc",
+ "title": "Manipulatrice",
+ "tags": [
+  "Assassin",
+  "Mage"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Leblanc_0.jpg",
+ "loading": "img/loading/Leblanc_0.jpg",
+ "passive": {
+  "name": "Image miroir",
+  "desc": "Quand LeBlanc tombe à moins de 40% de ses PV max, elle devient invisible pendant 1 sec et crée une Image miroir qui n'inflige aucun dégât et dure jusqu'à 8 sec.",
+  "img": "img/passive/LeblancP.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "LeblancQ",
+   "name": "Sceau de malveillance",
+   "desc": "LeBlanc lance un sceau qui inflige des dégâts et qui marque la cible pendant 3.5 sec. Blesser la cible marquée avec une compétence fait exploser le sceau, infligeant des dégâts supplémentaires. Si le sceau ou son explosion tue la cible, LeBlanc récupère le coût en mana et réduit le délai de récupération restant de cette compétence.",
+   "cooldown": "6",
+   "cost": "50",
+   "img": "img/spell/LeblancQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "LeblancW",
+   "name": "Distorsion",
+   "desc": "LeBlanc fonce jusqu'à l'endroit visé, infligeant des dégâts aux ennemis proches de son point d'arrivée. Dans les 4 sec qui suivent, LeBlanc peut réactiver Distorsion pour retourner à son point de départ.",
+   "cooldown": "15/13.75/12.5/11.25/10",
+   "cost": "60/70/80/90/100",
+   "img": "img/spell/LeblancW.png"
+  },
+  {
+   "key": "E",
+   "id": "LeblancE",
+   "name": "Chaînes éthérées",
+   "desc": "LeBlanc lance une chaîne qui s'attache au premier ennemi touché. Si la cible reste enchaînée pendant 1.5 sec, LeBlanc l'immobilise et lui inflige des dégâts supplémentaires.",
+   "cooldown": "14/13.25/12.5/11.75/11",
+   "cost": "50",
+   "img": "img/spell/LeblancE.png"
+  },
+  {
+   "key": "R",
+   "id": "LeblancR",
+   "name": "Imitation",
+   "desc": "LeBlanc imite l'une de ses compétences de base.",
+   "cooldown": "45/35/25",
+   "cost": "0",
+   "img": "img/spell/LeblancR.png"
+  }
+ ]
+}

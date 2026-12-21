@@ -1,0 +1,56 @@
+{
+ "id": "Shyvana",
+ "key": "102",
+ "name": "Shyvana",
+ "title": "Demi-dragon",
+ "tags": [
+  "Fighter",
+  "Tank"
+ ],
+ "partype": "Fureur",
+ "splash": "img/splash/Shyvana_0.jpg",
+ "loading": "img/loading/Shyvana_0.jpg",
+ "passive": {
+  "name": "Armure d'écailles",
+  "desc": "Les éliminations de champions ennemis, de grands sbires et de grands monstres confèrent à Shyvana des effets Armure d'écailles, améliorant ses résistances.",
+  "img": "img/passive/Shyvana_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "ShyvanaQ",
+   "name": "Frappe enflammée",
+   "desc": "La prochaine attaque de Shyvana frappe à la fois la cible et la zone environnante. Cette compétence peut être réactivée. Lorsque Shyvana est en forme de dragon, la compétence bénéficie d'une réactivation supplémentaire, infligeant d'énormes dégâts à une cible unique.",
+   "cooldown": "10/9/8/7/6",
+   "cost": "0",
+   "img": "img/spell/ShyvanaQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "ShyvanaW",
+   "name": "Égide de feu",
+   "desc": "Shyvana gagne un bouclier, de la vitesse de déplacement et, après un court délai, la zone autour d'elle explose. Lorsqu'elle est en forme de dragon, l'explosion lui octroie des soins si elle touche un champion ennemi.",
+   "cooldown": "13/12.25/11.5/10.75/10",
+   "cost": "0",
+   "img": "img/spell/ShyvanaW.png"
+  },
+  {
+   "key": "E",
+   "id": "ShyvanaE",
+   "name": "Éruption",
+   "desc": "Shyvana lance une boule de feu qui explose en touchant un grand ennemi et le ralentit. En forme de dragon, la boule de feu traverse et explose au contact des grands ennemis, laissant derrière elle une traînée de feu.",
+   "cooldown": "12/11/10/9/8",
+   "cost": "0",
+   "img": "img/spell/ShyvanaE.png"
+  },
+  {
+   "key": "R",
+   "id": "ShyvanaR",
+   "name": "Vol du dragon",
+   "desc": "Shyvana se transforme en dragon et bondit en avant, faisant fuir les ennemis sur son passage. Sous forme de dragon, elle devient plus grande et ses compétences de base sont renforcées.",
+   "cooldown": "0",
+   "cost": "0",
+   "img": "img/spell/ShyvanaR.png"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "Leblanc",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "LeBlanc, la manipulatrice",
+ "roles": {
+  "mid": {
+   "intro": "LeBlanc est une magicienne trompeuse. Elle <b>saute</b> vers l'ennemi, le frappe, puis <b>revient</b> à son point de départ. Son ultime copie son dernier sort.",
+   "spells": {
+    "P": {
+     "simple": "Quand ta vie tombe bas, tu deviens invisible un instant et un <b>clone</b> de toi apparaît pour tromper l'ennemi.",
+     "when": "Automatique. Fais bouger le clone avec <kbd>Alt</kbd> + clic droit.",
+     "short": "Clone quand ta vie est basse."
+    },
+    "A": {
+     "simple": "Tu lances un sceau sur un ennemi. Si un autre sort le touche ensuite, le sceau explose : dégâts en plus.",
+     "when": "Toujours en premier, puis <kbd>Z</kbd> ou <kbd>E</kbd> pour le faire exploser.",
+     "short": "Sceau qui explose."
+    },
+    "Z": {
+     "simple": "Tu <b>sautes</b> sur une zone et blesses les ennemis autour. Dans les secondes qui suivent, rappuie pour <b>revenir</b> à ton point de départ.",
+     "when": "Saute, tape, puis reviens en sécurité.",
+     "short": "Saute, puis reviens."
+    },
+    "E": {
+     "simple": "Une chaîne en ligne droite. Si l'ennemi reste proche un moment, il est <b>immobilisé</b>.",
+     "when": "Après ton combo, pour bloquer l'ennemi.",
+     "short": "Chaîne qui immobilise."
+    },
+    "R": {
+     "simple": "Tu copies ton dernier sort (<kbd>A</kbd>, <kbd>Z</kbd> ou <kbd>E</kbd>) avec plus de dégâts.",
+     "when": "<kbd>A</kbd> puis <kbd>R</kbd> (2e sceau) puis <kbd>Z</kbd> : énormes dégâts.",
+     "short": "Copie ton dernier sort."
+    }
+   },
+   "order": "ZAEZZRZAZARAAEEREE",
+   "orderText": "<kbd>Z</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : LeBlanc est une championne difficile, faite pour les joueurs qui aiment les attaques éclair.",
+   "planNotes": {
+    "1": "Tape l'ennemi avec <kbd>Z</kbd> puis rappuie pour revenir avant qu'il ne riposte.",
+    "6": "Au niveau 6, va aider les lignes voisines : LeBlanc tue vite les ennemis blessés."
+   },
+   "combo": "<kbd>Z</kbd> (saut) → <kbd>A</kbd> → <kbd>E</kbd> (chaîne) → rappuie <kbd>Z</kbd> pour revenir. Au niveau 6 : <kbd>A</kbd> → <kbd>R</kbd> → <kbd>Z</kbd> → <kbd>E</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Écho de Luden</b>, <b>Flamme-ombre</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Électrocution (arbre Domination).",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "LeBlanc est fragile, mais très mobile avec son <kbd>Z</kbd>.",
+    "avoid": [
+     "Ne lance pas ton <kbd>Z</kbd> si tu n'as pas besoin de fuir.",
+     "Balise dans la rivière vers 2:45."
+    ],
+    "late": [
+     "<kbd>Z</kbd> loin des ennemis.",
+     "<kbd>E</kbd> pour immobiliser le poursuivant, Flash si besoin."
+    ],
+    "teamfight": "Attends que les ennemis aient utilisé leurs contrôles. Puis saute sur un ennemi fragile, tue-le, et reviens avec <kbd>Z</kbd>."
+   }
+  }
+ }
+}

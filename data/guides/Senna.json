@@ -1,0 +1,146 @@
+{
+ "id": "Senna",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Senna, la rédemptrice",
+ "roles": {
+  "adc": {
+   "intro": "Senna est une tireuse avec un énorme canon. Elle tire lentement mais très fort, et ramasse des <b>âmes</b> qui la rendent plus forte <b>pour toujours</b>. Son tir peut aussi <b>soigner</b> ses alliés.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques sur les champions font tomber des âmes. Ramasse-les : tu gagnes des dégâts et de la portée pour toujours.",
+     "when": "Ramasse les âmes quand c'est sans danger.",
+     "short": "Ramasse les âmes."
+    },
+    "A": {
+     "simple": "Un tir qui traverse : dégâts aux ennemis, soin aux alliés.",
+     "when": "Sur l'ennemi en traversant ton allié.",
+     "short": "Tir : dégâts + soin."
+    },
+    "Z": {
+     "simple": "Une brume qui <b>immobilise</b> le premier ennemi touché et ceux autour après un délai.",
+     "when": "Sur l'ennemi qui fonce sur toi.",
+     "short": "Immobilise."
+    },
+    "E": {
+     "simple": "Toi et tes alliés devenez invisibles et courez plus vite.",
+     "when": "Pour fuir.",
+     "short": "Invisible."
+    },
+    "R": {
+     "simple": "Un énorme rayon à travers la carte : dégâts aux ennemis, bouclier aux alliés.",
+     "when": "Pour sauver un allié loin, ou achever un ennemi.",
+     "short": "Rayon : dégâts + bouclier."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Ramasse les âmes qui tombent après tes attaques."
+   },
+   "combo": "<kbd>Z</kbd> (immobilisé) → <kbd>A</kbd> → attaques.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3508,
+     3036,
+     6694
+    ],
+    "boots": [
+     3158
+    ],
+    "extra": [
+     3814,
+     3026
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Faux spectrale</b>, <b>Salutations de Dominik</b>, <b>Rancune de Serylda</b>."
+   },
+   "runes": "Attaque soutenue ou Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Senna est fragile.",
+    "avoid": [
+     "Reste derrière ton support.",
+     "Ne ramasse pas une âme sous la tour ennemie."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour devenir invisible.",
+     "<kbd>Z</kbd> sur le poursuivant."
+    ],
+    "teamfight": "Reste derrière ton équipe et tape. Soigne avec <kbd>A</kbd>."
+   }
+  },
+  "support": {
+   "intro": "Senna est une tireuse avec un énorme canon. En support, elle soigne son ADC, immobilise les ennemis et ramasse des âmes pour devenir plus forte. Elle ne prend pas l'objet de support habituel.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques sur les champions font tomber des âmes. Ramasse-les : tu gagnes des dégâts et de la portée pour toujours.",
+     "when": "Ramasse les âmes quand c'est sans danger.",
+     "short": "Ramasse les âmes."
+    },
+    "A": {
+     "simple": "Un tir qui traverse : dégâts aux ennemis, soin aux alliés.",
+     "when": "Sur l'ennemi en traversant ton allié.",
+     "short": "Tir : dégâts + soin."
+    },
+    "Z": {
+     "simple": "Une brume qui <b>immobilise</b> le premier ennemi touché et ceux autour après un délai.",
+     "when": "Sur l'ennemi qui fonce sur toi.",
+     "short": "Immobilise."
+    },
+    "E": {
+     "simple": "Toi et tes alliés devenez invisibles et courez plus vite.",
+     "when": "Pour fuir.",
+     "short": "Invisible."
+    },
+    "R": {
+     "simple": "Un énorme rayon à travers la carte : dégâts aux ennemis, bouclier aux alliés.",
+     "when": "Pour sauver un allié loin, ou achever un ennemi.",
+     "short": "Rayon : dégâts + bouclier."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ADC ennemi et ramasse les âmes."
+   },
+   "combo": "<kbd>Z</kbd> (immobilisé) → <kbd>A</kbd> → ton ADC tape.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     3508,
+     6694,
+     3036
+    ],
+    "boots": [
+     3158
+    ],
+    "extra": [
+     3814,
+     3026
+    ],
+    "text": "Ton objet de support, puis des objets de <b>dégâts</b> : <b>Faux spectrale</b>, <b>Rancune de Serylda</b>. Suis l'onglet « Recommandé »."
+   },
+   "runes": "Gardien ou Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Senna est fragile mais rend son équipe invisible.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste derrière ton ADC."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour vous rendre invisibles.",
+     "<kbd>Z</kbd> sur le poursuivant."
+    ],
+    "teamfight": "Reste derrière. Soigne avec <kbd>A</kbd>, <kbd>R</kbd> pour protéger."
+   }
+  }
+ }
+}

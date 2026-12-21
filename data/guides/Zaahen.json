@@ -1,0 +1,79 @@
+{
+ "id": "Zaahen",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Zaahen, le guerrier immortel",
+ "roles": {
+  "top": {
+   "intro": "Zaahen est un guerrier Darkin. Il devient plus fort en touchant les ennemis, <b>attire</b> les ennemis avec sa lame, et son ultime le fait plonger du ciel en se soignant.",
+   "spells": {
+    "P": {
+     "simple": "Toucher un champion avec une attaque ou un sort te donne une marque de détermination : plus de dégâts. Au maximum, tu deviens encore plus fort.",
+     "when": "Touche l'ennemi souvent pour rester au maximum.",
+     "short": "Marques = dégâts."
+    },
+    "A": {
+     "simple": "Ta prochaine attaque frappe deux fois et te soigne. Relance : ta prochaine attaque fait plus de dégâts et projette la cible.",
+     "when": "Sur l'ennemi, en début d'échange.",
+     "short": "Double coup + soin."
+    },
+    "Z": {
+     "simple": "Un coup d'estoc dans une direction qui <b>attire</b> les ennemis touchés vers toi.",
+     "when": "Pour ramener l'ennemi qui s'enfuit.",
+     "short": "Attire."
+    },
+    "E": {
+     "simple": "Une ruée dans une direction, puis une taillade autour de toi.",
+     "when": "Pour aller sur l'ennemi ou t'éloigner.",
+     "short": "Ruée + taillade."
+    },
+    "R": {
+     "simple": "Tu t'élèves dans les airs, puis plonges : dégâts aux ennemis et soin selon les dégâts faits.",
+     "when": "Au milieu de plusieurs ennemis.",
+     "short": "Plonge + soin."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Zaahen est un champion récent : ce guide décrit son kit d'après les données officielles.",
+   "planNotes": {
+    "1": "Tape l'ennemi quand il vient récolter."
+   },
+   "combo": "<kbd>E</kbd> → <kbd>Z</kbd> (attiré) → <kbd>A</kbd> → attaques.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3071,
+     3053,
+     6333
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3742,
+     3065
+    ],
+    "text": "Zaahen est récent : suis l'onglet <b>« Recommandé »</b>. Base sûre : <b>Couperet noir</b>, <b>Gage de Sterak</b>."
+   },
+   "runes": "Conquérant (arbre Précision) : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Zaahen se soigne bien.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour fuir.",
+     "Flash si besoin."
+    ],
+    "teamfight": "<kbd>R</kbd> au milieu des ennemis."
+   }
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "id": "Alistar",
+ "key": "12",
+ "name": "Alistar",
+ "title": "Minotaure",
+ "tags": [
+  "Tank",
+  "Support"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Alistar_0.jpg",
+ "loading": "img/loading/Alistar_0.jpg",
+ "passive": {
+  "name": "Cri triomphant",
+  "desc": "Alistar charge son cri en étourdissant ou en déplaçant des champions ennemis ou quand des ennemis proches meurent. Quand le cri est pleinement chargé, Alistar se soigne et soigne tous les champions alliés proches.",
+  "img": "img/passive/Alistar_E.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "Pulverize",
+   "name": "Atomisation",
+   "desc": "Alistar frappe le sol, infligeant des dégâts magiques aux ennemis proches et les projetant dans les airs.",
+   "cooldown": "14/13/12/11/10",
+   "cost": "50/55/60/65/70",
+   "img": "img/spell/Pulverize.png"
+  },
+  {
+   "key": "Z",
+   "id": "Headbutt",
+   "name": "Coup de tête",
+   "desc": "Alistar charge une cible, lui inflige des dégâts et la fait tomber à la renverse.",
+   "cooldown": "14/13/12/11/10",
+   "cost": "50/55/60/65/70",
+   "img": "img/spell/Headbutt.png"
+  },
+  {
+   "key": "E",
+   "id": "AlistarE",
+   "name": "Piétinement",
+   "desc": "Alistar piétine les unités ennemies proches, ignorant les collisions avec les unités et gagnant un effet s'il blesse un champion ennemi. Au maximum d'effets cumulés, la prochaine attaque de base d'Alistar contre un champion ennemi infligera des dégâts magiques supplémentaires et étourdira la cible.",
+   "cooldown": "12/11.5/11/10.5/10",
+   "cost": "50/55/60/65/70",
+   "img": "img/spell/AlistarE.png"
+  },
+  {
+   "key": "R",
+   "id": "FerociousHowl",
+   "name": "Volonté de fer",
+   "desc": "Alistar lâche un puissant rugissement, dissipant tous les effets de contrôle de foule qui l'affectent et réduisant les dégâts physiques et magiques subis pendant la durée d'effet.",
+   "cooldown": "120/100/80",
+   "cost": "100",
+   "img": "img/spell/FerociousHowl.png"
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "id": "Vladimir",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Vladimir, le faucheur écarlate",
+ "roles": {
+  "mid": {
+   "intro": "Vladimir est un mage du sang. Il <b>vole la vie</b> des ennemis avec son <kbd>A</kbd>, se transforme en <b>flaque de sang</b> pour devenir intouchable, et son ultime répand une peste qui fait prendre plus de dégâts aux ennemis puis le soigne. Il n'a pas de mana : ses sorts coûtent de la vie.",
+   "spells": {
+    "P": {
+     "simple": "Ta vie en plus te donne de la puissance, et ta puissance te donne de la vie.",
+     "when": "Achète des objets de puissance : tu gagnes aussi de la vie.",
+     "short": "Vie ↔ puissance."
+    },
+    "A": {
+     "simple": "Tu voles la vie d'un ennemi : dégâts et soin. Quand ta jauge est pleine, le prochain <kbd>A</kbd> fait beaucoup plus de dégâts et soigne plus.",
+     "when": "Sur l'ennemi à chaque fois qu'il est prêt, et sur les sbires.",
+     "short": "Vol de vie."
+    },
+    "Z": {
+     "simple": "Tu deviens une flaque de sang : <b>intouchable</b> 2 secondes, et les ennemis dans la flaque sont ralentis.",
+     "when": "Pour esquiver un sort dangereux ou une tour.",
+     "short": "Intouchable 2 s."
+    },
+    "E": {
+     "simple": "Maintiens pour charger un orbe (coûte de la vie), puis relâche : dégâts autour et ralenti si chargé à fond.",
+     "when": "Sur plusieurs ennemis ou une vague.",
+     "short": "Orbe de sang."
+    },
+    "R": {
+     "simple": "Une peste sur une zone : les ennemis touchés prennent plus de dégâts, puis tu te soignes pour chaque ennemi touché.",
+     "when": "Au début d'un combat, sur plusieurs ennemis.",
+     "short": "Peste."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Vladimir est faible au début et très fort en fin de partie.",
+   "planNotes": {
+    "1": "Vladimir est faible au début : récolte avec <kbd>A</kbd> et tape l'ennemi quand il est prêt.",
+    "7": "En fin de partie, Vladimir est très fort au milieu des combats."
+   },
+   "combo": "<kbd>E</kbd> (chargé) → <kbd>A</kbd> → <kbd>Z</kbd> pour esquiver. Au niveau 6 : <kbd>R</kbd> d'abord.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     3152,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Ceinture-roquette Hextech</b>, <b>Flamme-ombre</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Conquérant ou Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Vladimir peut devenir intouchable avec son <kbd>Z</kbd>.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Garde <kbd>Z</kbd> pour un sort dangereux."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour esquiver.",
+     "<kbd>A</kbd> pour te soigner, Flash si besoin."
+    ],
+    "teamfight": "Attends que les ennemis lancent leurs contrôles, puis <kbd>R</kbd> sur plusieurs ennemis, <kbd>E</kbd>, et <kbd>Z</kbd>."
+   }
+  },
+  "top": {
+   "intro": "Vladimir est un mage du sang. Au top, il se soigne beaucoup avec son <kbd>A</kbd> et devient très fort en fin de partie.",
+   "spells": {
+    "P": {
+     "simple": "Ta vie en plus te donne de la puissance, et ta puissance te donne de la vie.",
+     "when": "Achète des objets de puissance : tu gagnes aussi de la vie.",
+     "short": "Vie ↔ puissance."
+    },
+    "A": {
+     "simple": "Tu voles la vie d'un ennemi : dégâts et soin. Quand ta jauge est pleine, le prochain <kbd>A</kbd> fait beaucoup plus de dégâts et soigne plus.",
+     "when": "Sur l'ennemi à chaque fois qu'il est prêt, et sur les sbires.",
+     "short": "Vol de vie."
+    },
+    "Z": {
+     "simple": "Tu deviens une flaque de sang : <b>intouchable</b> 2 secondes, et les ennemis dans la flaque sont ralentis.",
+     "when": "Pour esquiver un sort dangereux ou une tour.",
+     "short": "Intouchable 2 s."
+    },
+    "E": {
+     "simple": "Maintiens pour charger un orbe (coûte de la vie), puis relâche : dégâts autour et ralenti si chargé à fond.",
+     "when": "Sur plusieurs ennemis ou une vague.",
+     "short": "Orbe de sang."
+    },
+    "R": {
+     "simple": "Une peste sur une zone : les ennemis touchés prennent plus de dégâts, puis tu te soignes pour chaque ennemi touché.",
+     "when": "Au début d'un combat, sur plusieurs ennemis.",
+     "short": "Peste."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerTeleport"
+   ],
+   "planNotes": {
+    "1": "Récolte avec <kbd>A</kbd> et tape l'ennemi quand il est prêt."
+   },
+   "combo": "<kbd>E</kbd> → <kbd>A</kbd> → <kbd>Z</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     3152,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Ceinture-roquette Hextech</b>, <b>Flamme-ombre</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Vladimir peut devenir intouchable.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour esquiver.",
+     "Flash si besoin."
+    ],
+    "teamfight": "<kbd>R</kbd> sur plusieurs ennemis."
+   }
+  }
+ }
+}

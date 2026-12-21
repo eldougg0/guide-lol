@@ -1,0 +1,84 @@
+{
+ "id": "Kayn",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Kayn, le faucheur de l'ombre",
+ "roles": {
+  "jungle": {
+   "intro": "Kayn est un guerrier avec une faux vivante. Il <b>traverse les murs</b>, et après quelques combats, il se transforme : en <b>assassin bleu</b> (contre les équipes avec beaucoup de mages et de tireurs) ou en <b>guerrier rouge</b> (contre les équipes avec beaucoup de combattants).",
+   "spells": {
+    "P": {
+     "simple": "Quand tu tapes des champions, tu remplis une barre bleue ou rouge. Quand elle est pleine, tu choisis ta transformation : rouge (guerrier qui se soigne) ou bleue (assassin).",
+     "when": "Choisis rouge si les ennemis sont solides, bleu s'ils sont fragiles.",
+     "short": "Transformation rouge ou bleue."
+    },
+    "A": {
+     "simple": "Tu fonces en avant, puis tu fais tourner ta faux.",
+     "when": "Sur les camps, et pour aller sur l'ennemi.",
+     "short": "Fonce + tourne."
+    },
+    "Z": {
+     "simple": "Tu frappes en ligne devant toi : dégâts et ralenti.",
+     "when": "En gank, sur l'ennemi qui fuit.",
+     "short": "Coup en ligne + ralenti."
+    },
+    "E": {
+     "simple": "Tu peux <b>traverser les murs</b> pendant quelques secondes et tu cours plus vite.",
+     "when": "Pour aller vite dans la jungle et surprendre l'ennemi par un mur.",
+     "short": "Traverse les murs."
+    },
+    "R": {
+     "simple": "Tu entres dans le corps d'un ennemi que tu as frappé (intouchable), puis tu ressors en le frappant.",
+     "when": "Pour achever un ennemi, ou pour esquiver des sorts dangereux.",
+     "short": "Entre dans l'ennemi, ressors."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "mapNotes": {
+    "1": "<kbd>A</kbd>, <kbd>Z</kbd>, attaques.",
+    "3": "<kbd>A</kbd> au milieu du groupe.",
+    "7": "<kbd>E</kbd> à travers les murs pour aller plus vite."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>A</kbd>, <kbd>Z</kbd>, attaques. Kayn est faible avant sa transformation.",
+    "4": "Tape des champions en gank et en combat pour remplir ta barre. Transforme-toi dès que possible."
+   },
+   "combo": "<kbd>E</kbd> à travers un mur → <kbd>Z</kbd> (ralenti) → <kbd>A</kbd> → attaques → <kbd>R</kbd> pour achever.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3142,
+     6692,
+     3814
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     6694,
+     3071
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Lame spectrale de Youmuu</b>, <b>Éclipse</b>, <b>Manteau de la nuit</b>. En rouge, des objets plus solides."
+   },
+   "runes": "Conquérant ou Électrocution : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Kayn peut fuir en traversant les murs.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "En fin de partie, reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour traverser un mur loin des ennemis.",
+     "<kbd>R</kbd> pour esquiver les dégâts."
+    ],
+    "teamfight": "Attends que les ennemis lancent leurs sorts. Puis traverse un mur pour arriver par derrière, et <kbd>R</kbd> pour esquiver ou achever."
+   }
+  }
+ }
+}

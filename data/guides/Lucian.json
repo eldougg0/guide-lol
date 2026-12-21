@@ -1,0 +1,77 @@
+{
+ "id": "Lucian",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Lucian, le purificateur",
+ "roles": {
+  "adc": {
+   "intro": "Lucian est un chasseur de morts-vivants avec deux pistolets. Après chaque sort, il <b>tire deux fois</b>. Il fait une petite ruée avec son <kbd>E</kbd> et tape très fort en début de partie.",
+   "spells": {
+    "P": {
+     "simple": "Après chaque sort, ta prochaine attaque tire <b>deux fois</b>.",
+     "when": "Alterne : sort, attaque, sort, attaque.",
+     "short": "Sort = double tir."
+    },
+    "A": {
+     "simple": "Un rayon de lumière qui traverse une cible en ligne.",
+     "when": "Sur un sbire pour toucher l'ennemi derrière.",
+     "short": "Rayon perçant."
+    },
+    "Z": {
+     "simple": "Un tir en croix qui explose et marque les ennemis. Si tu tapes un ennemi marqué, tu cours plus vite.",
+     "when": "Au début d'un échange.",
+     "short": "Tir en croix + vitesse."
+    },
+    "E": {
+     "simple": "Une petite ruée. Chaque double tir réduit son délai.",
+     "when": "Pour te placer, esquiver, ou fuir.",
+     "short": "Petite ruée."
+    },
+    "R": {
+     "simple": "Tu tires une rafale de balles devant toi pendant quelques secondes. Tu peux bouger pendant ce temps.",
+     "when": "Sur un ennemi qui fuit, ou pour vider une vague.",
+     "short": "Rafale de balles."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Lucian est très fort au début : échange avec l'ADC ennemi en alternant sort et attaque."
+   },
+   "combo": "<kbd>E</kbd> → attaque (double) → <kbd>A</kbd> → attaque (double) → <kbd>Z</kbd> → attaque (double).",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     6676,
+     6675,
+     3031
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3036,
+     3026
+    ],
+    "text": "Des objets de <b>dégâts</b> et de <b>coups critiques</b> : <b>Percepteur</b>, <b>Tremblelame navori</b>, <b>Lame d'infini</b>."
+   },
+   "runes": "Premier coup ou Conquérant : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Lucian a une petite ruée, mais il a une portée courte pour un tireur.",
+    "avoid": [
+     "Reste derrière ton support.",
+     "Garde ton <kbd>E</kbd> pour fuir."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour t'éloigner.",
+     "Flash et Soins si tu vas mourir."
+    ],
+    "teamfight": "Tape le plus proche en alternant sort et attaque. Utilise <kbd>E</kbd> pour esquiver."
+   }
+  }
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "id": "Shaco",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Shaco, le bouffon des ténèbres",
+ "roles": {
+  "jungle": {
+   "intro": "Shaco est un bouffon trompeur. Il se <b>téléporte</b> en devenant invisible, pose des <b>boîtes piégées</b> qui font peur aux ennemis, et crée un <b>clone</b> de lui-même.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques dans le <b>dos</b> d'un ennemi font un coup critique.",
+     "when": "Passe derrière l'ennemi avant d'attaquer.",
+     "short": "Dans le dos = critique."
+    },
+    "A": {
+     "simple": "Tu te téléportes un peu plus loin et deviens <b>invisible</b> quelques secondes. Ta prochaine attaque fait plus mal.",
+     "when": "Pour arriver sur l'ennemi par derrière.",
+     "short": "Téléportation invisible."
+    },
+    "Z": {
+     "simple": "Une boîte piégée invisible. Quand un ennemi s'approche, il a <b>peur</b> et elle l'attaque.",
+     "when": "Dans les buissons et sur ton chemin de fuite.",
+     "short": "Boîte qui fait peur."
+    },
+    "E": {
+     "simple": "Une dague qui blesse et ralentit (plus fort sur les ennemis blessés).",
+     "when": "Sur l'ennemi qui fuit.",
+     "short": "Dague qui ralentit."
+    },
+    "R": {
+     "simple": "Tu crées un clone de toi qui attaque et explose à sa mort en posant des petites boîtes.",
+     "when": "Pour tromper l'ennemi : il ne sait pas lequel est le vrai.",
+     "short": "Clone."
+    }
+   },
+   "order": "EAZEEREZEZRZZAARAA",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>A</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Shaco est un champion difficile.",
+   "mapNotes": {
+    "1": "Pose des boîtes, puis attaques.",
+    "3": "Boîtes sur le groupe.",
+    "7": "<kbd>E</kbd> sur le crabe."
+   },
+   "planNotes": {
+    "1": "Pose des boîtes dans ta jungle avant de commencer.",
+    "4": "En gank : <kbd>A</kbd> invisible, puis attaque dans le dos."
+   },
+   "combo": "<kbd>A</kbd> (invisible) → attaque dans le dos → <kbd>E</kbd> → <kbd>Z</kbd>.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3142,
+     6692,
+     3814
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     6694,
+     3156
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Lame spectrale de Youmuu</b>, <b>Éclipse</b>."
+   },
+   "runes": "Électrocution ou Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Shaco est fragile.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "Attaque les ennemis seuls."
+    ],
+    "late": [
+     "<kbd>A</kbd> pour devenir invisible.",
+     "<kbd>R</kbd> pour tromper l'ennemi."
+    ],
+    "teamfight": "Attends un ennemi seul, puis attaque-le."
+   }
+  },
+  "support": {
+   "intro": "Shaco est un bouffon trompeur. En support, il pose des boîtes dans les buissons de la ligne : les ennemis ont peur et ne peuvent plus s'approcher.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques dans le <b>dos</b> d'un ennemi font un coup critique.",
+     "when": "Passe derrière l'ennemi avant d'attaquer.",
+     "short": "Dans le dos = critique."
+    },
+    "A": {
+     "simple": "Tu te téléportes un peu plus loin et deviens <b>invisible</b> quelques secondes. Ta prochaine attaque fait plus mal.",
+     "when": "Pour arriver sur l'ennemi par derrière.",
+     "short": "Téléportation invisible."
+    },
+    "Z": {
+     "simple": "Une boîte piégée invisible. Quand un ennemi s'approche, il a <b>peur</b> et elle l'attaque.",
+     "when": "Dans les buissons et sur ton chemin de fuite.",
+     "short": "Boîte qui fait peur."
+    },
+    "E": {
+     "simple": "Une dague qui blesse et ralentit (plus fort sur les ennemis blessés).",
+     "when": "Sur l'ennemi qui fuit.",
+     "short": "Dague qui ralentit."
+    },
+    "R": {
+     "simple": "Tu crées un clone de toi qui attaque et explose à sa mort en posant des petites boîtes.",
+     "when": "Pour tromper l'ennemi : il ne sait pas lequel est le vrai.",
+     "short": "Clone."
+    }
+   },
+   "order": "ZEAZZRZEZEREEAARAA",
+   "orderText": "<kbd>Z</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>A</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Shaco est un champion difficile.",
+   "planNotes": {
+    "1": "Pose des boîtes dans les buissons de la ligne."
+   },
+   "combo": "<kbd>Z</kbd> (boîte) → <kbd>E</kbd> → ton ADC tape.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6653,
+     4645,
+     3157
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3089,
+     3165
+    ],
+    "text": "Ton objet de support, puis des objets de <b>puissance</b> : <b>Tourment de Liandry</b>."
+   },
+   "runes": "Électrocution ou Gardien : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Shaco est fragile.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste près de ton ADC."
+    ],
+    "late": [
+     "<kbd>A</kbd> pour devenir invisible.",
+     "<kbd>Z</kbd> devant les poursuivants."
+    ],
+    "teamfight": "Pose des boîtes avant le combat, à l'endroit où il aura lieu."
+   }
+  }
+ }
+}

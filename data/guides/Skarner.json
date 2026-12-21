@@ -1,0 +1,154 @@
+{
+ "id": "Skarner",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Skarner, le souverain primordial",
+ "roles": {
+  "jungle": {
+   "intro": "Skarner est un énorme scorpion de cristal. Il <b>fonce à travers les murs</b> et écrase les ennemis contre le mur suivant, lance des rochers, et son ultime <b>attrape</b> les ennemis devant lui pour les traîner où il veut.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques et sorts empilent des marques. À 3 marques, l'ennemi brûle selon sa vie maximale.",
+     "when": "Reste collé à l'ennemi et tape.",
+     "short": "3 marques = brûlure."
+    },
+    "A": {
+     "simple": "Tu arraches un rocher : tes attaques sont plus fortes. Rappuie pour le <b>lancer</b> loin.",
+     "when": "Tape avec, puis lance-le sur un ennemi qui fuit.",
+     "short": "Rocher : tape ou lance."
+    },
+    "Z": {
+     "simple": "Un bouclier, et une onde autour qui blesse et ralentit.",
+     "when": "En combat ou sur les camps.",
+     "short": "Bouclier + ralenti."
+    },
+    "E": {
+     "simple": "Tu fonces en avant à travers les murs. Si tu percutes un champion ou un grand monstre, tu l'<b>écrases</b> contre le mur suivant : il est étourdi.",
+     "when": "Pour un gank par un mur, ou pour pousser l'ennemi vers ta tour.",
+     "short": "Fonce et écrase contre un mur."
+    },
+    "R": {
+     "simple": "Tu frappes devant toi avec tes queues : les champions touchés sont <b>attrapés</b> et tu les traînes avec toi.",
+     "when": "Pour ramener un ennemi vers ton équipe ou ta tour.",
+     "short": "Attrape et traîne."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "mapNotes": {
+    "1": "<kbd>A</kbd>, attaques, <kbd>Z</kbd>.",
+    "3": "<kbd>Z</kbd> sur le groupe.",
+    "7": "<kbd>E</kbd> pour aller vite."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>A</kbd>, <kbd>Z</kbd>, attaques.",
+    "4": "En gank : <kbd>E</kbd> à travers un mur pour écraser l'ennemi contre un autre mur."
+   },
+   "combo": "<kbd>E</kbd> (écrasé) → <kbd>Z</kbd> → <kbd>A</kbd>. Au niveau 6 : <kbd>R</kbd> pour l'attraper et le traîner vers ton équipe.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3084,
+     6665,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3065,
+     4401
+    ],
+    "text": "Des objets de <b>tank</b> : <b>Cœuracier</b>, <b>Jak'Sho</b>, <b>Cotte épineuse</b>."
+   },
+   "runes": "Poigne de l'immortel ou Rush phasique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Skarner est solide et peut traverser les murs.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "En fin de partie, reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>E</kbd> à travers un mur.",
+     "<kbd>Z</kbd> pour le bouclier."
+    ],
+    "teamfight": "Attrape le tireur ennemi avec <kbd>R</kbd> et traîne-le vers ton équipe."
+   }
+  },
+  "top": {
+   "intro": "Skarner est un énorme scorpion de cristal. Au top, il est solide et peut traîner un ennemi jusqu'à sa tour.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques et sorts empilent des marques. À 3 marques, l'ennemi brûle selon sa vie maximale.",
+     "when": "Reste collé à l'ennemi et tape.",
+     "short": "3 marques = brûlure."
+    },
+    "A": {
+     "simple": "Tu arraches un rocher : tes attaques sont plus fortes. Rappuie pour le <b>lancer</b> loin.",
+     "when": "Tape avec, puis lance-le sur un ennemi qui fuit.",
+     "short": "Rocher : tape ou lance."
+    },
+    "Z": {
+     "simple": "Un bouclier, et une onde autour qui blesse et ralentit.",
+     "when": "En combat ou sur les camps.",
+     "short": "Bouclier + ralenti."
+    },
+    "E": {
+     "simple": "Tu fonces en avant à travers les murs. Si tu percutes un champion ou un grand monstre, tu l'<b>écrases</b> contre le mur suivant : il est étourdi.",
+     "when": "Pour un gank par un mur, ou pour pousser l'ennemi vers ta tour.",
+     "short": "Fonce et écrase contre un mur."
+    },
+    "R": {
+     "simple": "Tu frappes devant toi avec tes queues : les champions touchés sont <b>attrapés</b> et tu les traînes avec toi.",
+     "when": "Pour ramener un ennemi vers ton équipe ou ta tour.",
+     "short": "Attrape et traîne."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ennemi quand il vient récolter."
+   },
+   "combo": "<kbd>E</kbd> → <kbd>Z</kbd> → <kbd>A</kbd>. Au niveau 6 : <kbd>R</kbd> pour le traîner sous ta tour.",
+   "build": {
+    "start": [
+     1054,
+     2003
+    ],
+    "core": [
+     3084,
+     6665,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3065,
+     4401
+    ],
+    "text": "Des objets de <b>tank</b> : <b>Cœuracier</b>, <b>Jak'Sho</b>, <b>Cotte épineuse</b>."
+   },
+   "runes": "Poigne de l'immortel (arbre Volonté).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Skarner est solide.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>E</kbd> à travers un mur.",
+     "<kbd>Z</kbd> pour le bouclier."
+    ],
+    "teamfight": "<kbd>R</kbd> sur le tireur ennemi."
+   }
+  }
+ }
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr" style="color-scheme:dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cheat sheet LoL débutant</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 2 58 17v30L32 62 6 47V17z' fill='%23010A13' stroke='%23C8AA6E' stroke-width='4'/%3E%3Cpath d='M32 14 44 32 32 50 20 32z' fill='%230AC8B9'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/client.css">
+</head>
+<body>
+
+<header class="topbar" id="top">
+  <a class="crest" href="#" aria-label="Haut de la page">
+    <svg viewBox="0 0 64 64" aria-hidden="true">
+      <defs><linearGradient id="crestG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0E6D2"/><stop offset=".5" stop-color="#C8AA6E"/><stop offset="1" stop-color="#785A28"/></linearGradient>
+      <linearGradient id="crestH" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CDFAFA"/><stop offset=".5" stop-color="#0AC8B9"/><stop offset="1" stop-color="#005A82"/></linearGradient></defs>
+      <path d="M32 2 58 17v30L32 62 6 47V17z" fill="#010A13" stroke="url(#crestG)" stroke-width="3"/>
+      <path d="M32 9 52 20.5v23L32 55 12 43.5v-23z" fill="none" stroke="#463714" stroke-width="1.5"/>
+      <path d="M32 15 43 32 32 49 21 32z" fill="url(#crestH)"/>
+      <path d="M32 21 38 32 32 43 26 32z" fill="#010A13"/>
+      <path d="M17 32h6M41 32h6M32 9v4M32 51v4" stroke="url(#crestG)" stroke-width="2"/>
+    </svg>
+    <span class="crest-txt"><b>Cheat sheet</b><small>LoL débutant</small></span>
+  </a>
+  <button class="playbtn" id="pickBtn" aria-haspopup="dialog" aria-controls="picker">
+    <span class="playbtn-face" id="pickFace"></span>
+    <span class="playbtn-txt"><small>Champion</small><b id="pickName">Choisir</b></span>
+  </button>
+  <nav class="toptabs" id="navlinks" aria-label="Sections"></nav>
+  <div class="topright">
+    <div class="lvl" id="lvl" role="radiogroup" aria-label="Niveau du guide">
+      <button role="radio" data-lvl="deb" aria-checked="true" title="Tout est expliqué, sans jargon">Débutant</button>
+      <button role="radio" data-lvl="adv" aria-checked="false" title="Vocabulaire de joueur, matchups, builds, wave management">Avancé</button>
+    </div>
+    <button class="hx" id="compactBtn" aria-pressed="false"><span>Mode compact</span></button>
+  </div>
+</header>
+
+<section class="champhero" id="hero" aria-label="Champion">
+  <div class="splash" aria-hidden="true"><img id="splashA" alt=""><img id="splashB" alt=""></div>
+  <div class="hero-in" id="heroIn"></div>
+</section>
+
+<main id="guide"><div class="w loading">Chargement des données…</div></main>
+<div id="compact"></div>
+
+<footer class="foot">
+  <div class="w">
+    <p class="patchline" id="badge"></p>
+    <p id="footer"></p>
+    <p class="legal">Projet de fan non officiel. <i>Cheat sheet LoL débutant</i> n'est pas approuvé par Riot Games et ne reflète pas les opinions de Riot Games ni de quiconque officiellement impliqué dans la production ou la gestion des propriétés de Riot Games. Riot Games, League of Legends et toutes les ressources associées (images, icônes, noms) sont des marques commerciales ou des marques déposées de Riot Games, Inc. et lui appartiennent.</p>
+  </div>
+</footer>
+
+<div class="picker" id="picker" role="dialog" aria-modal="true" aria-labelledby="pkTitle" hidden>
+  <div class="pk-box">
+    <div class="pk-head">
+      <h2 id="pkTitle">Choisis ton champion</h2>
+      <button class="pk-close" id="pkClose" aria-label="Fermer">✕</button>
+    </div>
+    <div class="pk-body">
+      <aside class="pk-sel" id="pkSel" aria-live="polite"></aside>
+      <div class="pk-main">
+        <div class="pk-tools">
+          <div class="pk-filter" id="pkFilter" role="group" aria-label="Filtrer par poste"></div>
+          <label class="pk-search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13l4.5 4.5" stroke="currentColor" stroke-width="2"/></svg>
+            <input id="pkInput" type="search" placeholder="Rechercher" autocomplete="off" aria-label="Chercher un champion" aria-controls="pkGrid"></label>
+        </div>
+        <ul class="pk-grid" id="pkGrid" role="listbox" aria-label="Champions"></ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tip" id="tip" role="tooltip" hidden></div>
+
+<script src="js/map.js"></script>
+<script src="js/compact.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

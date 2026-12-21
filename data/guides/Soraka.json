@@ -1,0 +1,79 @@
+{
+ "id": "Soraka",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Soraka, l'enfant des étoiles",
+ "roles": {
+  "support": {
+   "intro": "Soraka est une licorne céleste qui <b>soigne</b>. Elle donne une partie de sa propre vie pour soigner un allié, et récupère de la vie en touchant les ennemis avec ses étoiles. Elle réduit au silence les ennemis, et son ultime soigne <b>toute son équipe</b>, partout sur la carte.",
+   "spells": {
+    "P": {
+     "simple": "Tu cours plus vite vers les alliés blessés près de toi.",
+     "when": "Automatique.",
+     "short": "Auto : vitesse vers les blessés."
+    },
+    "A": {
+     "simple": "Une étoile tombe sur une zone : dégâts et ralenti. Si elle touche un <b>champion</b>, tu te soignes, et ton prochain <kbd>Z</kbd> coûte moins cher.",
+     "when": "Sur l'ADC ennemi : tu récupères la vie que tu vas donner avec <kbd>Z</kbd>.",
+     "short": "Étoile : te soigne si elle touche."
+    },
+    "Z": {
+     "simple": "Tu donnes une partie de <b>ta</b> vie pour soigner un allié (pas toi).",
+     "when": "Sur ton ADC blessé. Attention : ça te coûte de la vie, touche d'abord avec <kbd>A</kbd>.",
+     "short": "Soigne un allié avec ta vie."
+    },
+    "E": {
+     "simple": "Une zone qui <b>réduit au silence</b> les ennemis (pas de sorts). Ceux encore dedans à la fin sont <b>immobilisés</b>.",
+     "when": "Sous l'ennemi qui fonce sur ton ADC, ou qui veut lancer un sort.",
+     "short": "Silence + immobilise."
+    },
+    "R": {
+     "simple": "Tu soignes <b>tous tes alliés</b>, où qu'ils soient sur la carte.",
+     "when": "Regarde les barres de vie de tes alliés : quand l'un d'eux va mourir n'importe où, <kbd>R</kbd>.",
+     "short": "Soigne toute l'équipe."
+    }
+   },
+   "order": "ZAEZZRZAZARAAEEREE",
+   "orderText": "<kbd>Z</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Soraka est une support simple : tu soignes, tu soignes, tu soignes.",
+   "planNotes": {
+    "1": "Touche l'ADC ennemi avec <kbd>A</kbd> pour te soigner, puis soigne ton ADC avec <kbd>Z</kbd>. Ne gaspille pas ta vie.",
+    "7": "En fin de partie, regarde les barres de vie de ton équipe : ton <kbd>R</kbd> peut sauver quelqu'un à l'autre bout de la carte."
+   },
+   "combo": "<kbd>A</kbd> sur l'ADC ennemi (tu te soignes) → <kbd>Z</kbd> sur ton ADC → <kbd>E</kbd> si un ennemi fonce.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6617,
+     6616,
+     3107
+    ],
+    "boots": [
+     3158
+    ],
+    "extra": [
+     3222,
+     6620
+    ],
+    "text": "Des objets qui rendent tes <b>soins</b> plus forts : <b>Renouveau de pierre-lune</b>, <b>Bâton des flots</b>, <b>Rédemption</b>."
+   },
+   "runes": "Invocation : Aery ou Gardien : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Soraka est très fragile et n'a aucun saut. Les assassins ennemis la ciblent en premier.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste derrière ton ADC, jamais seule."
+    ],
+    "late": [
+     "<kbd>E</kbd> sous le poursuivant : il ne peut plus lancer de sorts.",
+     "<kbd>R</kbd> si vous allez mourir, Flash si besoin."
+    ],
+    "teamfight": "Reste tout derrière. Soigne le plus menacé, <kbd>E</kbd> sur l'ennemi qui fonce, <kbd>R</kbd> au bon moment."
+   }
+  }
+ }
+}

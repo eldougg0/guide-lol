@@ -1,0 +1,82 @@
+{
+ "id": "Lissandra",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Lissandra, la sorcière de glace",
+ "roles": {
+  "mid": {
+   "intro": "Lissandra est une sorcière de glace. Elle <b>immobilise</b> les ennemis autour d'elle, se téléporte avec une griffe de glace, et peut se transformer en statue de glace pour se protéger.",
+   "spells": {
+    "P": {
+     "simple": "Quand un champion ennemi meurt près de toi, il devient une statue de glace qui explose sur ses alliés.",
+     "when": "Automatique.",
+     "short": "Auto : les ennemis morts explosent."
+    },
+    "A": {
+     "simple": "Un éclat de glace en ligne qui ralentit et éclate en touchant.",
+     "when": "Pour taper l'ennemi et récolter.",
+     "short": "Éclat qui ralentit."
+    },
+    "Z": {
+     "simple": "Un anneau de glace autour de toi : les ennemis proches sont <b>immobilisés</b>.",
+     "when": "Quand un ennemi est près de toi.",
+     "short": "Immobilise autour."
+    },
+    "E": {
+     "simple": "Une griffe de glace qui avance. Rappuie pour te <b>téléporter</b> à son endroit.",
+     "when": "Pour sauter sur l'ennemi ou fuir.",
+     "short": "Griffe, puis téléporte."
+    },
+    "R": {
+     "simple": "Sur un ennemi : il est <b>étourdi</b>. Sur toi : tu deviens une statue de glace, tu te soignes, et tu ne prends pas de dégâts. Dans les deux cas, une zone de glace ralentit autour.",
+     "when": "Sur l'ennemi pour l'arrêter, ou sur toi pour survivre.",
+     "short": "Étourdit, ou te protège."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Lissandra est une mage solide et pas trop difficile.",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerTeleport"
+   ],
+   "planNotes": {
+    "6": "Au niveau 6, Lissandra peut aider les lignes : <kbd>E</kbd> pour arriver, <kbd>R</kbd> sur l'ennemi."
+   },
+   "combo": "<kbd>E</kbd> → rappuie (téléporte) → <kbd>R</kbd> sur l'ennemi → <kbd>Z</kbd> → <kbd>A</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6655,
+     3157,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     4645,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Écho de Luden</b>, <b>Sablier de Zhonya</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Électrocution ou Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Lissandra a beaucoup de défenses : immobiliser, se téléporter, devenir une statue.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Garde ton <kbd>E</kbd> pour fuir."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour immobiliser le poursuivant, puis <kbd>E</kbd> loin.",
+     "<kbd>R</kbd> sur toi si tu vas mourir."
+    ],
+    "teamfight": "<kbd>E</kbd> au milieu des ennemis, <kbd>R</kbd> sur le plus dangereux, <kbd>Z</kbd> autour de toi. Puis Zhonya."
+   }
+  }
+ }
+}

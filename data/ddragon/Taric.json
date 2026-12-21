@@ -1,0 +1,56 @@
+{
+ "id": "Taric",
+ "key": "44",
+ "name": "Taric",
+ "title": "Bouclier de Valoran",
+ "tags": [
+  "Support",
+  "Tank"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Taric_0.jpg",
+ "loading": "img/loading/Taric_0.jpg",
+ "passive": {
+  "name": "Plastronneur",
+  "desc": "Lancer des compétences renforce les 2 prochaines attaques de base de Taric, leur permettant d'infliger des dégâts magiques supplémentaires, de réduire les délais de récupération de ses compétences et de s'enchaîner rapidement.",
+  "img": "img/passive/Taric_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "TaricQ",
+   "name": "Bénédiction stellaire",
+   "desc": "Rend des PV aux champions alliés proches en fonction du nombre de charges stockées. Les attaques renforcées par Plastronneur octroient une charge de Bénédiction stellaire.",
+   "cooldown": "3",
+   "cost": "60",
+   "img": "img/spell/TaricQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "TaricW",
+   "name": "Bastion",
+   "desc": "Augmente passivement l'armure de Taric et de tout champion allié affecté par Bastion. À l'activation, offre un bouclier à un allié et ce dernier bénéficie de l'effet Bastion aussi longtemps qu'il reste près de Taric. Les compétences de Taric se lancent également depuis l'allié affecté par Bastion.",
+   "cooldown": "15",
+   "cost": "60",
+   "img": "img/spell/TaricW.png"
+  },
+  {
+   "key": "E",
+   "id": "TaricE",
+   "name": "Éblouissement",
+   "desc": "Taric prépare un rayon de lumière stellaire qui, après un bref délai, inflige des dégâts magiques et étourdit les ennemis.",
+   "cooldown": "16/15/14/13/12",
+   "cost": "40",
+   "img": "img/spell/TaricE.png"
+  },
+  {
+   "key": "R",
+   "id": "TaricR",
+   "name": "Lumière cosmique",
+   "desc": "Après un délai, nimbe les champions alliés proches d'énergie cosmique, les rendant invulnérables pendant un court instant.",
+   "cooldown": "180/150/120",
+   "cost": "100",
+   "img": "img/spell/TaricR.png"
+  }
+ ]
+}

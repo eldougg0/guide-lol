@@ -1,0 +1,147 @@
+{
+ "id": "Veigar",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Veigar, le petit maître du mal",
+ "roles": {
+  "mid": {
+   "intro": "Veigar est un petit yordle maléfique. Il devient <b>plus fort pour toujours</b> en touchant avec ses sorts. Il crée une <b>cage</b> qui étourdit, et son ultime fait d'énormes dégâts aux ennemis blessés.",
+   "spells": {
+    "P": {
+     "simple": "Toucher un champion avec un sort te donne de la <b>puissance pour toujours</b>.",
+     "when": "Touche l'ennemi souvent avec tes sorts.",
+     "short": "Puissance infinie."
+    },
+    "A": {
+     "simple": "Une boule qui touche les 2 premiers ennemis. Si elle <b>tue</b>, tu gagnes de la puissance pour toujours.",
+     "when": "Donne le dernier coup aux sbires avec <kbd>A</kbd> : c'est ta mission.",
+     "short": "Achève les sbires."
+    },
+    "Z": {
+     "simple": "Une météorite tombe sur une zone après un délai.",
+     "when": "Sur l'ennemi bloqué dans ta cage.",
+     "short": "Météorite."
+    },
+    "E": {
+     "simple": "Une <b>cage</b> apparaît : les ennemis qui traversent son bord sont <b>étourdis</b>.",
+     "when": "Autour de l'ennemi : il est étourdi s'il essaie de sortir.",
+     "short": "Cage qui étourdit."
+    },
+    "R": {
+     "simple": "Une boule sur un champion : dégâts énormes, plus forts s'il a peu de vie.",
+     "when": "Pour achever.",
+     "short": "Achève."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Veigar est un mage simple qui devient très fort.",
+   "planNotes": {
+    "1": "Donne le dernier coup aux sbires avec <kbd>A</kbd>."
+   },
+   "combo": "<kbd>E</kbd> (cage) → <kbd>Z</kbd> → <kbd>A</kbd> → <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Écho de Luden</b>, <b>Flamme-ombre</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Comète arcanique ou Électrocution : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Veigar est lent et sans saut.",
+    "avoid": [
+     "Reste loin.",
+     "Balise dans la rivière vers 2:45."
+    ],
+    "late": [
+     "<kbd>E</kbd> autour de toi.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "<kbd>E</kbd> sur plusieurs ennemis."
+   }
+  },
+  "support": {
+   "intro": "Veigar est un petit yordle maléfique. En support, il étourdit l'ADC ennemi avec sa cage.",
+   "spells": {
+    "P": {
+     "simple": "Toucher un champion avec un sort te donne de la <b>puissance pour toujours</b>.",
+     "when": "Touche l'ennemi souvent avec tes sorts.",
+     "short": "Puissance infinie."
+    },
+    "A": {
+     "simple": "Une boule qui touche les 2 premiers ennemis. Si elle <b>tue</b>, tu gagnes de la puissance pour toujours.",
+     "when": "Donne le dernier coup aux sbires avec <kbd>A</kbd> : c'est ta mission.",
+     "short": "Achève les sbires."
+    },
+    "Z": {
+     "simple": "Une météorite tombe sur une zone après un délai.",
+     "when": "Sur l'ennemi bloqué dans ta cage.",
+     "short": "Météorite."
+    },
+    "E": {
+     "simple": "Une <b>cage</b> apparaît : les ennemis qui traversent son bord sont <b>étourdis</b>.",
+     "when": "Autour de l'ennemi : il est étourdi s'il essaie de sortir.",
+     "short": "Cage qui étourdit."
+    },
+    "R": {
+     "simple": "Une boule sur un champion : dégâts énormes, plus forts s'il a peu de vie.",
+     "when": "Pour achever.",
+     "short": "Achève."
+    }
+   },
+   "order": "EAZEEREAEARAAZZRZZ",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Cage sur l'ADC ennemi."
+   },
+   "combo": "<kbd>E</kbd> (cage) → <kbd>Z</kbd> → ton ADC tape.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3165
+    ],
+    "text": "Ton objet de support, puis des objets de <b>puissance</b>."
+   },
+   "runes": "Comète arcanique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Veigar est fragile.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste derrière ton ADC."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur les poursuivants.",
+     "Flash si besoin."
+    ],
+    "teamfight": "<kbd>E</kbd> sur plusieurs ennemis."
+   }
+  }
+ }
+}

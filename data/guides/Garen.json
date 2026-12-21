@@ -1,0 +1,54 @@
+{
+ "id": "Garen",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Garen, la force de Demacia",
+ "roles": {
+  "top": {
+   "intro": "Garen est un soldat en armure avec une grande épée. C'est l'un des champions les plus simples du jeu : pas de mana, il se soigne tout seul, il tourne sur lui-même et il achève les ennemis avec une épée géante qui tombe du ciel.",
+   "hero": "Bonne nouvelle, Garen est l'un des meilleurs champions pour débuter.",
+   "spells": {
+    "P": {"simple": "Quand tu n'as pas pris de dégâts depuis quelques secondes, tu récupères de la vie très vite. Tes sorts ne coûtent pas de mana.", "when": "Après un échange, recule un peu, ne te fais plus toucher : ta vie remonte toute seule. Tu rentres beaucoup moins souvent à la base.", "short": "Auto : recule sans prendre de coups, ta vie remonte."},
+    "A": {"simple": "Tu cours plus vite pendant un court moment et ta prochaine attaque fait plus de dégâts et rend l'ennemi <b>muet</b> (il ne peut plus lancer de sorts).", "when": "Pour <b>commencer un combat</b> : <kbd>A</kbd>, cours vers l'ennemi, frappe-le. Aussi pour <b>fuir</b> : il enlève les ralentissements.", "short": "Fonce et frappe (l'ennemi ne peut plus lancer de sorts). Ou fuis."},
+    "Z": {"simple": "Passif : tu deviens plus résistant à chaque sbire tué. Actif : pendant quelques secondes, tu reçois moins de dégâts et les contrôles durent moins longtemps.", "when": "Quand l'ennemi lance son gros combo sur toi, ou quand tu te fais étourdir. Pas en avance : garde-le pour le moment où tu prends cher.", "short": "Quand l'ennemi lance son gros combo."},
+    "E": {"simple": "Tu tournes sur toi-même avec ton épée pendant quelques secondes et tu tapes tout ce qui est autour.", "when": "Juste après le <kbd>A</kbd>, collé à l'ennemi. Reste <b>collé</b> à lui pendant que tu tournes. Aussi pour tuer une vague de sbires vite.", "short": "Juste après A, colle-toi à lui."},
+    "R": {"simple": "Une épée géante tombe sur un ennemi. Plus il lui manque de vie, plus elle fait mal.", "when": "Pour <b>achever</b> : quand l'ennemi a <b>moins d'un tiers de sa vie</b>. Jamais au début d'un combat.", "short": "Pour achever (moins d'1/3 de vie)."}
+   },
+   "summonersWhen": {
+    "SummonerTeleport": "Après un retour à la base, pour revenir vite dans ta ligne. Plus tard, pour rejoindre un combat au Dragon ou au Baron.",
+    "SummonerDot": "Si tu préfères l'Embrasement à la Téléportation : sur un ennemi qui fuit avec peu de vie, ou qui se soigne."
+   },
+   "order": "AEZEEREAEARAAZZRZZ",
+   "orderText": "<kbd>A</kbd> au niveau 1, puis <kbd>E</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Garen n'a pas de mana : tu peux lancer tes sorts sans compter. Mais attends que l'ennemi s'approche pour faire <kbd>A</kbd> + <kbd>E</kbd>.",
+    "4": "Grâce à ton passif, tu peux rester longtemps en ligne. Rentre surtout pour acheter.",
+    "5": "Niveau 6 : si l'ennemi tombe à un tiers de sa vie, <kbd>R</kbd> pour l'achever."
+   },
+   "combo": "<kbd>A</kbd> pour courir et frapper → <kbd>E</kbd> collé à l'ennemi → <kbd>Z</kbd> s'il riposte → <kbd>R</kbd> quand il a moins d'un tiers de vie.",
+   "build": {
+    "start": [1055, 2003],
+    "core": [3078, 3742, 3053],
+    "boots": [3006, 3047],
+    "extra": [3065, 3075],
+    "text": "D'abord la <b>Force de la trinité</b> (dégâts et vitesse), puis la <b>Plaque du mort</b> (pour courir vers les ennemis) et le <b>Gage de Sterak</b> (pour survivre). Bottes : berserker pour taper plus vite, ou coques en acier si l'ennemi tape avec des attaques."
+   },
+   "runes": "Conquérant (arbre Précision), comme dans la page recommandée.",
+   "outnumbered": {
+    "title": "Quand tu te fais attaquer à 2 contre 1",
+    "intro": "Garen est solide, mais à 1 contre 2 il perd. Son point faible : il doit <b>toucher</b> les ennemis au corps à corps, et les champions qui tapent de loin le fatiguent.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45, et regarde la mini-carte souvent.",
+     "Contre un champion qui tape de loin, ne cours pas après lui : récolte tes sbires et attends ton niveau 6.",
+     "Si le jungler ennemi n'est pas visible, ne pousse pas jusqu'à la tour ennemie."
+    ],
+    "late": [
+     "<kbd>A</kbd> pour courir plus vite et enlever les ralentissements, puis cours vers ta tour.",
+     "<kbd>Z</kbd> pour prendre moins de dégâts pendant que tu fuis. Flash (<kbd>D</kbd>/<kbd>F</kbd>) si tu vas mourir.",
+     "Si l'un des deux est presque mort : <kbd>R</kbd> sur lui avant de partir."
+    ],
+    "teamfight": "Ne fonce pas sur le premier ennemi venu. Attends que l'ennemi utilise ses contrôles, puis <kbd>A</kbd> vers un ennemi fragile (mage ou tireur), <kbd>E</kbd> dessus, et <kbd>R</kbd> pour achever."
+   }
+  }
+ }
+}

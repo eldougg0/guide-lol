@@ -1,0 +1,82 @@
+{
+ "id": "AurelionSol",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Aurelion Sol, le forgeur d'étoiles",
+ "roles": {
+  "mid": {
+   "intro": "Aurelion Sol est un dragon de l'espace. Il crache un souffle de lumière, vole au-dessus des murs, crée un trou noir et fait tomber une étoile. Plus la partie avance, plus il devient puissant grâce à la <b>poussière d'étoile</b>.",
+   "spells": {
+    "P": {
+     "simple": "Quand tes sorts touchent des ennemis, tu gagnes de la <b>poussière d'étoile</b>. Elle améliore tes sorts pour toujours.",
+     "when": "Touche le plus souvent possible les ennemis avec tes sorts, surtout les champions : tu deviens de plus en plus fort.",
+     "short": "Touche avec tes sorts = plus fort."
+    },
+    "A": {
+     "simple": "Tu craches un souffle de lumière en continu tant que tu gardes la touche. Il touche le premier ennemi et un peu ceux autour.",
+     "when": "Pour récolter les sbires et taper l'ennemi quand il est proche. Reste à bonne distance pendant que tu craches.",
+     "short": "Souffle continu, garde la touche."
+    },
+    "Z": {
+     "simple": "Tu voles dans une direction, même au-dessus des murs. Pendant ton vol, ton souffle ne coûte rien.",
+     "when": "Pour fuir par-dessus un mur, ou pour aller aider une autre ligne très vite.",
+     "short": "Vole par-dessus les murs."
+    },
+    "E": {
+     "simple": "Tu crées un trou noir qui fait des dégâts et attire doucement les ennemis vers le centre.",
+     "when": "Sur un groupe de sbires ou sous l'ennemi quand il est occupé. Les ennemis qui meurent dedans te donnent de la poussière d'étoile.",
+     "short": "Trou noir qui attire."
+    },
+    "R": {
+     "simple": "Une étoile tombe sur une zone : dégâts et <b>étourdissement</b>. Avec assez de poussière d'étoile, elle devient géante et projette les ennemis.",
+     "when": "Sur l'ennemi pour lancer ton combo, ou sur plusieurs ennemis groupés en combat.",
+     "short": "Étoile : étourdit la zone."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerTeleport"
+   ],
+   "planNotes": {
+    "1": "Touche l'ennemi avec ton souffle dès qu'il s'approche : chaque touche te donne de la poussière d'étoile.",
+    "6": "Ton vol (<kbd>Z</kbd>) te permet d'aller aider les autres lignes très vite."
+   },
+   "combo": "<kbd>R</kbd> (étourdi) → <kbd>E</kbd> sous lui → <kbd>A</kbd> en continu. Sans ultime : <kbd>E</kbd> puis <kbd>A</kbd> en reculant.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6657,
+     6653,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Le <b>Bâton séculaire</b> (vie et mana qui grandissent), puis <b>Tourment de Liandry</b> et <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Comète arcanique ou Électrocution : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Aurelion Sol est lent au sol et fragile. Sa fuite, c'est son <b>vol</b> au-dessus des murs.",
+    "avoid": [
+     "Garde ton <kbd>Z</kbd> pour fuir quand le jungler ennemi n'est pas visible.",
+     "Balise dans la rivière vers 2:45."
+    ],
+    "late": [
+     "<kbd>Z</kbd> par-dessus un mur, loin des ennemis.",
+     "<kbd>R</kbd> pour étourdir celui qui te poursuit, Flash si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe. <kbd>R</kbd> sur plusieurs ennemis, puis trou noir et souffle sur eux."
+   }
+  }
+ }
+}

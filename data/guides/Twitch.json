@@ -1,0 +1,146 @@
+{
+ "id": "Twitch",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Twitch, le semeur de peste",
+ "roles": {
+  "adc": {
+   "intro": "Twitch est un rat d'égout avec une arbalète. Il devient <b>invisible</b> pour surprendre, <b>empoisonne</b> avec ses attaques, puis fait exploser le poison. Son ultime traverse tous les ennemis en ligne.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques <b>empoisonnent</b> : dégâts bruts chaque seconde, jusqu'à 6 fois.",
+     "when": "Tape plusieurs fois la même cible.",
+     "short": "Poison."
+    },
+    "A": {
+     "simple": "Tu deviens <b>invisible</b> et cours plus vite. En sortant, tu tapes beaucoup plus vite.",
+     "when": "Pour surprendre l'ennemi par derrière, ou fuir.",
+     "short": "Invisible."
+    },
+    "Z": {
+     "simple": "Une fiole qui explose : ralentit et empoisonne.",
+     "when": "Sur l'ennemi qui fuit.",
+     "short": "Ralentit + poison."
+    },
+    "E": {
+     "simple": "Tu fais exploser tout ton poison sur les ennemis : gros dégâts selon le nombre de marques.",
+     "when": "Quand l'ennemi a beaucoup de poison (6).",
+     "short": "Explose le poison."
+    },
+    "R": {
+     "simple": "Pendant quelques secondes, tes tirs portent très loin et traversent tous les ennemis en ligne.",
+     "when": "En combat, derrière ton équipe, quand les ennemis sont alignés.",
+     "short": "Tirs perçants lointains."
+    }
+   },
+   "order": "EZAEEREAEARAAZZRZZ",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Récolte. Twitch devient fort après le niveau 6."
+   },
+   "combo": "<kbd>A</kbd> (invisible) → attaques → <kbd>Z</kbd> → <kbd>E</kbd> (explosion).",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3153,
+     3124,
+     3085
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3091,
+     3026
+    ],
+    "text": "Des objets de <b>vitesse d'attaque</b> : <b>Lame du roi déchu</b>, <b>Guinsoo</b>, <b>Ouragan de Runaan</b>."
+   },
+   "runes": "Attaque soutenue ou Tempo mortel : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Twitch est fragile, mais peut devenir invisible.",
+    "avoid": [
+     "Reste derrière ton support.",
+     "Garde <kbd>A</kbd> pour fuir."
+    ],
+    "late": [
+     "<kbd>A</kbd> pour devenir invisible.",
+     "Flash et Soins si besoin."
+    ],
+    "teamfight": "Arrive invisible derrière le combat, puis <kbd>R</kbd>."
+   }
+  },
+  "support": {
+   "intro": "Twitch est un rat d'égout. En support, il devient invisible pour surprendre l'ADC ennemi avec son ADC.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques <b>empoisonnent</b> : dégâts bruts chaque seconde, jusqu'à 6 fois.",
+     "when": "Tape plusieurs fois la même cible.",
+     "short": "Poison."
+    },
+    "A": {
+     "simple": "Tu deviens <b>invisible</b> et cours plus vite. En sortant, tu tapes beaucoup plus vite.",
+     "when": "Pour surprendre l'ennemi par derrière, ou fuir.",
+     "short": "Invisible."
+    },
+    "Z": {
+     "simple": "Une fiole qui explose : ralentit et empoisonne.",
+     "when": "Sur l'ennemi qui fuit.",
+     "short": "Ralentit + poison."
+    },
+    "E": {
+     "simple": "Tu fais exploser tout ton poison sur les ennemis : gros dégâts selon le nombre de marques.",
+     "when": "Quand l'ennemi a beaucoup de poison (6).",
+     "short": "Explose le poison."
+    },
+    "R": {
+     "simple": "Pendant quelques secondes, tes tirs portent très loin et traversent tous les ennemis en ligne.",
+     "when": "En combat, derrière ton équipe, quand les ennemis sont alignés.",
+     "short": "Tirs perçants lointains."
+    }
+   },
+   "order": "EZAEEREAEARAAZZRZZ",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Ne tape pas les sbires de ton ADC."
+   },
+   "combo": "<kbd>A</kbd> (invisible) → attaques → <kbd>Z</kbd> → <kbd>E</kbd>.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     3153,
+     3124,
+     3085
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3091,
+     3026
+    ],
+    "text": "Ton objet de support, puis des objets de <b>vitesse d'attaque</b>."
+   },
+   "runes": "Attaque soutenue : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Twitch est fragile.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste près de ton ADC."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour ralentir.",
+     "<kbd>A</kbd> pour devenir invisible."
+    ],
+    "teamfight": "Arrive invisible derrière le combat."
+   }
+  }
+ }
+}

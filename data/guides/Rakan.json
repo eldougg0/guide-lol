@@ -1,0 +1,78 @@
+{
+ "id": "Rakan",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Rakan, le charmeur",
+ "roles": {
+  "support": {
+   "intro": "Rakan est un oiseau-humain très agile. Il fonce sur les ennemis pour les <b>projeter en l'air</b>, saute vers ses alliés pour leur donner un bouclier, et son ultime <b>charme</b> tous les ennemis qu'il touche.",
+   "spells": {
+    "P": {
+     "simple": "Tu as un bouclier qui revient tout seul. Tes attaques et sorts réduisent son délai.",
+     "when": "Automatique.",
+     "short": "Auto : bouclier."
+    },
+    "A": {
+     "simple": "Tu lances une plume : dégâts. Si tu touches un champion, tu soignes ensuite tes alliés autour de toi.",
+     "when": "Sur l'ADC ennemi, puis reviens près de ton ADC.",
+     "short": "Plume + soin."
+    },
+    "Z": {
+     "simple": "Tu fonces, puis tu sautes et <b>projettes en l'air</b> les ennemis autour à l'arrivée.",
+     "when": "Pour commencer un combat.",
+     "short": "Fonce et projette."
+    },
+    "E": {
+     "simple": "Tu sautes vers un allié et lui donnes un bouclier. Tu peux relancer une fois.",
+     "when": "Pour revenir vers ton ADC après ton <kbd>Z</kbd>.",
+     "short": "Saute vers un allié."
+    },
+    "R": {
+     "simple": "Tu cours très vite, et chaque ennemi touché est <b>charmé</b> (il marche vers toi).",
+     "when": "Au milieu de plusieurs ennemis, avant ton <kbd>Z</kbd>.",
+     "short": "Course qui charme."
+    }
+   },
+   "order": "ZEAZZRZEZEREEAARAA",
+   "orderText": "<kbd>Z</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>A</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Rakan est un support agréable, mais il demande un peu d'entraînement.",
+   "planNotes": {
+    "1": "Fonce avec <kbd>Z</kbd>, puis reviens vers ton ADC avec <kbd>E</kbd>."
+   },
+   "combo": "<kbd>R</kbd> → <kbd>Z</kbd> (projette) → <kbd>E</kbd> vers ton ADC.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     3190,
+     6617,
+     3109
+    ],
+    "boots": [
+     3158
+    ],
+    "extra": [
+     3107,
+     3222
+    ],
+    "text": "Ton objet de support, puis des objets qui protègent ton équipe : <b>Iron Solari</b>, <b>Pierre-lune</b>."
+   },
+   "runes": "Gardien ou Répercussion : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Rakan est très mobile.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste près de ton ADC."
+    ],
+    "late": [
+     "<kbd>E</kbd> vers ton ADC.",
+     "<kbd>Z</kbd> sur les poursuivants."
+    ],
+    "teamfight": "<kbd>R</kbd>, puis <kbd>Z</kbd> au milieu des ennemis, et <kbd>E</kbd> pour revenir."
+   }
+  }
+ }
+}

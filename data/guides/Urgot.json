@@ -1,0 +1,78 @@
+{
+ "id": "Urgot",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Urgot, le broyeur",
+ "roles": {
+  "top": {
+   "intro": "Urgot est une machine de guerre avec <b>6 jambes-canons</b>. Ses jambes tirent des flammes à tour de rôle, il mitraille autour de lui, fonce pour <b>projeter</b> l'ennemi par-dessus son épaule, et son ultime peut <b>achever</b> un ennemi blessé en le tirant vers lui.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu attaques, une de tes 6 jambes tire des flammes en cône (chaque jambe a son propre délai).",
+     "when": "Tourne-toi pour utiliser des jambes différentes.",
+     "short": "Jambes qui tirent."
+    },
+    "A": {
+     "simple": "Une torpille qui explose et ralentit.",
+     "when": "Sur l'ennemi, puis <kbd>Z</kbd>.",
+     "short": "Torpille qui ralentit."
+    },
+    "Z": {
+     "simple": "Tu mitrailles automatiquement les ennemis autour (tu bouges moins vite). Tes jambes tirent beaucoup plus souvent.",
+     "when": "Collé à l'ennemi.",
+     "short": "Mitrailleuse."
+    },
+    "E": {
+     "simple": "Tu fonces avec un bouclier. Le champion touché est <b>projeté par-dessus toi</b> et étourdi.",
+     "when": "Pour attraper l'ennemi et le ramener.",
+     "short": "Fonce et projette."
+    },
+    "R": {
+     "simple": "Un trépan qui empale le premier champion touché. Si sa vie tombe assez bas, rappuie pour le <b>tirer vers toi et l'achever</b>.",
+     "when": "Sur un ennemi déjà blessé.",
+     "short": "Empale et achève."
+    }
+   },
+   "order": "EAZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>E</kbd> au niveau 1, puis <kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ennemi avec <kbd>A</kbd> puis <kbd>Z</kbd> quand il vient récolter."
+   },
+   "combo": "<kbd>E</kbd> (projeté) → <kbd>A</kbd> → <kbd>Z</kbd>. Quand il est bas : <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3071,
+     3053,
+     3742
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     6333,
+     3065
+    ],
+    "text": "Des objets de <b>dégâts</b> et de résistance : <b>Couperet noir</b>, <b>Gage de Sterak</b>, <b>Plaque du mort</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Urgot est solide mais lent.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour foncer avec un bouclier.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "<kbd>E</kbd> sur un ennemi, <kbd>Z</kbd>, et <kbd>R</kbd> pour achever."
+   }
+  }
+ }
+}

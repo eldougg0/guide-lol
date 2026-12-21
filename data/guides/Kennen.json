@@ -1,0 +1,77 @@
+{
+ "id": "Kennen",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Kennen, le cœur de la tempête",
+ "roles": {
+  "top": {
+   "intro": "Kennen est un petit ninja électrique. Tous ses sorts posent des <b>marques</b> : à 3 marques, l'ennemi est <b>étourdi</b>. Son ultime crée une tempête qui étourdit tous les ennemis autour de lui.",
+   "spells": {
+    "P": {
+     "simple": "Tes sorts et certaines attaques mettent une marque. À 3 marques, l'ennemi est <b>étourdi</b> (moins souvent sur la même cible).",
+     "when": "Enchaîne tes sorts pour arriver à 3 marques.",
+     "short": "3 marques = étourdi."
+    },
+    "A": {
+     "simple": "Un shuriken en ligne droite qui touche le premier ennemi.",
+     "when": "Tout le temps, pour taper l'ennemi de loin.",
+     "short": "Shuriken."
+    },
+    "Z": {
+     "simple": "Passif : toutes les quelques attaques, une attaque électrique. Actif : tu électrocutes les ennemis marqués autour de toi.",
+     "when": "Après ton <kbd>A</kbd> : 2 marques. Puis ton passif ou <kbd>E</kbd> pour étourdir.",
+     "short": "Électrocute les marqués."
+    },
+    "E": {
+     "simple": "Tu deviens une boule d'éclair très rapide, et tu marques les ennemis que tu traverses.",
+     "when": "Pour fuir, poursuivre, ou foncer au milieu des ennemis.",
+     "short": "Boule rapide."
+    },
+    "R": {
+     "simple": "Une tempête autour de toi frappe et marque les ennemis plusieurs fois.",
+     "when": "Avec <kbd>E</kbd> (ou Flash) au milieu de plusieurs ennemis : ils sont tous étourdis.",
+     "short": "Tempête qui étourdit autour."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ennemi avec ton shuriken quand il vient récolter un sbire."
+   },
+   "combo": "<kbd>A</kbd> → <kbd>Z</kbd> → attaque (étourdi). Au niveau 6 : <kbd>E</kbd> au milieu des ennemis → <kbd>R</kbd> → <kbd>Z</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     3152,
+     3157,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     4645,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Ceinture-roquette Hextech</b>, <b>Sablier de Zhonya</b> (après ton <kbd>R</kbd>), <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Comète arcanique ou Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Kennen est fragile, mais rapide avec son <kbd>E</kbd>.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Garde <kbd>E</kbd> pour fuir."
+    ],
+    "late": [
+     "<kbd>E</kbd> vers ta tour.",
+     "Si tu vas mourir, <kbd>R</kbd> peut étourdir les poursuivants."
+    ],
+    "teamfight": "Attends que les ennemis soient groupés. Puis <kbd>E</kbd> (ou Flash) au milieu d'eux, <kbd>R</kbd>, et <b>Zhonya</b>."
+   }
+  }
+ }
+}

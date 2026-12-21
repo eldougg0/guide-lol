@@ -1,0 +1,85 @@
+{
+ "id": "Rammus",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Rammus, le tatou blindé",
+ "roles": {
+  "jungle": {
+   "intro": "Rammus est un tatou blindé. Il se met en <b>boule</b> pour rouler très vite, <b>provoque</b> les ennemis pour qu'ils l'attaquent, et devient très résistant. Ceux qui l'attaquent se font mal sur ses piquants.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques font plus de dégâts selon ton armure.",
+     "when": "Achète de l'armure.",
+     "short": "Armure = dégâts."
+    },
+    "A": {
+     "simple": "Tu te mets en boule et roules de plus en plus vite. Tu <b>projettes</b> le premier ennemi touché.",
+     "when": "Pour arriver en gank : roule longtemps avant.",
+     "short": "Roule et projette."
+    },
+    "Z": {
+     "simple": "Tu deviens très résistant quelques secondes. Ceux qui t'attaquent prennent des dégâts sur tes piquants.",
+     "when": "Contre les combattants et les tireurs.",
+     "short": "Très résistant + piquants."
+    },
+    "E": {
+     "simple": "Tu <b>provoques</b> un ennemi : il doit t'attaquer quelques secondes.",
+     "when": "Après ton <kbd>A</kbd>, puis <kbd>Z</kbd> : il se blesse sur tes piquants.",
+     "short": "Provoque."
+    },
+    "R": {
+     "simple": "Tu sautes et retombes : dégâts et ralenti autour.",
+     "when": "Au milieu de plusieurs ennemis.",
+     "short": "Saut qui ralentit."
+    }
+   },
+   "order": "AZEZZRZEZEREEAARAA",
+   "orderText": "<kbd>A</kbd> au niveau 1, puis <kbd>Z</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>A</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Rammus est un des champions les plus simples du jeu.",
+   "mapNotes": {
+    "1": "<kbd>Z</kbd>, puis attaques.",
+    "3": "<kbd>Z</kbd> et attaques.",
+    "7": "<kbd>A</kbd> pour rouler vers le crabe."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>Z</kbd>, attaques.",
+    "4": "En gank : <kbd>A</kbd> (roule), <kbd>E</kbd> (provoque), <kbd>Z</kbd>."
+   },
+   "combo": "<kbd>A</kbd> (roule, projette) → <kbd>E</kbd> (provoque) → <kbd>Z</kbd>.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3075,
+     3068,
+     3110
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3143,
+     4401
+    ],
+    "text": "Des objets de <b>tank</b> avec beaucoup d'<b>armure</b> : <b>Cotte épineuse</b>, <b>Égide solaire</b>, <b>Cœur gelé</b>."
+   },
+   "runes": "Poigne de l'immortel ou Rush phasique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Rammus roule très vite.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "En fin de partie, reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>A</kbd> pour rouler loin.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Roule sur le tireur ennemi et provoque-le."
+   }
+  }
+ }
+}

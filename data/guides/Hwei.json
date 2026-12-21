@@ -1,0 +1,152 @@
+{
+ "id": "Hwei",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Hwei, le visionnaire",
+ "roles": {
+  "mid": {
+   "intro": "Hwei est un peintre magicien avec <b>10 sorts</b>. Ses touches <kbd>A</kbd>, <kbd>Z</kbd> et <kbd>E</kbd> ouvrent chacune un « tableau » : tu appuies ensuite sur <kbd>A</kbd>, <kbd>Z</kbd> ou <kbd>E</kbd> une 2e fois pour choisir le sort. Par exemple <kbd>A</kbd> puis <kbd>A</kbd>, ou <kbd>E</kbd> puis <kbd>Z</kbd>.",
+   "spells": {
+    "P": {
+     "simple": "Quand deux de tes sorts touchent le même ennemi, une signature apparaît sous lui et explose.",
+     "when": "Enchaîne deux sorts sur le même ennemi.",
+     "short": "2 sorts = explosion."
+    },
+    "A": {
+     "simple": "Les <b>désastres</b> (dégâts). <kbd>A</kbd>+<kbd>A</kbd> : boule de feu (fait plus mal aux ennemis blessés). <kbd>A</kbd>+<kbd>Z</kbd> : éclair lointain, très fort sur un ennemi seul. <kbd>A</kbd>+<kbd>E</kbd> : zone de lave.",
+     "when": "<kbd>A</kbd>+<kbd>A</kbd> sur les sbires et l'ennemi. <kbd>A</kbd>+<kbd>Z</kbd> sur un ennemi immobilisé.",
+     "short": "Dégâts : A+A, A+Z, A+E."
+    },
+    "Z": {
+     "simple": "Les <b>sérénités</b> (aide). Un ruisseau qui fait courir plus vite, un étang qui protège, une nuit étoilée qui rend de la mana.",
+     "when": "Pour courir plus vite (fuir ou aider), ou te protéger.",
+     "short": "Aide : vitesse, bouclier, mana."
+    },
+    "E": {
+     "simple": "Les <b>tourments</b> (contrôles). <kbd>E</kbd>+<kbd>A</kbd> : un visage qui fait <b>peur</b>. <kbd>E</kbd>+<kbd>Z</kbd> : un œil qui <b>immobilise</b>. <kbd>E</kbd>+<kbd>E</kbd> : des mâchoires qui ramènent les ennemis vers le centre.",
+     "when": "<kbd>E</kbd>+<kbd>A</kbd> sur un ennemi qui fonce sur toi. <kbd>E</kbd>+<kbd>Z</kbd> pour immobiliser avant tes dégâts.",
+     "short": "Contrôles : peur, immobilise, attire."
+    },
+    "R": {
+     "simple": "Tu lances une vision de désespoir : le premier champion touché devient le centre d'une peinture qui grandit, ralentit et blesse autour de lui, puis explose.",
+     "when": "Sur un ennemi au milieu de son équipe : la peinture touche tout le monde.",
+     "short": "Peinture qui grandit et explose."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Hwei est un champion difficile, à cause de ses 10 sorts. Apprends d'abord 3 combinaisons, puis le reste.",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerTeleport"
+   ],
+   "planNotes": {
+    "1": "Commence avec <kbd>A</kbd>+<kbd>A</kbd> pour récolter et taper l'ennemi de loin."
+   },
+   "combo": "<kbd>E</kbd>+<kbd>Z</kbd> (immobilisé) → <kbd>A</kbd>+<kbd>Z</kbd> (éclair) → <kbd>A</kbd>+<kbd>A</kbd> (boule de feu). Au niveau 6, commence par <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Écho de Luden</b>, <b>Flamme-ombre</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Comète arcanique ou Électrocution : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Hwei est fragile et sans vrai saut. Ses tourments sont sa défense.",
+    "avoid": [
+     "Reste loin derrière tes sbires.",
+     "Balise dans la rivière vers 2:45."
+    ],
+    "late": [
+     "<kbd>E</kbd>+<kbd>A</kbd> : l'ennemi a peur et s'enfuit.",
+     "<kbd>Z</kbd>+<kbd>A</kbd> pour courir plus vite, Flash si besoin."
+    ],
+    "teamfight": "Reste loin derrière ton équipe. <kbd>R</kbd> sur un ennemi entouré des siens, puis tes dégâts."
+   }
+  },
+  "support": {
+   "intro": "Hwei est un peintre magicien avec 10 sorts. En support, il bloque les ennemis avec ses tourments et protège son ADC avec ses sérénités.",
+   "spells": {
+    "P": {
+     "simple": "Quand deux de tes sorts touchent le même ennemi, une signature apparaît sous lui et explose.",
+     "when": "Enchaîne deux sorts sur le même ennemi.",
+     "short": "2 sorts = explosion."
+    },
+    "A": {
+     "simple": "Les <b>désastres</b> (dégâts). <kbd>A</kbd>+<kbd>A</kbd> : boule de feu (fait plus mal aux ennemis blessés). <kbd>A</kbd>+<kbd>Z</kbd> : éclair lointain, très fort sur un ennemi seul. <kbd>A</kbd>+<kbd>E</kbd> : zone de lave.",
+     "when": "<kbd>A</kbd>+<kbd>A</kbd> sur les sbires et l'ennemi. <kbd>A</kbd>+<kbd>Z</kbd> sur un ennemi immobilisé.",
+     "short": "Dégâts : A+A, A+Z, A+E."
+    },
+    "Z": {
+     "simple": "Les <b>sérénités</b> (aide). Un ruisseau qui fait courir plus vite, un étang qui protège, une nuit étoilée qui rend de la mana.",
+     "when": "Pour courir plus vite (fuir ou aider), ou te protéger.",
+     "short": "Aide : vitesse, bouclier, mana."
+    },
+    "E": {
+     "simple": "Les <b>tourments</b> (contrôles). <kbd>E</kbd>+<kbd>A</kbd> : un visage qui fait <b>peur</b>. <kbd>E</kbd>+<kbd>Z</kbd> : un œil qui <b>immobilise</b>. <kbd>E</kbd>+<kbd>E</kbd> : des mâchoires qui ramènent les ennemis vers le centre.",
+     "when": "<kbd>E</kbd>+<kbd>A</kbd> sur un ennemi qui fonce sur toi. <kbd>E</kbd>+<kbd>Z</kbd> pour immobiliser avant tes dégâts.",
+     "short": "Contrôles : peur, immobilise, attire."
+    },
+    "R": {
+     "simple": "Tu lances une vision de désespoir : le premier champion touché devient le centre d'une peinture qui grandit, ralentit et blesse autour de lui, puis explose.",
+     "when": "Sur un ennemi au milieu de son équipe : la peinture touche tout le monde.",
+     "short": "Peinture qui grandit et explose."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Hwei est un champion difficile, à cause de ses 10 sorts.",
+   "planNotes": {
+    "1": "Tape l'ADC ennemi avec <kbd>A</kbd>+<kbd>A</kbd> quand il s'approche, sans tuer tes sbires."
+   },
+   "combo": "<kbd>E</kbd>+<kbd>Z</kbd> (immobilisé) → ton ADC tape → <kbd>A</kbd>+<kbd>Z</kbd> (éclair).",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6653,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3165
+    ],
+    "text": "Ton objet de support, puis des objets de <b>puissance</b> : <b>Tourment de Liandry</b>, <b>Flamme-ombre</b>."
+   },
+   "runes": "Comète arcanique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Hwei est fragile. Ses tourments arrêtent les poursuivants.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste derrière ton ADC si le jungler ennemi n'est pas visible."
+    ],
+    "late": [
+     "<kbd>E</kbd>+<kbd>A</kbd> (peur) sur les poursuivants.",
+     "<kbd>Z</kbd>+<kbd>A</kbd> pour courir plus vite avec ton ADC."
+    ],
+    "teamfight": "Reste loin. <kbd>E</kbd>+<kbd>Z</kbd> sur le plus dangereux, <kbd>R</kbd> sur les ennemis groupés."
+   }
+  }
+ }
+}

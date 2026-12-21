@@ -1,0 +1,56 @@
+{
+ "id": "Yorick",
+ "key": "83",
+ "name": "Yorick",
+ "title": "Berger des âmes",
+ "tags": [
+  "Fighter",
+  "Tank"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Yorick_0.jpg",
+ "loading": "img/loading/Yorick_0.jpg",
+ "passive": {
+  "name": "Berger des âmes",
+  "desc": "Horde maudite : Yorick peut invoquer des Goules de Brume pour attaquer les ennemis proches.",
+  "img": "img/passive/Yorick_P.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "YorickQ",
+   "name": "Derniers sacrements",
+   "desc": "La prochaine attaque de Yorick infligera des dégâts supplémentaires et le soignera. Si la cible est un champion, un grand monstre ou si elle meurt, cela crée une tombe.",
+   "cooldown": "6/5.5/5/4.5/4",
+   "cost": "20",
+   "img": "img/spell/YorickQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "YorickW",
+   "name": "Sombre cortège",
+   "desc": "Yorick invoque à l'endroit ciblé un mur destructible qui bloque les déplacements des ennemis.",
+   "cooldown": "20/18/16/14/12",
+   "cost": "70",
+   "img": "img/spell/YorickW.png"
+  },
+  {
+   "key": "E",
+   "id": "YorickE",
+   "name": "Brume endeuillée",
+   "desc": "Yorick lance un globe de Brume noire qui réduit l'armure, blesse, ralentit et marque les ennemis. Les unités invoquées gagnent de la vitesse de déplacement lorsqu'elles avancent vers les cibles marquées.",
+   "cooldown": "12/11/10/9/8",
+   "cost": "50/55/60/65/70",
+   "img": "img/spell/YorickE.png"
+  },
+  {
+   "key": "R",
+   "id": "YorickR",
+   "name": "Élégie des Îles",
+   "desc": "Yorick invoque la Vierge de la Brume. Les attaques de Yorick contre la cible de la Vierge infligent des dégâts supplémentaires. La Vierge transforme automatiquement les ennemis morts en Goules de Brume.",
+   "cooldown": "160/130/100",
+   "cost": "100",
+   "img": "img/spell/YorickR.png"
+  }
+ ]
+}

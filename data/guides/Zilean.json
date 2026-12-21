@@ -1,0 +1,77 @@
+{
+ "id": "Zilean",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Zilean, le gardien du temps",
+ "roles": {
+  "support": {
+   "intro": "Zilean est un mage du temps. Il colle des <b>bombes</b> qui explosent (deux bombes sur le même ennemi = <b>étourdi</b>), accélère ses alliés, et son ultime <b>ressuscite</b> un allié qui meurt.",
+   "spells": {
+    "P": {
+     "simple": "Tu stockes de l'expérience et peux la donner à un allié (clic droit sur lui) quand il est presque au niveau suivant.",
+     "when": "Donne-la à ton ADC.",
+     "short": "Donne de l'expérience."
+    },
+    "A": {
+     "simple": "Une bombe qui se colle sur un ennemi proche et explose après 3 secondes. Si <b>deux bombes</b> sont sur la même cible, elle est <b>étourdie</b>.",
+     "when": "<kbd>A</kbd>, puis <kbd>Z</kbd>, puis <kbd>A</kbd> encore sur le même ennemi.",
+     "short": "Bombe ; 2 bombes = étourdi."
+    },
+    "Z": {
+     "simple": "Tu recharges presque entièrement tes autres sorts.",
+     "when": "Juste après ta 1re bombe, pour en lancer une 2e.",
+     "short": "Recharge tes sorts."
+    },
+    "E": {
+     "simple": "Ralentit beaucoup un ennemi, ou fait courir un allié beaucoup plus vite.",
+     "when": "Pour fuir, poursuivre, ou aider ton ADC.",
+     "short": "Ralentit / accélère."
+    },
+    "R": {
+     "simple": "Tu poses une rune sur un allié : s'il meurt dans les secondes qui suivent, il <b>revient à la vie</b> sur place.",
+     "when": "Sur ton ADC (ou toi) en plein combat, quand il va mourir.",
+     "short": "Ressuscite un allié."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ADC ennemi avec tes bombes."
+   },
+   "combo": "<kbd>A</kbd> → <kbd>Z</kbd> → <kbd>A</kbd> (étourdi).",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6617,
+     6616,
+     3107
+    ],
+    "boots": [
+     3158
+    ],
+    "extra": [
+     3222,
+     6620
+    ],
+    "text": "Des objets de <b>soutien</b>."
+   },
+   "runes": "Comète arcanique ou Invocation : Aery : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Zilean est fragile.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste derrière ton ADC."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur toi ou ton ADC.",
+     "<kbd>R</kbd> sur ton ADC."
+    ],
+    "teamfight": "<kbd>R</kbd> sur l'allié le plus important."
+   }
+  }
+ }
+}

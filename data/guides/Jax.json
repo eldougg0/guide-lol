@@ -1,0 +1,156 @@
+{
+ "id": "Jax",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Jax, le grand maître d'armes",
+ "roles": {
+  "top": {
+   "intro": "Jax est un maître d'armes qui se bat avec un lampadaire. Il saute sur n'importe quelle cible (même un allié ou une balise), et <b>esquive toutes les attaques</b> pendant quelques secondes avec son <kbd>E</kbd>.",
+   "spells": {
+    "P": {
+     "simple": "Chaque attaque te fait taper un peu plus vite (jusqu'à 8 fois).",
+     "when": "Reste collé à l'ennemi et tape sans t'arrêter.",
+     "short": "Tape de plus en plus vite."
+    },
+    "A": {
+     "simple": "Tu sautes sur une cible : ennemi, allié, sbire ou même une balise.",
+     "when": "Pour sauter sur l'ennemi, ou pour fuir en sautant sur un allié ou une balise.",
+     "short": "Saute sur n'importe quoi."
+    },
+    "Z": {
+     "simple": "Ta prochaine attaque fait plus de dégâts.",
+     "when": "Juste après une attaque, ou pendant ton saut <kbd>A</kbd>.",
+     "short": "Attaque renforcée."
+    },
+    "E": {
+     "simple": "Pendant 2 secondes, tu <b>esquives toutes les attaques</b> et tu prends moins de dégâts des sorts de zone. À la fin (ou si tu rappuies), les ennemis autour sont <b>étourdis</b>.",
+     "when": "Contre l'ennemi qui t'attaque : active, puis saute sur lui avec <kbd>A</kbd>, et rappuie pour l'étourdir.",
+     "short": "Esquive les attaques, puis étourdit."
+    },
+    "R": {
+     "simple": "Passif : ta 3e attaque fait des dégâts magiques en plus. Actif : tu deviens beaucoup plus résistant pendant quelques secondes.",
+     "when": "En combat, quand plusieurs ennemis te tapent.",
+     "short": "Plus résistant."
+    }
+   },
+   "order": "EAZAARAZAZRZZEEREE",
+   "orderText": "<kbd>E</kbd> au niveau 1, puis <kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Jax est simple et devient très fort en fin de partie.",
+   "planNotes": {
+    "1": "Jax est plus fort que presque tous les combattants au niveau 1 avec son <kbd>E</kbd>.",
+    "7": "En fin de partie, Jax est très fort seul : pousse ta ligne du haut si tu vois les ennemis ailleurs."
+   },
+   "combo": "<kbd>E</kbd> (esquive) → <kbd>A</kbd> (tu sautes sur lui) → <kbd>Z</kbd> → rappuie <kbd>E</kbd> (étourdi) → attaques.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3078,
+     3071,
+     3053
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3742,
+     6333
+    ],
+    "text": "<b>Force de la trinité</b> d'abord, puis <b>Couperet noir</b> et <b>Gage de Sterak</b>."
+   },
+   "runes": "Conquérant ou Poigne de l'immortel : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Jax peut fuir en sautant sur un allié, un sbire ou une balise.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Garde une balise pour sauter dessus si besoin."
+    ],
+    "late": [
+     "Pose une balise derrière toi, puis <kbd>A</kbd> dessus pour fuir.",
+     "<kbd>E</kbd> pour esquiver les attaques pendant la fuite."
+    ],
+    "teamfight": "Attends que ton équipe commence. Puis <kbd>E</kbd>, saute sur le tireur ennemi, et étourdis tout le monde autour."
+   }
+  },
+  "jungle": {
+   "intro": "Jax est un maître d'armes qui se bat avec un lampadaire. En jungle, il saute sur l'ennemi pour ses ganks et esquive toutes les attaques avec son <kbd>E</kbd>.",
+   "spells": {
+    "P": {
+     "simple": "Chaque attaque te fait taper un peu plus vite (jusqu'à 8 fois).",
+     "when": "Reste collé à l'ennemi et tape sans t'arrêter.",
+     "short": "Tape de plus en plus vite."
+    },
+    "A": {
+     "simple": "Tu sautes sur une cible : ennemi, allié, sbire ou même une balise.",
+     "when": "Pour sauter sur l'ennemi, ou pour fuir en sautant sur un allié ou une balise.",
+     "short": "Saute sur n'importe quoi."
+    },
+    "Z": {
+     "simple": "Ta prochaine attaque fait plus de dégâts.",
+     "when": "Juste après une attaque, ou pendant ton saut <kbd>A</kbd>.",
+     "short": "Attaque renforcée."
+    },
+    "E": {
+     "simple": "Pendant 2 secondes, tu <b>esquives toutes les attaques</b> et tu prends moins de dégâts des sorts de zone. À la fin (ou si tu rappuies), les ennemis autour sont <b>étourdis</b>.",
+     "when": "Contre l'ennemi qui t'attaque : active, puis saute sur lui avec <kbd>A</kbd>, et rappuie pour l'étourdir.",
+     "short": "Esquive les attaques, puis étourdit."
+    },
+    "R": {
+     "simple": "Passif : ta 3e attaque fait des dégâts magiques en plus. Actif : tu deviens beaucoup plus résistant pendant quelques secondes.",
+     "when": "En combat, quand plusieurs ennemis te tapent.",
+     "short": "Plus résistant."
+    }
+   },
+   "order": "EAZAARAZAZRZZEEREE",
+   "orderText": "<kbd>E</kbd> au niveau 1, puis <kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "mapNotes": {
+    "1": "<kbd>E</kbd>, puis attaques et <kbd>Z</kbd>.",
+    "3": "<kbd>E</kbd> au milieu du groupe pour tous les étourdir.",
+    "7": "<kbd>A</kbd> pour sauter sur le crabe."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>E</kbd>, <kbd>Z</kbd>, attaques.",
+    "4": "En gank : <kbd>E</kbd>, puis <kbd>A</kbd> sur l'ennemi, et rappuie <kbd>E</kbd> pour l'étourdir."
+   },
+   "combo": "<kbd>E</kbd> → <kbd>A</kbd> (saut) → <kbd>Z</kbd> → rappuie <kbd>E</kbd> (étourdi) → attaques.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3078,
+     3071,
+     3053
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3742,
+     6333
+    ],
+    "text": "<b>Force de la trinité</b> d'abord, puis <b>Couperet noir</b> et <b>Gage de Sterak</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Jax peut fuir en sautant sur un allié, un sbire ou une balise.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "Garde une balise pour sauter dessus si besoin."
+    ],
+    "late": [
+     "Pose une balise derrière toi, puis <kbd>A</kbd> dessus.",
+     "<kbd>E</kbd> pour esquiver les attaques."
+    ],
+    "teamfight": "Attends que ton équipe commence, puis <kbd>E</kbd> et saute sur le tireur ennemi."
+   }
+  }
+ }
+}

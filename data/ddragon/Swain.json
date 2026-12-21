@@ -1,0 +1,56 @@
+{
+ "id": "Swain",
+ "key": "50",
+ "name": "Swain",
+ "title": "Grand général noxien",
+ "tags": [
+  "Mage",
+  "Support"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Swain_0.jpg",
+ "loading": "img/loading/Swain_0.jpg",
+ "passive": {
+  "name": "Nuée de corbeaux",
+  "desc": "Les corbeaux de Swain collectent des fragments d'âme qui lui rendent des PV et augmentent définitivement ses PV max.",
+  "img": "img/passive/Swain_P.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "SwainQ",
+   "name": "Poigne mortifère",
+   "desc": "Swain tire plusieurs projectiles surnaturels qui traversent les ennemis. Les dégâts que subissent les ennemis augmentent avec le nombre de projectiles qui les touchent.",
+   "cooldown": "7/6/5/4/3",
+   "cost": "40/45/50/55/60",
+   "img": "img/spell/SwainQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "SwainW",
+   "name": "Œil de l'empire",
+   "desc": "Swain ouvre un œil démoniaque qui blesse et ralentit les ennemis. Les champions touchés sont révélés et octroient un Fragment d'âme à Swain.",
+   "cooldown": "20/19/18/17/16",
+   "cost": "60/65/70/75/80",
+   "img": "img/spell/SwainW.png"
+  },
+  {
+   "key": "E",
+   "id": "SwainE",
+   "name": "Capture",
+   "desc": "Swain tire une vague d'énergie démoniaque. Celle-ci revient ensuite vers lui et immobilise les ennemis touchés. Swain peut ensuite choisir d'attirer vers lui tous les champions immobilisés. Cette compétence a un délai de récupération plus court pendant Incarnation démoniaque.",
+   "cooldown": "12/11.5/11/10.5/10",
+   "cost": "50/55/60/65/70",
+   "img": "img/spell/SwainE.png"
+  },
+  {
+   "key": "R",
+   "id": "SwainR",
+   "name": "Incarnation démoniaque",
+   "desc": "Swain se transforme en démon et draine les PV des champions ennemis, sbires ennemis et monstres neutres proches. Swain peut lancer Éruption démoniaque pour provoquer une explosion de feu spirituel qui décime et ralentit les ennemis proches. Cette forme perdure tant que Swain draine les PV de champions ennemis.",
+   "cooldown": "120",
+   "cost": "100",
+   "img": "img/spell/SwainR.png"
+  }
+ ]
+}

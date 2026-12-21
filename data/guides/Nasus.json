@@ -1,0 +1,80 @@
+{
+ "id": "Nasus",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Nasus, le gardien des sables",
+ "roles": {
+  "top": {
+   "intro": "Nasus est un gardien à tête de chien. Son <kbd>A</kbd> devient <b>plus fort pour toujours</b> chaque fois qu'il tue une unité avec. En fin de partie, il fait des dégâts énormes en un coup.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques te soignent.",
+     "when": "Automatique.",
+     "short": "Auto : soin en tapant."
+    },
+    "A": {
+     "simple": "Ta prochaine attaque fait plus de dégâts. Si elle <b>tue</b>, ton <kbd>A</kbd> devient plus fort <b>pour toujours</b>.",
+     "when": "Donne le dernier coup aux sbires avec <kbd>A</kbd> : c'est ta mission principale.",
+     "short": "Achève les sbires : + fort pour toujours."
+    },
+    "Z": {
+     "simple": "Tu ralentis beaucoup un ennemi et il tape moins vite.",
+     "when": "Sur un ennemi qui fuit, ou un tireur.",
+     "short": "Ralentit fort."
+    },
+    "E": {
+     "simple": "Une zone de feu qui blesse et réduit l'armure des ennemis.",
+     "when": "Sur l'ennemi, ou pour toucher plusieurs sbires.",
+     "short": "Zone qui réduit l'armure."
+    },
+    "R": {
+     "simple": "Tu deviens géant : plus de vie, et tu blesses les ennemis autour.",
+     "when": "En combat, quand tu vas te battre.",
+     "short": "Deviens géant."
+    }
+   },
+   "order": "AEZAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Nasus est simple : il faut juste tuer beaucoup de sbires avec son <kbd>A</kbd>.",
+   "planNotes": {
+    "1": "Ta seule mission au début : tuer un maximum de sbires avec <kbd>A</kbd>. Regarde le compteur.",
+    "7": "En fin de partie, ton <kbd>A</kbd> peut tuer un tireur en un coup."
+   },
+   "combo": "<kbd>Z</kbd> (ralenti) → <kbd>A</kbd> → <kbd>E</kbd>. Au niveau 6 : <kbd>R</kbd> d'abord.",
+   "build": {
+    "start": [
+     1054,
+     2003
+    ],
+    "core": [
+     3078,
+     3065,
+     3110
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3742,
+     3075
+    ],
+    "text": "<b>Force de la trinité</b> d'abord, puis des objets de <b>résistance</b> : <b>Visage spirituel</b>, <b>Cœur gelé</b>."
+   },
+   "runes": "Poigne de l'immortel ou Conquérant : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Nasus est faible au début et lent.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Récolte sous ta tour si besoin."
+    ],
+    "late": [
+     "<kbd>Z</kbd> sur le poursuivant.",
+     "<kbd>R</kbd> si tu vas mourir."
+    ],
+    "teamfight": "<kbd>R</kbd>, puis <kbd>Z</kbd> et <kbd>A</kbd> sur le tireur ennemi."
+   }
+  }
+ }
+}

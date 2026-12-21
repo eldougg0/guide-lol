@@ -1,0 +1,78 @@
+{
+ "id": "Kled",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Kled, le cavalier colérique",
+ "roles": {
+  "top": {
+   "intro": "Kled est un petit soldat fou qui chevauche un lézard peureux, Skaarl. Quand Skaarl n'a plus de vie, Kled tombe et se bat à pied. En tapant, il regagne du courage et remonte sur Skaarl.",
+   "spells": {
+    "P": {
+     "simple": "Skaarl prend les dégâts à ta place. Quand il tombe, tu te bats à pied (plus faible). Tape des ennemis pour remplir ta barre de courage et remonter sur lui avec de la vie.",
+     "when": "Si tu tombes, tape des sbires et l'ennemi pour remonter vite.",
+     "short": "Skaarl = ta 2e vie."
+    },
+    "A": {
+     "simple": "Tu lances un piège à ours qui s'accroche à un ennemi. S'il reste proche un moment, il est <b>tiré</b> vers toi. À pied, c'est un tir de pistolet.",
+     "when": "Pour accrocher l'ennemi et le ramener.",
+     "short": "Piège qui tire l'ennemi."
+    },
+    "Z": {
+     "simple": "Tes 4 prochaines attaques sont très rapides, la 4e fait plus mal.",
+     "when": "Au début d'un échange.",
+     "short": "4 attaques rapides."
+    },
+    "E": {
+     "simple": "Tu fonces dans une direction. Si tu touches un ennemi, tu peux refoncer à travers lui.",
+     "when": "Pour aller sur l'ennemi, puis repasser à travers lui.",
+     "short": "Fonce, puis refonce."
+    },
+    "R": {
+     "simple": "Toi et Skaarl chargez très loin vers une zone avec un bouclier. Tes alliés derrière toi courent plus vite.",
+     "when": "Pour aller sur un combat ou un ennemi loin. Tes alliés te suivent.",
+     "short": "Charge très loin."
+    }
+   },
+   "order": "AZEAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Kled est très fort au début : attaque avec <kbd>A</kbd> quand l'ennemi vient récolter."
+   },
+   "combo": "<kbd>A</kbd> (piège) → <kbd>E</kbd> → <kbd>Z</kbd> (attaques rapides) → <kbd>E</kbd> à travers lui.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3071,
+     3053,
+     6333
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3742,
+     6694
+    ],
+    "text": "Des objets de <b>dégâts</b> et de résistance : <b>Couperet noir</b>, <b>Gage de Sterak</b>, <b>Danse de la mort</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Kled peut tomber de Skaarl et devenir très faible.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>E</kbd> vers ta tour.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "<kbd>R</kbd> vers les ennemis : ton équipe te suit plus vite. Attaque le plus fragile."
+   }
+  }
+ }
+}

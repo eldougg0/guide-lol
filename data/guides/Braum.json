@@ -1,0 +1,79 @@
+{
+ "id": "Braum",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Braum, le cœur du Freljord",
+ "roles": {
+  "support": {
+   "intro": "Braum est un gros moustachu avec une porte en guise de bouclier. Il <b>bloque les projectiles</b> pour protéger ses alliés, saute vers eux, et étourdit les ennemis à force de les frapper.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques et celles de tes alliés sur une même cible remplissent un compteur. Au 4e coup, l'ennemi est <b>étourdi</b>.",
+     "when": "Tape l'ennemi en même temps que ton ADC : au bout de 4 coups, il est étourdi.",
+     "short": "4 coups ensemble = étourdi."
+    },
+    "A": {
+     "simple": "Tu lances une boule de glace en ligne droite : dégâts, ralentissement, et un coup pour ton passif.",
+     "when": "Pour commencer ton passif de loin, puis ton ADC et toi tapez la cible.",
+     "short": "Ralentit + compte pour le passif."
+    },
+    "Z": {
+     "simple": "Tu sautes vers un allié et tu deviens plus résistant, lui aussi.",
+     "when": "Pour aller protéger ton ADC quand il est attaqué, ou pour fuir vers un allié.",
+     "short": "Saute vers un allié."
+    },
+    "E": {
+     "simple": "Tu lèves ton bouclier vers une direction : il <b>bloque</b> les projectiles qui arrivent et tu prends moins de dégâts.",
+     "when": "Quand l'ennemi tire sur ton ADC : mets-toi devant lui avec <kbd>Z</kbd>, puis <kbd>E</kbd> face aux ennemis.",
+     "short": "Bloque les tirs ennemis."
+    },
+    "R": {
+     "simple": "Tu frappes le sol : une fissure en ligne droite <b>projette les ennemis en l'air</b> et laisse une zone qui ralentit.",
+     "when": "Sur plusieurs ennemis en ligne, ou pour arrêter un groupe qui fonce sur ton équipe.",
+     "short": "Fissure qui projette."
+    }
+   },
+   "order": "AEZAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Braum est un support simple et très protecteur.",
+   "planNotes": {
+    "1": "Tape l'ADC ennemi avec ton ADC : le passif l'étourdit au 4e coup."
+   },
+   "combo": "<kbd>A</kbd> → ton ADC et toi tapez → étourdi au 4e coup. Pour protéger : <kbd>Z</kbd> vers ton ADC puis <kbd>E</kbd> face aux ennemis.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     3190,
+     3109,
+     3050
+    ],
+    "boots": [
+     3111,
+     3047
+    ],
+    "extra": [
+     6665,
+     3075
+    ],
+    "text": "Ton objet de support, puis des objets de <b>tank</b> qui protègent ton équipe : <b>Médaillon de l'Iron Solari</b>, <b>Vœu du chevalier</b>."
+   },
+   "runes": "Gardien ou Répercussion : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Braum est fait pour ça : <b>protéger</b>. Mets-toi entre les ennemis et ton ADC.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste près de ton ADC."
+    ],
+    "late": [
+     "<kbd>Z</kbd> vers ton ADC, puis <kbd>E</kbd> face aux ennemis.",
+     "<kbd>R</kbd> pour projeter les poursuivants."
+    ],
+    "teamfight": "Reste devant ton ADC. <kbd>E</kbd> face aux ennemis qui tirent, <kbd>R</kbd> sur ceux qui foncent."
+   }
+  }
+ }
+}

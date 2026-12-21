@@ -1,0 +1,88 @@
+{
+ "id": "Ivern",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Ivern, l'aîné de la forêt",
+ "roles": {
+  "jungle": {
+   "intro": "Ivern est un homme-arbre gentil qui <b>ne tue pas les monstres</b> de la jungle : il les libère d'un geste. Il protège ses alliés avec un bouclier, attrape les ennemis avec une racine, et invoque un grand golem, Daisy.",
+   "spells": {
+    "P": {
+     "simple": "Tu ne tapes pas les camps : clique sur un camp pour faire pousser un arbre, puis tu le « libères » après quelques secondes et tu gagnes l'or et l'expérience. Tu peux laisser les buffs à un allié.",
+     "when": "Fais pousser tes camps, puis va aider une ligne pendant qu'ils poussent.",
+     "short": "Libère les camps sans les tuer."
+    },
+    "A": {
+     "simple": "Tu lances une racine en ligne droite : l'ennemi touché est <b>immobilisé</b>. Toi et tes alliés pouvez ensuite sauter jusqu'à lui en relançant le sort.",
+     "when": "Pour attraper un ennemi en gank. Ton allié peut aussi sauter dessus.",
+     "short": "Racine qui immobilise."
+    },
+    "Z": {
+     "simple": "Tu fais pousser un buisson : toi et tes alliés êtes cachés dedans, et tes attaques portent plus loin.",
+     "when": "Pour cacher ton équipe, ou pour donner la vue.",
+     "short": "Fait pousser un buisson."
+    },
+    "E": {
+     "simple": "Tu donnes un <b>bouclier</b> à un allié. Après un moment, il explose et ralentit les ennemis autour.",
+     "when": "Sur l'allié qui se bat (ton laner en gank, ton combattant en combat).",
+     "short": "Bouclier qui explose."
+    },
+    "R": {
+     "simple": "Tu invoques <b>Daisy</b>, un grand golem qui tape les ennemis. Sa 3e attaque projette en l'air.",
+     "when": "Au début d'un combat, envoie-la sur un ennemi (relance <kbd>R</kbd> pour la diriger).",
+     "short": "Invoque un golem."
+    }
+   },
+   "order": "EAZEEREAEARAAZZRZZ",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Ivern est très différent des autres junglers : il aide plus qu'il ne tue.",
+   "summoners": [
+    "SummonerSmite",
+    "SummonerFlash"
+   ],
+   "mapNotes": {
+    "1": "Clique sur le camp pour faire pousser un arbre. Libère-le après quelques secondes.",
+    "3": "Fais pousser les oiseaux, puis va plus loin pendant qu'ils poussent.",
+    "7": "<kbd>A</kbd> pour immobiliser le crabe."
+   },
+   "planNotes": {
+    "1": "Ton premier tour de jungle est très rapide : fais pousser tous tes camps, puis va aider une ligne avec <kbd>A</kbd> + <kbd>E</kbd>.",
+    "4": "Ivern aide toute l'équipe : donne tes buffs à ton mid ou ton ADC en libérant le camp près d'eux."
+   },
+   "combo": "<kbd>A</kbd> (racine) → ton allié saute dessus → <kbd>E</kbd> (bouclier) sur ton allié → <kbd>R</kbd> (Daisy) sur l'ennemi.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     6617,
+     3107,
+     3504
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3222,
+     4005
+    ],
+    "text": "Des objets de <b>soutien</b> : <b>Renouveau de pierre-lune</b>, <b>Rédemption</b>, <b>Encensoir ardent</b>."
+   },
+   "runes": "Invocation : Aery ou Gardien : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Ivern ne fait presque pas de dégâts. Il ne doit jamais se battre seul.",
+    "avoid": [
+     "Reste près de tes alliés.",
+     "Ne va pas chez l'ennemi sans ton équipe."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour te cacher dans un buisson.",
+     "<kbd>A</kbd> pour immobiliser le poursuivant, Flash si besoin."
+    ],
+    "teamfight": "Reste derrière ton équipe. Bouclier sur le plus menacé, racine sur l'ennemi qui fonce, et Daisy au milieu."
+   }
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "Morgana",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Morgana, l'ange déchu",
+ "roles": {
+  "support": {
+   "intro": "Morgana est un ange déchu. Elle <b>immobilise très longtemps</b> avec sa sphère noire, protège un allié avec un bouclier qui <b>bloque tous les contrôles</b>, et son ultime enchaîne les ennemis autour d'elle.",
+   "spells": {
+    "P": {
+     "simple": "Tes sorts te soignent un peu quand ils blessent des champions.",
+     "when": "Automatique.",
+     "short": "Auto : sorts qui soignent."
+    },
+    "A": {
+     "simple": "Une sphère noire en ligne qui <b>immobilise très longtemps</b> le premier ennemi touché.",
+     "when": "Sur l'ADC ennemi ou un poursuivant. Les sbires la bloquent.",
+     "short": "Immobilise longtemps."
+    },
+    "Z": {
+     "simple": "Une zone d'ombre qui blesse les ennemis.",
+     "when": "Sur l'ennemi immobilisé.",
+     "short": "Zone d'ombre."
+    },
+    "E": {
+     "simple": "Un bouclier sur un allié : il bloque les dégâts magiques et <b>tous les contrôles</b>.",
+     "when": "Sur ton ADC quand un ennemi va lancer un étourdissement ou un grappin sur lui.",
+     "short": "Bouclier anti-contrôle."
+    },
+    "R": {
+     "simple": "Tu t'enchaînes aux ennemis autour. Si les chaînes ne sont pas cassées, ils sont <b>étourdis</b>.",
+     "when": "Au milieu de plusieurs ennemis, puis reste près d'eux.",
+     "short": "Chaînes qui étourdissent."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Morgana est une support simple et très solide.",
+   "planNotes": {
+    "1": "Cache-toi dans le buisson et attrape l'ADC ennemi avec <kbd>A</kbd>."
+   },
+   "combo": "<kbd>A</kbd> (immobilisé) → <kbd>Z</kbd> sous lui → ton ADC tape. Protège ton ADC avec <kbd>E</kbd>.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6653,
+     3157,
+     3165
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3089,
+     3222
+    ],
+    "text": "Ton objet de support, puis des objets de <b>puissance</b> : <b>Tourment de Liandry</b>, <b>Sablier de Zhonya</b>."
+   },
+   "runes": "Comète arcanique ou Gardien : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Morgana arrête les poursuivants et protège son ADC des contrôles.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Garde ton <kbd>E</kbd> pour ton ADC."
+    ],
+    "late": [
+     "<kbd>A</kbd> sur le poursuivant.",
+     "<kbd>E</kbd> sur ton ADC pour qu'il ne soit pas contrôlé."
+    ],
+    "teamfight": "Garde <kbd>E</kbd> pour protéger ton tireur. <kbd>A</kbd> sur l'ennemi qui fonce."
+   }
+  }
+ }
+}

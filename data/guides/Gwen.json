@@ -1,0 +1,154 @@
+{
+ "id": "Gwen",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Gwen, la couturière sacrée",
+ "roles": {
+  "top": {
+   "intro": "Gwen est une poupée magique armée de ciseaux géants. Elle coupe ses ennemis en rafale, et sa <b>brume</b> la rend intouchable pour ceux qui sont dehors.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques font des dégâts magiques en plus selon la vie de la cible, et te soignent sur les champions.",
+     "when": "Automatique : reste collée à l'ennemi et tape-le.",
+     "short": "Auto : dégâts + soin."
+    },
+    "A": {
+     "simple": "Tes attaques remplissent un compteur. Puis tu coupes jusqu'à 6 fois dans un éventail. Le <b>centre</b> fait des dégâts bruts (ils ignorent la résistance).",
+     "when": "Quand le compteur est plein (4), coupe avec l'ennemi au <b>centre</b> de ton éventail.",
+     "short": "Compteur plein : ennemi au centre."
+    },
+    "Z": {
+     "simple": "Une brume apparaît autour de toi. Les ennemis <b>dehors</b> ne peuvent pas te cibler.",
+     "when": "Contre un tireur ou un mage qui te tape de loin, ou contre une tour.",
+     "short": "Brume : intouchable de loin."
+    },
+    "E": {
+     "simple": "Une petite ruée, puis tes attaques sont plus rapides et portent plus loin.",
+     "when": "Pour coller à l'ennemi et taper vite.",
+     "short": "Ruée + attaques rapides."
+    },
+    "R": {
+     "simple": "Tu lances une aiguille qui ralentit. Tu peux la relancer 2 fois, avec plus d'aiguilles à chaque fois.",
+     "when": "Au début d'un combat, puis relance pendant que tu coupes.",
+     "short": "Aiguilles, 3 lancers."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Gwen est faible au tout début : récolte tes sbires avec ton <kbd>A</kbd> chargé.",
+    "7": "En fin de partie, Gwen est très forte : sa brume la protège des tireurs."
+   },
+   "combo": "<kbd>E</kbd> sur l'ennemi → attaques → <kbd>A</kbd> (centre) → <kbd>Z</kbd> si on te tape de loin. Au niveau 6, commence par <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     4633,
+     3115,
+     3157
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3089,
+     3065
+    ],
+    "text": "Des objets de <b>puissance</b> et de vitesse d'attaque : <b>Créateur de failles</b>, <b>Dent de Nashor</b>, <b>Sablier de Zhonya</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Gwen est forte contre ceux qui tapent de loin (brume), mais faible si on la bloque.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour devenir intouchable de loin, puis <kbd>E</kbd> vers ta tour.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Attends que les ennemis lancent leurs contrôles, puis va couper les plus proches. <kbd>Z</kbd> contre les tireurs."
+   }
+  },
+  "jungle": {
+   "intro": "Gwen est une poupée magique armée de ciseaux géants. En jungle, elle tue ses camps vite avec ses coupes, et sa brume la protège dans les combats.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques font des dégâts magiques en plus selon la vie de la cible, et te soignent sur les champions.",
+     "when": "Automatique : reste collée à l'ennemi et tape-le.",
+     "short": "Auto : dégâts + soin."
+    },
+    "A": {
+     "simple": "Tes attaques remplissent un compteur. Puis tu coupes jusqu'à 6 fois dans un éventail. Le <b>centre</b> fait des dégâts bruts (ils ignorent la résistance).",
+     "when": "Quand le compteur est plein (4), coupe avec l'ennemi au <b>centre</b> de ton éventail.",
+     "short": "Compteur plein : ennemi au centre."
+    },
+    "Z": {
+     "simple": "Une brume apparaît autour de toi. Les ennemis <b>dehors</b> ne peuvent pas te cibler.",
+     "when": "Contre un tireur ou un mage qui te tape de loin, ou contre une tour.",
+     "short": "Brume : intouchable de loin."
+    },
+    "E": {
+     "simple": "Une petite ruée, puis tes attaques sont plus rapides et portent plus loin.",
+     "when": "Pour coller à l'ennemi et taper vite.",
+     "short": "Ruée + attaques rapides."
+    },
+    "R": {
+     "simple": "Tu lances une aiguille qui ralentit. Tu peux la relancer 2 fois, avec plus d'aiguilles à chaque fois.",
+     "when": "Au début d'un combat, puis relance pendant que tu coupes.",
+     "short": "Aiguilles, 3 lancers."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "mapNotes": {
+    "1": "Attaques, puis <kbd>A</kbd> chargé au centre.",
+    "3": "<kbd>A</kbd> sur tout le groupe.",
+    "7": "<kbd>R</kbd> pas encore dispo : <kbd>E</kbd> pour le rattraper."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>E</kbd>, attaques, <kbd>A</kbd> quand le compteur est plein."
+   },
+   "combo": "<kbd>E</kbd> sur l'ennemi → attaques → <kbd>A</kbd> → <kbd>Z</kbd>. Au niveau 6, commence par <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     4633,
+     3115,
+     3157
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3089,
+     3065
+    ],
+    "text": "Des objets de <b>puissance</b> et de vitesse d'attaque : <b>Créateur de failles</b>, <b>Dent de Nashor</b>, <b>Sablier de Zhonya</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Gwen est forte contre ceux qui tapent de loin, mais faible si on la bloque.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "En fin de partie, reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>Z</kbd>, puis <kbd>E</kbd> pour t'éloigner.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Attends les contrôles ennemis, puis coupe les plus proches. <kbd>Z</kbd> contre les tireurs."
+   }
+  }
+ }
+}

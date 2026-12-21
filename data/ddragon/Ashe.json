@@ -1,0 +1,56 @@
+{
+ "id": "Ashe",
+ "key": "22",
+ "name": "Ashe",
+ "title": "Archère de givre",
+ "tags": [
+  "Marksman",
+  "Support"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Ashe_0.jpg",
+ "loading": "img/loading/Ashe_0.jpg",
+ "passive": {
+  "name": "Tir givrant",
+  "desc": "Les attaques d'Ashe ralentissent ses cibles et infligent des dégâts supplémentaires aux cibles affectées. Les coups critiques d'Ashe n'infligent pas de dégâts supplémentaires, mais ils appliquent un ralentissement renforcé.",
+  "img": "img/passive/Ashe_P.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "AsheQ",
+   "name": "Concentration du ranger",
+   "desc": "Ashe génère des effets Concentration quand elle attaque. Une fois le maximum d'effets Concentration atteint, Ashe peut lancer Concentration du ranger pour consommer tous les effets, ce qui augmente temporairement sa vitesse d'attaque et transforme son attaque de base en une puissante volée de flèches pendant la durée de la compétence.",
+   "cooldown": "0",
+   "cost": "30",
+   "img": "img/spell/AsheQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "Volley",
+   "name": "Salve",
+   "desc": "Ashe tire des flèches dans une zone conique pour infliger plus de dégâts. Elle applique aussi Tir givrant.",
+   "cooldown": "18/14.5/11/7.5/4",
+   "cost": "75/70/65/60/55",
+   "img": "img/spell/Volley.png"
+  },
+  {
+   "key": "E",
+   "id": "AsheSpiritOfTheHawk",
+   "name": "Rapace",
+   "desc": "Ashe envoie son faucon en reconnaissance à n'importe quel endroit de la carte.",
+   "cooldown": "5",
+   "cost": "0",
+   "img": "img/spell/AsheSpiritOfTheHawk.png"
+  },
+  {
+   "key": "R",
+   "id": "EnchantedCrystalArrow",
+   "name": "Flèche de cristal enchantée",
+   "desc": "Ashe tire un trait de glace en ligne droite. Si la flèche touche un champion ennemi, elle le blesse et l'étourdit, la durée de l'étourdissement augmentant avec la distance parcourue par la flèche. De plus, les unités ennemies proches subissent des dégâts et sont ralenties.",
+   "cooldown": "100/80/60",
+   "cost": "100",
+   "img": "img/spell/EnchantedCrystalArrow.png"
+  }
+ ]
+}

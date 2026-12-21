@@ -1,0 +1,56 @@
+{
+ "id": "Orianna",
+ "key": "61",
+ "name": "Orianna",
+ "title": "Demoiselle mécanique",
+ "tags": [
+  "Mage",
+  "Support"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Orianna_0.jpg",
+ "loading": "img/loading/Orianna_0.jpg",
+ "passive": {
+  "name": "Remontoir",
+  "desc": "Les attaques d'Orianna infligent des dégâts magiques supplémentaires. Plus Orianna attaque la même cible, plus les dégâts sont importants.",
+  "img": "img/passive/OriannaPassive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "OrianaIzunaCommand",
+   "name": "Ordre : Attaque",
+   "desc": "Orianna ordonne à sa sphère de voler vers une zone cible, infligeant des dégâts magiques aux cibles sur son passage (les dégâts diminuent à chaque cible supplémentaire). La sphère reste ensuite dans la zone cible.",
+   "cooldown": "7/6/5/4/3",
+   "cost": "35",
+   "img": "img/spell/OrianaIzunaCommand.png"
+  },
+  {
+   "key": "Z",
+   "id": "OrianaDissonanceCommand",
+   "name": "Ordre : Dissonance",
+   "desc": "Orianna ordonne à sa sphère d'émettre une impulsion énergétique, infligeant des dégâts magiques autour de la sphère. Cela crée une zone qui accélère les alliés et ralentit les ennemis.",
+   "cooldown": "7",
+   "cost": "60/65/70/75/80",
+   "img": "img/spell/OrianaDissonanceCommand.png"
+  },
+  {
+   "key": "E",
+   "id": "OrianaRedactCommand",
+   "name": "Ordre : Protection",
+   "desc": "Orianna ordonne à sa sphère d'aller se fixer sur un champion allié pour lui octroyer un bouclier, infligeant des dégâts magiques aux ennemis sur son passage. La sphère augmente aussi l'armure et la résistance magique du champion sur lequel elle est fixée.",
+   "cooldown": "9",
+   "cost": "60",
+   "img": "img/spell/OrianaRedactCommand.png"
+  },
+  {
+   "key": "R",
+   "id": "OrianaDetonateCommand",
+   "name": "Ordre : Onde de choc",
+   "desc": "Orianna ordonne à sa sphère d'émettre une onde de choc, infligeant des dégâts magiques et projetant les ennemis proches vers la sphère après un bref délai.",
+   "cooldown": "110/95/80",
+   "cost": "100",
+   "img": "img/spell/OrianaDetonateCommand.png"
+  }
+ ]
+}

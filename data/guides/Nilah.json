@@ -1,0 +1,78 @@
+{
+ "id": "Nilah",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Nilah, la joie déchaînée",
+ "roles": {
+  "adc": {
+   "intro": "Nilah est une tireuse <b>au corps à corps</b> avec un fouet-lame. Elle doit aller près de l'ennemi, mais esquive <b>toutes les attaques</b> avec son <kbd>Z</kbd>, et son ultime attire les ennemis autour d'elle.",
+   "spells": {
+    "P": {
+     "simple": "Tu gagnes plus d'expérience avec les sbires, et les soins et boucliers de tes alliés sont plus forts sur toi.",
+     "when": "Joue avec un support qui soigne ou protège.",
+     "short": "Auto : boucliers et soins plus forts."
+    },
+    "A": {
+     "simple": "Un coup de fouet en ligne. Ensuite, tes attaques portent plus loin un instant.",
+     "when": "Sur l'ennemi ou la vague.",
+     "short": "Coup de fouet."
+    },
+    "Z": {
+     "simple": "Tu <b>esquives toutes les attaques</b> et cours plus vite quelques secondes. Les alliés que tu touches aussi.",
+     "when": "Contre un tireur ennemi qui te tape.",
+     "short": "Esquive les attaques."
+    },
+    "E": {
+     "simple": "Tu fonces vers une cible en blessant ceux sur ton passage. 2 charges.",
+     "when": "Pour aller sur l'ennemi ou fuir sur un sbire.",
+     "short": "Ruée vers une cible."
+    },
+    "R": {
+     "simple": "Tu fais tourner ton fouet : dégâts autour, puis tu <b>attires</b> les ennemis vers toi.",
+     "when": "Au milieu de plusieurs ennemis.",
+     "short": "Tourne puis attire."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Nilah est une tireuse de près : elle doit bien choisir quand foncer.",
+   "planNotes": {
+    "1": "Nilah est faible au début : récolte, et attaque quand ton support attrape quelqu'un."
+   },
+   "combo": "<kbd>E</kbd> sur l'ennemi → <kbd>Z</kbd> → <kbd>A</kbd> → attaques. Au niveau 6 : <kbd>R</kbd> au milieu.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3032,
+     3031,
+     6675
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3072,
+     3026
+    ],
+    "text": "Des objets de <b>dégâts</b> et de <b>coups critiques</b> : <b>Flèches des Yun Tal</b>, <b>Lame d'infini</b>, <b>Tremblelame navori</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Nilah est fragile mais très mobile.",
+    "avoid": [
+     "Reste près de ton support.",
+     "Garde <kbd>E</kbd> pour fuir."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur un sbire loin des ennemis.",
+     "<kbd>Z</kbd> pour esquiver les attaques."
+    ],
+    "teamfight": "Attends que ton équipe commence, puis <kbd>E</kbd> sur les ennemis et <kbd>R</kbd>."
+   }
+  }
+ }
+}

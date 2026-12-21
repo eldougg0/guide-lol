@@ -1,0 +1,56 @@
+{
+ "id": "Ivern",
+ "key": "427",
+ "name": "Ivern",
+ "title": "Aîné de la forêt",
+ "tags": [
+  "Support",
+  "Mage"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Ivern_0.jpg",
+ "loading": "img/loading/Ivern_0.jpg",
+ "passive": {
+  "name": "Ami de la forêt",
+  "desc": "Ivern ne peut pas attaquer ou être attaqué par les monstres non épiques. Ivern peut créer des bosquets magiques qui se développent progressivement sur les camps de monstres. Quand le bosquet est pleinement développé, Ivern peut libérer les monstres pour recevoir des PO et de l'expérience.",
+  "img": "img/passive/IvernP.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "IvernQ",
+   "name": "Enracinement",
+   "desc": "Ivern projette une racine, infligeant des dégâts et immobilisant les cibles ennemies touchées. Les alliés d'Ivern peuvent foncer vers la cible immobilisée.",
+   "cooldown": "14/13/12/11/10",
+   "cost": "60",
+   "img": "img/spell/IvernQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "IvernW",
+   "name": "Main verte",
+   "desc": "Dans les hautes herbes, les attaques d'Ivern et de ses alliés proches infligent des dégâts magiques supplémentaires. Ivern peut activer cette compétence pour créer une parcelle d'herbes hautes.",
+   "cooldown": "0.5",
+   "cost": "30",
+   "img": "img/spell/IvernW.png"
+  },
+  {
+   "key": "E",
+   "id": "IvernE",
+   "name": "Graine à retardement",
+   "desc": "Ivern offre à un allié un bouclier qui explose après un court instant, ralentissant et blessant les ennemis. Le bouclier se réinitialise s'il ne touche aucun ennemi.",
+   "cooldown": "11/10/9/8/7",
+   "cost": "70",
+   "img": "img/spell/IvernE.png"
+  },
+  {
+   "key": "R",
+   "id": "IvernR",
+   "name": "Marguerite !",
+   "desc": "Ivern invoque son amie Marguerite, une sentinelle, pour qu'elle combatte à ses côtés. Relancez la compétence pour ordonner à Marguerite d'attaquer ou de se déplacer.",
+   "cooldown": "140/130/120",
+   "cost": "100",
+   "img": "img/spell/IvernR.png"
+  }
+ ]
+}

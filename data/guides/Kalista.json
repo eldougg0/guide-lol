@@ -1,0 +1,79 @@
+{
+ "id": "Kalista",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Kalista, la lance de la vengeance",
+ "roles": {
+  "adc": {
+   "intro": "Kalista est un spectre vengeur qui lance des lances. Elle <b>saute un peu après chaque attaque</b>, plante des lances dans ses ennemis, puis les arrache pour de gros dégâts. Elle choisit un allié « lié » qu'elle peut sauver.",
+   "spells": {
+    "P": {
+     "simple": "Après chaque attaque, tu fais un petit saut dans la direction où tu as cliqué. Tes attaques plantent des lances dans la cible.",
+     "when": "Attaque, puis clique pour sauter : tu peux taper en reculant.",
+     "short": "Saute après chaque attaque."
+    },
+    "A": {
+     "simple": "Une lance en ligne droite. Si elle tue la cible, elle continue et transfère les lances plantées.",
+     "when": "Sur l'ennemi, ou sur des sbires presque morts.",
+     "short": "Lance qui traverse les morts."
+    },
+    "Z": {
+     "simple": "Tu envoies une sentinelle qui part en ligne et donne la vue. Passif : toi et ton allié lié faites plus de dégâts sur la même cible.",
+     "when": "Envoie-la dans la rivière ou au Dragon pour voir.",
+     "short": "Sentinelle qui donne la vue."
+    },
+    "E": {
+     "simple": "Tu arraches toutes tes lances plantées : gros dégâts et ralenti. Si la cible meurt, le sort se recharge.",
+     "when": "Quand l'ennemi a beaucoup de lances, ou pour achever un sbire ou un monstre (Dragon).",
+     "short": "Arrache les lances."
+    },
+    "R": {
+     "simple": "Tu attires ton allié lié vers toi (il est intouchable). Il peut ensuite sauter sur une zone et <b>projeter</b> les ennemis.",
+     "when": "Pour sauver ton support s'il est en danger, ou pour qu'il saute sur les ennemis.",
+     "short": "Ramène ton allié."
+    }
+   },
+   "order": "EAZEEREAEARAAZZRZZ",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Kalista est une championne difficile, à cause de ses sauts.",
+   "planNotes": {
+    "1": "Au début, Kalista te demande de choisir un allié lié : choisis ton support (va le voir dans la base et clique sur l'objet).",
+    "2": "Kalista est très forte au niveau 2 : attaque avec ton support."
+   },
+   "combo": "Attaques en sautant → <kbd>A</kbd> → <kbd>E</kbd> (arrache les lances). Au niveau 6 : <kbd>R</kbd> pour sauver ton support.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3153,
+     3124,
+     3085
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3036,
+     3026
+    ],
+    "text": "Des objets de <b>vitesse d'attaque</b> et de dégâts : <b>Lame du roi déchu</b>, <b>Lame enragée de Guinsoo</b>, <b>Ouragan de Runaan</b>."
+   },
+   "runes": "Tempo mortel ou Attaque soutenue : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Kalista peut fuir en tapant et en sautant.",
+    "avoid": [
+     "Reste derrière ton support.",
+     "Ne t'avance pas seule."
+    ],
+    "late": [
+     "Attaque un sbire et clique en arrière pour sauter loin.",
+     "Flash et Soins si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe et tape en sautant. <kbd>R</kbd> pour sauver ton support ou l'envoyer au milieu."
+   }
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "id": "Ambessa",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Ambessa, la matriarche de guerre",
+ "roles": {
+  "top": {
+   "intro": "Ambessa est une générale de Noxus avec deux lames-chiens. Après chaque sort, elle fait un petit bond : elle est toujours en mouvement. Son ultime téléporte et cloue au sol un ennemi.",
+   "spells": {
+    "P": {
+     "simple": "Après chaque sort, un clic de déplacement ou d'attaque te fait faire un petit bond, et ta prochaine attaque est renforcée.",
+     "when": "Après chaque sort, clique sur l'ennemi pour bondir vers lui et taper fort. C'est la base de tes combos.",
+     "short": "Sort, puis petit bond + attaque."
+    },
+    "A": {
+     "simple": "Deux coups qui s'enchaînent : un coup en demi-cercle, puis un coup en ligne droite. Touche l'ennemi avec le bout des lames pour plus de dégâts.",
+     "when": "Dans les échanges, en enchaînant les deux coups. Le bout des lames fait plus mal.",
+     "short": "2 coups : demi-cercle puis ligne."
+    },
+    "Z": {
+     "simple": "Tu gagnes un bouclier et tu te protèges un instant, puis tu frappes le sol autour de toi. Si tu bloques des dégâts d'un champion, la frappe est plus forte.",
+     "when": "Quand l'ennemi lance son combo sur toi : tu bloques, puis tu ripostes.",
+     "short": "Bloque son combo, puis riposte."
+    },
+    "E": {
+     "simple": "Tu fais tourner tes lames autour de toi : dégâts et ralentissement.",
+     "when": "Au contact d'un ennemi pour le ralentir, et sur les vagues de sbires.",
+     "short": "Tourne : dégâts + ralenti."
+    },
+    "R": {
+     "simple": "Tu te téléportes sur l'ennemi le plus éloigné dans une ligne. Il est cloué au sol, puis tu l'écrases au sol.",
+     "when": "Pour attraper un ennemi fragile (mage, tireur) au fond du combat, ou un ennemi qui fuit.",
+     "short": "Téléporte sur le plus loin et cloue-le."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Ambessa demande un peu d'habitude : entraîne-toi à enchaîner sort + petit bond dans l'outil d'entraînement.",
+   "planNotes": {
+    "1": "Dans les échanges, enchaîne toujours un sort puis un clic sur l'ennemi : le petit bond rend ton attaque plus forte."
+   },
+   "combo": "<kbd>E</kbd> → bond + attaque → <kbd>A</kbd> (coup 1) → bond → <kbd>A</kbd> (coup 2) → <kbd>Z</kbd> s'il riposte. Au niveau 6, commence par <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     6698,
+     6610,
+     3053
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3071,
+     3026
+    ],
+    "text": "Des objets de <b>dégâts d'attaque</b> et de résistance : <b>Hydre profane</b> d'abord, puis <b>Ciel éventré</b> et <b>Gage de Sterak</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Ambessa bouge beaucoup, mais elle ne peut pas fuir loin. À 2 contre 1, elle perd.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas jusqu'à la tour ennemie sans savoir où est le jungler."
+    ],
+    "late": [
+     "Utilise les petits bonds après tes sorts pour reculer vers ta tour.",
+     "<kbd>Z</kbd> pour bloquer leurs dégâts, Flash si tu vas mourir."
+    ],
+    "teamfight": "Attends que les ennemis utilisent leurs contrôles, puis <kbd>R</kbd> sur un ennemi fragile au fond."
+   }
+  }
+ }
+}

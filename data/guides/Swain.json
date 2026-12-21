@@ -1,0 +1,221 @@
+{
+ "id": "Swain",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Swain, le grand général de Noxus",
+ "roles": {
+  "mid": {
+   "intro": "Swain est un général noxien accompagné de <b>corbeaux</b>. Il lance des éclairs en éventail, ouvre un œil géant qui ralentit de très loin, et <b>attrape</b> les ennemis pour les ramener vers lui. Son ultime le transforme en <b>démon</b> qui aspire la vie de tous les ennemis autour.",
+   "spells": {
+    "P": {
+     "simple": "Tes corbeaux ramassent des fragments d'âme sur les ennemis : tu te soignes et gagnes de la vie <b>pour toujours</b>. Tu peux aussi <b>tirer</b> vers toi un ennemi immobilisé en cliquant dessus.",
+     "when": "Après ton <kbd>E</kbd>, clique sur l'ennemi immobilisé pour le tirer vers toi.",
+     "short": "Âmes + tire les immobilisés."
+    },
+    "A": {
+     "simple": "Des éclairs en éventail qui traversent les ennemis. Plus un ennemi prend d'éclairs, plus ça fait mal.",
+     "when": "Collé à l'ennemi : tous les éclairs le touchent. Aussi sur les vagues.",
+     "short": "Éclairs : fort de près."
+    },
+    "Z": {
+     "simple": "Un œil démoniaque s'ouvre très loin après un délai : dégâts, ralenti, et tu vois les ennemis touchés.",
+     "when": "Sur un ennemi immobilisé, ou pour voir dans un buisson lointain.",
+     "short": "Œil lointain qui ralentit."
+    },
+    "E": {
+     "simple": "Une vague part, puis <b>revient</b> vers toi : les ennemis touchés au retour sont <b>immobilisés</b>.",
+     "when": "Vise derrière l'ennemi : la vague le touche en revenant.",
+     "short": "Vague qui revient et immobilise."
+    },
+    "R": {
+     "simple": "Tu deviens un démon : tu aspires la vie des ennemis autour et te soignes. Ensuite, tu peux lancer une grosse explosion qui ralentit.",
+     "when": "Au milieu des ennemis, pendant un long combat.",
+     "short": "Démon qui aspire la vie."
+    }
+   },
+   "order": "EAZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>E</kbd> au niveau 1, puis <kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Swain est solide et pas trop difficile. Il aime les combats longs, au milieu des ennemis.",
+   "planNotes": {
+    "1": "Tue les vagues avec <kbd>A</kbd> et tape l'ennemi quand il vient récolter.",
+    "6": "Au niveau 6, Swain gagne la plupart des combats longs : reste au milieu avec ton <kbd>R</kbd>."
+   },
+   "combo": "<kbd>E</kbd> (immobilisé au retour) → clique sur lui pour le tirer → <kbd>A</kbd> de près → <kbd>Z</kbd>. Au niveau 6 : <kbd>R</kbd> au milieu.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6653,
+     3116,
+     3157
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3089,
+     3065
+    ],
+    "text": "Des objets de <b>puissance</b> et de vie : <b>Tourment de Liandry</b>, <b>Sceptre de Rylai</b>, <b>Sablier de Zhonya</b>."
+   },
+   "runes": "Conquérant ou Électrocution : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Swain n'a pas de saut, mais il est solide et se soigne.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne t'avance pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur le poursuivant pour l'immobiliser.",
+     "<kbd>R</kbd> pour te soigner, Flash si besoin."
+    ],
+    "teamfight": "Entre dans le combat avec ton <kbd>R</kbd> : plus il y a d'ennemis autour, plus tu te soignes."
+   }
+  },
+  "support": {
+   "intro": "Swain est un général noxien avec des corbeaux. En support, il attrape l'ADC ennemi avec sa vague, le tire vers son ADC, et devient un démon solide pendant les combats.",
+   "spells": {
+    "P": {
+     "simple": "Tes corbeaux ramassent des fragments d'âme sur les ennemis : tu te soignes et gagnes de la vie <b>pour toujours</b>. Tu peux aussi <b>tirer</b> vers toi un ennemi immobilisé en cliquant dessus.",
+     "when": "Après ton <kbd>E</kbd>, clique sur l'ennemi immobilisé pour le tirer vers toi.",
+     "short": "Âmes + tire les immobilisés."
+    },
+    "A": {
+     "simple": "Des éclairs en éventail qui traversent les ennemis. Plus un ennemi prend d'éclairs, plus ça fait mal.",
+     "when": "Collé à l'ennemi : tous les éclairs le touchent. Aussi sur les vagues.",
+     "short": "Éclairs : fort de près."
+    },
+    "Z": {
+     "simple": "Un œil démoniaque s'ouvre très loin après un délai : dégâts, ralenti, et tu vois les ennemis touchés.",
+     "when": "Sur un ennemi immobilisé, ou pour voir dans un buisson lointain.",
+     "short": "Œil lointain qui ralentit."
+    },
+    "E": {
+     "simple": "Une vague part, puis <b>revient</b> vers toi : les ennemis touchés au retour sont <b>immobilisés</b>.",
+     "when": "Vise derrière l'ennemi : la vague le touche en revenant.",
+     "short": "Vague qui revient et immobilise."
+    },
+    "R": {
+     "simple": "Tu deviens un démon : tu aspires la vie des ennemis autour et te soignes. Ensuite, tu peux lancer une grosse explosion qui ralentit.",
+     "when": "Au milieu des ennemis, pendant un long combat.",
+     "short": "Démon qui aspire la vie."
+    }
+   },
+   "order": "EAZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>E</kbd> au niveau 1, puis <kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Ne tue pas les sbires avec <kbd>A</kbd> : vise l'ADC ennemi avec <kbd>E</kbd>."
+   },
+   "combo": "<kbd>E</kbd> sur l'ADC ennemi (immobilisé) → clique pour le tirer vers ton ADC → <kbd>Z</kbd>.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6653,
+     3116,
+     3157
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3065,
+     3089
+    ],
+    "text": "Ton objet de support, puis des objets de <b>puissance</b> et de vie : <b>Tourment de Liandry</b>, <b>Sceptre de Rylai</b>."
+   },
+   "runes": "Conquérant ou Gardien : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Swain est solide : il peut prendre les coups pour son ADC.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste près de ton ADC."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur le poursuivant.",
+     "<kbd>R</kbd> pour te soigner."
+    ],
+    "teamfight": "<kbd>E</kbd> sur l'ennemi qui fonce sur ton ADC, puis <kbd>R</kbd> au milieu."
+   }
+  },
+  "adc": {
+   "intro": "Swain est un général noxien avec des corbeaux. En bas, il joue comme un mage solide : il tue les vagues, attrape l'ADC ennemi et se soigne énormément en combat.",
+   "spells": {
+    "P": {
+     "simple": "Tes corbeaux ramassent des fragments d'âme sur les ennemis : tu te soignes et gagnes de la vie <b>pour toujours</b>. Tu peux aussi <b>tirer</b> vers toi un ennemi immobilisé en cliquant dessus.",
+     "when": "Après ton <kbd>E</kbd>, clique sur l'ennemi immobilisé pour le tirer vers toi.",
+     "short": "Âmes + tire les immobilisés."
+    },
+    "A": {
+     "simple": "Des éclairs en éventail qui traversent les ennemis. Plus un ennemi prend d'éclairs, plus ça fait mal.",
+     "when": "Collé à l'ennemi : tous les éclairs le touchent. Aussi sur les vagues.",
+     "short": "Éclairs : fort de près."
+    },
+    "Z": {
+     "simple": "Un œil démoniaque s'ouvre très loin après un délai : dégâts, ralenti, et tu vois les ennemis touchés.",
+     "when": "Sur un ennemi immobilisé, ou pour voir dans un buisson lointain.",
+     "short": "Œil lointain qui ralentit."
+    },
+    "E": {
+     "simple": "Une vague part, puis <b>revient</b> vers toi : les ennemis touchés au retour sont <b>immobilisés</b>.",
+     "when": "Vise derrière l'ennemi : la vague le touche en revenant.",
+     "short": "Vague qui revient et immobilise."
+    },
+    "R": {
+     "simple": "Tu deviens un démon : tu aspires la vie des ennemis autour et te soignes. Ensuite, tu peux lancer une grosse explosion qui ralentit.",
+     "when": "Au milieu des ennemis, pendant un long combat.",
+     "short": "Démon qui aspire la vie."
+    }
+   },
+   "order": "EAZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>E</kbd> au niveau 1, puis <kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerHeal"
+   ],
+   "planNotes": {
+    "1": "Tue les vagues avec <kbd>A</kbd>, et attrape l'ADC ennemi avec <kbd>E</kbd> quand ton support attaque."
+   },
+   "combo": "<kbd>E</kbd> → clique pour le tirer → <kbd>A</kbd> → <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6653,
+     3116,
+     3157
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3089,
+     3065
+    ],
+    "text": "Des objets de <b>puissance</b> et de vie : <b>Tourment de Liandry</b>, <b>Sceptre de Rylai</b>."
+   },
+   "runes": "Conquérant ou Électrocution : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Swain est solide mais lent.",
+    "avoid": [
+     "Reste près de ton support.",
+     "Ne t'avance pas seul."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur le poursuivant.",
+     "<kbd>R</kbd> pour te soigner."
+    ],
+    "teamfight": "Entre avec <kbd>R</kbd> quand les ennemis sont groupés."
+   }
+  }
+ }
+}

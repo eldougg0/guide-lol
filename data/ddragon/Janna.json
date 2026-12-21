@@ -1,0 +1,56 @@
+{
+ "id": "Janna",
+ "key": "40",
+ "name": "Janna",
+ "title": "Avatar de l'air",
+ "tags": [
+  "Support",
+  "Mage"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Janna_0.jpg",
+ "loading": "img/loading/Janna_0.jpg",
+ "passive": {
+  "name": "Zéphyr",
+  "desc": "Les alliés de Janna gagnent de la vitesse de déplacement quand ils se dirigent vers elle. Les dégâts à l'impact de Janna et Alizé infligent des dégâts magiques supplémentaires équivalents à une partie de sa vitesse de déplacement bonus.",
+  "img": "img/passive/JannaP.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "HowlingGale",
+   "name": "Vent hurlant",
+   "desc": "En modifiant localement la pression et la température, Janna peut créer une petite tornade qui croît en taille avec le temps. Elle peut activer une nouvelle fois le sort pour libérer la tornade. Elle fonce alors dans la direction de l'invocation, projetant en l'air les ennemis sur son passage et leur infligeant des dégâts.",
+   "cooldown": "14",
+   "cost": "90/95/100/105/110",
+   "img": "img/spell/HowlingGale.png"
+  },
+  {
+   "key": "Z",
+   "id": "SowTheWind",
+   "name": "Alizé",
+   "desc": "Janna invoque un élémentaire d'air qui, passivement, augmente sa vitesse de déplacement et lui permet de traverser les unités. Elle peut aussi activer cette compétence pour infliger des dégâts et réduire la vitesse de déplacement d'un ennemi.",
+   "cooldown": "8/7.5/7/6.5/6",
+   "cost": "50/55/60/65/70",
+   "img": "img/spell/SowTheWind.png"
+  },
+  {
+   "key": "E",
+   "id": "EyeOfTheStorm",
+   "name": "Œil du cyclone",
+   "desc": "Janna invoque une tempête défensive qui protège un champion allié ou une tourelle alliée contre les dégâts et qui augmente ses dégâts d'attaque.",
+   "cooldown": "16/15/14/13/12",
+   "cost": "70/75/80/85/90",
+   "img": "img/spell/EyeOfTheStorm.png"
+  },
+  {
+   "key": "R",
+   "id": "ReapTheWhirlwind",
+   "name": "Mousson",
+   "desc": "Janna s'entoure d'une puissante tempête magique, repoussant au loin les ennemis. Quand la tempête est terminée, les dernières brises soignent les alliés proches tant que la compétence est active.",
+   "cooldown": "130/115/100",
+   "cost": "100",
+   "img": "img/spell/ReapTheWhirlwind.png"
+  }
+ ]
+}

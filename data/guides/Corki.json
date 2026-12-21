@@ -1,0 +1,81 @@
+{
+ "id": "Corki",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Corki, le bombardier téméraire",
+ "roles": {
+  "mid": {
+   "intro": "Corki est un petit pilote dans un avion. Il tire des missiles de loin, mitraille devant lui, et récupère régulièrement un <b>colis</b> spécial dans sa base qui lui permet de foncer très loin.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques font surtout des dégâts magiques. Régulièrement, un <b>colis</b> apparaît dans ta base : ramasse-le, et ton <kbd>Z</kbd> devient un énorme vol qui brûle et repousse.",
+     "when": "À chaque retour à la base, prends le colis s'il est là : avec lui, reviens vite en ligne ou rejoins un combat.",
+     "short": "Colis à la base = super vol."
+    },
+    "A": {
+     "simple": "Tu lances une bombe sur une zone : dégâts, et tu vois les ennemis touchés.",
+     "when": "Sur l'ennemi et les sbires, et dans un buisson pour voir s'il y a quelqu'un.",
+     "short": "Bombe sur une zone."
+    },
+    "Z": {
+     "simple": "Tu voles d'un coup dans une direction en laissant une traînée de feu.",
+     "when": "Pour fuir ou poursuivre. Avec le colis, il va beaucoup plus loin et repousse les ennemis.",
+     "short": "Vol rapide."
+    },
+    "E": {
+     "simple": "Une mitrailleuse tire devant toi pendant quelques secondes et réduit l'armure et la résistance des ennemis.",
+     "when": "Quand l'ennemi est proche, juste avant d'attaquer.",
+     "short": "Mitraille devant toi."
+    },
+    "R": {
+     "simple": "Tu tires un missile très long. Tous les 3 missiles, un grand missile fait plus de dégâts dans une plus grande zone.",
+     "when": "Pour taper l'ennemi de très loin en phase de ligne. Tu as plusieurs charges.",
+     "short": "Missiles de loin."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerTeleport"
+   ],
+   "planNotes": {
+    "4": "À chaque retour, regarde si le colis est là dans ta base : ramasse-le avant de repartir."
+   },
+   "combo": "<kbd>R</kbd> → <kbd>A</kbd> → <kbd>E</kbd> → attaques. Avec le colis : <kbd>Z</kbd> au milieu des ennemis, puis tout le reste.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3078,
+     3031,
+     3036
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3089,
+     3026
+    ],
+    "text": "<b>Force de la trinité</b> d'abord, puis <b>Lame d'infini</b> et <b>Salutations de Dominik</b>."
+   },
+   "runes": "Comète arcanique ou Conquérant : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Corki est fragile, mais son <kbd>Z</kbd> lui permet de fuir.",
+    "avoid": [
+     "Garde ton <kbd>Z</kbd> pour fuir si le jungler ennemi n'est pas visible.",
+     "Balise dans la rivière vers 2:45."
+    ],
+    "late": [
+     "<kbd>Z</kbd> loin des ennemis.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe et tire avec tes missiles. Avec le colis, tu peux ouvrir un combat."
+   }
+  }
+ }
+}

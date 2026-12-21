@@ -1,0 +1,56 @@
+{
+ "id": "XinZhao",
+ "key": "5",
+ "name": "Xin Zhao",
+ "title": "Sénéchal de Demacia",
+ "tags": [
+  "Fighter",
+  "Tank"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/XinZhao_0.jpg",
+ "loading": "img/loading/XinZhao_0.jpg",
+ "passive": {
+  "name": "Détermination",
+  "desc": "Toutes les 3 attaques, Xin Zhao inflige des dégâts supplémentaires et récupère des PV.",
+  "img": "img/passive/XinZhaoReworkP.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "XinZhaoQ",
+   "name": "Frappe des trois serres",
+   "desc": "Les 3 prochaines attaques de base de Xin Zhao infligeront plus de dégâts et la 3e attaque projettera la cible dans les airs.",
+   "cooldown": "7/6.5/6/5.5/5",
+   "cost": "30",
+   "img": "img/spell/XinZhaoQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "XinZhaoW",
+   "name": "Vent et foudre",
+   "desc": "Xin Zhao donne un coup de taille devant lui avec sa lance, puis donne un coup d'estoc, ralentissant les ennemis affectés et les marquant comme défiés.",
+   "cooldown": "12/11/10/9/8",
+   "cost": "60",
+   "img": "img/spell/XinZhaoW.png"
+  },
+  {
+   "key": "E",
+   "id": "XinZhaoE",
+   "name": "Charge audacieuse",
+   "desc": "Xin Zhao charge un ennemi, augmentant sa vitesse d'attaque, infligeant des dégâts à tous les ennemis dans la zone et les ralentissant brièvement. La portée de cette compétence est augmentée contre les ennemis défiés.",
+   "cooldown": "11",
+   "cost": "60",
+   "img": "img/spell/XinZhaoE.png"
+  },
+  {
+   "key": "R",
+   "id": "XinZhaoR",
+   "name": "Garde circulaire",
+   "desc": "Xin Zhao défie passivement un ennemi qu'il a récemment blessé. Lorsque la compétence est activée, Xin Zhao inflige des dégâts aux ennemis proches en fonction de leurs PV actuels et repousse les cibles non défiées. Il est ensuite immunisé contre les dégâts infligés par les champions hors du cercle créé.",
+   "cooldown": "120/110/100",
+   "cost": "100",
+   "img": "img/spell/XinZhaoR.png"
+  }
+ ]
+}

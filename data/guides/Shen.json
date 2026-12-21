@@ -1,0 +1,149 @@
+{
+ "id": "Shen",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Shen, l'œil du crépuscule",
+ "roles": {
+  "top": {
+   "intro": "Shen est un ninja avec une <b>épée-esprit</b>. Il <b>provoque</b> les ennemis, bloque les attaques, et son ultime le <b>téléporte</b> sur un allié n'importe où sur la carte pour lui donner un bouclier.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu lances un sort, tu gagnes un bouclier.",
+     "when": "Automatique.",
+     "short": "Auto : bouclier."
+    },
+    "A": {
+     "simple": "Ton épée-esprit revient vers toi. Tes 3 prochaines attaques font plus de dégâts (plus si l'épée a traversé un ennemi).",
+     "when": "Quand l'épée peut traverser l'ennemi en revenant.",
+     "short": "Rappelle l'épée."
+    },
+    "Z": {
+     "simple": "Une zone autour de ton épée : toi et tes alliés dedans <b>esquivez toutes les attaques</b>.",
+     "when": "Contre un tireur ou un combattant qui tape.",
+     "short": "Esquive les attaques."
+    },
+    "E": {
+     "simple": "Tu fonces en avant et <b>provoques</b> les ennemis touchés : ils doivent t'attaquer.",
+     "when": "Pour attraper l'ennemi, ou protéger un allié.",
+     "short": "Fonce et provoque."
+    },
+    "R": {
+     "simple": "Tu donnes un bouclier à un allié <b>n'importe où sur la carte</b>, puis tu te <b>téléportes</b> près de lui.",
+     "when": "Regarde la mini-carte : quand un allié est attaqué, <kbd>R</kbd> sur lui.",
+     "short": "Téléporte sur un allié."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Shen est simple et très utile à l'équipe.",
+   "planNotes": {
+    "6": "Ton <kbd>R</kbd> sauve tes alliés : regarde la mini-carte."
+   },
+   "combo": "<kbd>E</kbd> (provoqué) → <kbd>A</kbd> → attaques.",
+   "build": {
+    "start": [
+     1054,
+     2003
+    ],
+    "core": [
+     6662,
+     3075,
+     3065
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3143,
+     4401
+    ],
+    "text": "Des objets de <b>tank</b> : <b>Gantelet givrant</b>, <b>Cotte épineuse</b>."
+   },
+   "runes": "Poigne de l'immortel (arbre Volonté).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Shen est solide.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour provoquer et t'enfuir.",
+     "<kbd>R</kbd> sur un allié loin."
+    ],
+    "teamfight": "<kbd>R</kbd> sur l'allié attaqué, puis <kbd>E</kbd> sur les ennemis."
+   }
+  },
+  "support": {
+   "intro": "Shen est un ninja avec une épée-esprit. En support, il protège son ADC et provoque les ennemis.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu lances un sort, tu gagnes un bouclier.",
+     "when": "Automatique.",
+     "short": "Auto : bouclier."
+    },
+    "A": {
+     "simple": "Ton épée-esprit revient vers toi. Tes 3 prochaines attaques font plus de dégâts (plus si l'épée a traversé un ennemi).",
+     "when": "Quand l'épée peut traverser l'ennemi en revenant.",
+     "short": "Rappelle l'épée."
+    },
+    "Z": {
+     "simple": "Une zone autour de ton épée : toi et tes alliés dedans <b>esquivez toutes les attaques</b>.",
+     "when": "Contre un tireur ou un combattant qui tape.",
+     "short": "Esquive les attaques."
+    },
+    "E": {
+     "simple": "Tu fonces en avant et <b>provoques</b> les ennemis touchés : ils doivent t'attaquer.",
+     "when": "Pour attraper l'ennemi, ou protéger un allié.",
+     "short": "Fonce et provoque."
+    },
+    "R": {
+     "simple": "Tu donnes un bouclier à un allié <b>n'importe où sur la carte</b>, puis tu te <b>téléportes</b> près de lui.",
+     "when": "Regarde la mini-carte : quand un allié est attaqué, <kbd>R</kbd> sur lui.",
+     "short": "Téléporte sur un allié."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Protège ton ADC."
+   },
+   "combo": "<kbd>E</kbd> sur l'ADC ennemi (provoqué) → ton ADC tape.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     3190,
+     3109,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3050,
+     4401
+    ],
+    "text": "Ton objet de support, puis des objets de <b>tank</b>."
+   },
+   "runes": "Poigne de l'immortel ou Répercussion : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Shen est solide.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste près de ton ADC."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour esquiver les attaques.",
+     "<kbd>E</kbd> sur le poursuivant."
+    ],
+    "teamfight": "<kbd>R</kbd> sur l'allié attaqué."
+   }
+  }
+ }
+}

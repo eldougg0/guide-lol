@@ -1,0 +1,53 @@
+{
+ "id": "Leona",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Leona, l'aube radieuse",
+ "roles": {
+  "support": {
+   "intro": "Leona est une guerrière en armure dorée avec un bouclier. C'est un <b>tank</b> : elle encaisse les coups et elle <b>bloque</b> les ennemis avec plein d'étourdissements. Son travail : foncer sur un ennemi pour que ton ADC le tue.",
+   "hero": "Bonne nouvelle, Leona est une des supports les plus simples et les plus fortes pour débuter.",
+   "spells": {
+    "P": {"simple": "Tes sorts marquent les ennemis touchés. Quand un allié tape un ennemi marqué, il fait des dégâts en plus.", "when": "Automatique. C'est pour ça qu'il faut attaquer <b>avec</b> ton ADC : tes marques rendent ses coups plus forts.", "short": "Auto : tes alliés font plus mal sur tes cibles."},
+    "A": {"simple": "Ta prochaine attaque fait des dégâts en plus et <b>étourdit</b> l'ennemi un court instant.", "when": "Juste après ton <kbd>E</kbd>, quand tu arrives collée à l'ennemi. Aussi pour arrêter un ennemi qui fonce sur ton ADC.", "short": "Juste après E : étourdit."},
+    "Z": {"simple": "Pendant quelques secondes, tu deviens beaucoup plus résistante. À la fin, ça explose et fait des dégâts autour de toi.", "when": "Juste avant ou juste après avoir foncé sur les ennemis, pour encaisser leurs coups. Reste collée à eux pour qu'ils prennent l'explosion.", "short": "Quand tu fonces : tu encaisses."},
+    "E": {"simple": "Tu lances ton épée en ligne droite. Si elle touche un champion ennemi, tu <b>fonces</b> jusqu'à lui et il est <b>bloqué sur place</b> un court instant.", "when": "Pour <b>commencer le combat</b> : vise l'ADC ennemi quand il s'approche pour récolter un sbire, et que ton ADC est prêt à suivre. Attention, les sbires bloquent l'épée.", "short": "Fonce sur l'ennemi (les sbires bloquent)."},
+    "R": {"simple": "Un rayon de soleil tombe sur une zone après un petit délai. Les ennemis au centre sont <b>étourdis</b>, ceux autour sont ralentis.", "when": "Sur <b>plusieurs ennemis groupés</b> en combat, ou sur un ennemi au niveau 6 pour commencer un gros combo avec ton ADC. Vise un peu devant si l'ennemi bouge.", "short": "Sur des ennemis groupés : étourdis."}
+   },
+   "summonersWhen": {
+    "SummonerDot": "Embrasement : sur l'ennemi que vous attaquez, juste après ton combo, pour être sûr qu'il meure."
+   },
+   "order": "AEZZZRZEZEREEAARAA",
+   "orderText": "<kbd>A</kbd> au niveau 1, <kbd>E</kbd> au niveau 2, puis <kbd>Z</kbd> en priorité, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "2": "Au niveau 2 tu as <kbd>A</kbd> et <kbd>E</kbd> : c'est ton premier moment fort. Si l'ADC ennemi est bien placé, fonce !",
+    "6": "Au Dragon, ton <kbd>R</kbd> sur les ennemis qui arrivent groupés peut gagner le combat.",
+    "7": "En combat d'équipe, c'est souvent toi qui lances le combat avec <kbd>E</kbd> ou <kbd>R</kbd>. Regarde si ton équipe est prête avant."
+   },
+   "combo": "<kbd>E</kbd> (tu fonces) → <kbd>A</kbd> (étourdi) → <kbd>Z</kbd> (tu encaisses) → <kbd>R</kbd> s'il bouge encore. Ton ADC tape pendant ce temps. Avant de foncer, vérifie que ton ADC est assez près pour suivre.",
+   "build": {
+    "start": [3865, 2003],
+    "core": [3190, 3109, 6665],
+    "boots": [3047, 3111],
+    "extra": [3075, 3143],
+    "text": "Ton objet de support d'abord (il s'améliore tout seul et te donne des balises). Ensuite des objets de <b>tank</b> (vie, armure, résistance magique) qui protègent aussi tes alliés, comme le <b>Médaillon de l'Iron Solari</b> (un bouclier pour toute l'équipe)."
+   },
+   "runes": "Répercussion (arbre Volonté), comme dans la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Leona est solide, mais si elle fonce au mauvais moment, elle se retrouve seule au milieu des ennemis. Le plus grand danger : <b>foncer sans que ton ADC puisse suivre</b>.",
+    "avoid": [
+     "Avant de lancer ton <kbd>E</kbd>, regarde ton ADC : est-il proche, avec de la vie ?",
+     "Balise dans la rivière vers 2:15 pour voir arriver le jungler ennemi.",
+     "Si tu ne vois pas le jungler ennemi sur la carte, ne fonce pas au fond de la ligne."
+    ],
+    "late": [
+     "Si le jungler ennemi arrive : <kbd>A</kbd> pour l'étourdir, et reculez tous les deux vers votre tour.",
+     "<kbd>Z</kbd> pour encaisser pendant que ton ADC s'enfuit. Tu es plus solide que lui : c'est ton rôle.",
+     "Flash (<kbd>D</kbd>/<kbd>F</kbd>) pour te sauver si tu vas mourir, ou pour attraper un ennemi au tout dernier moment."
+    ],
+    "teamfight": "C'est souvent toi qui lances le combat. Attends que ton équipe soit à côté, puis <kbd>R</kbd> sur plusieurs ennemis groupés, <kbd>E</kbd> sur le plus fragile, <kbd>A</kbd>, <kbd>Z</kbd>. Si un ennemi fonce sur ton ADC, étourdis-le avec <kbd>A</kbd>."
+   }
+  }
+ }
+}

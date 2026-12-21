@@ -1,0 +1,79 @@
+{
+ "id": "MissFortune",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Miss Fortune, la chasseuse de primes",
+ "roles": {
+  "adc": {
+   "intro": "Miss Fortune est une pirate avec deux pistolets. Elle tire des balles qui <b>rebondissent</b>, fait pleuvoir des balles sur une zone, et son ultime tire une <b>énorme rafale</b> en éventail qui touche toute l'équipe ennemie.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu changes de cible, ta première attaque fait beaucoup plus de dégâts.",
+     "when": "Alterne les cibles : un sbire, puis l'ennemi, puis un sbire.",
+     "short": "Change de cible = gros coup."
+    },
+    "A": {
+     "simple": "Une balle sur une cible qui <b>rebondit</b> sur une 2e cible derrière (coup critique si la 1re meurt).",
+     "when": "Sur un sbire presque mort devant l'ennemi : la balle rebondit sur lui.",
+     "short": "Balle qui rebondit."
+    },
+    "Z": {
+     "simple": "Tu cours et tapes plus vite.",
+     "when": "Au début d'un combat, ou pour fuir.",
+     "short": "Vitesse."
+    },
+    "E": {
+     "simple": "Une pluie de balles sur une zone qui ralentit.",
+     "when": "Pour ralentir un ennemi, ou tuer une vague.",
+     "short": "Pluie qui ralentit."
+    },
+    "R": {
+     "simple": "Tu tires une énorme rafale de balles dans un éventail pendant quelques secondes (tu ne bouges pas).",
+     "when": "Quand plusieurs ennemis sont dans l'éventail et bloqués (par ton support ou ton <kbd>E</kbd>).",
+     "short": "Rafale en éventail."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Miss Fortune est simple et très forte en début de partie.",
+   "planNotes": {
+    "1": "Tape l'ADC ennemi avec <kbd>A</kbd> en le faisant rebondir sur un sbire presque mort.",
+    "5": "Au Dragon, les ennemis sont groupés : ton <kbd>R</kbd> peut gagner le combat."
+   },
+   "combo": "<kbd>E</kbd> (ralenti) → <kbd>A</kbd> sur un sbire devant lui → attaques. Au niveau 6 : <kbd>E</kbd> → <kbd>R</kbd> sur les ennemis groupés.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     6676,
+     3142,
+     6694
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3031,
+     3036
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Percepteur</b>, <b>Lame spectrale de Youmuu</b>, <b>Rancune de Serylda</b>."
+   },
+   "runes": "Premier coup ou Comète arcanique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Miss Fortune n'a aucun saut.",
+    "avoid": [
+     "Reste derrière ton support.",
+     "Ne t'avance pas seule."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour courir plus vite.",
+     "<kbd>E</kbd> pour ralentir le poursuivant, Flash et Soins si besoin."
+    ],
+    "teamfight": "Reste derrière ton équipe. Quand tes alliés bloquent les ennemis, <kbd>E</kbd> puis <kbd>R</kbd> sur eux."
+   }
+  }
+ }
+}

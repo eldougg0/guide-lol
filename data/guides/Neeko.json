@@ -1,0 +1,146 @@
+{
+ "id": "Neeko",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Neeko, la caméléone curieuse",
+ "roles": {
+  "mid": {
+   "intro": "Neeko est une caméléone qui peut <b>prendre l'apparence d'un allié</b> pour tromper l'ennemi. Elle immobilise avec une racine, lance une fleur qui explose, et son ultime <b>étourdit</b> tous les ennemis autour d'elle.",
+   "spells": {
+    "P": {
+     "simple": "Tu peux prendre l'apparence d'un allié (même un sbire avec certains sorts).",
+     "when": "Pour tromper l'ennemi en combat.",
+     "short": "Déguisement."
+    },
+    "A": {
+     "simple": "Une graine qui explose. Si elle touche un ennemi, elle explose de nouveau.",
+     "when": "Sur les sbires et sur l'ennemi.",
+     "short": "Graine qui explose."
+    },
+    "Z": {
+     "simple": "Passif : ta 3e attaque fait plus de dégâts. Actif : tu deviens invisible et un clone de toi avance.",
+     "when": "Pour fuir ou tromper l'ennemi.",
+     "short": "Clone + invisible."
+    },
+    "E": {
+     "simple": "Une racine en ligne qui <b>immobilise</b> les ennemis (plus longtemps si elle en touche un en premier).",
+     "when": "Sur l'ennemi pour l'immobiliser.",
+     "short": "Racine qui immobilise."
+    },
+    "R": {
+     "simple": "Tu sautes, puis tu retombes en <b>étourdissant</b> les ennemis autour.",
+     "when": "Au milieu de plusieurs ennemis (déguisée pour surprendre).",
+     "short": "Saut qui étourdit autour."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tue les vagues et tape l'ennemi avec <kbd>A</kbd>."
+   },
+   "combo": "<kbd>E</kbd> (immobilisé) → <kbd>A</kbd>. Au niveau 6 : déguise-toi, approche, puis <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Écho de Luden</b>, <b>Flamme-ombre</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Électrocution ou Comète arcanique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Neeko est fragile, mais son clone peut tromper les poursuivants.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Reste loin derrière tes sbires."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour devenir invisible.",
+     "<kbd>E</kbd> pour immobiliser, Flash si besoin."
+    ],
+    "teamfight": "Attends que les ennemis soient groupés, puis <kbd>R</kbd> (ou Flash + <kbd>R</kbd>) au milieu."
+   }
+  },
+  "support": {
+   "intro": "Neeko est une caméléone qui peut prendre l'apparence d'un allié. En support, elle immobilise l'ADC ennemi avec sa racine et étourdit plusieurs ennemis avec son ultime.",
+   "spells": {
+    "P": {
+     "simple": "Tu peux prendre l'apparence d'un allié (même un sbire avec certains sorts).",
+     "when": "Pour tromper l'ennemi en combat.",
+     "short": "Déguisement."
+    },
+    "A": {
+     "simple": "Une graine qui explose. Si elle touche un ennemi, elle explose de nouveau.",
+     "when": "Sur les sbires et sur l'ennemi.",
+     "short": "Graine qui explose."
+    },
+    "Z": {
+     "simple": "Passif : ta 3e attaque fait plus de dégâts. Actif : tu deviens invisible et un clone de toi avance.",
+     "when": "Pour fuir ou tromper l'ennemi.",
+     "short": "Clone + invisible."
+    },
+    "E": {
+     "simple": "Une racine en ligne qui <b>immobilise</b> les ennemis (plus longtemps si elle en touche un en premier).",
+     "when": "Sur l'ennemi pour l'immobiliser.",
+     "short": "Racine qui immobilise."
+    },
+    "R": {
+     "simple": "Tu sautes, puis tu retombes en <b>étourdissant</b> les ennemis autour.",
+     "when": "Au milieu de plusieurs ennemis (déguisée pour surprendre).",
+     "short": "Saut qui étourdit autour."
+    }
+   },
+   "order": "EAZEEREAEARAAZZRZZ",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ADC ennemi, sans tuer les sbires de ton ADC."
+   },
+   "combo": "<kbd>E</kbd> sur l'ADC ennemi (immobilisé) → <kbd>A</kbd> → ton ADC tape.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6653,
+     4645,
+     3157
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3165,
+     3089
+    ],
+    "text": "Ton objet de support, puis des objets de <b>puissance</b> : <b>Tourment de Liandry</b>, <b>Flamme-ombre</b>."
+   },
+   "runes": "Comète arcanique ou Électrocution : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Neeko est fragile mais peut tromper les poursuivants.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste derrière ton ADC."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur le poursuivant.",
+     "<kbd>Z</kbd> pour t'enfuir."
+    ],
+    "teamfight": "Attends les ennemis groupés, puis <kbd>R</kbd> au milieu."
+   }
+  }
+ }
+}

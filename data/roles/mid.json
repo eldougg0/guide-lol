@@ -1,0 +1,305 @@
+{
+ "role": "mid",
+ "label": "Mid",
+ "subtitle": "Guide mid · débutant",
+ "roleWhere": "tu joues dans la ligne du milieu, la plus courte, au centre de la carte.",
+ "summoners": [
+  "SummonerFlash",
+  "SummonerDot"
+ ],
+ "missions": [
+  [
+   "Mission 1 : récolter tes sbires",
+   "Donne le dernier coup aux sbires ennemis : c'est ton or et ton XP. Si tu ne sais pas quoi faire, farm."
+  ],
+  [
+   "Mission 2 : aider les autres lignes",
+   "Ta ligne est au centre : quand ta vague est poussée, tu peux aller aider en haut ou en bas, puis revenir."
+  ],
+  [
+   "Mission 3 : ne pas mourir bêtement",
+   "Mort = l'ennemi prend tes sbires et va tuer tes alliés. Dans le doute, recule."
+  ]
+ ],
+ "whatTitle": "C'est quoi, jouer mid ?",
+ "what": [
+  "Tu joues dans la <b>ligne du milieu</b>. C'est la ligne la plus <b>courte</b> : ta tour est proche, donc tu peux reculer vite, mais l'ennemi est aussi tout près. Les champions du mid sont souvent des <b>mages</b> (dégâts avec les sorts) ou des <b>assassins</b> (tuer vite une cible fragile).",
+  "Comme au top, ton or vient des <b>sbires</b> : donne-leur le <b>dernier coup</b>. Ta partie, c'est : <b>récolter tes sbires → pousser ta vague → aider une ligne voisine ou un objectif → revenir dans ta ligne</b>.",
+  "Le mid est au centre de tout : tu peux rejoindre le Dragon, les Larves, le haut ou le bas en quelques secondes. Le jungler ennemi aussi peut venir de <b>deux côtés</b> : surveille bien la rivière."
+ ],
+ "map": {
+  "kind": "lane",
+  "lane": "mid",
+  "title": "La carte : ta ligne et où te placer",
+  "intro": [
+   "Ta ligne est surlignée en doré. Les numéros montrent, dans l'ordre, <b>où te placer</b>, les <b>buissons</b> dangereux, où poser tes <b>balises</b> (touche <kbd>4</kbd>), la <b>tour à ne pas dépasser</b> et ton <b>chemin de retour</b>. Les objectifs de la carte sont aussi affichés, avec ce que tu dois faire quand ils apparaissent."
+  ],
+  "legendTitle": "Légende de ta ligne",
+  "bushes": [
+   [
+    42,
+    45
+   ],
+   [
+    58,
+    56
+   ],
+   [
+    45,
+    42
+   ],
+   [
+    55,
+    58
+   ]
+  ],
+  "points": [
+   {
+    "type": "stand",
+    "pos": [
+     44,
+     56
+    ],
+    "title": "Ta place au début",
+    "time": "dès 1:00",
+    "text": "Les vagues se rencontrent au centre de la carte. Reste <b>derrière tes sbires</b> et donne le dernier coup aux sbires ennemis. Ta tour est proche : recule dès que tu as peu de vie.",
+    "short": "Derrière tes sbires. Last hit."
+   },
+   {
+    "type": "bush",
+    "pos": [
+     42,
+     45
+    ],
+    "title": "Les buissons au bord de la ligne",
+    "time": "toute la partie",
+    "text": "Il y en a de chaque côté de ta ligne, vers la rivière. Le jungler ennemi s'y cache pour te surprendre. Ne marche pas devant si tu ne sais pas où il est.",
+    "short": "Le jungler s'y cache. Prudence."
+   },
+   {
+    "type": "ward",
+    "pos": [
+     38,
+     40
+    ],
+    "title": "Balise 1 : la rivière, côté du jungler ennemi",
+    "time": "vers 2:45",
+    "text": "Le jungler ennemi finit son premier tour vers 3:00. Pose ta balise (<kbd>4</kbd>) dans la rivière du côté où il a été vu au début (sinon côté haut).",
+    "short": "2:45 : rivière, côté du jungler ennemi."
+   },
+   {
+    "type": "ward",
+    "pos": [
+     62,
+     60
+    ],
+    "title": "Balise 2 : l'autre côté de la rivière",
+    "time": "quand ta balise est rechargée",
+    "text": "Couvre l'autre côté. Avec une balise de chaque côté, tu vois arriver le jungler ennemi d'où qu'il vienne.",
+    "short": "L'autre côté, dès que rechargée."
+   },
+   {
+    "type": "tower",
+    "pos": [
+     60,
+     40
+    ],
+    "title": "La tour à ne pas dépasser",
+    "time": "jusqu'à 14:00 au moins",
+    "text": "La première tour ennemie. Ne passe jamais devant, même pour finir un ennemi presque mort. Quand ta vague arrive dessous, recule un peu : c'est le moment de rentrer ou d'aller aider une autre ligne.",
+    "short": "Ne passe jamais devant."
+   },
+   {
+    "type": "retreat",
+    "pos": [
+     36,
+     64
+    ],
+    "path": [
+     [
+      44,
+      56
+     ],
+     [
+      40,
+      60
+     ],
+     [
+      33,
+      67
+     ],
+     [
+      16,
+      84
+     ]
+    ],
+    "title": "Le chemin de retour sûr",
+    "time": "peu de vie ou assez d'or",
+    "text": "Recule tout droit derrière ta tour (elle est proche), puis appuie sur <kbd>B</kbd>. Ne coupe pas par la jungle si tu ne sais pas où sont les ennemis.",
+    "short": "Derrière ta tour, puis B."
+   }
+  ],
+  "note": "Carte simplifiée : les positions sont approximatives. Les carrés bleus sont les tours de ton équipe, les rouges celles de l'ennemi.",
+  "practice": "<b>Pour t'entraîner :</b> dans l'<b>outil d'entraînement</b> (Practice Tool, menu « Jouer »), va au mid et entraîne-toi à donner le dernier coup aux sbires en lançant tes sorts sur une cible. Objectif : 40 sbires à 5:00."
+ },
+ "objectives": {
+  "buffs": {
+   "do": "Ce sont les monstres de ton jungler. Ne les prends pas, sauf s'il te dit de prendre le Blue plus tard.",
+   "short": "Pas pour toi (sauf si ton jungler te le donne)."
+  },
+  "scut": {
+   "do": "Les deux crabes sont près de toi. Vers 2:55, si ton jungler va au crabe à côté de ta ligne et que ta vague est poussée, va l'aider.",
+   "short": "2:55 : aide ton jungler si ta vague est poussée."
+  },
+  "drag": {
+   "do": "À 5:00, pousse ta vague vite, puis va au Dragon avec ton jungler et ton duo du bas. Le mid qui arrive en premier fait souvent gagner le combat.",
+   "short": "5:00 : pousse ta vague puis va au Dragon."
+  },
+  "grubs": {
+   "do": "À 8:00, si ta vague est poussée, tu peux aider ton jungler et ton top sur les Larves, en haut.",
+   "short": "8:00 : aide en haut si ta vague est poussée."
+  },
+  "herald": {
+   "do": "À 15:00, pousse ta vague puis aide ton jungler. Le Héraut lâché sur ta tour du milieu ouvre toute la carte.",
+   "short": "15:00 : pousse puis aide ton jungler."
+  },
+  "baron": {
+   "do": "Dès 20:00. Jamais seul. Quand ton équipe se regroupe pour le Baron, reste derrière tes alliés les plus solides et lance tes sorts de loin.",
+   "short": "20:00 : avec l'équipe, de loin."
+  }
+ },
+ "plan": [
+  {
+   "t": "0:00 — dans la base",
+   "p": "Ouvre la boutique (<kbd>P</kbd>) et achète l'objet de départ proposé dans l'onglet recommandé, avec des potions. Puis va au milieu et attends devant ta tour."
+  },
+  {
+   "t": "Vers 1:00 — les premières vagues",
+   "p": "Les sbires se rencontrent au centre. Reste derrière tes sbires et donne le <b>dernier coup</b> aux sbires ennemis. Si ton champion tape de loin, tape aussi l'ennemi quand il s'approche des sbires."
+  },
+  {
+   "t": "Vers 1:45 — le niveau 2",
+   "p": "Tu passes niveau 2 après la 1re vague et les 3 premiers sbires de la 2e vague. Le premier niveau 2 peut attaquer l'autre : s'il passe avant toi, recule un peu."
+  },
+  {
+   "t": "Vers 2:45 — attention au jungler",
+   "p": "Pose ta balise n°1 dans la rivière. Le jungler ennemi finit son premier tour vers 3:00 et le mid est une cible facile pour lui."
+  },
+  {
+   "t": "Quand rentrer à la base",
+   "p": "Rentre (<kbd>B</kbd>) quand tu as peu de vie ou de mana, ou assez d'or pour un vrai composant (environ 1 100 à 1 300 or). Le meilleur moment : juste après avoir poussé ta vague sous la tour ennemie."
+  },
+  {
+   "t": "5:00 — le premier Dragon",
+   "p": "Pousse ta vague, puis descends au Dragon avec ton jungler et ton duo du bas. Ne pars pas si ta vague n'est pas poussée : tu perdrais beaucoup de sbires."
+  },
+  {
+   "t": "Niveau 6 et après — les roams",
+   "p": "Avec ton ultime, tu peux aller aider une autre ligne (<b>roam</b>) : pousse ta vague, passe par la rivière, aide, puis <b>reviens dans ta ligne</b>. Ne pars pas plus de 30 à 40 secondes."
+  },
+  {
+   "t": "Après 20:00 — fin de partie",
+   "p": "<b>Regroupe-toi avec ton équipe</b>, souvent au milieu. Dans les combats, reste derrière tes alliés solides et lance tes sorts sur l'ennemi le plus proche que tu peux toucher sans risque."
+  }
+ ],
+ "extra": {
+  "title": "Le dernier coup (last hit), concrètement",
+  "html": "<p>1. Regarde la barre de vie des sbires ennemis. 2. Quand elle est presque vide, clic droit dessus : c'est le <b>dernier coup</b>, et l'or est pour toi. 3. Garde tes sorts pour l'ennemi ou pour une vague entière quand tu veux la pousser vite (avant de rentrer ou d'aller au Dragon). 4. Objectif débutant : <b>50 sbires à 10:00</b> (ton score, le CS, est en haut à droite).</p>"
+ },
+ "shop": "Au début, un objet de <b>Doran</b> (souvent l'Anneau pour un mage) et des potions. Ensuite, regarde la liste ci-dessous.",
+ "mistakes": {
+  "title": "Pourquoi tu perds ta ligne",
+  "intro": "Perdre sa ligne au début, c'est normal : le mid est la ligne la plus disputée. Voici les erreurs les plus courantes.",
+  "list": [
+   [
+    "Tu rates beaucoup de sbires",
+    "Concentre-toi sur le dernier coup. Chaque sbire vaut environ 20 or : 10 sbires ratés, c'est déjà une potion et une balise perdues."
+   ],
+   [
+    "Tu te fais surprendre par le jungler",
+    "Le jungler ennemi peut venir des deux côtés. Pose ta balise vers 2:45 et regarde la mini-carte toutes les 5 secondes."
+   ],
+   [
+    "Tu gaspilles ta mana",
+    "Tes sorts coûtent de la mana. Si tu les lances sur les sbires sans raison, tu n'en as plus quand l'ennemi attaque."
+   ],
+   [
+    "Tu pars en roam sans pousser",
+    "Avant de quitter ta ligne, pousse ta vague. Sinon l'ennemi récupère tes sbires et casse ta tour."
+   ],
+   [
+    "Tu restes au mid pendant le Dragon",
+    "À 5:00, ton aide au Dragon est souvent décisive. Pousse puis descends."
+   ],
+   [
+    "Tu poursuis sous la tour ennemie",
+    "Même s'il a 50 PV, laisse-le partir. La tour te tue en quelques coups au début."
+   ],
+   [
+    "Tu te places trop devant en combat",
+    "Les mages et les assassins sont fragiles. Laisse tes alliés solides passer devant."
+   ]
+  ]
+ },
+ "reflexes": [
+  "Jette un œil à la <b>mini-carte</b> toutes les 5 secondes : où est le jungler ennemi ?",
+  "Si ton adversaire disparaît (<b>mia</b>), fais un ping pour prévenir tes alliés du haut et du bas.",
+  "Pousse ta vague avant de rentrer, de roamer ou d'aller au Dragon.",
+  "Regarde ta <b>mana</b> : rentre à la base quand elle est vide.",
+  "Appuie sur <kbd>Tab</kbd> pour comparer ton niveau et tes objets à ceux de ton adversaire."
+ ],
+ "classic": [
+  "Poursuivre un ennemi sous sa tour.",
+  "Lancer tous ses sorts sur les sbires et n'avoir plus de mana.",
+  "Ignorer le Dragon à 5:00.",
+  "Partir aider une ligne sans avoir poussé sa vague.",
+  "Se placer devant ses alliés solides dans les combats."
+ ],
+ "reminders": [
+  "Derrière tes sbires. Dernier coup sur chaque sbire.",
+  "2:45 : balise dans la rivière. Le jungler arrive des 2 côtés.",
+  "Jamais devant la tour ennemie avant 14:00.",
+  "5:00 : pousse ta vague puis va au Dragon.",
+  "Roam = pousser, aider, revenir. 40 secondes max."
+ ],
+ "compact": {
+  "deb": {
+   "early": [
+    "Derrière tes sbires",
+    "Balise rivière à 2:45"
+   ],
+   "mid": [
+    "Pousse puis va au Dragon",
+    "Reviens vite au mid"
+   ],
+   "late": [
+    "Reste avec ton équipe",
+    "Jamais seul sans vision"
+   ],
+   "keys": [
+    "Dernier coup sur chaque sbire",
+    "Pousse avant de bouger",
+    "Préviens si l’adversaire disparaît"
+   ]
+  },
+  "adv": {
+   "early": [
+    "Prio avant 3:00",
+    "Trade sur ses cooldowns"
+   ],
+   "mid": [
+    "Crash puis rotation",
+    "Vision des deux rivières"
+   ],
+   "late": [
+    "Siège avec l’équipe",
+    "Flank si assassin"
+   ],
+   "keys": [
+    "Prio = tempo du jungler",
+    "Crash avant chaque roam",
+    "Ping à chaque disparition"
+   ]
+  }
+ }
+}

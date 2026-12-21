@@ -1,0 +1,79 @@
+{
+ "id": "Olaf",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Olaf, le berserker",
+ "roles": {
+  "top": {
+   "intro": "Olaf est un viking enragé avec des haches. Il lance des haches qu'il doit <b>ramasser</b>, devient plus fort quand sa vie baisse, et son ultime le rend <b>insensible à tous les contrôles</b>.",
+   "spells": {
+    "P": {
+     "simple": "Plus ta vie est basse, plus tu tapes vite.",
+     "when": "Automatique.",
+     "short": "Auto : vie basse = tape plus vite."
+    },
+    "A": {
+     "simple": "Tu lances une hache qui ralentit. <b>Ramasse-la</b> pour recharger le sort.",
+     "when": "Sur l'ennemi, puis marche dessus pour la ramasser.",
+     "short": "Hache : ramasse-la."
+    },
+    "Z": {
+     "simple": "Tu tapes plus vite et tu te soignes plus (encore plus si ta vie est basse).",
+     "when": "Au début d'un combat.",
+     "short": "Vitesse + soin."
+    },
+    "E": {
+     "simple": "Un coup de hache très fort (dégâts bruts). Il coûte un peu de ta vie.",
+     "when": "Pour achever un sbire ou taper l'ennemi.",
+     "short": "Gros coup."
+    },
+    "R": {
+     "simple": "Tu deviens <b>insensible à tous les contrôles</b> et tu tapes plus fort.",
+     "when": "Quand on veut t'étourdir ou te ralentir.",
+     "short": "Insensible aux contrôles."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Olaf est simple : il fonce et tape.",
+   "planNotes": {
+    "1": "Tape l'ennemi avec <kbd>A</kbd> quand il vient récolter, et ramasse ta hache."
+   },
+   "combo": "<kbd>A</kbd> (ralenti) → ramasse la hache → <kbd>A</kbd> → <kbd>E</kbd> → <kbd>Z</kbd>. Au niveau 6 : <kbd>R</kbd> pour ignorer les contrôles.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3071,
+     3053,
+     6333
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3742,
+     6694
+    ],
+    "text": "Des objets de <b>dégâts</b> et de résistance : <b>Couperet noir</b>, <b>Gage de Sterak</b>, <b>Danse de la mort</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Olaf est très fort de près, mais facile à fuir sans son <kbd>R</kbd>.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>R</kbd> pour ignorer leurs contrôles et courir vers ta tour.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "<kbd>R</kbd>, puis fonce sur le tireur ennemi."
+   }
+  }
+ }
+}

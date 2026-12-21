@@ -1,0 +1,56 @@
+{
+ "id": "Ezreal",
+ "key": "81",
+ "name": "Ezreal",
+ "title": "Explorateur prodigue",
+ "tags": [
+  "Marksman",
+  "Mage"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Ezreal_0.jpg",
+ "loading": "img/loading/Ezreal_0.jpg",
+ "passive": {
+  "name": "Force grandissante",
+  "desc": "Ezreal augmente sa vitesse d'attaque chaque fois qu'il touche un ennemi avec une compétence (cumulable jusqu'à 5 fois).",
+  "img": "img/passive/Ezreal_RisingSpellForce.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "EzrealQ",
+   "name": "Tir mystique",
+   "desc": "Ezreal tire un trait d'énergie blessant qui, s'il touche un ennemi, réduit légèrement tous les délais de récupération d'Ezreal.",
+   "cooldown": "5.5/5.25/5/4.75/4.5",
+   "cost": "28/31/34/37/40",
+   "img": "img/spell/EzrealQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "EzrealW",
+   "name": "Flux essentiel",
+   "desc": "Ezreal tire un orbe qui se colle au premier champion ou objectif touché. Si Ezreal frappe un ennemi affecté par un orbe, ce dernier explose et inflige des dégâts.",
+   "cooldown": "8",
+   "cost": "50",
+   "img": "img/spell/EzrealW.png"
+  },
+  {
+   "key": "E",
+   "id": "EzrealE",
+   "name": "Transfert arcanique",
+   "desc": "Ezreal se téléporte dans une zone ciblée et tire un projectile autoguidé qui frappe l'ennemi le plus proche. Le tir vise en priorité les ennemis affectés par Flux essentiel.",
+   "cooldown": "26/23/20/17/14",
+   "cost": "70",
+   "img": "img/spell/EzrealE.png"
+  },
+  {
+   "key": "R",
+   "id": "EzrealR",
+   "name": "Arc térébrant",
+   "desc": "Ezreal se concentre avant de tirer une puissante vague d'énergie qui inflige d'importants dégâts à chaque unité traversée (les dégâts sont réduits pour les sbires et les monstres non épiques).",
+   "cooldown": "120/105/90",
+   "cost": "100",
+   "img": "img/spell/EzrealR.png"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "Renekton",
+ "key": "58",
+ "name": "Renekton",
+ "title": "Dévoreur des sables",
+ "tags": [
+  "Fighter",
+  "Tank"
+ ],
+ "partype": "Fureur",
+ "splash": "img/splash/Renekton_0.jpg",
+ "loading": "img/loading/Renekton_0.jpg",
+ "passive": {
+  "name": "Règne de la colère",
+  "desc": "Les attaques de Renekton génèrent de la Fureur, et encore plus quand il lui reste peu de PV. Cette Fureur peut renforcer ses compétences en leur conférant des effets supplémentaires.",
+  "img": "img/passive/Renekton_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "RenektonCleave",
+   "name": "Destruction des faibles",
+   "desc": "Renekton lance une attaque circulaire, infligeant des dégâts physiques modérés à tous les ennemis qui l'entourent et se soignant d'un montant égal à une petite portion des dégâts infligés. S'il a plus de 50 pts de Fureur, les dégâts et les soins augmentent.",
+   "cooldown": "7",
+   "cost": "0",
+   "img": "img/spell/RenektonCleave.png"
+  },
+  {
+   "key": "Z",
+   "id": "RenektonPreExecute",
+   "name": "Prédateur impitoyable",
+   "desc": "Renekton frappe deux fois la cible en infligeant des dégâts physiques modérés et en l'étourdissant pendant 0.75 sec. Si Renekton a plus de 50 pts de Fureur, il frappe la cible trois fois, détruisant instantanément tout bouclier anti-dégâts se trouvant sur elle, lui infligeant de lourds dégâts physiques et l'étourdissant pendant 1.5 sec.",
+   "cooldown": "16/14/12/10/8",
+   "cost": "0",
+   "img": "img/spell/RenektonPreExecute.png"
+  },
+  {
+   "key": "E",
+   "id": "RenektonSliceAndDice",
+   "name": "Tranche et coupe",
+   "desc": "Renekton charge et inflige des dégâts à toutes les unités sur son chemin. S'il a plus de 50 pts de Fureur, Renekton inflige des dégâts supplémentaires et réduit l'armure des unités touchées.",
+   "cooldown": "16/14.5/13/11.5/10",
+   "cost": "0",
+   "img": "img/spell/RenektonSliceAndDice.png"
+  },
+  {
+   "key": "R",
+   "id": "RenektonReignOfTheTyrant",
+   "name": "Dominus",
+   "desc": "Renekton prend sa Forme de tyran et profite de PV supplémentaires ; il inflige également des dégâts à tous les ennemis qui l'entourent. Tant qu'il est en Forme de tyran, Renekton gagne périodiquement de la Fureur.",
+   "cooldown": "120/100/80",
+   "cost": "0",
+   "img": "img/spell/RenektonReignOfTheTyrant.png"
+  }
+ ]
+}

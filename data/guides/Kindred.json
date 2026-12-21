@@ -1,0 +1,84 @@
+{
+ "id": "Kindred",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Kindred, les chasseurs éternels",
+ "roles": {
+  "jungle": {
+   "intro": "Kindred, c'est deux esprits : Agneau (qui tire à l'arc) et Loup. Elle <b>marque</b> des cibles à chasser pour devenir plus forte, et son ultime crée une zone où <b>personne ne peut mourir</b> pendant quelques secondes.",
+   "spells": {
+    "P": {
+     "simple": "Des marques apparaissent sur des monstres et des champions ennemis. Tue-les (ou participe) pour gagner des charges : tes attaques portent plus loin et font plus mal.",
+     "when": "Regarde les marques (sur la carte) et va les chasser quand c'est sans danger.",
+     "short": "Chasse les marques."
+    },
+    "A": {
+     "simple": "Tu fais une roulade et tires des flèches sur les ennemis proches. Plus rapide si tu es dans la zone de Loup.",
+     "when": "Pour te placer, esquiver, et taper.",
+     "short": "Roulade + flèches."
+    },
+    "Z": {
+     "simple": "Loup apparaît et crée une zone : il attaque ce que tu attaques.",
+     "when": "Pose-la sur les camps et en combat, puis bats-toi dedans.",
+     "short": "Zone de Loup."
+    },
+    "E": {
+     "simple": "Tu ralentis une cible. Après quelques coups, Loup lui saute dessus (plus fort sur un ennemi blessé).",
+     "when": "Sur l'ennemi que tu veux poursuivre.",
+     "short": "Ralentit, Loup saute."
+    },
+    "R": {
+     "simple": "Tu crées une zone : <b>personne</b> (alliés comme ennemis) ne peut mourir dedans pendant quelques secondes. À la fin, tout le monde est un peu soigné.",
+     "when": "Quand toi ou un allié allez mourir. Attention : les ennemis non plus ne meurent pas dedans.",
+     "short": "Personne ne meurt dans la zone."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Kindred est une championne difficile, une tireuse dans la jungle.",
+   "mapNotes": {
+    "1": "<kbd>Z</kbd>, puis <kbd>A</kbd> et attaques.",
+    "3": "<kbd>Z</kbd> au milieu, puis <kbd>A</kbd>.",
+    "7": "<kbd>E</kbd> sur le crabe."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>Z</kbd>, <kbd>A</kbd>, attaques.",
+    "4": "Chasse tes marques quand c'est sans danger : chaque charge te rend plus forte."
+   },
+   "combo": "<kbd>Z</kbd> (zone de Loup) → <kbd>E</kbd> (ralenti) → <kbd>A</kbd> → attaques. Si un allié va mourir : <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3153,
+     3124,
+     3031
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3036,
+     3026
+    ],
+    "text": "Des objets de <b>dégâts</b> et de vitesse d'attaque : <b>Lame du roi déchu</b>, <b>Lame enragée de Guinsoo</b>, <b>Lame d'infini</b>."
+   },
+   "runes": "Attaque soutenue ou Tempo mortel : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Kindred est fragile comme un tireur, mais son <kbd>R</kbd> peut sauver tout le monde.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "Reste derrière ton équipe en combat."
+    ],
+    "late": [
+     "<kbd>A</kbd> pour rouler loin.",
+     "<kbd>R</kbd> si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe comme un tireur. <kbd>R</kbd> quand ton équipe va perdre quelqu'un."
+   }
+  }
+ }
+}

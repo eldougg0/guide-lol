@@ -1,0 +1,56 @@
+{
+ "id": "Morgana",
+ "key": "25",
+ "name": "Morgana",
+ "title": "Déchue",
+ "tags": [
+  "Support",
+  "Mage"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Morgana_0.jpg",
+ "loading": "img/loading/Morgana_0.jpg",
+ "passive": {
+  "name": "Siphon d'âme",
+  "desc": "Morgana peut drainer l'esprit de ses ennemis. Elle récupère des PV quand elle blesse des champions, des grands sbires et des monstres grands ou moyens de la jungle.",
+  "img": "img/passive/FallenAngel_Empathize.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "MorganaQ",
+   "name": "Entrave sombre",
+   "desc": "Morgana utilise la magie noire pour immobiliser un ennemi, l'obligeant à ressentir la douleur qu'il a causée et lui infligeant des dégâts magiques.",
+   "cooldown": "10",
+   "cost": "50/55/60/65/70",
+   "img": "img/spell/MorganaQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "MorganaW",
+   "name": "Tourment ténébreux",
+   "desc": "Morgana déploie une ombre maudite sur une zone, blessant les ennemis qui osent y mettre les pieds. Ces ennemis subissent des dégâts magiques sur la durée qui augmentent avec leurs PV manquants.",
+   "cooldown": "12",
+   "cost": "70/80/90/100/110",
+   "img": "img/spell/MorganaW.png"
+  },
+  {
+   "key": "E",
+   "id": "MorganaE",
+   "name": "Bouclier noir",
+   "desc": "Morgana offre à un allié une barrière de feu stellaire qui absorbe les dégâts magiques et les entraves jusqu'à ce que celle-ci soit brisée.",
+   "cooldown": "26/23.5/21/18.5/16",
+   "cost": "80",
+   "img": "img/spell/MorganaE.png"
+  },
+  {
+   "key": "R",
+   "id": "MorganaR",
+   "name": "Chaînes spirituelles",
+   "desc": "Morgana détache ses ailes, libérant toute sa puissance céleste et se mettant à survoler le sol. Elle lance des chaînes sombres sur les champions ennemis proches, gagnant de la vitesse de déplacement. Les chaînes ralentissent ces ennemis et leur infligent des dégâts ; après un délai, les ennemis qui n'ont pas brisé les chaînes sont étourdis.",
+   "cooldown": "120/110/100",
+   "cost": "100",
+   "img": "img/spell/MorganaR.png"
+  }
+ ]
+}

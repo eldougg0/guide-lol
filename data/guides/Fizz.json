@@ -1,0 +1,78 @@
+{
+ "id": "Fizz",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Fizz, le filou des marées",
+ "roles": {
+  "mid": {
+   "intro": "Fizz est un petit poisson-homme avec un trident. Il traverse ses ennemis, saute sur son trident pour esquiver <b>tout</b>, et lance un requin qui projette tout le monde en l'air.",
+   "spells": {
+    "P": {
+     "simple": "Tu traverses les unités et tu prends un peu moins de dégâts des attaques.",
+     "when": "Automatique : tu peux passer à travers les sbires.",
+     "short": "Auto : tu traverses tout."
+    },
+    "A": {
+     "simple": "Tu traverses une cible en la frappant.",
+     "when": "Pour aller sur l'ennemi, ou pour passer à travers lui et t'éloigner.",
+     "short": "Traverse l'ennemi."
+    },
+    "Z": {
+     "simple": "Tes attaques font saigner l'ennemi. Activé : ta prochaine attaque fait plus de dégâts.",
+     "when": "Juste avant d'attaquer, et pour tuer un sbire.",
+     "short": "Attaque plus forte."
+    },
+    "E": {
+     "simple": "Tu sautes sur ton trident : pendant un instant, <b>rien</b> ne peut te toucher. Puis tu retombes et blesses les ennemis.",
+     "when": "Pour esquiver un sort dangereux, ou pour fuir (appuie deux fois pour sauter plus loin).",
+     "short": "Saute : intouchable."
+    },
+    "R": {
+     "simple": "Tu lances un poisson en ligne droite. S'il touche un champion, un <b>requin</b> sort du sol après un moment et projette tout le monde en l'air.",
+     "when": "Pour commencer ton combo sur un ennemi : le requin arrive pendant que tu le frappes.",
+     "short": "Requin qui projette."
+    }
+   },
+   "order": "EZAEEREZEZRZZAARAA",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>A</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Fizz est faible au début : récolte, et garde ton <kbd>E</kbd> pour esquiver.",
+    "5": "Au niveau 6, avec ton requin, tu peux tuer beaucoup de mages."
+   },
+   "combo": "<kbd>R</kbd> (poisson) → <kbd>A</kbd> pour aller sur lui → <kbd>Z</kbd> → attaques → <kbd>E</kbd> quand il lance son sort ou pour t'enfuir.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     3100,
+     4645,
+     3157
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3089,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Fléau de liche</b>, <b>Flamme-ombre</b>, <b>Sablier de Zhonya</b>."
+   },
+   "runes": "Électrocution (arbre Domination).",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Fizz est fragile mais très mobile. Son <kbd>E</kbd> esquive tout.",
+    "avoid": [
+     "Garde ton <kbd>E</kbd> disponible quand tu ne sais pas où est le jungler.",
+     "Balise dans la rivière vers 2:45."
+    ],
+    "late": [
+     "<kbd>E</kbd> au moment où l'ennemi lance son sort.",
+     "<kbd>A</kbd> sur un sbire loin des ennemis, Flash si besoin."
+    ],
+    "teamfight": "Attends que les ennemis utilisent leurs sorts, puis requin sur un ennemi fragile et va le tuer."
+   }
+  }
+ }
+}

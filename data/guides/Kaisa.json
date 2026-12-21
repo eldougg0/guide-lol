@@ -1,0 +1,77 @@
+{
+ "id": "Kaisa",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Kai'Sa, la fille du Néant",
+ "roles": {
+  "adc": {
+   "intro": "Kai'Sa est une chasseuse avec une armure vivante du Néant. Elle lance une pluie de missiles, marque ses ennemis, devient <b>invisible</b>, et saute sur un ennemi marqué avec son ultime. Ses sorts <b>évoluent</b> quand elle achète certains objets.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques et celles de tes alliés marquent l'ennemi. À 5 marques, il explose (plus fort s'il est blessé). Tes sorts évoluent quand tu as assez d'un type de statistique.",
+     "when": "Regarde l'écran : quand un sort évolue, il devient plus fort.",
+     "short": "5 marques = explosion."
+    },
+    "A": {
+     "simple": "Une pluie de missiles sur les ennemis autour de toi. Sur un ennemi seul, tous les missiles le touchent.",
+     "when": "Sur un ennemi seul, loin de ses sbires.",
+     "short": "Missiles : fort sur un ennemi seul."
+    },
+    "Z": {
+     "simple": "Un tir très long en ligne qui marque l'ennemi et le révèle.",
+     "when": "Pour taper de loin, ou marquer un ennemi pour ton <kbd>R</kbd>.",
+     "short": "Tir long qui marque."
+    },
+    "E": {
+     "simple": "Tu charges, puis tu cours et tapes plus vite. Évolué : tu deviens <b>invisible</b> pendant ce temps.",
+     "when": "Pour poursuivre ou fuir.",
+     "short": "Vitesse (+ invisible)."
+    },
+    "R": {
+     "simple": "Tu sautes près d'un ennemi marqué par ton passif et gagnes un bouclier.",
+     "when": "Pour sauter sur un ennemi marqué, ou pour fuir vers un ennemi loin.",
+     "short": "Saute près d'un marqué."
+    }
+   },
+   "order": "AEZAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Kai'Sa est faible au début : récolte, et tape avec <kbd>A</kbd> quand l'ennemi est loin de ses sbires."
+   },
+   "combo": "<kbd>Z</kbd> (marque) → <kbd>R</kbd> (saut) → <kbd>A</kbd> (missiles) → attaques.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     6672,
+     3115,
+     3124
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3089,
+     3026
+    ],
+    "text": "<b>Kraken</b> et des objets <b>hybrides</b> : <b>Dent de Nashor</b>, <b>Lame enragée de Guinsoo</b>."
+   },
+   "runes": "Attaque soutenue ou Pluie de lames : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Kai'Sa est fragile, mais peut s'enfuir avec <kbd>E</kbd> (invisible) et <kbd>R</kbd>.",
+    "avoid": [
+     "Reste derrière ton support.",
+     "Garde <kbd>E</kbd> pour fuir."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour courir plus vite (et devenir invisible).",
+     "Flash et Soins si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe. Attends que les ennemis utilisent leurs contrôles, puis <kbd>R</kbd> sur un ennemi marqué et <kbd>A</kbd>."
+   }
+  }
+ }
+}

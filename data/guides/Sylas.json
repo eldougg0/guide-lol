@@ -1,0 +1,149 @@
+{
+ "id": "Sylas",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Sylas, le révolutionnaire",
+ "roles": {
+  "mid": {
+   "intro": "Sylas est un mage révolutionnaire enchaîné. Il frappe avec ses chaînes, se jette sur l'ennemi pour se soigner, et surtout, il peut <b>voler l'ultime</b> d'un ennemi pour l'utiliser lui-même.",
+   "spells": {
+    "P": {
+     "simple": "Après chaque sort, ta prochaine attaque fait tourner tes chaînes autour de toi et blesse tous les ennemis proches.",
+     "when": "Alterne : sort, attaque, sort, attaque.",
+     "short": "Sort, puis attaque en zone."
+    },
+    "A": {
+     "simple": "Tes chaînes frappent en croix et ralentissent, puis le centre explose. Plus de dégâts au centre.",
+     "when": "Sur l'ennemi pour le ralentir, et sur la vague.",
+     "short": "Chaînes qui ralentissent."
+    },
+    "Z": {
+     "simple": "Tu te jettes sur un ennemi : dégâts et <b>soin</b> (plus fort si ta vie est basse).",
+     "when": "Pour finir un ennemi ou te soigner en combat.",
+     "short": "Saute dessus + soin."
+    },
+    "E": {
+     "simple": "Une petite ruée. Relance : tu lances tes chaînes, et si elles touchent, tu te tires vers l'ennemi et il est projeté.",
+     "when": "<kbd>E</kbd> pour te rapprocher, puis relance pour l'attraper.",
+     "short": "Ruée, puis chaînes."
+    },
+    "R": {
+     "simple": "Tu <b>voles</b> l'ultime d'un ennemi et peux l'utiliser (une fois, puis il revient après un délai).",
+     "when": "Sur l'ennemi qui a l'ultime le plus fort (un qui étourdit plusieurs ennemis, par exemple).",
+     "short": "Vole l'ultime."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Sylas est amusant mais demande un peu d'habitude : chaque partie, ton ultime change selon les ennemis.",
+   "planNotes": {
+    "1": "Tue les vagues avec <kbd>A</kbd> + attaque, et tape l'ennemi quand il vient récolter.",
+    "6": "Au niveau 6, regarde les ultimes ennemis et vole le plus utile pour ton équipe."
+   },
+   "combo": "<kbd>E</kbd> → relance (chaînes, projeté) → <kbd>A</kbd> → attaque → <kbd>Z</kbd> pour finir et te soigner.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     3152,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Ceinture-roquette Hextech</b>, <b>Flamme-ombre</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Conquérant ou Électrocution : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Sylas peut fuir avec <kbd>E</kbd> et se soigner avec <kbd>Z</kbd>.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Garde <kbd>E</kbd> pour fuir si le jungler n'est pas visible."
+    ],
+    "late": [
+     "<kbd>E</kbd> loin des ennemis.",
+     "<kbd>Z</kbd> sur un ennemi ou un sbire pour te soigner."
+    ],
+    "teamfight": "Utilise l'ultime volé sur plusieurs ennemis, puis enchaîne tes sorts."
+   }
+  },
+  "top": {
+   "intro": "Sylas est un mage révolutionnaire enchaîné. Au top, il se soigne beaucoup avec son <kbd>Z</kbd> et vole l'ultime des ennemis pour les combats d'équipe.",
+   "spells": {
+    "P": {
+     "simple": "Après chaque sort, ta prochaine attaque fait tourner tes chaînes autour de toi et blesse tous les ennemis proches.",
+     "when": "Alterne : sort, attaque, sort, attaque.",
+     "short": "Sort, puis attaque en zone."
+    },
+    "A": {
+     "simple": "Tes chaînes frappent en croix et ralentissent, puis le centre explose. Plus de dégâts au centre.",
+     "when": "Sur l'ennemi pour le ralentir, et sur la vague.",
+     "short": "Chaînes qui ralentissent."
+    },
+    "Z": {
+     "simple": "Tu te jettes sur un ennemi : dégâts et <b>soin</b> (plus fort si ta vie est basse).",
+     "when": "Pour finir un ennemi ou te soigner en combat.",
+     "short": "Saute dessus + soin."
+    },
+    "E": {
+     "simple": "Une petite ruée. Relance : tu lances tes chaînes, et si elles touchent, tu te tires vers l'ennemi et il est projeté.",
+     "when": "<kbd>E</kbd> pour te rapprocher, puis relance pour l'attraper.",
+     "short": "Ruée, puis chaînes."
+    },
+    "R": {
+     "simple": "Tu <b>voles</b> l'ultime d'un ennemi et peux l'utiliser (une fois, puis il revient après un délai).",
+     "when": "Sur l'ennemi qui a l'ultime le plus fort (un qui étourdit plusieurs ennemis, par exemple).",
+     "short": "Vole l'ultime."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ennemi avec <kbd>A</kbd> + attaque quand il vient récolter, et garde <kbd>Z</kbd> pour te soigner."
+   },
+   "combo": "<kbd>E</kbd> → relance (chaînes) → <kbd>A</kbd> → attaque → <kbd>Z</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     3152,
+     4645,
+     3089
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Ceinture-roquette Hextech</b>, <b>Flamme-ombre</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Sylas peut fuir avec <kbd>E</kbd>.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>E</kbd> loin des ennemis.",
+     "<kbd>Z</kbd> pour te soigner."
+    ],
+    "teamfight": "Utilise l'ultime volé sur plusieurs ennemis."
+   }
+  }
+ }
+}

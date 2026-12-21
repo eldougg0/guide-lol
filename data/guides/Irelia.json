@@ -1,0 +1,154 @@
+{
+ "id": "Irelia",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Irelia, la danseuse des lames",
+ "roles": {
+  "top": {
+   "intro": "Irelia est une guerrière qui contrôle des lames flottantes. Elle <b>bondit</b> d'ennemi en ennemi : si la cible meurt, son bond se recharge tout de suite. Elle étourdit avec ses lames et devient très forte quand elle a ses 4 charges.",
+   "spells": {
+    "P": {
+     "simple": "Tes sorts qui touchent un champion te donnent une charge (jusqu'à 4). À 4 charges, tu tapes beaucoup plus vite et plus fort.",
+     "when": "Touche l'ennemi avec tes sorts avant de te battre pour avoir tes 4 charges.",
+     "short": "4 charges = puissance."
+    },
+    "A": {
+     "simple": "Tu bondis sur une cible et te soignes. Si elle <b>meurt</b>, ou si elle est <b>marquée</b> (par ton <kbd>E</kbd> ou ton <kbd>R</kbd>), le bond se recharge tout de suite.",
+     "when": "Bondis sur les sbires presque morts pour avancer vers l'ennemi, puis sur l'ennemi marqué.",
+     "short": "Bond : se recharge si mort ou marqué."
+    },
+    "Z": {
+     "simple": "Tu te protèges (moins de dégâts), puis en relâchant tu frappes devant toi.",
+     "when": "Pour encaisser un gros sort ennemi, puis le frapper.",
+     "short": "Garde, puis frappe."
+    },
+    "E": {
+     "simple": "Tu poses une lame, puis une 2e : elles se rejoignent. Les ennemis entre les deux sont <b>étourdis</b> et marqués.",
+     "when": "Mets l'ennemi entre tes deux lames, puis <kbd>A</kbd> sur lui (il est marqué).",
+     "short": "Deux lames : étourdit au milieu."
+    },
+    "R": {
+     "simple": "Tu lances une vague de lames devant toi : les ennemis touchés sont marqués, et un mur de lames les ralentit s'ils le traversent.",
+     "when": "Au début d'un combat, puis <kbd>A</kbd> sur chaque ennemi marqué.",
+     "short": "Marque tout le monde."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Irelia demande de l'entraînement pour enchaîner ses bonds sur les sbires.",
+   "planNotes": {
+    "1": "Entraîne-toi à bondir sur les sbires presque morts avec <kbd>A</kbd> : ça se recharge s'ils meurent."
+   },
+   "combo": "<kbd>E</kbd> (1re lame) → <kbd>E</kbd> (2e lame, étourdi) → <kbd>A</kbd> sur lui → attaques. Au niveau 6 : <kbd>R</kbd>, puis <kbd>A</kbd> sur chaque marqué.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3153,
+     3078,
+     3053
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3071,
+     3026
+    ],
+    "text": "Des objets de <b>dégâts</b> et de vitesse d'attaque : <b>Lame du roi déchu</b>, <b>Force de la trinité</b>, <b>Gage de Sterak</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Irelia est forte en combat, mais si ses bonds ne se rechargent pas, elle reste coincée.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>A</kbd> sur des sbires presque morts pour bondir loin.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Attends que les ennemis lancent leurs contrôles. Puis <kbd>R</kbd> sur plusieurs ennemis, et bondis de l'un à l'autre."
+   }
+  },
+  "mid": {
+   "intro": "Irelia est une guerrière qui contrôle des lames flottantes. Au mid, elle bondit sur les sbires pour arriver sur l'ennemi, l'étourdit entre ses lames et l'achève.",
+   "spells": {
+    "P": {
+     "simple": "Tes sorts qui touchent un champion te donnent une charge (jusqu'à 4). À 4 charges, tu tapes beaucoup plus vite et plus fort.",
+     "when": "Touche l'ennemi avec tes sorts avant de te battre pour avoir tes 4 charges.",
+     "short": "4 charges = puissance."
+    },
+    "A": {
+     "simple": "Tu bondis sur une cible et te soignes. Si elle <b>meurt</b>, ou si elle est <b>marquée</b> (par ton <kbd>E</kbd> ou ton <kbd>R</kbd>), le bond se recharge tout de suite.",
+     "when": "Bondis sur les sbires presque morts pour avancer vers l'ennemi, puis sur l'ennemi marqué.",
+     "short": "Bond : se recharge si mort ou marqué."
+    },
+    "Z": {
+     "simple": "Tu te protèges (moins de dégâts), puis en relâchant tu frappes devant toi.",
+     "when": "Pour encaisser un gros sort ennemi, puis le frapper.",
+     "short": "Garde, puis frappe."
+    },
+    "E": {
+     "simple": "Tu poses une lame, puis une 2e : elles se rejoignent. Les ennemis entre les deux sont <b>étourdis</b> et marqués.",
+     "when": "Mets l'ennemi entre tes deux lames, puis <kbd>A</kbd> sur lui (il est marqué).",
+     "short": "Deux lames : étourdit au milieu."
+    },
+    "R": {
+     "simple": "Tu lances une vague de lames devant toi : les ennemis touchés sont marqués, et un mur de lames les ralentit s'ils le traversent.",
+     "when": "Au début d'un combat, puis <kbd>A</kbd> sur chaque ennemi marqué.",
+     "short": "Marque tout le monde."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Irelia demande de l'entraînement.",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerDot"
+   ],
+   "planNotes": {
+    "1": "Bondis sur les sbires presque morts avec <kbd>A</kbd> pour t'approcher de l'ennemi."
+   },
+   "combo": "<kbd>E</kbd> → <kbd>E</kbd> (étourdi) → <kbd>A</kbd> sur lui → attaques. Au niveau 6 : <kbd>R</kbd>, puis <kbd>A</kbd> sur chaque marqué.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3153,
+     3078,
+     3053
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3071,
+     3026
+    ],
+    "text": "Des objets de <b>dégâts</b> et de vitesse d'attaque : <b>Lame du roi déchu</b>, <b>Force de la trinité</b>, <b>Gage de Sterak</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Irelia peut fuir en bondissant sur les sbires presque morts.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne fonce pas sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>A</kbd> sur des sbires presque morts pour t'éloigner.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Attends les contrôles ennemis, puis <kbd>R</kbd> et bondis de cible marquée en cible marquée."
+   }
+  }
+ }
+}

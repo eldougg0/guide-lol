@@ -1,0 +1,79 @@
+{
+ "id": "Malzahar",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Malzahar, le prophète du Néant",
+ "roles": {
+  "mid": {
+   "intro": "Malzahar est un prophète du Néant. Il lance une malédiction qui <b>saute d'ennemi en ennemi</b>, invoque des petites bêtes, et son ultime <b>bloque</b> un ennemi sur place pendant plusieurs secondes.",
+   "spells": {
+    "P": {
+     "simple": "Tu as un bouclier qui bloque presque tous les dégâts et les contrôles du premier sort qui te touche. Il revient après un moment sans dégâts.",
+     "when": "Automatique.",
+     "short": "Auto : bouclier anti-sort."
+    },
+    "A": {
+     "simple": "Deux portails de chaque côté d'une zone : les ennemis au milieu sont <b>réduits au silence</b>.",
+     "when": "Sur l'ennemi pour l'empêcher de lancer ses sorts.",
+     "short": "Silence."
+    },
+    "Z": {
+     "simple": "Tu invoques des bêtes du Néant qui attaquent les ennemis.",
+     "when": "Après ton <kbd>E</kbd> : elles attaquent la cible maudite.",
+     "short": "Invoque des bêtes."
+    },
+    "E": {
+     "simple": "Une malédiction sur un ennemi : dégâts sur la durée. Si la cible meurt, elle <b>saute</b> sur un autre ennemi proche.",
+     "when": "Sur un sbire de la vague : elle passe de l'un à l'autre et tue toute la vague.",
+     "short": "Malédiction qui saute."
+    },
+    "R": {
+     "simple": "Tu <b>bloques</b> un ennemi sur place (il ne peut rien faire) et le blesses pendant 2,5 secondes.",
+     "when": "Sur l'ennemi le plus dangereux. Ne bouge pas pendant ce temps, sinon ça s'arrête.",
+     "short": "Bloque un ennemi."
+    }
+   },
+   "order": "EAZEEREZEZRZZAARAA",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>A</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Malzahar est un mage simple : il tue les vagues tout seul.",
+   "planNotes": {
+    "1": "Tue les vagues avec <kbd>E</kbd> sur un sbire : la malédiction saute toute seule.",
+    "6": "Au niveau 6, ton <kbd>R</kbd> permet d'aider un allié à tuer un ennemi."
+   },
+   "combo": "<kbd>E</kbd> (malédiction) → <kbd>Z</kbd> (bêtes) → <kbd>A</kbd> (silence) → <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6653,
+     4646,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Tourment de Liandry</b>, <b>Onde orageuse</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Comète arcanique ou Invocation : Aery : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Malzahar n'a aucun saut, mais son bouclier le protège du premier sort.",
+    "avoid": [
+     "Reste loin derrière tes sbires.",
+     "Balise dans la rivière vers 2:45."
+    ],
+    "late": [
+     "<kbd>R</kbd> sur le poursuivant pour le bloquer.",
+     "<kbd>A</kbd> pour le réduire au silence, Flash si besoin."
+    ],
+    "teamfight": "Reste derrière ton équipe. <kbd>R</kbd> sur l'ennemi qui fonce sur toi ou sur ton tireur."
+   }
+  }
+ }
+}

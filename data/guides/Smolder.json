@@ -1,0 +1,220 @@
+{
+ "id": "Smolder",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Smolder, le dragon en herbe",
+ "roles": {
+  "adc": {
+   "intro": "Smolder est un <b>bébé dragon</b>. Il crache du feu et devient de plus en plus fort en accumulant des marques. À <b>225 marques</b>, sa boule de feu <b>achève</b> les ennemis presque morts. Sa mère vient l'aider avec son ultime.",
+   "spells": {
+    "P": {
+     "simple": "Toucher un champion avec un sort, ou tuer avec ta boule de feu, te donne des marques. Elles rendent tes sorts plus forts (regarde le compteur).",
+     "when": "Tue les sbires avec ta boule de feu pour monter le compteur.",
+     "short": "Marques = plus fort."
+    },
+    "A": {
+     "simple": "Tu craches du feu sur un ennemi. Avec assez de marques, elle explose en zone, puis brûle, puis <b>achève</b> les ennemis blessés.",
+     "when": "Ton sort principal : tue les sbires avec.",
+     "short": "Boule de feu."
+    },
+    "Z": {
+     "simple": "Un éternuement de feu qui explose sur les champions.",
+     "when": "Sur l'ennemi.",
+     "short": "Éternuement."
+    },
+    "E": {
+     "simple": "Tu t'envoles par-dessus les murs et tires sur l'ennemi le plus blessé.",
+     "when": "Pour fuir.",
+     "short": "Envol."
+    },
+    "R": {
+     "simple": "Ta mère crache du feu depuis le ciel en ligne. Si elle te touche, tu es soigné.",
+     "when": "Sur plusieurs ennemis.",
+     "short": "Maman dragon."
+    }
+   },
+   "order": "AEZAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Smolder est faible au début : il devient très fort plus tard.",
+   "planNotes": {
+    "1": "Tue un maximum de sbires avec ta boule de feu <kbd>A</kbd> pour monter tes marques."
+   },
+   "combo": "<kbd>Z</kbd> → <kbd>A</kbd> → attaques. <kbd>E</kbd> pour fuir.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3508,
+     3078,
+     3031
+    ],
+    "boots": [
+     3158
+    ],
+    "extra": [
+     3036,
+     3026
+    ],
+    "text": "Des objets de <b>dégâts</b> et de <b>vitesse des sorts</b> : <b>Faux spectrale</b>, <b>Force de la trinité</b>."
+   },
+   "runes": "Premier coup ou Attaque soutenue : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Smolder est fragile.",
+    "avoid": [
+     "Reste derrière ton support.",
+     "Garde <kbd>E</kbd> pour fuir."
+    ],
+    "late": [
+     "<kbd>E</kbd> par-dessus un mur.",
+     "Flash et Soins si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe et spamme ta boule de feu."
+   }
+  },
+  "mid": {
+   "intro": "Smolder est un bébé dragon. Au mid, il récolte avec sa boule de feu pour devenir très fort plus tard.",
+   "spells": {
+    "P": {
+     "simple": "Toucher un champion avec un sort, ou tuer avec ta boule de feu, te donne des marques. Elles rendent tes sorts plus forts (regarde le compteur).",
+     "when": "Tue les sbires avec ta boule de feu pour monter le compteur.",
+     "short": "Marques = plus fort."
+    },
+    "A": {
+     "simple": "Tu craches du feu sur un ennemi. Avec assez de marques, elle explose en zone, puis brûle, puis <b>achève</b> les ennemis blessés.",
+     "when": "Ton sort principal : tue les sbires avec.",
+     "short": "Boule de feu."
+    },
+    "Z": {
+     "simple": "Un éternuement de feu qui explose sur les champions.",
+     "when": "Sur l'ennemi.",
+     "short": "Éternuement."
+    },
+    "E": {
+     "simple": "Tu t'envoles par-dessus les murs et tires sur l'ennemi le plus blessé.",
+     "when": "Pour fuir.",
+     "short": "Envol."
+    },
+    "R": {
+     "simple": "Ta mère crache du feu depuis le ciel en ligne. Si elle te touche, tu es soigné.",
+     "when": "Sur plusieurs ennemis.",
+     "short": "Maman dragon."
+    }
+   },
+   "order": "AEZAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerTeleport"
+   ],
+   "planNotes": {
+    "1": "Tue un maximum de sbires avec ta boule de feu."
+   },
+   "combo": "<kbd>Z</kbd> → <kbd>A</kbd> → attaques.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3508,
+     3078,
+     3031
+    ],
+    "boots": [
+     3158
+    ],
+    "extra": [
+     3036,
+     3026
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Faux spectrale</b>, <b>Force de la trinité</b>."
+   },
+   "runes": "Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Smolder est fragile.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Garde <kbd>E</kbd> pour fuir."
+    ],
+    "late": [
+     "<kbd>E</kbd> par-dessus un mur.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe et spamme ta boule de feu."
+   }
+  },
+  "top": {
+   "intro": "Smolder est un bébé dragon. Au top, il récolte avec sa boule de feu de loin.",
+   "spells": {
+    "P": {
+     "simple": "Toucher un champion avec un sort, ou tuer avec ta boule de feu, te donne des marques. Elles rendent tes sorts plus forts (regarde le compteur).",
+     "when": "Tue les sbires avec ta boule de feu pour monter le compteur.",
+     "short": "Marques = plus fort."
+    },
+    "A": {
+     "simple": "Tu craches du feu sur un ennemi. Avec assez de marques, elle explose en zone, puis brûle, puis <b>achève</b> les ennemis blessés.",
+     "when": "Ton sort principal : tue les sbires avec.",
+     "short": "Boule de feu."
+    },
+    "Z": {
+     "simple": "Un éternuement de feu qui explose sur les champions.",
+     "when": "Sur l'ennemi.",
+     "short": "Éternuement."
+    },
+    "E": {
+     "simple": "Tu t'envoles par-dessus les murs et tires sur l'ennemi le plus blessé.",
+     "when": "Pour fuir.",
+     "short": "Envol."
+    },
+    "R": {
+     "simple": "Ta mère crache du feu depuis le ciel en ligne. Si elle te touche, tu es soigné.",
+     "when": "Sur plusieurs ennemis.",
+     "short": "Maman dragon."
+    }
+   },
+   "order": "AEZAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tue un maximum de sbires avec ta boule de feu."
+   },
+   "combo": "<kbd>Z</kbd> → <kbd>A</kbd> → attaques.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3508,
+     3078,
+     3031
+    ],
+    "boots": [
+     3158
+    ],
+    "extra": [
+     3036,
+     3026
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Faux spectrale</b>, <b>Force de la trinité</b>."
+   },
+   "runes": "Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Smolder est fragile.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Garde <kbd>E</kbd> pour fuir."
+    ],
+    "late": [
+     "<kbd>E</kbd> par-dessus un mur.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe et spamme ta boule de feu."
+   }
+  }
+ }
+}

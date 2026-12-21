@@ -1,0 +1,153 @@
+{
+ "id": "Taliyah",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Taliyah, la tisseuse de pierre",
+ "roles": {
+  "mid": {
+   "intro": "Taliyah est une jeune mage qui contrôle la pierre. Elle lance des rafales de pierres en marchant, pose un champ de <b>mines</b>, et fait exploser le sol pour <b>projeter</b> les ennemis dessus. Son ultime crée un <b>mur immense</b> sur lequel elle surfe.",
+   "spells": {
+    "P": {
+     "simple": "Tu cours plus vite près des murs.",
+     "when": "Longe les murs pour aller plus vite.",
+     "short": "Vitesse près des murs."
+    },
+    "A": {
+     "simple": "Une rafale de 5 pierres devant toi. Elle laisse un sol « usé » : ta rafale suivante y est plus faible (une seule pierre).",
+     "when": "Sur l'ennemi et la vague. Change de place entre deux rafales.",
+     "short": "Rafale de pierres."
+    },
+    "Z": {
+     "simple": "Le sol explose après un court délai et <b>projette</b> les ennemis dans la direction que tu choisis (glisse la souris).",
+     "when": "Projette l'ennemi sur tes mines, ou loin de toi s'il fonce.",
+     "short": "Projette dans une direction."
+    },
+    "E": {
+     "simple": "Un champ de mines qui ralentit. Les ennemis qui sautent ou sont projetés dessus font exploser les mines.",
+     "when": "En premier, puis <kbd>Z</kbd> pour projeter l'ennemi dessus.",
+     "short": "Mines."
+    },
+    "R": {
+     "simple": "Un très long mur. Tu peux surfer dessus pour traverser la carte.",
+     "when": "Pour couper la route d'un ennemi qui fuit, ou pour aller aider une ligne.",
+     "short": "Mur géant + surf."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tue les vagues avec <kbd>A</kbd>, en changeant de place pour éviter le sol usé.",
+    "6": "Au niveau 6, ton <kbd>R</kbd> te permet d'aider les autres lignes très vite."
+   },
+   "combo": "<kbd>E</kbd> (mines) → <kbd>Z</kbd> (projeté sur les mines) → <kbd>A</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Écho de Luden</b>, <b>Flamme-ombre</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Comète arcanique ou Électrocution : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Taliyah est fragile, mais son <kbd>Z</kbd> repousse les ennemis.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Reste loin derrière tes sbires."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour repousser le poursuivant loin de toi.",
+     "<kbd>R</kbd> pour surfer loin."
+    ],
+    "teamfight": "<kbd>E</kbd> + <kbd>Z</kbd> sur les ennemis qui foncent, puis <kbd>A</kbd>."
+   }
+  },
+  "jungle": {
+   "intro": "Taliyah est une jeune mage qui contrôle la pierre. En jungle, elle tue ses camps vite avec ses rafales, et utilise son mur géant pour arriver par surprise.",
+   "spells": {
+    "P": {
+     "simple": "Tu cours plus vite près des murs.",
+     "when": "Longe les murs pour aller plus vite.",
+     "short": "Vitesse près des murs."
+    },
+    "A": {
+     "simple": "Une rafale de 5 pierres devant toi. Elle laisse un sol « usé » : ta rafale suivante y est plus faible (une seule pierre).",
+     "when": "Sur l'ennemi et la vague. Change de place entre deux rafales.",
+     "short": "Rafale de pierres."
+    },
+    "Z": {
+     "simple": "Le sol explose après un court délai et <b>projette</b> les ennemis dans la direction que tu choisis (glisse la souris).",
+     "when": "Projette l'ennemi sur tes mines, ou loin de toi s'il fonce.",
+     "short": "Projette dans une direction."
+    },
+    "E": {
+     "simple": "Un champ de mines qui ralentit. Les ennemis qui sautent ou sont projetés dessus font exploser les mines.",
+     "when": "En premier, puis <kbd>Z</kbd> pour projeter l'ennemi dessus.",
+     "short": "Mines."
+    },
+    "R": {
+     "simple": "Un très long mur. Tu peux surfer dessus pour traverser la carte.",
+     "when": "Pour couper la route d'un ennemi qui fuit, ou pour aller aider une ligne.",
+     "short": "Mur géant + surf."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "mapNotes": {
+    "1": "<kbd>A</kbd>, puis <kbd>E</kbd>.",
+    "3": "<kbd>A</kbd> sur tout le groupe.",
+    "7": "<kbd>Z</kbd> pour projeter le crabe."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>A</kbd>, <kbd>E</kbd>, attaques.",
+    "4": "Au niveau 6, surfe sur ton mur (<kbd>R</kbd>) pour arriver vite en gank."
+   },
+   "combo": "<kbd>E</kbd> (mines) → <kbd>Z</kbd> (projeté) → <kbd>A</kbd>.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Écho de Luden</b>, <b>Flamme-ombre</b>."
+   },
+   "runes": "Comète arcanique ou Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Taliyah est fragile.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "En fin de partie, reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour repousser.",
+     "<kbd>R</kbd> pour surfer loin."
+    ],
+    "teamfight": "<kbd>E</kbd> + <kbd>Z</kbd> sur les ennemis."
+   }
+  }
+ }
+}

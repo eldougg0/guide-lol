@@ -1,0 +1,56 @@
+{
+ "id": "Elise",
+ "key": "60",
+ "name": "Elise",
+ "title": "Reine araignée",
+ "tags": [
+  "Assassin",
+  "Mage"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Elise_0.jpg",
+ "loading": "img/loading/Elise_0.jpg",
+ "passive": {
+  "name": "Reine araignée",
+  "desc": "Forme humaine : quand les compétences d'Elise touchent un ennemi, elle génère une araignée en sommeil. Forme arachnéenne : les attaques de base infligent des dégâts magiques supplémentaires et rendent des PV à Elise.",
+  "img": "img/passive/ElisePassive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "EliseHumanQ",
+   "name": "Neurotoxine/Morsure venimeuse",
+   "desc": "Forme humaine : inflige des dégâts en fonction des PV actuels de la cible. Forme arachnéenne : fonce sur un ennemi et lui inflige des dégâts en fonction de ses PV manquants.",
+   "cooldown": "6",
+   "cost": "80/85/90/95/100",
+   "img": "img/spell/EliseHumanQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "EliseHumanW",
+   "name": "Araignée explosive/Frénésie symbiotique",
+   "desc": "Forme humaine : libère une araignée gorgée de venin qui explose en approchant d'une cible. Forme arachnéenne : Elise et ses araignées voient leur vitesse d'attaque augmentée.",
+   "cooldown": "12",
+   "cost": "60/70/80/90/100",
+   "img": "img/spell/EliseHumanW.png"
+  },
+  {
+   "key": "E",
+   "id": "EliseHumanE",
+   "name": "Cocon/Suspension",
+   "desc": "Forme humaine : étourdit la première unité ennemie touchée et la révèle si elle n'est pas furtive. Forme arachnéenne : Elise et ses araignées se suspendent dans les airs puis se laissent tomber sur l'ennemi ciblé. Après qu'Elise est retombée sur un ennemi, les dégâts supplémentaires et les soins de Reine araignée sont augmentés.",
+   "cooldown": "12/11.5/11/10.5/10",
+   "cost": "50",
+   "img": "img/spell/EliseHumanE.png"
+  },
+  {
+   "key": "R",
+   "id": "EliseR",
+   "name": "Forme arachnéenne",
+   "desc": "Se transforme en une terrifiante araignée, ce qui réduit sa portée d'attaque mais augmente sa vitesse de déplacement, la dote de nouvelles compétences et lui offre une horde d'araignées qui attaque ses ennemis.",
+   "cooldown": "3",
+   "cost": "0",
+   "img": "img/spell/EliseR.png"
+  }
+ ]
+}

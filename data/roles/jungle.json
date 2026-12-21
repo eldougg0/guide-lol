@@ -1,0 +1,270 @@
+{
+ "role": "jungle",
+ "label": "Jungle",
+ "subtitle": "Guide jungle · débutant",
+ "roleWhere": "tu te balades dans la jungle et tu aides les autres.",
+ "summoners": [
+  "SummonerSmite",
+  "SummonerFlash"
+ ],
+ "missions": [
+  [
+   "Mission 1 : tuer des monstres",
+   "C'est comme ça que tu gagnes des niveaux. Si tu ne sais pas quoi faire, va tuer un monstre."
+  ],
+  [
+   "Mission 2 : aider tes alliés",
+   "De temps en temps, tu vas dans une ligne pour surprendre un ennemi avec ton allié."
+  ],
+  [
+   "Mission 3 : ne pas mourir bêtement",
+   "Mort = tu ne gagnes rien pendant ce temps. Dans le doute, recule."
+  ]
+ ],
+ "whatTitle": "C'est quoi, jouer jungle ?",
+ "what": [
+  "Les autres joueurs restent dans leur ligne et tuent des sbires. Toi, tu n'as pas de ligne : tu gagnes ton XP et ton or en tuant les <b>monstres de la jungle</b>, regroupés par petits groupes qu'on appelle des <b>camps</b>.",
+  "Quand un camp est mort, il revient au bout d'un moment. Ta partie, c'est une boucle : <b>tuer tes camps → aider une ligne → retourner tuer tes camps quand ils sont revenus</b>. Et de temps en temps, avec ton équipe, tu tues les gros monstres (Dragon, Baron…) qui donnent des bonus à toute l'équipe.",
+  "Tu as un sort spécial, le <b>Châtiment</b> (<kbd>D</kbd> ou <kbd>F</kbd>), qui fait de gros dégâts aux monstres. Et un <b>familier</b>, un petit animal que tu achètes au début : il t'aide à tuer les monstres et devient plus fort pendant la partie."
+ ],
+ "map": {
+  "kind": "jungle",
+  "title": "La carte : quels monstres, dans quel ordre",
+  "intro": [
+   "Au début de la partie, tu fais le <b>tour complet de ta jungle</b> : les 6 camps de ton côté, dans l'ordre des numéros, puis le crabe dans la rivière. Ça s'appelle un <b>full clear</b>. Tu finis niveau 4, avec tes 3 premiers sorts, vers 3 minutes de jeu."
+  ],
+  "legendTitle": "Légende du chemin",
+  "path": [
+   "red",
+   "krug",
+   "rap",
+   "wolf",
+   "blue",
+   "gromp",
+   "scut"
+  ],
+  "camps": [
+   {
+    "title": "Red (Brambleback)",
+    "time": "0:55",
+    "text": "Ton buff rouge. Il fait brûler et ralentir ceux que tu tapes.",
+    "short": "Buff rouge : brûle et ralentit."
+   },
+   {
+    "title": "Krugs",
+    "time": "1:07",
+    "text": "Les Krugs, des golems de pierre. Quand le gros meurt, il se coupe en petits : tue-les tous.",
+    "short": "Le gros se coupe en petits : tue-les tous."
+   },
+   {
+    "title": "Raptors",
+    "time": "0:55",
+    "text": "Les Raptors, six oiseaux. Place-toi au milieu du groupe pour les taper tous en même temps si tu peux.",
+    "short": "6 oiseaux, tape le gros."
+   },
+   {
+    "title": "Loups",
+    "time": "0:55",
+    "text": "Les Loups, trois loups. Traverse ta jungle pour y aller, sans t'arrêter.",
+    "short": "Traverse ta jungle sans t'arrêter."
+   },
+   {
+    "title": "Blue (Sentinelle)",
+    "time": "0:55",
+    "text": "Ton buff bleu. Il te redonne de la mana plus vite et recharge tes sorts plus vite.",
+    "short": "Mana + sorts rechargés plus vite."
+   },
+   {
+    "title": "Gromp",
+    "time": "1:07",
+    "text": "Le Gromp, un gros crapaud. Il tape fort au début : bois ta potion si besoin.",
+    "short": "Tape fort : potion si besoin."
+   },
+   {
+    "title": "Crabe (Carapateur)",
+    "time": "2:55",
+    "text": "Le crabe, dans la rivière (il arrive à 2:55). Il court partout quand tu le tapes. Une fois tué, il donne de la vue et de la vitesse dans la rivière. Utilise ton Châtiment si le jungler ennemi est là.",
+    "short": "2:55. Vue + vitesse dans la rivière."
+   }
+  ],
+  "note": "Carte simplifiée : les positions sont approximatives, mais l'ordre et les côtés sont justes. Les ronds pâles sont les camps de l'équipe adverse, n'y va pas pour l'instant.",
+  "practice": "<b>Pour t'entraîner :</b> lance l'<b>outil d'entraînement</b> (Practice Tool, dans le menu « Jouer »). Tu peux y faire ce chemin seul, sans pression, autant de fois que tu veux. Fais-le 5 ou 6 fois et tu le connaîtras par cœur.",
+  "firstNote": "<b>Ton premier camp : utilise ton Châtiment dessus.</b>",
+  "extra": {
+   "gank:top": {
+    "title": "Gank en haut",
+    "time": "",
+    "text": "Va aider ton top : passe par la rivière, sans te montrer, et attaque quand l’ennemi est avancé.",
+    "short": "Aide le top, par la rivière."
+   },
+   "gank:mid": {
+    "title": "Gank au milieu",
+    "time": "",
+    "text": "Va aider ton mid : arrive par le côté, pas par devant.",
+    "short": "Aide le mid, par le côté."
+   },
+   "gank:bot": {
+    "title": "Gank en bas",
+    "time": "",
+    "text": "Va aider ton tireur et ton support : arrive par la rivière ou derrière l’ennemi.",
+    "short": "Aide le bas, par la rivière."
+   }
+  }
+ },
+ "objectives": {
+  "buffs": {
+   "do": "Ce sont les tiens. Reprends-les dès qu'ils reviennent (5 min après). Au début, utilise ton Châtiment sur le premier.",
+   "short": "Les tiens : reprends-les toutes les 5 min."
+  },
+  "scut": {
+   "do": "Le dernier camp de ton premier tour, vers 3:00. Ensuite, reprends le crabe le plus proche quand il revient (2 min 30 après).",
+   "short": "Fin du 1er tour, puis toutes les 2:30."
+  },
+  "drag": {
+   "do": "À 5:00, préviens ton équipe (ping sur le Dragon) et vas-y quand ton ADC, ton support et si possible ton mid peuvent venir. Garde ton Châtiment pour la fin, quand le Dragon a très peu de vie.",
+   "short": "5:00 : avec le bas + le mid. Châtiment à la fin."
+  },
+  "grubs": {
+   "do": "À 8:00, va les tuer avec ton top (ping-le avant). Elles aident ton équipe à casser les tours.",
+   "short": "8:00 : avec ton top."
+  },
+  "herald": {
+   "do": "À 15:00, tue-le avec un allié. Ramasse l'objet qu'il laisse, puis invoque-le devant une tour ennemie (en haut ou au milieu) : il fonce dessus.",
+   "short": "15:00 : tue-le, puis lâche-le sur une tour."
+  },
+  "baron": {
+   "do": "À partir de 20:00. Seulement à 5, et seulement si plusieurs ennemis sont morts ou très loin. Châtiment à la fin pour ne pas te le faire voler.",
+   "short": "20:00 : à 5, ennemis morts. Châtiment à la fin."
+  }
+ },
+ "plan": [
+  {
+   "t": "0:00 — dans la base",
+   "p": "Ouvre la boutique (<kbd>P</kbd>), achète le <b>familier de jungle</b> (proposé en premier dans l'onglet recommandé) et une <b>potion</b>. Va ensuite devant ton camp n°1 (le Red) et attends qu'il apparaisse."
+  },
+  {
+   "t": "0:55 → environ 3:00 — ton premier tour",
+   "p": "Fais les camps 1 à 6 de la carte, dans l'ordre. Si ta vie descend, bois ta potion. Ne t'arrête nulle part entre deux camps."
+  },
+  {
+   "t": "Environ 3:00 — niveau 4",
+   "p": "Va tuer le crabe (n°7). Si, en chemin, tu vois un ennemi très avancé dans une ligne et presque mort, tu peux aller aider ton allié (c'est un <b>gank</b>, voir plus bas)."
+  },
+  {
+   "t": "Après le crabe",
+   "p": "Appuie sur <kbd>B</kbd> dans un coin tranquille pour rentrer à la base. Achète ce que tu peux, puis <b>retourne tuer tes camps</b> : ils réapparaissent 2 min 15 après les avoir tués."
+  },
+  {
+   "t": "De 4:00 à 14:00 — la boucle",
+   "p": "Tes camps → un gank si une occasion se présente → tes camps → la base quand tu as de l'or ou peu de vie. Quand ton équipe va au Dragon (5:00) ou aux Larves (8:00), va avec eux."
+  },
+  {
+   "t": "Vers 14:30",
+   "p": "Ton familier a fini de grandir. Ton Châtiment est plus fort et les gros monstres te rapportent plus. Héraut à 15:00."
+  },
+  {
+   "t": "Après 20:00 — fin de partie",
+   "p": "Les combats se font souvent à 5 contre 5. <b>Reste près de ton équipe.</b> Continue à prendre tes camps proches entre deux combats. Baron possible dès 20:00."
+  }
+ ],
+ "extra": {
+  "title": "Faire un gank, concrètement",
+  "html": "<p>1. Choisis un ennemi loin de sa tour et avec peu de vie. 2. Approche par la jungle ou un buisson, pour qu'il ne te voie pas. 3. Fais un ping à ton allié (<kbd>Alt</kbd> + clic sur l'ennemi). 4. Lance ton combo (voir ci-dessous). 5. Qu'il meure ou pas, <b>retourne dans ta jungle</b> tout de suite.</p>"
+ },
+ "shop": "Ton premier achat, c'est toujours le <b>familier</b> (le jeu te le propose en premier). Ensuite, regarde la liste ci-dessous.",
+ "mistakes": {
+  "title": "Pourquoi tu as moins de niveaux que les autres",
+  "intro": "C'est le problème n°1 de tous les junglers débutants, ne t'inquiète pas. Souvent, ce n'est pas que tu tues les monstres trop lentement : c'est que tu passes trop de temps à <b>ne rien tuer</b>. Voici les erreurs les plus courantes.",
+  "list": [
+   [
+    "Tu restes trop longtemps dans une ligne",
+    "Après avoir aidé un allié, retourne tout de suite tuer un camp. Une minute à attendre en ligne, c'est presque un tour de jungle perdu."
+   ],
+   [
+    "Tu oublies de refaire tes camps",
+    "Tes camps reviennent 2 min 15 après les avoir tués (5 min pour les buffs). Appuie sur Tab pour voir dans combien de temps ils reviennent, et repasse dessus."
+   ],
+   [
+    "Tu vas aider trop tôt",
+    "Au début, fais d'abord tes 6 camps et le crabe. Tu arrives niveau 4 avec tes 3 sorts, beaucoup plus fort pour aider."
+   ],
+   [
+    "Tu meurs souvent",
+    "Chaque mort, c'est du temps sans rien gagner. Ne poursuis pas sous une tour, et recule quand tu vois plusieurs ennemis."
+   ],
+   [
+    "L'ennemi vient te voler tes monstres",
+    "Pose une balise (touche 4) à l'entrée de ta jungle pour le voir arriver. S'il est chez toi, va chez lui de l'autre côté."
+   ],
+   [
+    "Tu tues tes camps lentement",
+    "Utilise tes sorts sur chaque camp (voir la section Sorts) et le Châtiment sur les buffs."
+   ],
+   [
+    "Tu prends les sbires de tes alliés",
+    "Laisse les sbires à tes alliés en ligne : tu les ralentis, et toi tu y gagnes peu. Ton XP, c'est la jungle."
+   ]
+  ]
+ },
+ "reflexes": [
+  "Jette un œil à la <b>mini-carte</b> très souvent. C'est là que tu vois les ennemis arriver.",
+  "Avant de bouger, demande-toi : « qu'est-ce que je vais faire en arrivant ? ». Si tu ne sais pas, va tuer un camp.",
+  "Après un gank, réussi ou non, retourne dans ta jungle.",
+  "Rentre à la base (<kbd>B</kbd>) quand tu as peu de vie ou beaucoup d'or, dans un endroit sûr.",
+  "Appuie sur <kbd>Tab</kbd> de temps en temps pour comparer ton niveau à celui du jungler ennemi."
+ ],
+ "classic": [
+  "Poursuivre un ennemi sous sa tour.",
+  "Tuer les sbires de tes alliés dans leur ligne : c'est <b>leur</b> XP, laisse-les.",
+  "Rester dans une ligne à attendre « le bon moment » pendant une minute.",
+  "Aller au Dragon ou au Baron tout seul.",
+  "Oublier de racheter des potions et des balises."
+ ],
+ "reminders": [
+  "Si tu ne sais pas quoi faire : va tuer un camp.",
+  "Camps : reviennent 2:15 après. Buffs : 5:00 après.",
+  "Après un gank, réussi ou raté : retour dans ta jungle.",
+  "Châtiment sur les gros monstres seulement quand ils ont presque plus de vie.",
+  "Jamais seul au Dragon ou au Baron."
+ ],
+ "compact": {
+  "deb": {
+   "early": [
+    "Tour complet de ta jungle",
+    "Crabe à 2:55"
+   ],
+   "mid": [
+    "Dragon et Larves avec tes lignes",
+    "Reprends tes camps"
+   ],
+   "late": [
+    "Jamais seul au Baron",
+    "Châtiment à la fin"
+   ],
+   "keys": [
+    "Pas sûr ? Tue un camp",
+    "Après un gank : retour jungle",
+    "Châtiment quand presque mort"
+   ]
+  },
+  "adv": {
+   "early": [
+    "Track le jungler adverse",
+    "Gank les lanes avec prio"
+   ],
+   "mid": [
+    "Vision 1 min avant objectif",
+    "Crossmap si tu es en retard"
+   ],
+   "late": [
+    "Smite prêt pour le Baron",
+    "Vision profonde avant"
+   ],
+   "keys": [
+    "Track, puis joue l’opposé",
+    "Objectifs avec la prio",
+    "Pas de 50/50 sans vision"
+   ]
+  }
+ }
+}

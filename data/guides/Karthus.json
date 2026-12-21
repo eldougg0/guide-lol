@@ -1,0 +1,84 @@
+{
+ "id": "Karthus",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Karthus, la liche",
+ "roles": {
+  "jungle": {
+   "intro": "Karthus est un mage mort-vivant. Quand il meurt, il <b>continue à lancer ses sorts</b> pendant quelques secondes. Son ultime touche <b>tous les champions ennemis</b>, où qu'ils soient sur la carte.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu meurs, tu deviens un esprit et tu peux lancer tes sorts pendant quelques secondes.",
+     "when": "Même mort, continue à lancer <kbd>A</kbd> et <kbd>R</kbd> !",
+     "short": "Mort : continue à lancer tes sorts."
+    },
+    "A": {
+     "simple": "Une explosion sur une petite zone après un court délai. Si elle touche un seul ennemi, elle fait deux fois plus mal.",
+     "when": "Spamme-le sur les camps et sur l'ennemi. Vise pour qu'il soit seul dans la zone.",
+     "short": "Explosion (x2 si seul)."
+    },
+    "Z": {
+     "simple": "Tu crées un mur : les ennemis qui le traversent sont ralentis et perdent de la résistance magique.",
+     "when": "En gank, devant l'ennemi qui fuit.",
+     "short": "Mur qui ralentit."
+    },
+    "E": {
+     "simple": "Une aura qui blesse les ennemis autour de toi en continu (coûte de la mana).",
+     "when": "Allume-le sur les camps, éteins-le après.",
+     "short": "Aura de dégâts."
+    },
+    "R": {
+     "simple": "Après 3 secondes, tu frappes <b>tous les champions ennemis</b> sur la carte.",
+     "when": "Regarde les barres de vie des ennemis sur la carte : s'ils sont presque morts, lance <kbd>R</kbd>. Fais-le caché, il te bloque 3 secondes.",
+     "short": "Frappe tous les ennemis de la carte."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Karthus est un jungler original : il tue ses camps avec ses sorts, de loin.",
+   "mapNotes": {
+    "1": "<kbd>E</kbd> et <kbd>A</kbd> en boucle.",
+    "3": "<kbd>A</kbd> sur les petits oiseaux, un par un.",
+    "7": "<kbd>A</kbd> sur le crabe, seul dans la zone."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>E</kbd> et <kbd>A</kbd> en boucle. Tu tues tes camps très vite.",
+    "4": "Pendant les combats dans les lignes, regarde la vie des ennemis : <kbd>R</kbd> peut les achever de loin."
+   },
+   "combo": "<kbd>Z</kbd> (mur) → <kbd>A</kbd> <kbd>A</kbd> <kbd>A</kbd> → <kbd>E</kbd>. Si un ennemi est presque mort ailleurs : <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     6653,
+     3116,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Tourment de Liandry</b>, <b>Sceptre de Rylai</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Moisson noire ou Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Karthus est lent et très fragile. Même mort, il est utile : il continue à taper.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "Reste avec ton équipe en fin de partie."
+    ],
+    "late": [
+     "<kbd>Z</kbd> derrière toi pour ralentir les poursuivants.",
+     "Si tu meurs quand même, continue à lancer <kbd>A</kbd> et <kbd>R</kbd>."
+    ],
+    "teamfight": "Reste derrière ton équipe et spamme <kbd>A</kbd>. Lance <kbd>R</kbd> quand plusieurs ennemis sont blessés."
+   }
+  }
+ }
+}

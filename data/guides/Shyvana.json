@@ -1,0 +1,84 @@
+{
+ "id": "Shyvana",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Shyvana, la demi-dragonne",
+ "roles": {
+  "jungle": {
+   "intro": "Shyvana est une demi-dragonne. Elle se bat en humaine, puis se transforme en <b>dragon</b> avec son ultime : elle bondit en avant, fait <b>fuir de peur</b> les ennemis sur son passage, et tous ses sorts deviennent plus forts.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu tues un champion, un grand sbire ou un grand monstre (buffs, Dragon…), tu gagnes des écailles : tu deviens plus résistante.",
+     "when": "Prends les grands monstres de ta jungle et les objectifs.",
+     "short": "Kills et grands monstres = plus résistante."
+    },
+    "A": {
+     "simple": "Ta prochaine attaque frappe la cible et la zone autour. Tu peux relancer le sort.",
+     "when": "Sur les camps de plusieurs monstres et sur l'ennemi.",
+     "short": "Attaque en zone."
+    },
+    "Z": {
+     "simple": "Un bouclier et de la vitesse. Après un court délai, la zone autour de toi explose.",
+     "when": "Au début d'un camp ou d'un combat, reste près des ennemis pour l'explosion.",
+     "short": "Bouclier + vitesse + explosion."
+    },
+    "E": {
+     "simple": "Une boule de feu qui explose sur un grand ennemi (champion ou grand monstre) et le ralentit.",
+     "when": "Sur l'ennemi qui fuit, ou sur un grand monstre.",
+     "short": "Boule de feu qui ralentit."
+    },
+    "R": {
+     "simple": "Tu deviens un <b>dragon</b> et bondis en avant : les ennemis sur ton passage ont <b>peur</b> et s'enfuient. En dragon, tu es plus grande et tes sorts sont plus forts.",
+     "when": "Pour arriver en combat ou en gank, au milieu des ennemis.",
+     "short": "Dragon : bond qui fait peur."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "mapNotes": {
+    "1": "<kbd>Z</kbd>, puis <kbd>A</kbd> et attaques.",
+    "3": "<kbd>A</kbd> sur le groupe.",
+    "7": "<kbd>E</kbd> pour ralentir le crabe."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>Z</kbd>, <kbd>A</kbd>, attaques. Prends tes buffs : ce sont des grands monstres.",
+    "4": "Au niveau 6, ton <kbd>R</kbd> fait un très bon gank : bondis à travers l'ennemi vers ton allié."
+   },
+   "combo": "<kbd>R</kbd> (bond, peur) → <kbd>E</kbd> → <kbd>Z</kbd> → <kbd>A</kbd> → attaques.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3078,
+     6665,
+     3053
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3071,
+     3065
+    ],
+    "text": "Un mélange de <b>dégâts</b> et de <b>résistance</b> : <b>Force de la trinité</b>, <b>Jak'Sho</b>, <b>Gage de Sterak</b>. Suis aussi l'onglet « Recommandé »."
+   },
+   "runes": "Conquérant ou Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Shyvana est solide, et son <kbd>R</kbd> fait fuir ceux qui la poursuivent.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "En fin de partie, reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour le bouclier et la vitesse.",
+     "<kbd>R</kbd> à travers les poursuivants : ils ont peur."
+    ],
+    "teamfight": "Attends que le combat commence, puis <kbd>R</kbd> au milieu des ennemis (ils ont peur) et tape le plus proche."
+   }
+  }
+ }
+}

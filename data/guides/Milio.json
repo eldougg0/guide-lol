@@ -1,0 +1,78 @@
+{
+ "id": "Milio",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Milio, la flamme protectrice",
+ "roles": {
+  "support": {
+   "intro": "Milio est un jeune garçon qui contrôle des petites flammes. Il donne des <b>boucliers</b> et de la vitesse, soigne ses alliés, et son ultime <b>enlève tous les contrôles</b> (étourdissement, etc.) de ses alliés autour.",
+   "spells": {
+    "P": {
+     "simple": "Tes sorts sur un allié rendent sa prochaine attaque plus forte (elle brûle).",
+     "when": "Automatique.",
+     "short": "Auto : alliés plus forts."
+    },
+    "A": {
+     "simple": "Une boule de feu qui <b>repousse</b> un ennemi, puis retombe et ralentit les ennemis autour.",
+     "when": "Sur un ennemi qui fonce sur ton ADC.",
+     "short": "Repousse un ennemi."
+    },
+    "Z": {
+     "simple": "Une zone qui soigne tes alliés et augmente leur portée d'attaque. Elle suit l'allié le plus proche.",
+     "when": "Sur ton ADC pendant un combat.",
+     "short": "Soin + portée."
+    },
+    "E": {
+     "simple": "Un bouclier sur un allié avec de la vitesse. 2 charges.",
+     "when": "Sur ton ADC quand il échange ou fuit.",
+     "short": "Bouclier + vitesse."
+    },
+    "R": {
+     "simple": "Une vague de flammes qui soigne tes alliés autour et <b>enlève tous leurs contrôles</b>.",
+     "when": "Quand un allié est étourdi ou immobilisé au milieu d'un combat.",
+     "short": "Soigne + enlève les contrôles."
+    }
+   },
+   "order": "EAZEEREZEZRZZAARAA",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>A</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Milio est un support simple et très utile.",
+   "planNotes": {
+    "1": "Donne un bouclier à ton ADC quand il échange avec l'ADC ennemi."
+   },
+   "combo": "<kbd>E</kbd> sur ton ADC → <kbd>A</kbd> sur l'ennemi qui fonce → <kbd>Z</kbd> pendant le combat. Si un allié est étourdi : <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6617,
+     6616,
+     3107
+    ],
+    "boots": [
+     3158
+    ],
+    "extra": [
+     3222,
+     6620
+    ],
+    "text": "Des objets qui rendent tes <b>boucliers et soins</b> plus forts : <b>Renouveau de pierre-lune</b>, <b>Bâton des flots</b>, <b>Rédemption</b>."
+   },
+   "runes": "Invocation : Aery (arbre Sorcellerie).",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Milio est fragile, mais il fait courir son ADC plus vite.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste derrière ton ADC."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur ton ADC et toi pour courir plus vite.",
+     "<kbd>A</kbd> pour repousser le poursuivant."
+    ],
+    "teamfight": "Reste derrière ton ADC. Boucliers, soins, et <kbd>R</kbd> quand tes alliés sont contrôlés."
+   }
+  }
+ }
+}

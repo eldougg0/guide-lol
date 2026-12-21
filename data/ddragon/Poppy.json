@@ -1,0 +1,56 @@
+{
+ "id": "Poppy",
+ "key": "78",
+ "name": "Poppy",
+ "title": "Gardienne du marteau",
+ "tags": [
+  "Tank",
+  "Fighter"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Poppy_0.jpg",
+ "loading": "img/loading/Poppy_0.jpg",
+ "passive": {
+  "name": "Ambassadrice de fer",
+  "desc": "Poppy lance son écu et le fait rebondir sur sa cible. Poppy peut le ramasser pour obtenir un bouclier temporaire.",
+  "img": "img/passive/Poppy_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "PoppyQ",
+   "name": "Commotion",
+   "desc": "Poppy balance son marteau, infligeant des dégâts et créant une zone qui ralentira les ennemis et explosera après un délai.",
+   "cooldown": "8/7/6/5/4",
+   "cost": "35/40/45/50/55",
+   "img": "img/spell/PoppyQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "PoppyW",
+   "name": "Présence immuable",
+   "desc": "Poppy obtient passivement de l'armure et de la résistance magique. Ce bonus augmente quand il lui reste peu de PV. Poppy peut activer Présence immuable pour augmenter sa vitesse de déplacement et arrêter les ruées ennemies autour d'elle. Si elle arrête une ruée, l'ennemi est ralenti et inerte.",
+   "cooldown": "20/18/16/14/12",
+   "cost": "50",
+   "img": "img/spell/PoppyW.png"
+  },
+  {
+   "key": "E",
+   "id": "PoppyE",
+   "name": "Charge héroïque",
+   "desc": "Poppy charge la cible et la repousse. Si la cible est repoussée contre un mur, elle est étourdie.",
+   "cooldown": "14/13/12/11/10",
+   "cost": "70",
+   "img": "img/spell/PoppyE.png"
+  },
+  {
+   "key": "R",
+   "id": "PoppyR",
+   "name": "Verdict de la gardienne",
+   "desc": "Poppy canalise un coup de marteau qui projette les ennemis très loin.",
+   "cooldown": "140/120/100",
+   "cost": "100",
+   "img": "img/spell/PoppyR.png"
+  }
+ ]
+}

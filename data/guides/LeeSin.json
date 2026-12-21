@@ -1,0 +1,85 @@
+{
+ "id": "LeeSin",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Lee Sin, le moine aveugle",
+ "roles": {
+  "jungle": {
+   "intro": "Lee Sin est un moine aveugle qui se bat à mains nues. Il lance une onde, <b>vole</b> jusqu'à l'ennemi touché, saute sur ses alliés et peut <b>renvoyer</b> un ennemi d'un coup de pied vers son équipe.",
+   "spells": {
+    "P": {
+     "simple": "Après chaque sort, tes 2 prochaines attaques sont plus rapides et te rendent de l'énergie.",
+     "when": "Alterne sort et 2 attaques.",
+     "short": "Sort, puis 2 attaques."
+    },
+    "A": {
+     "simple": "Une onde en ligne droite. Si elle touche, rappuie pour <b>voler</b> jusqu'à l'ennemi touché et le frapper (plus fort s'il est blessé).",
+     "when": "Sur l'ennemi pour le rattraper. Les sbires la bloquent.",
+     "short": "Onde, puis vole dessus."
+    },
+    "Z": {
+     "simple": "Tu sautes sur un allié (champion, sbire ou balise) et vous gagnez un bouclier. Rappuie : tu te soignes en tapant.",
+     "when": "Pour fuir en sautant sur un allié ou une balise.",
+     "short": "Saute sur un allié."
+    },
+    "E": {
+     "simple": "Tu frappes le sol : dégâts autour de toi. Rappuie pour ralentir les ennemis touchés.",
+     "when": "Sur les camps, et sur l'ennemi pour le ralentir.",
+     "short": "Frappe le sol + ralenti."
+    },
+    "R": {
+     "simple": "Un coup de pied qui <b>renvoie</b> un ennemi loin. Ceux sur lesquels il passe sont blessés et projetés en l'air.",
+     "when": "Pour renvoyer un ennemi vers ton équipe, ou pour éloigner un ennemi dangereux.",
+     "short": "Coup de pied qui renvoie."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Lee Sin est un champion difficile. Ses mouvements demandent beaucoup d'entraînement.",
+   "mapNotes": {
+    "1": "<kbd>A</kbd>, <kbd>A</kbd> (vole dessus), attaques.",
+    "3": "<kbd>E</kbd> au milieu du groupe.",
+    "7": "<kbd>A</kbd> pour voler sur le crabe."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>A</kbd>, <kbd>E</kbd>, et 2 attaques après chaque sort.",
+    "4": "Lee Sin est fort au début : va aider les lignes dès le niveau 3."
+   },
+   "combo": "<kbd>A</kbd> (onde) → rappuie <kbd>A</kbd> (tu voles) → <kbd>E</kbd> (ralenti) → attaques → <kbd>R</kbd> pour l'envoyer vers ton équipe.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3071,
+     3053,
+     6333
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3742,
+     6694
+    ],
+    "text": "Des objets de <b>dégâts</b> et de résistance : <b>Couperet noir</b>, <b>Gage de Sterak</b>, <b>Danse de la mort</b>."
+   },
+   "runes": "Conquérant ou Électrocution : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Lee Sin peut fuir en sautant sur un allié ou une balise.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "Garde une balise pour sauter dessus."
+    ],
+    "late": [
+     "Pose une balise loin des ennemis, puis <kbd>Z</kbd> dessus.",
+     "<kbd>R</kbd> pour renvoyer le plus dangereux."
+    ],
+    "teamfight": "<kbd>A</kbd> sur l'ennemi, vole dessus, puis <kbd>R</kbd> pour le renvoyer vers ton équipe."
+   }
+  }
+ }
+}

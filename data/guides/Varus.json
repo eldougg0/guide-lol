@@ -1,0 +1,77 @@
+{
+ "id": "Varus",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Varus, la flèche de la vengeance",
+ "roles": {
+  "adc": {
+   "intro": "Varus est un archer corrompu. Il <b>charge</b> une flèche très longue, ses attaques posent des marques qui <b>explosent</b> avec ses sorts, et son ultime <b>immobilise</b> un ennemi puis se propage aux ennemis proches.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu participes à un kill, tu tapes plus fort un moment.",
+     "when": "Automatique.",
+     "short": "Auto : bonus après un kill."
+    },
+    "A": {
+     "simple": "Maintiens pour charger une flèche : plus tu charges, plus elle va loin et fait mal.",
+     "when": "Pour taper l'ennemi de très loin.",
+     "short": "Flèche chargée."
+    },
+    "Z": {
+     "simple": "Tes attaques posent des marques. Tes sorts les font exploser.",
+     "when": "3 attaques, puis <kbd>A</kbd> ou <kbd>E</kbd>.",
+     "short": "Marques qui explosent."
+    },
+    "E": {
+     "simple": "Une pluie de flèches qui ralentit et réduit les soins.",
+     "when": "Sur l'ennemi qui s'approche.",
+     "short": "Pluie qui ralentit."
+    },
+    "R": {
+     "simple": "Une vrille qui <b>immobilise</b> le premier champion, puis se propage aux ennemis proches.",
+     "when": "Sur l'ennemi qui fonce, ou pour commencer.",
+     "short": "Immobilise + se propage."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ennemi de loin avec <kbd>A</kbd> chargé."
+   },
+   "combo": "3 attaques → <kbd>A</kbd> chargé. Au niveau 6 : <kbd>R</kbd> → <kbd>E</kbd> → <kbd>A</kbd>.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3153,
+     3124,
+     3091
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3085,
+     3026
+    ],
+    "text": "Des objets de <b>vitesse d'attaque</b> : <b>Lame du roi déchu</b>, <b>Guinsoo</b>. Suis aussi l'onglet « Recommandé »."
+   },
+   "runes": "Attaque soutenue ou Tempo mortel : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Varus n'a pas de saut.",
+    "avoid": [
+     "Reste derrière ton support.",
+     "Ne t'avance pas seul."
+    ],
+    "late": [
+     "<kbd>R</kbd> sur le poursuivant.",
+     "<kbd>E</kbd> pour ralentir, Flash et Soins si besoin."
+    ],
+    "teamfight": "Reste derrière. <kbd>R</kbd> sur l'ennemi qui fonce."
+   }
+  }
+ }
+}

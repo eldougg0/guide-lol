@@ -1,0 +1,79 @@
+{
+ "id": "Bard",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Bard, le gardien errant",
+ "roles": {
+  "support": {
+   "intro": "Bard est un gardien cosmique qui se promène sur la carte. Il ramasse des carillons, attache les ennemis aux murs, pose des soins et crée des portails magiques. Un support original, qui bouge beaucoup.",
+   "spells": {
+    "P": {
+     "simple": "Des carillons apparaissent sur la carte : ramasse-les pour améliorer tes petits esprits (meeps) qui frappent avec tes attaques. Ramasser des carillons te redonne aussi de la mana.",
+     "when": "Va chercher les carillons proches quand ton ADC est en sécurité (par exemple pendant qu'il rentre à la base).",
+     "short": "Ramasse les carillons."
+    },
+    "A": {
+     "simple": "Tu lances un projectile qui ralentit. S'il touche un 2e ennemi ou un <b>mur</b> derrière, il <b>étourdit</b>.",
+     "when": "Vise un ennemi devant un mur, ou deux ennemis l'un derrière l'autre.",
+     "short": "Étourdit contre un mur ou 2 ennemis."
+    },
+    "Z": {
+     "simple": "Tu poses un autel qui soigne et fait courir plus vite le premier allié qui marche dessus.",
+     "when": "Pose-les dans ta ligne derrière ton ADC, pour qu'il se soigne sans rentrer.",
+     "short": "Autel qui soigne."
+    },
+    "E": {
+     "simple": "Tu ouvres un portail à travers un mur. Tout le monde peut l'emprunter (même les ennemis).",
+     "when": "Pour aller vite d'un endroit à un autre, ou pour fuir à travers un mur.",
+     "short": "Portail à travers un mur."
+    },
+    "R": {
+     "simple": "Tu lances une bulle sur une zone : tout ce qui est dedans (alliés, ennemis, monstres, tours) est figé et intouchable quelques secondes.",
+     "when": "Pour figer plusieurs ennemis avant que ton équipe arrive. Attention : tes alliés dedans sont figés aussi.",
+     "short": "Fige une zone (alliés compris)."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bard est un support qui demande de bien connaître la carte : prends-le si tu aimes te balader.",
+   "planNotes": {
+    "4": "Entre deux vagues, ramasse les carillons proches de ta ligne. Reviens vite près de ton ADC.",
+    "7": "Le portail (<kbd>E</kbd>) est parfait pour arriver au Dragon ou au Baron par surprise."
+   },
+   "combo": "Attends qu'un ennemi soit devant un mur → <kbd>A</kbd> (étourdi). En combat, <kbd>R</kbd> sur les ennemis groupés, puis ton équipe arrive pendant qu'ils sont figés.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     2065,
+     4005,
+     6621
+    ],
+    "boots": [
+     3158
+    ],
+    "extra": [
+     3190,
+     3109
+    ],
+    "text": "Ton objet de support, puis des objets qui aident ton équipe à courir et à faire des dégâts : <b>Chant de guerre de Shurelya</b>, <b>Mandat impérial</b>."
+   },
+   "runes": "Gardien ou Invocation : Aery : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Bard est fragile, mais il a un portail pour fuir et une bulle qui fige tout.",
+    "avoid": [
+     "Ne pars pas trop longtemps chercher des carillons quand ton ADC est seul.",
+     "Balise dans la rivière vers 2:15."
+    ],
+    "late": [
+     "<kbd>A</kbd> sur l'ennemi qui poursuit, contre un mur pour l'étourdir.",
+     "<kbd>E</kbd> : portail à travers un mur pour vous enfuir tous les deux. <kbd>R</kbd> sur les poursuivants."
+    ],
+    "teamfight": "Reste derrière ton équipe. <kbd>R</kbd> sur plusieurs ennemis groupés, puis <kbd>A</kbd> sur l'un d'eux."
+   }
+  }
+ }
+}

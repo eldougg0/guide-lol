@@ -1,0 +1,55 @@
+{
+ "id": "Yunara",
+ "key": "804",
+ "name": "Yunara",
+ "title": "Foi inébranlable",
+ "tags": [
+  "Marksman"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Yunara_0.jpg",
+ "loading": "img/loading/Yunara_0.jpg",
+ "passive": {
+  "name": "Serment aux Terres premières",
+  "desc": "Les coups critiques de Yunara infligent des dégâts magiques bonus.",
+  "img": "img/passive/Yunara_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "YunaraQ",
+   "name": "Déchaînement spirituel",
+   "desc": "Yunara gagne de la vitesse d'attaque, des dégâts bonus à l'impact et ses attaques rebondissent sur les ennemis proches.",
+   "cooldown": "0",
+   "cost": "30",
+   "img": "img/spell/YunaraQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "YunaraW",
+   "name": "Arc du jugement | Arc de la ruine",
+   "desc": "Yunara lance un grain de chapelet virevoltant qui inflige des dégâts et ralentit les ennemis. En transe, elle tire à la place un rayon qui inflige des dégâts et ralentit les ennemis.",
+   "cooldown": "10",
+   "cost": "60",
+   "img": "img/spell/YunaraW.png"
+  },
+  {
+   "key": "E",
+   "id": "YunaraE",
+   "name": "Célérité des kanmei | Ombres ineffables",
+   "desc": "Yunara gagne de la vitesse de déplacement et devient fantomatique. Si elle est en état de transe, elle fait une ruée à la place.",
+   "cooldown": "9",
+   "cost": "40",
+   "img": "img/spell/YunaraE.png"
+  },
+  {
+   "key": "R",
+   "id": "YunaraR",
+   "name": "Transe",
+   "desc": "Yunara entre dans une transe qui améliore ses compétences de base.",
+   "cooldown": "100/90/80",
+   "cost": "100",
+   "img": "img/spell/YunaraR.png"
+  }
+ ]
+}

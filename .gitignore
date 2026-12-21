@@ -1,0 +1,8 @@
+# Captures d'écran de travail (lourdes, régénérables)
+captures/
+# Réglages locaux de Claude Code
+.claude/settings.local.json
+# Divers
+node_modules/
+.DS_Store
+Thumbs.db

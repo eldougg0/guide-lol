@@ -1,0 +1,84 @@
+{
+ "id": "Evelynn",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Evelynn, l'étreinte de l'agonie",
+ "roles": {
+  "jungle": {
+   "intro": "Evelynn est une démone qui devient <b>invisible</b> à partir du niveau 6. Elle se faufile près des ennemis, les charme, puis les achève avant de disparaître.",
+   "spells": {
+    "P": {
+     "simple": "Quand ta vie est basse et que tu es hors de combat, tu te soignes. À partir du niveau 6, tu deviens <b>invisible</b> hors de combat (les ennemis très proches peuvent te voir).",
+     "when": "Après le niveau 6, approche-toi des ennemis sans être vue.",
+     "short": "Niv 6 : invisible hors combat."
+    },
+    "A": {
+     "simple": "Tu tires une épine sur un ennemi, puis tu peux relancer plusieurs fois pour tirer d'autres épines.",
+     "when": "Sur les camps et sur l'ennemi, relance-le jusqu'au bout.",
+     "short": "Épines en rafale."
+    },
+    "Z": {
+     "simple": "Tu marques un ennemi. Si tu l'attaques <b>après un délai</b>, il est <b>charmé</b> (il marche vers toi) et sa résistance baisse.",
+     "when": "Marque l'ennemi, attends que la marque soit pleine, puis tape : charme plus long.",
+     "short": "Marque, attends, puis tape = charme."
+    },
+    "E": {
+     "simple": "Tu fouettes un ennemi. Si tu sors de l'invisibilité, tu fonces sur lui et ça fait plus mal.",
+     "when": "Pour te jeter sur l'ennemi depuis l'invisibilité.",
+     "short": "Fouet, dash depuis l'invisibilité."
+    },
+    "R": {
+     "simple": "Tu deviens intouchable, frappes une zone devant toi (beaucoup plus de dégâts sur les ennemis presque morts), puis tu bondis en arrière.",
+     "when": "Pour <b>achever</b> un ou plusieurs ennemis blessés, puis t'enfuir avec le bond.",
+     "short": "Achève, puis bondis en arrière."
+    }
+   },
+   "order": "AZEAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Evelynn est faible avant le niveau 6. Fais bien tes camps et ne va aider qu'après.",
+   "mapNotes": {
+    "1": "<kbd>A</kbd> et relance-le, puis <kbd>E</kbd>.",
+    "6": "Au Gromp, utilise tout pour aller vite.",
+    "7": "Tu seras niveau 4 : ne va pas encore aider, continue tes camps."
+   },
+   "planNotes": {
+    "2": "Evelynn est faible avant le niveau 6 : continue à faire tes camps au lieu d'aller aider.",
+    "4": "Au niveau 6, tu deviens invisible : c'est le moment d'aller surprendre les lignes."
+   },
+   "combo": "Approche invisible → <kbd>Z</kbd> (marque) → attends → <kbd>E</kbd> (tu fonces) → charme → <kbd>A</kbd> → <kbd>R</kbd> pour achever et partir.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3152,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3135,
+     3157
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Ceinture-roquette Hextech</b>, <b>Flamme-ombre</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Électrocution ou Moisson noire : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Evelynn est très fragile. Les <b>balises de contrôle</b> (roses) ennemies la rendent visible.",
+    "avoid": [
+     "Ne va pas aider avant le niveau 6.",
+     "Attaque les ennemis isolés, pas les groupes."
+    ],
+    "late": [
+     "<kbd>R</kbd> : tu es intouchable et tu bondis en arrière.",
+     "Redeviens invisible en sortant du combat, Flash si besoin."
+    ],
+    "teamfight": "N'entre pas en premier. Attends que les ennemis se battent, puis arrive par derrière sur un ennemi fragile."
+   }
+  }
+ }
+}

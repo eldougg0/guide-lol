@@ -1,0 +1,78 @@
+{
+ "id": "Zeri",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Zeri, l'étincelle de Zaun",
+ "roles": {
+  "adc": {
+   "intro": "Zeri est une tireuse électrique de Zaun. Elle tape surtout avec son <kbd>A</kbd> (une rafale de balles), fait des <b>ruées</b> par-dessus les murs, et son ultime la <b>surcharge</b> : elle court et tape de plus en plus vite.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques normales sont faibles, mais elles achèvent les sbires presque morts. Tu cours plus vite en bougeant.",
+     "when": "Utilise <kbd>A</kbd> pour taper, pas tes attaques normales.",
+     "short": "Attaques normales faibles."
+    },
+    "A": {
+     "simple": "Une rafale de 7 balles sur le premier ennemi touché. C'est ton attaque principale.",
+     "when": "Tout le temps.",
+     "short": "Rafale (ton attaque)."
+    },
+    "Z": {
+     "simple": "Une impulsion qui ralentit. Si elle touche un mur, elle devient un laser très long.",
+     "when": "Sur l'ennemi qui fuit.",
+     "short": "Ralentit."
+    },
+    "E": {
+     "simple": "Une ruée courte, et ta rafale devient perforante. Tu passes par-dessus les murs.",
+     "when": "Pour te placer ou fuir.",
+     "short": "Ruée + perforante."
+    },
+    "R": {
+     "simple": "Une nova électrique, puis tu deviens surchargée : vitesse et dégâts qui montent.",
+     "when": "En combat.",
+     "short": "Surcharge."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Zeri est une tireuse difficile.",
+   "planNotes": {
+    "1": "Récolte avec <kbd>A</kbd>."
+   },
+   "combo": "<kbd>A</kbd> en boucle → <kbd>Z</kbd> (ralenti) → <kbd>E</kbd>.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3032,
+     3031,
+     3085
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3036,
+     3026
+    ],
+    "text": "Des objets de <b>coups critiques</b> : <b>Flèches des Yun Tal</b>, <b>Lame d'infini</b>."
+   },
+   "runes": "Attaque soutenue (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Zeri est fragile mais mobile.",
+    "avoid": [
+     "Reste derrière ton support.",
+     "Garde <kbd>E</kbd>."
+    ],
+    "late": [
+     "<kbd>E</kbd> par-dessus un mur.",
+     "Flash et Soins si besoin."
+    ],
+    "teamfight": "Reste derrière et tape avec <kbd>A</kbd>."
+   }
+  }
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "id": "Talon",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Talon, l'ombre de la lame",
+ "roles": {
+  "jungle": {
+   "intro": "Talon est un assassin noxien. Il <b>saute par-dessus les murs</b> (même les grands), lance des lames qui partent et reviennent, et son ultime le rend <b>invisible</b> en entourant l'ennemi de lames.",
+   "spells": {
+    "P": {
+     "simple": "Tes sorts marquent l'ennemi. À 3 marques, ta prochaine attaque le fait beaucoup <b>saigner</b>.",
+     "when": "<kbd>Z</kbd>, <kbd>A</kbd>, <kbd>R</kbd> sur la même cible, puis une attaque.",
+     "short": "3 marques = gros saignement."
+    },
+    "A": {
+     "simple": "Tu poignardes une cible. De près : coup critique. De loin : tu sautes sur elle.",
+     "when": "Pour sauter sur l'ennemi ou un monstre.",
+     "short": "Poignarde / saute."
+    },
+    "Z": {
+     "simple": "Des lames en éventail qui partent puis reviennent : dégâts deux fois, et ralenti au retour.",
+     "when": "Sur l'ennemi et les camps.",
+     "short": "Lames aller-retour."
+    },
+    "E": {
+     "simple": "Tu sautes par-dessus un mur ou un bâtiment, aussi épais soit-il.",
+     "when": "Pour traverser la jungle très vite et surprendre les ennemis.",
+     "short": "Saute les murs."
+    },
+    "R": {
+     "simple": "Des lames partent autour de toi et tu deviens <b>invisible</b>. Quand tu réapparais, les lames reviennent.",
+     "when": "Pour achever un ennemi, ou pour fuir.",
+     "short": "Invisible."
+    }
+   },
+   "order": "ZAEZZRZAZARAAEEREE",
+   "orderText": "<kbd>Z</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "mapNotes": {
+    "1": "<kbd>Z</kbd>, puis <kbd>A</kbd> et attaques.",
+    "3": "<kbd>Z</kbd> sur le groupe.",
+    "7": "<kbd>E</kbd> par-dessus les murs pour y aller vite."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>Z</kbd>, <kbd>A</kbd>, attaques.",
+    "4": "Saute par-dessus les murs avec <kbd>E</kbd> pour arriver là où l'ennemi ne t'attend pas."
+   },
+   "combo": "<kbd>Z</kbd> (ralenti) → <kbd>A</kbd> (tu sautes) → <kbd>R</kbd> → attaque (3 marques).",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3142,
+     6692,
+     3814
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     6694,
+     3156
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Lame spectrale de Youmuu</b>, <b>Éclipse</b>, <b>Manteau de la nuit</b>."
+   },
+   "runes": "Électrocution ou Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Talon est fragile, mais très mobile grâce aux murs.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "Attaque les ennemis seuls."
+    ],
+    "late": [
+     "<kbd>E</kbd> par-dessus un mur.",
+     "<kbd>R</kbd> pour devenir invisible."
+    ],
+    "teamfight": "Attends un ennemi fragile seul ou blessé, puis saute dessus."
+   }
+  }
+ }
+}

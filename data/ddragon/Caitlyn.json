@@ -1,0 +1,55 @@
+{
+ "id": "Caitlyn",
+ "key": "51",
+ "name": "Caitlyn",
+ "title": "Shérif de Piltover",
+ "tags": [
+  "Marksman"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Caitlyn_0.jpg",
+ "loading": "img/loading/Caitlyn_0.jpg",
+ "passive": {
+  "name": "Tir dans la tête",
+  "desc": "Toutes les quelques attaques de base ou quand elle vise une cible prise dans un de ses pièges ou dans son filet, Caitlyn tire dans la tête de sa cible, infligeant des dégâts supplémentaires qui augmentent avec ses chances de coup critique. Contre les cibles prises au piège ou dans un filet, la portée du Tir dans la tête est doublée.",
+  "img": "img/passive/Caitlyn_Headshot.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "CaitlynQ",
+   "name": "Pacificateur de Piltover",
+   "desc": "Caitlyn fait monter son fusil en puissance pendant 1 seconde pour effectuer un tir perforant qui inflige des dégâts physiques (les cibles consécutives subissent moins de dégâts).",
+   "cooldown": "10/9/8/7/6",
+   "cost": "55/60/65/70/75",
+   "img": "img/spell/CaitlynQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "CaitlynW",
+   "name": "Piège-yordle",
+   "desc": "Caitlyn pose un piège. Quand il est déclenché, il révèle et immobilise le champion ennemi pendant 1.5 sec, et il octroie un Tir dans la tête renforcé à Caitlyn.",
+   "cooldown": "0.5",
+   "cost": "20",
+   "img": "img/spell/CaitlynW.png"
+  },
+  {
+   "key": "E",
+   "id": "CaitlynE",
+   "name": "Filet de calibre 90",
+   "desc": "Caitlyn lance un filet lourd qui ralentit sa cible. Le recul projette Caitlyn en arrière.",
+   "cooldown": "16/14/12/10/8",
+   "cost": "75",
+   "img": "img/spell/CaitlynE.png"
+  },
+  {
+   "key": "R",
+   "id": "CaitlynR",
+   "name": "Tir chirurgical",
+   "desc": "Caitlyn prend son temps pour réaliser le tir parfait, infligeant d'importants dégâts à une cible unique et à très longue portée. Les champions ennemis peuvent intercepter la balle à la place de leur allié.",
+   "cooldown": "90",
+   "cost": "100",
+   "img": "img/spell/CaitlynR.png"
+  }
+ ]
+}

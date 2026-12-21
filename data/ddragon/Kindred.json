@@ -1,0 +1,55 @@
+{
+ "id": "Kindred",
+ "key": "203",
+ "name": "Kindred",
+ "title": "Chasseurs éternels",
+ "tags": [
+  "Marksman"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Kindred_0.jpg",
+ "loading": "img/loading/Kindred_0.jpg",
+ "passive": {
+  "name": "Marque de Kindred",
+  "desc": "Kindred peut marquer des cibles à chasser. Chaque chasse fructueuse renforce définitivement les compétences de base de Kindred. Toutes les 4 chasses menées à bien, la portée des attaques de base de Kindred augmente également.",
+  "img": "img/passive/Kindred_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "KindredQ",
+   "name": "Danse des flèches",
+   "desc": "Kindred fait une cabriole et tire sur un maximum de trois cibles proches.",
+   "cooldown": "9",
+   "cost": "35",
+   "img": "img/spell/KindredQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "KindredW",
+   "name": "Frénésie de Loup",
+   "desc": "Loup enrage et attaque les ennemis proches de lui. Agneau cumule passivement des effets en se déplaçant et en attaquant. Au maximum d'effets cumulés, la prochaine attaque d'Agneau lui rend des PV.",
+   "cooldown": "18/17/16/15/14",
+   "cost": "40",
+   "img": "img/spell/KindredW.png"
+  },
+  {
+   "key": "E",
+   "id": "KindredEWrapper",
+   "name": "Terreur mortelle",
+   "desc": "Agneau effectue un tir précis, ralentissant la cible. Si Agneau attaque la cible deux fois de plus, sa troisième attaque envoie Loup sur la cible pour lui infliger d'énormes dégâts.",
+   "cooldown": "14/12.5/11/9.5/8",
+   "cost": "0",
+   "img": "img/spell/KindredEWrapper.png"
+  },
+  {
+   "key": "R",
+   "id": "KindredR",
+   "name": "Repos d'Agneau",
+   "desc": "Agneau offre à toutes les créatures vivantes dans une zone un refuge contre la mort. Jusqu'à la fin de l'effet, personne ne peut y mourir. Les unités sont ensuite soignées.",
+   "cooldown": "160/140/120",
+   "cost": "100",
+   "img": "img/spell/KindredR.png"
+  }
+ ]
+}

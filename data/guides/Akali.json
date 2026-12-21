@@ -1,0 +1,150 @@
+{
+ "id": "Akali",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Akali, l'assassin solitaire",
+ "roles": {
+  "mid": {
+   "intro": "Akali est une ninja. Elle tape avec des kunaïs, disparaît dans un nuage de fumée et bondit plusieurs fois sur sa cible. Elle n'utilise pas de mana mais de l'<b>énergie</b> (barre jaune), qui se recharge vite.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu touches un ennemi avec un sort, un cercle apparaît autour de lui. Si tu sors du cercle puis reviens, ta prochaine attaque porte plus loin et fait beaucoup de dégâts.",
+     "when": "Après un sort, recule hors du cercle puis reviens taper : c'est une grosse partie de tes dégâts.",
+     "short": "Sors du cercle, reviens taper."
+    },
+    "A": {
+     "simple": "Tu lances 5 kunaïs en éventail devant toi. Les ennemis au bout sont ralentis.",
+     "when": "Ton sort de base, pour récolter les sbires et taper l'ennemi. Attention à ton énergie : ne le lance pas en boucle.",
+     "short": "Éventail de kunaïs. Surveille l'énergie."
+    },
+    "Z": {
+     "simple": "Tu lances un nuage de fumée. Dedans, tu es <b>invisible</b> et tu cours plus vite. Il te redonne aussi de l'énergie.",
+     "when": "Pour te cacher quand l'ennemi te vise, ou quand la tour ennemie te tape. Les ennemis ne peuvent plus te cibler, sauf les sorts de zone.",
+     "short": "Fumée : invisible, pour esquiver."
+    },
+    "E": {
+     "simple": "Tu fais un salto en arrière en lançant un shuriken. Si le shuriken touche, appuie encore sur <kbd>E</kbd> pour foncer jusqu'à la cible.",
+     "when": "Pour attaquer de loin : shuriken, puis rappuie pour foncer. Aussi pour fuir (le salto te fait reculer).",
+     "short": "Shuriken, puis fonce dessus."
+    },
+    "R": {
+     "simple": "Deux bonds. Le premier traverse l'ennemi et le fait un peu reculer. Le second (après un délai) fait plus de dégâts si l'ennemi a peu de vie.",
+     "when": "Premier bond pour engager, second bond pour <b>achever</b> quand il a peu de vie.",
+     "short": "Bond 1 : engager. Bond 2 : achever."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Akali est une championne difficile. Joue-la si elle te plaît, mais sois patient.",
+   "planNotes": {
+    "1": "Akali est faible au tout début. Récolte tes sbires avec <kbd>A</kbd> sans gaspiller ton énergie.",
+    "5": "Niveau 6 : c'est ton premier gros moment. Si l'ennemi a moins de la moitié de sa vie, tente le combo."
+   },
+   "combo": "<kbd>E</kbd> (shuriken) → rappuie <kbd>E</kbd> (tu fonces) → <kbd>A</kbd> → attaque du passif. Au niveau 6 : <kbd>R</kbd>, <kbd>E</kbd>, <kbd>A</kbd>, <kbd>Z</kbd> si on te vise, puis second <kbd>R</kbd> pour achever.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3152,
+     4645,
+     3157
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3089,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> (AP) : <b>Ceinture-roquette Hextech</b> d'abord (un bond de plus), puis <b>Flamme-ombre</b> et <b>Sablier de Zhonya</b>."
+   },
+   "runes": "Conquérant ou Électrocution : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Akali est fragile. Sa fumée la protège, mais les sorts de zone la touchent quand même. Sa force : <b>disparaître</b> au bon moment.",
+    "avoid": [
+     "Ne lance pas tout ton combo si tu n'as plus d'énergie pour fuir.",
+     "Balise dans la rivière vers 2:45 : le jungler peut venir des deux côtés."
+    ],
+    "late": [
+     "<kbd>Z</kbd> (fumée) pour devenir invisible, puis cours vers ta tour.",
+     "<kbd>E</kbd> : le salto te fait reculer. Flash (<kbd>D</kbd>/<kbd>F</kbd>) si tu vas mourir."
+    ],
+    "teamfight": "Attends que les ennemis utilisent leurs contrôles. Puis fonce sur un ennemi fragile (mage ou tireur) avec <kbd>R</kbd> et <kbd>E</kbd>, et cache-toi dans ta fumée."
+   }
+  },
+  "top": {
+   "intro": "Akali est une ninja qui tape avec des kunaïs, disparaît dans la fumée et bondit sur sa cible. Au top, elle joue contre des combattants solides : patiente jusqu'au niveau 6.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu touches un ennemi avec un sort, un cercle apparaît autour de lui. Si tu sors du cercle puis reviens, ta prochaine attaque porte plus loin et fait beaucoup de dégâts.",
+     "when": "Après un sort, recule hors du cercle puis reviens taper : c'est une grosse partie de tes dégâts.",
+     "short": "Sors du cercle, reviens taper."
+    },
+    "A": {
+     "simple": "Tu lances 5 kunaïs en éventail devant toi. Les ennemis au bout sont ralentis.",
+     "when": "Ton sort de base, pour récolter les sbires et taper l'ennemi. Attention à ton énergie : ne le lance pas en boucle.",
+     "short": "Éventail de kunaïs. Surveille l'énergie."
+    },
+    "Z": {
+     "simple": "Tu lances un nuage de fumée. Dedans, tu es <b>invisible</b> et tu cours plus vite. Il te redonne aussi de l'énergie.",
+     "when": "Pour te cacher quand l'ennemi te vise, ou quand la tour ennemie te tape. Les ennemis ne peuvent plus te cibler, sauf les sorts de zone.",
+     "short": "Fumée : invisible, pour esquiver."
+    },
+    "E": {
+     "simple": "Tu fais un salto en arrière en lançant un shuriken. Si le shuriken touche, appuie encore sur <kbd>E</kbd> pour foncer jusqu'à la cible.",
+     "when": "Pour attaquer de loin : shuriken, puis rappuie pour foncer. Aussi pour fuir (le salto te fait reculer).",
+     "short": "Shuriken, puis fonce dessus."
+    },
+    "R": {
+     "simple": "Deux bonds. Le premier traverse l'ennemi et le fait un peu reculer. Le second (après un délai) fait plus de dégâts si l'ennemi a peu de vie.",
+     "when": "Premier bond pour engager, second bond pour <b>achever</b> quand il a peu de vie.",
+     "short": "Bond 1 : engager. Bond 2 : achever."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Akali est une championne difficile. Joue-la si elle te plaît, mais sois patient.",
+   "planNotes": {
+    "1": "Contre un combattant au corps à corps, reste loin et tape-le avec <kbd>A</kbd> quand il vient récolter ses sbires.",
+    "5": "Niveau 6 : si ton adversaire a moins de la moitié de sa vie, tente le combo complet."
+   },
+   "combo": "<kbd>E</kbd> (shuriken) → rappuie <kbd>E</kbd> → <kbd>A</kbd> → attaque du passif. Au niveau 6 : <kbd>R</kbd>, <kbd>E</kbd>, <kbd>A</kbd>, <kbd>Z</kbd>, puis second <kbd>R</kbd> pour achever.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3152,
+     4645,
+     3157
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3089,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> (AP) : <b>Ceinture-roquette Hextech</b> d'abord, puis <b>Flamme-ombre</b> et <b>Sablier de Zhonya</b>."
+   },
+   "runes": "Conquérant (arbre Précision) : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Au top, le danger, c'est le jungler ennemi. Akali peut s'échapper avec sa fumée et son salto, mais pas si on la bloque.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas jusqu'à la tour ennemie sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>Z</kbd> (fumée) puis cours vers ta tour.",
+     "<kbd>E</kbd> en arrière, et Flash si tu vas mourir."
+    ],
+    "teamfight": "Ne fonce pas en premier. Attends les contrôles ennemis, puis <kbd>R</kbd> sur un ennemi fragile, et cache-toi dans ta fumée."
+   }
+  }
+ }
+}

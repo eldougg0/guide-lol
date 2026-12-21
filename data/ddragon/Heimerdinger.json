@@ -1,0 +1,56 @@
+{
+ "id": "Heimerdinger",
+ "key": "74",
+ "name": "Heimerdinger",
+ "title": "Inventeur réputé",
+ "tags": [
+  "Mage",
+  "Support"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Heimerdinger_0.jpg",
+ "loading": "img/loading/Heimerdinger_0.jpg",
+ "passive": {
+  "name": "Affinité Hextech",
+  "desc": "Gagne de la vitesse de déplacement à proximité des tourelles alliées et des tourelles déployées par Heimerdinger.",
+  "img": "img/passive/Heimerdinger_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "HeimerdingerQ",
+   "name": "Tourelle H-28G Évolution",
+   "desc": "Heimerdinger déploie une tourelle équipée d'un laser secondaire perforant (elle inflige 50% de dégâts aux tourelles ennemies).",
+   "cooldown": "1",
+   "cost": "20",
+   "img": "img/spell/HeimerdingerQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "HeimerdingerW",
+   "name": "Micro-roquettes Hextech",
+   "desc": "Heimerdinger lance des roquettes à longue portée qui convergent vers son curseur.",
+   "cooldown": "11/10/9/8/7",
+   "cost": "50/60/70/80/90",
+   "img": "img/spell/HeimerdingerW.png"
+  },
+  {
+   "key": "E",
+   "id": "HeimerdingerE",
+   "name": "Grenade électro-tempête CH-2",
+   "desc": "Heimerdinger lance une grenade vers l'endroit ciblé, infligeant des dégâts aux unités ennemies. Cela étourdit aussi les unités touchées directement et ralentit les unités proches.",
+   "cooldown": "11",
+   "cost": "85",
+   "img": "img/spell/HeimerdingerE.png"
+  },
+  {
+   "key": "R",
+   "id": "HeimerdingerR",
+   "name": "AMÉLIORATION !",
+   "desc": "Heimerdinger invente une amélioration, ce qui permet à son prochain sort d'avoir des effets augmentés.",
+   "cooldown": "100/85/70",
+   "cost": "100",
+   "img": "img/spell/HeimerdingerR.png"
+  }
+ ]
+}

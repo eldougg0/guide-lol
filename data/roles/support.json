@@ -1,0 +1,327 @@
+{
+ "role": "support",
+ "label": "Support",
+ "subtitle": "Guide support · débutant",
+ "roleWhere": "tu accompagnes ton ADC dans la ligne du bas, tu le protèges et tu poses les balises de l'équipe.",
+ "summoners": [
+  "SummonerFlash",
+  "SummonerDot"
+ ],
+ "missions": [
+  [
+   "Mission 1 : protéger ton ADC",
+   "C'est lui qui fera les dégâts plus tard. Laisse-lui tous les sbires et protège-le."
+  ],
+  [
+   "Mission 2 : donner la vue",
+   "Tu poses le plus de balises de l'équipe. Une bonne balise sauve des vies."
+  ],
+  [
+   "Mission 3 : ne pas mourir bêtement",
+   "Sans toi, ton ADC est seul à 1 contre 2. Dans le doute, recule."
+  ]
+ ],
+ "whatTitle": "C'est quoi, jouer support ?",
+ "what": [
+  "Tu joues dans la <b>ligne du bas</b> avec ton <b>ADC</b>, le tireur de l'équipe. Toi, tu <b>ne prends pas les sbires</b> : tu les laisses à ton ADC. Ton or arrive tout seul grâce à ton <b>objet de support</b>, acheté au début.",
+  "Ton travail : <b>gêner les ennemis</b> (les bloquer, les étourdir, les repousser), <b>protéger ton ADC</b> (soins, boucliers) et <b>poser des balises</b> pour que ton équipe voie arriver les ennemis.",
+  "Le support est un super rôle pour débuter : tu n'as pas à apprendre le dernier coup, et tu vois toute la partie de près. Ta question permanente : <b>« qu'est-ce que je peux faire pour aider mon équipe maintenant ? »</b>"
+ ],
+ "map": {
+  "kind": "lane",
+  "lane": "bot",
+  "title": "La carte : ta ligne, tes balises",
+  "intro": [
+   "Ta ligne est surlignée en doré. Les numéros montrent, dans l'ordre, <b>où te placer</b>, les <b>buissons</b> importants, où poser tes <b>balises</b> (touche <kbd>4</kbd>, et ton objet de support une fois amélioré), la <b>tour à ne pas dépasser</b> et ton <b>chemin de retour</b>. Les objectifs de la carte sont aussi affichés, avec ce que tu dois faire quand ils apparaissent."
+  ],
+  "legendTitle": "Légende de ta ligne",
+  "bushes": [
+   [
+    82,
+    88
+   ],
+   [
+    87,
+    84
+   ],
+   [
+    84,
+    72
+   ],
+   [
+    95,
+    82
+   ]
+  ],
+  "points": [
+   {
+    "type": "stand",
+    "pos": [
+     81,
+     89
+    ],
+    "title": "Ta place au début",
+    "time": "dès 1:00",
+    "text": "À côté de ton ADC, un peu devant lui, sur le côté des sbires. Tu es là pour faire peur à l'ADC ennemi : s'il s'approche des sbires, tape-le. Ne tape pas les sbires.",
+    "short": "À côté de ton ADC, un peu devant. Pas les sbires."
+   },
+   {
+    "type": "bush",
+    "pos": [
+     82,
+     88
+    ],
+    "title": "Les buissons de la ligne",
+    "time": "toute la partie",
+    "text": "Les deux buissons au milieu de ta ligne. Tiens-toi dedans : l'ennemi ne te voit pas, et il a peur de s'approcher. Si les ennemis y sont, recule ou pose une balise de contrôle dedans.",
+    "short": "Tiens-toi dedans : l'ennemi a peur."
+   },
+   {
+    "type": "ward",
+    "pos": [
+     87,
+     84
+    ],
+    "title": "Balise 1 : la rivière",
+    "time": "vers 2:15",
+    "text": "Ta première balise : le buisson de la rivière, là où elle touche ta ligne. Le jungler ennemi arrive souvent par là vers 3:00. Pose-la avant.",
+    "short": "2:15 : buisson de la rivière."
+   },
+   {
+    "type": "ward",
+    "pos": [
+     84,
+     72
+    ],
+    "title": "Balise 2 : l'entrée de la jungle ennemie",
+    "time": "vers 3:00",
+    "text": "Le buisson à l'entrée de la jungle ennemie. Tu vois le jungler ennemi venir quand votre vague est poussée.",
+    "short": "3:00 : entrée de la jungle ennemie."
+   },
+   {
+    "type": "ward",
+    "pos": [
+     67,
+     75
+    ],
+    "title": "Balise 3 : près du Dragon",
+    "time": "vers 4:30",
+    "text": "Avant le Dragon (5:00), pose une <b>balise de contrôle</b> (le petit œil rose, 75 or) près de son nid. Elle révèle les balises ennemies et reste tant qu'on ne la casse pas.",
+    "short": "4:30 : balise de contrôle au Dragon."
+   },
+   {
+    "type": "ward",
+    "pos": [
+     58,
+     60
+    ],
+    "title": "Balise 4 : la rivière vers le mid",
+    "time": "après ton premier retour",
+    "text": "Quand ton objet de support est amélioré, il te donne des balises en plus. Pose-en une dans la rivière entre le Dragon et le milieu : tu vois les ennemis qui descendent.",
+    "short": "Rivière vers le mid."
+   },
+   {
+    "type": "tower",
+    "pos": [
+     92,
+     70
+    ],
+    "title": "La tour à ne pas dépasser",
+    "time": "jusqu'à 14:00 au moins",
+    "text": "La première tour ennemie. Ne passe jamais devant, même pour finir un ennemi presque mort. Si un ennemi est sous sa tour, laisse-le.",
+    "short": "Ne passe jamais devant."
+   },
+   {
+    "type": "retreat",
+    "pos": [
+     58,
+     92
+    ],
+    "path": [
+     [
+      81,
+      89
+     ],
+     [
+      70,
+      92
+     ],
+     [
+      48,
+      92
+     ],
+     [
+      16,
+      92
+     ]
+    ],
+    "title": "Le chemin de retour sûr",
+    "time": "peu de vie, ou ton ADC rentre",
+    "text": "Recule le long de ta ligne jusque derrière ta tour, puis appuie sur <kbd>B</kbd>. Rentre <b>en même temps que ton ADC</b> : seul en ligne, il se ferait tuer.",
+    "short": "Derrière ta tour, puis B, avec ton ADC."
+   }
+  ],
+  "note": "Carte simplifiée : les positions sont approximatives. Les carrés bleus sont les tours de ton équipe, les rouges celles de l'ennemi.",
+  "practice": "<b>Pour t'entraîner :</b> dans l'<b>outil d'entraînement</b> (Practice Tool, menu « Jouer »), entraîne-toi à viser tes sorts sur un mannequin, et va poser tes balises aux numéros 3 à 5 pour retenir les endroits."
+ },
+ "objectives": {
+  "buffs": {
+   "do": "Ce sont les monstres de ton jungler. Ne les prends pas. Au tout début, tu peux l'aider à taper son premier camp quelques secondes (leash), puis file en ligne.",
+   "short": "Pas pour toi. Leash possible au début."
+  },
+  "scut": {
+   "do": "Vers 2:55, si ton jungler se bat au crabe du bas, va l'aider avec ton ADC si votre vague est poussée. Sinon, une balise dans la rivière suffit.",
+   "short": "2:55 : aide ton jungler si la vague est poussée."
+  },
+  "drag": {
+   "do": "Vers 4:30, pose ta balise de contrôle près du Dragon. À 5:00, avec ton ADC, poussez la vague puis allez au Dragon avec votre jungler. Ton travail : protéger ton ADC et empêcher les ennemis d'approcher.",
+   "short": "4:30 : balise rose. 5:00 : pousse puis Dragon."
+  },
+  "grubs": {
+   "do": "Loin de toi. À 8:00, reste avec ton ADC. Si ta vague est poussée, tu peux aller poser des balises dans la jungle ennemie, côté bas.",
+   "short": "Loin : reste avec ton ADC."
+  },
+  "herald": {
+   "do": "Vers 14:30, tu peux monter poser des balises autour du Héraut pour aider ton jungler. Ne laisse pas ton ADC seul longtemps.",
+   "short": "14:30 : balises autour du Héraut si possible."
+  },
+  "baron": {
+   "do": "Dès 20:00. Avant chaque Baron, pose des balises tout autour (balise de contrôle dans le nid si possible). Pendant le Baron, surveille l'arrivée des ennemis.",
+   "short": "20:00 : balises autour, surveille les ennemis."
+  }
+ },
+ "plan": [
+  {
+   "t": "0:00 — dans la base",
+   "p": "Ouvre la boutique (<kbd>P</kbd>) et achète l'<b>objet de support</b> (proposé en premier dans l'onglet recommandé) et des potions. Si ton jungler commence en bas, aide-le à taper son premier camp quelques secondes (leash), puis va en ligne."
+  },
+  {
+   "t": "Vers 1:00 — les premières vagues",
+   "p": "Ne tape pas les sbires : laisse-les à ton ADC. Place-toi à côté de lui, et tape l'ADC ennemi quand il s'approche des sbires pour récolter. Tiens-toi dans les buissons de la ligne."
+  },
+  {
+   "t": "Vers 1:45 — le niveau 2",
+   "p": "Vous passez niveau 2 après la 1re vague et les 3 premiers sbires de la 2e. Si vous y arrivez avant l'ennemi, c'est le moment d'attaquer avec ton sort de contrôle. Préviens ton ADC (ping)."
+  },
+  {
+   "t": "2:15 à 3:00 — tes premières balises",
+   "p": "Balise n°1 dans le buisson de la rivière vers 2:15, avant l'arrivée du jungler ennemi (vers 3:00). Puis balise n°2 dès qu'elle est rechargée."
+  },
+  {
+   "t": "Ton objet de support",
+   "p": "Il te donne de l'or quand tu tapes un ennemi ou quand ton ADC tue un sbire près de toi. Après quelques minutes, il s'améliore et te donne des <b>balises</b> en plus (sur une touche de <kbd>1</kbd> à <kbd>6</kbd>, ou sur <kbd>4</kbd>). Pose-les toutes !"
+  },
+  {
+   "t": "Quand rentrer à la base",
+   "p": "Rentre (<kbd>B</kbd>) en même temps que ton ADC. Achète toujours une <b>balise de contrôle</b> (75 or) en plus de tes objets."
+  },
+  {
+   "t": "4:30 → 5:00 — le premier Dragon",
+   "p": "Balise de contrôle près du Dragon à 4:30. À 5:00, poussez la vague puis allez-y avec votre jungler. Protège ton ADC, bloque les ennemis qui arrivent."
+  },
+  {
+   "t": "Après 14:00 et en fin de partie",
+   "p": "Tu peux te déplacer avec ton jungler pour poser des balises dans la jungle ennemie. Dans les combats, <b>reste près de ton ADC</b> : protège-le, ou ouvre le combat si ton champion est fait pour ça (voir les sorts)."
+  }
+ ],
+ "extra": {
+  "title": "Les balises, concrètement",
+  "html": "<p>1. Ta touche <kbd>4</kbd> pose une balise jaune gratuite (elle se recharge). 2. Ton objet de support amélioré te donne des balises en plus. 3. Achète une <b>balise de contrôle</b> (rose, 75 or) à chaque retour : elle révèle les balises ennemies. 4. Pose tes balises <b>avant</b> que les ennemis arrivent, pas pendant. Regarde ton <b>score de vision</b> en fin de partie (<kbd>Tab</kbd>) : objectif débutant, plus de 1 par minute de jeu.</p>"
+ },
+ "shop": "Ton premier achat, c'est toujours l'<b>objet de support</b> (le jeu te le propose en premier). Il te donne de l'or et, plus tard, des balises. Ensuite, regarde la liste ci-dessous.",
+ "mistakes": {
+  "title": "Pourquoi ta ligne va mal",
+  "intro": "Le support est le rôle qui demande le plus de « savoir quoi faire ». Voici les erreurs les plus courantes.",
+  "list": [
+   [
+    "Tu prends les sbires de ton ADC",
+    "Ne tape pas les sbires (sauf si ton ADC est mort ou à la base). Leur or est pour lui."
+   ],
+   [
+    "Tu ne poses pas de balises",
+    "Utilise ta touche 4 dès qu'elle est rechargée. Une balise dans la rivière évite la plupart des ganks."
+   ],
+   [
+    "Tu attaques au mauvais moment",
+    "Attaque quand ton ADC peut suivre (il est proche et a de la vie). Seul, tu ne tues personne."
+   ],
+   [
+    "Tu laisses ton ADC seul",
+    "Si tu pars poser des balises, ne pars pas longtemps. Seul en ligne, ton ADC est en danger."
+   ],
+   [
+    "Tu rentres sans ton ADC",
+    "Rentrez ensemble, après avoir poussé la vague."
+   ],
+   [
+    "Tu oublies la balise de contrôle",
+    "75 or, et elle change tout. Achètes-en une à chaque retour."
+   ],
+   [
+    "Tu restes en bas pendant le Dragon",
+    "À 5:00, va au Dragon avec ton équipe. Balise de contrôle avant."
+   ]
+  ]
+ },
+ "reflexes": [
+  "Jette un œil à la <b>mini-carte</b> toutes les 5 secondes : où est le jungler ennemi ?",
+  "Pose une balise <b>dès que ta touche 4 est rechargée</b>.",
+  "Rentre à la base <b>avec ton ADC</b>, après avoir poussé la vague.",
+  "Achète une <b>balise de contrôle</b> à chaque retour.",
+  "Avant d'attaquer, regarde si ton ADC peut suivre."
+ ],
+ "classic": [
+  "Prendre les sbires de son ADC.",
+  "Oublier de poser des balises pendant 5 minutes.",
+  "Foncer seul sur les deux ennemis.",
+  "Laisser son ADC seul trop longtemps.",
+  "Ne jamais acheter de balise de contrôle."
+ ],
+ "reminders": [
+  "Pas de sbires : ils sont à ton ADC.",
+  "Balise dès que la touche 4 est rechargée. 2:15 : rivière.",
+  "4:30 : balise de contrôle au Dragon. 5:00 : Dragon.",
+  "Attaque seulement si ton ADC peut suivre.",
+  "Rentre avec ton ADC. Balise de contrôle à chaque retour."
+ ],
+ "compact": {
+  "deb": {
+   "early": [
+    "Balise buisson de rivière",
+    "Reste avec ton ADC"
+   ],
+   "mid": [
+    "Balise de contrôle au Dragon",
+    "Rentre avec ton ADC"
+   ],
+   "late": [
+    "Balises autour du Baron",
+    "Protège ton carry"
+   ],
+   "keys": [
+    "Pas de sbires pour toi",
+    "Balise dès que possible",
+    "Attaque si l’ADC suit"
+   ]
+  },
+  "adv": {
+   "early": [
+    "Niveau 2 : engage",
+    "Vision rivière à 2:30"
+   ],
+   "mid": [
+    "Vision avant objectif",
+    "Roam après le crash"
+   ],
+   "late": [
+    "Vision profonde en groupe",
+    "Peel ou engage selon compo"
+   ],
+   "keys": [
+    "Vision = objectifs",
+    "Roam au bon timing",
+    "Peel le carry en teamfight"
+   ]
+  }
+ }
+}

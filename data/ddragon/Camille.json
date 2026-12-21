@@ -1,0 +1,56 @@
+{
+ "id": "Camille",
+ "key": "164",
+ "name": "Camille",
+ "title": "Ombre d'acier",
+ "tags": [
+  "Fighter",
+  "Assassin"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Camille_0.jpg",
+ "loading": "img/loading/Camille_0.jpg",
+ "passive": {
+  "name": "Protection modulable",
+  "desc": "Les attaques de base contre les champions octroient à Camille un bouclier équivalent à un pourcentage de ses PV max contre le type de dégâts de l'ennemi (physique ou magique) pendant un court moment.",
+  "img": "img/passive/Camille_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "CamilleQ",
+   "name": "Protocole de précision",
+   "desc": "La prochaine attaque de Camille infligera des dégâts supplémentaires et lui octroiera un bonus en vitesse de déplacement. Cette compétence peut être relancée pendant un court instant, et Camille inflige des dégâts beaucoup plus importants si elle attend entre les deux attaques.",
+   "cooldown": "9/8/7/6/5",
+   "cost": "25",
+   "img": "img/spell/CamilleQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "CamilleW",
+   "name": "Balayage tactique",
+   "desc": "Après un délai, Camille frappe dans une zone conique, infligeant des dégâts. Les ennemis pris dans la moitié extérieure du cône sont ralentis, subissent des dégâts supplémentaires et rendent des PV à Camille.",
+   "cooldown": "12/11.5/11/10.5/10",
+   "cost": "50/55/60/65/70",
+   "img": "img/spell/CamilleW.png"
+  },
+  {
+   "key": "E",
+   "id": "CamilleE",
+   "name": "Grappin",
+   "desc": "Camille se propulse vers un mur et bondit, projetant en l'air tous les champions ennemis à l'atterrissage.",
+   "cooldown": "16/15/14/13/12",
+   "cost": "70",
+   "img": "img/spell/CamilleE.png"
+  },
+  {
+   "key": "R",
+   "id": "CamilleR",
+   "name": "Ultimatum Hextech",
+   "desc": "Camille fonce vers le champion ciblé et l'emprisonne dans une zone. Ses attaques de base infligent aussi des dégâts magiques supplémentaires à la cible.",
+   "cooldown": "140/115/90",
+   "cost": "100",
+   "img": "img/spell/CamilleR.png"
+  }
+ ]
+}

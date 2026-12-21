@@ -1,0 +1,84 @@
+{
+ "id": "Hecarim",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Hecarim, l'ombre de la guerre",
+ "roles": {
+  "jungle": {
+   "intro": "Hecarim est un chevalier-fantôme à moitié cheval. Il court très vite, tourne sa lance autour de lui, et charge sur les ennemis pour les repousser.",
+   "spells": {
+    "P": {
+     "simple": "Plus tu cours vite, plus tes dégâts d'attaque augmentent.",
+     "when": "Automatique : achète des objets qui te font courir plus vite.",
+     "short": "Auto : vitesse = dégâts."
+    },
+    "A": {
+     "simple": "Tu tournes ta lance autour de toi. Chaque coup réussi rend le suivant plus fort et plus rapide.",
+     "when": "Spamme-le sur les camps et sur l'ennemi.",
+     "short": "Tourne, spamme."
+    },
+    "Z": {
+     "simple": "Pendant quelques secondes, tu blesses les ennemis autour de toi et tu te soignes d'une partie des dégâts faits près de toi.",
+     "when": "Sur chaque camp et au début d'un combat.",
+     "short": "Aura de dégâts + soin."
+    },
+    "E": {
+     "simple": "Tu cours de plus en plus vite pendant quelques secondes. Ta prochaine attaque <b>repousse</b> l'ennemi (plus loin si tu as couru longtemps).",
+     "when": "Pour arriver sur un ennemi et le repousser vers ton allié.",
+     "short": "Charge et repousse."
+    },
+    "R": {
+     "simple": "Tu fonces dans une direction avec des cavaliers fantômes. À l'arrivée, les ennemis autour ont <b>peur</b> et s'enfuient.",
+     "when": "Pour foncer au milieu des ennemis et les faire fuir de peur pendant que ton équipe tape.",
+     "short": "Fonce : les ennemis ont peur."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "mapNotes": {
+    "1": "<kbd>Z</kbd>, puis <kbd>A</kbd> en boucle.",
+    "3": "<kbd>A</kbd> en boucle touche tout le groupe.",
+    "7": "<kbd>E</kbd> pour courir vite vers lui."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>Z</kbd>, puis <kbd>A</kbd> dès qu'il est rechargé.",
+    "4": "En gank : <kbd>E</kbd> de loin pour arriver très vite, et repousse l'ennemi vers ton allié."
+   },
+   "combo": "<kbd>E</kbd> de loin (tu accélères) → attaque qui repousse → <kbd>Z</kbd> → <kbd>A</kbd> en boucle. Au niveau 6, <kbd>R</kbd> pour arriver.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3078,
+     6333,
+     3053
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3071,
+     3065
+    ],
+    "text": "<b>Force de la trinité</b> (vitesse et dégâts), puis <b>Danse de la mort</b> et <b>Gage de Sterak</b>."
+   },
+   "runes": "Conquérant ou Jeu de jambes : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Hecarim court très vite : c'est sa façon de fuir. Mais une fois bloqué, il meurt vite.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "En fin de partie, ne fonce pas seul au milieu des 5 ennemis."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour courir loin.",
+     "<kbd>R</kbd> dans la direction opposée, Flash si besoin."
+    ],
+    "teamfight": "Attends ton équipe, puis <kbd>R</kbd> au milieu des ennemis (peur), et <kbd>E</kbd> pour repousser le plus fragile vers tes alliés."
+   }
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "id": "Nami",
+ "key": "267",
+ "name": "Nami",
+ "title": "Aquamancienne",
+ "tags": [
+  "Support",
+  "Mage"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Nami_0.jpg",
+ "loading": "img/loading/Nami_0.jpg",
+ "passive": {
+  "name": "Déferlantes",
+  "desc": "Quand les compétences de Nami touchent des champions alliés, la vitesse de déplacement de ces champions augmente un court instant.",
+  "img": "img/passive/NamiPassive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "NamiQ",
+   "name": "Prison aqueuse",
+   "desc": "Envoie une bulle sur la zone ciblée, infligeant des dégâts et étourdissant tous les ennemis à l'impact.",
+   "cooldown": "12/11/10/9/8",
+   "cost": "60",
+   "img": "img/spell/NamiQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "NamiW",
+   "name": "Flux et reflux",
+   "desc": "Projette un flux d'eau qui rebondit sur les champions alliés et ennemis, soignant les alliés et blessant les ennemis.",
+   "cooldown": "10",
+   "cost": "70/75/80/85/90",
+   "img": "img/spell/NamiW.png"
+  },
+  {
+   "key": "E",
+   "id": "NamiE",
+   "name": "Bénédiction de l'Aquamancienne",
+   "desc": "Renforce un champion allié pendant un court instant, permettant à ses attaques de base et à ses compétences d'infliger des dégâts magiques supplémentaires et de ralentir sa cible.",
+   "cooldown": "11",
+   "cost": "55/60/65/70/75",
+   "img": "img/spell/NamiE.png"
+  },
+  {
+   "key": "R",
+   "id": "NamiR",
+   "name": "Raz-de-marée",
+   "desc": "Invoque un énorme raz-de-marée qui projette tous les ennemis touchés en l'air, les ralentit et les blesse. Les alliés touchés gagnent le double de l'effet de Déferlantes.",
+   "cooldown": "120/110/100",
+   "cost": "100",
+   "img": "img/spell/NamiR.png"
+  }
+ ]
+}

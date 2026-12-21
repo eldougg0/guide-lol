@@ -1,0 +1,56 @@
+{
+ "id": "Evelynn",
+ "key": "28",
+ "name": "Evelynn",
+ "title": "Démon sadique",
+ "tags": [
+  "Assassin",
+  "Mage"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Evelynn_0.jpg",
+ "loading": "img/loading/Evelynn_0.jpg",
+ "passive": {
+  "name": "Ombre démoniaque",
+  "desc": "En dehors des combats, Evelynn se plonge dans une Ombre démoniaque. Ombre démoniaque soigne Evelynn quand ses PV sont bas et lui octroie un camouflage à partir du niveau 6.",
+  "img": "img/passive/Evelynn_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "EvelynnQ",
+   "name": "Piques de haine",
+   "desc": "Evelynn frappe avec son cirre et inflige des dégâts à la première unité touchée. Elle peut ensuite tirer une ligne de piques vers les ennemis proches à plusieurs reprises.",
+   "cooldown": "4",
+   "cost": "40/45/50/55/60",
+   "img": "img/spell/EvelynnQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "EvelynnW",
+   "name": "Séduction",
+   "desc": "Evelynn maudit une cible, ce qui permet à sa prochaine attaque ou à son prochain sort de charmer sa cible et de réduire sa résistance magique.",
+   "cooldown": "15/14/13/12/11",
+   "cost": "60/70/80/90/100",
+   "img": "img/spell/EvelynnW.png"
+  },
+  {
+   "key": "E",
+   "id": "EvelynnE",
+   "name": "Coup de fouet",
+   "desc": "Evelynn donne un coup de fouet à sa cible avec son cirre et lui inflige des dégâts. Elle augmente ensuite sa vitesse de déplacement pendant un court instant.",
+   "cooldown": "8",
+   "cost": "40/45/50/55/60",
+   "img": "img/spell/EvelynnE.png"
+  },
+  {
+   "key": "R",
+   "id": "EvelynnR",
+   "name": "Faiseuse de veuves",
+   "desc": "Evelynn devient brièvement impossible à cibler et ravage la zone devant elle avant de se téléporter loin en arrière.",
+   "cooldown": "120/100/80",
+   "cost": "100",
+   "img": "img/spell/EvelynnR.png"
+  }
+ ]
+}

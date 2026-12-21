@@ -1,0 +1,83 @@
+{
+ "id": "Mordekaiser",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Mordekaiser, le revenant de fer",
+ "roles": {
+  "top": {
+   "intro": "Mordekaiser est un roi mort-vivant en armure avec une masse. Il tape très fort de près, attire les ennemis vers lui, et son ultime <b>emmène un ennemi dans un autre monde</b> pour un duel où personne ne peut aider.",
+   "spells": {
+    "P": {
+     "simple": "Après 3 coups sur des champions, une aura sombre blesse les ennemis autour de toi et tu cours plus vite.",
+     "when": "Reste collé à l'ennemi.",
+     "short": "3 coups = aura."
+    },
+    "A": {
+     "simple": "Tu frappes devant toi avec ta masse. Plus de dégâts si un seul ennemi est touché.",
+     "when": "Sur l'ennemi seul, sans sbire à côté.",
+     "short": "Coup de masse (fort sur un seul)."
+    },
+    "Z": {
+     "simple": "Tes dégâts remplissent un bouclier. Rappuie pour le transformer en soin.",
+     "when": "Active-le quand tu prends des coups, puis rappuie pour te soigner.",
+     "short": "Bouclier, puis soin."
+    },
+    "E": {
+     "simple": "Tu <b>attires</b> les ennemis devant toi vers toi.",
+     "when": "Pour ramener l'ennemi, puis <kbd>A</kbd>.",
+     "short": "Attire vers toi."
+    },
+    "R": {
+     "simple": "Tu emmènes un ennemi dans un autre monde pour un duel de quelques secondes. Si tu le tues, tu <b>voles</b> une partie de ses statistiques.",
+     "when": "Sur l'ennemi le plus fort (ou ton adversaire) quand tu es sûr de gagner le duel.",
+     "short": "Duel dans un autre monde."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Mordekaiser est simple et très fort au top.",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerDot"
+   ],
+   "planNotes": {
+    "1": "Tape l'ennemi avec <kbd>A</kbd> quand il est seul, et récolte avec <kbd>A</kbd>."
+   },
+   "combo": "<kbd>E</kbd> (attiré) → <kbd>A</kbd> → attaques → <kbd>Z</kbd>. Au niveau 6 : <kbd>R</kbd> d'abord.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6653,
+     4633,
+     3116
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3157,
+     3065
+    ],
+    "text": "Des objets de <b>puissance</b> et de vie : <b>Tourment de Liandry</b>, <b>Créateur de failles</b>, <b>Sceptre de Rylai</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Mordekaiser est fort en duel, mais lent et sans saut.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>R</kbd> sur un des deux : tu l'emmènes loin de l'autre.",
+     "<kbd>Z</kbd> pour te soigner."
+    ],
+    "teamfight": "<kbd>R</kbd> sur le tireur ou le mage ennemi : il ne peut pas être aidé."
+   }
+  }
+ }
+}

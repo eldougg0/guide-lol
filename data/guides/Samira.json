@@ -1,0 +1,78 @@
+{
+ "id": "Samira",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Samira, la rose du désert",
+ "roles": {
+  "adc": {
+   "intro": "Samira est une tireuse casse-cou avec un pistolet et une épée. Elle monte une <b>note de style</b> (de E à S) en variant ses coups. À la note S, son ultime devient disponible : une <b>pluie de balles</b> autour d'elle.",
+   "spells": {
+    "P": {
+     "simple": "Chaque coup différent (attaque, sort différent) monte ta note de style. Tes attaques de près font plus de dégâts. Sur un ennemi immobilisé, tu bondis vers lui.",
+     "when": "Varie tes coups pour monter jusqu'à S.",
+     "short": "Varie les coups = note S."
+    },
+    "A": {
+     "simple": "De loin : un tir. De près : un coup d'épée en zone.",
+     "when": "Sur l'ennemi et la vague.",
+     "short": "Tir ou épée."
+    },
+    "Z": {
+     "simple": "Tu tournes ton épée : tu <b>détruis les projectiles</b> ennemis (flèches, sorts) pendant un instant.",
+     "when": "Contre un sort dangereux qui arrive sur toi.",
+     "short": "Détruit les projectiles."
+    },
+    "E": {
+     "simple": "Tu fonces à travers un ennemi. Si un ennemi meurt, il se recharge.",
+     "when": "Pour aller sur l'ennemi.",
+     "short": "Fonce à travers."
+    },
+    "R": {
+     "simple": "Disponible seulement à la note S : tu tires une pluie de balles autour de toi pendant 2 secondes.",
+     "when": "Au milieu de plusieurs ennemis.",
+     "short": "Pluie de balles (note S)."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Samira est une tireuse qui va au contact. Il faut bien choisir quand foncer.",
+   "planNotes": {
+    "2": "Avec un support qui attrape (Leona, Nautilus…), fonce quand il attrape l'ennemi."
+   },
+   "combo": "<kbd>E</kbd> (fonce) → <kbd>A</kbd> → attaque → <kbd>Z</kbd> → <kbd>R</kbd> à la note S.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3072,
+     3031,
+     6675
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3036,
+     3026
+    ],
+    "text": "Des objets de <b>dégâts</b> et de <b>soin</b> : <b>Soif-de-sang</b>, <b>Lame d'infini</b>, <b>Tremblelame navori</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Samira est fragile et va au contact.",
+    "avoid": [
+     "Reste près de ton support.",
+     "Attends que les ennemis aient lancé leurs contrôles."
+    ],
+    "late": [
+     "<kbd>Z</kbd> contre leurs sorts.",
+     "<kbd>E</kbd> loin, Flash et Soins si besoin."
+    ],
+    "teamfight": "Attends que les contrôles ennemis soient lancés, puis fonce et <kbd>R</kbd> au milieu."
+   }
+  }
+ }
+}

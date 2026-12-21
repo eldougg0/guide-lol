@@ -1,0 +1,80 @@
+{
+ "id": "Fiora",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Fiora, la grande duelliste",
+ "roles": {
+  "top": {
+   "intro": "Fiora est une escrimeuse noble. Des <b>points faibles</b> apparaissent autour de ses ennemis : en les touchant, elle fait de gros dégâts et se soigne. Elle peut aussi <b>parer</b> une attaque.",
+   "spells": {
+    "P": {
+     "simple": "Un <b>point faible</b> apparaît d'un côté de chaque champion ennemi. Touche-le (en arrivant de ce côté) : dégâts en plus, soin, et tu cours plus vite.",
+     "when": "Place-toi du côté du point faible avant de taper.",
+     "short": "Touche le point faible."
+    },
+    "A": {
+     "simple": "Tu te fends en avant et tu frappes. Tu vises automatiquement le point faible s'il est à portée.",
+     "when": "Pour toucher un point faible, ou pour rattraper un ennemi.",
+     "short": "Fente vers le point faible."
+    },
+    "Z": {
+     "simple": "Tu <b>pares</b> pendant un court instant : tu ne prends pas les dégâts et les contrôles. Puis tu frappes devant toi : si tu as paré un contrôle, l'ennemi est étourdi.",
+     "when": "Juste au moment où l'ennemi lance son sort le plus dangereux (étourdissement, gros coup).",
+     "short": "Parade au bon moment."
+    },
+    "E": {
+     "simple": "Tes deux prochaines attaques sont plus rapides. La 1re ralentit, la 2e fait un coup critique.",
+     "when": "Juste après ton <kbd>A</kbd>, pour enchaîner deux coups rapides.",
+     "short": "2 attaques rapides."
+    },
+    "R": {
+     "simple": "Les 4 points faibles de ton ennemi apparaissent. Si tu les touches tous (ou s'il meurt), une zone de soin apparaît pour toi et tes alliés.",
+     "when": "Dans un duel, sur ton adversaire. Touche les 4 points faibles.",
+     "short": "4 points faibles + zone de soin."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Fiora est très forte en duel, mais demande de bien regarder les points faibles.",
+   "planNotes": {
+    "1": "Tape le point faible de l'ennemi avec <kbd>A</kbd> quand il vient récolter un sbire.",
+    "7": "En fin de partie, Fiora est très forte seule : pousse ta ligne du haut si tu vois les ennemis ailleurs."
+   },
+   "combo": "<kbd>A</kbd> sur le point faible → <kbd>E</kbd> (2 attaques) → <kbd>Z</kbd> au moment de son sort. Au niveau 6 : <kbd>R</kbd>, puis touche les 4 points faibles.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3074,
+     3078,
+     3053
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3071,
+     6333
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Hydre vorace</b> (tu te soignes), <b>Force de la trinité</b>, <b>Gage de Sterak</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Fiora gagne presque tous les duels, mais à 2 contre 1, elle ne peut pas parer tout le monde.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Si tu pousses seule, garde un œil sur la mini-carte."
+    ],
+    "late": [
+     "<kbd>A</kbd> vers ta tour pour t'éloigner, <kbd>Z</kbd> pour parer le contrôle le plus dangereux.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Ne fonce pas en premier. Cible l'ennemi le plus proche, <kbd>R</kbd> dessus : la zone de soin aide toute ton équipe."
+   }
+  }
+ }
+}

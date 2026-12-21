@@ -1,0 +1,56 @@
+{
+ "id": "Diana",
+ "key": "131",
+ "name": "Diana",
+ "title": "Mépris de la lune",
+ "tags": [
+  "Fighter",
+  "Assassin"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Diana_0.jpg",
+ "loading": "img/loading/Diana_0.jpg",
+ "passive": {
+  "name": "Lame sélène",
+  "desc": "Tous les trois coups, Diana frappe les ennemis proches et leur inflige des dégâts magiques bonus. Après avoir lancé une compétence, Diana augmente sa vitesse d'attaque pendant 5 sec.",
+  "img": "img/passive/Diana_Passive_LunarBlade.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "DianaQ",
+   "name": "Croissant lunaire",
+   "desc": "Libère une vague incurvée d'énergie lunaire, infligeant des dégâts magiques. Inflige Clair de lune aux ennemis touchés, les révélant pendant 3 sec s'ils ne sont pas furtifs.",
+   "cooldown": "8/7.5/7/6.5/6",
+   "cost": "50",
+   "img": "img/spell/DianaQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "DianaOrbs",
+   "name": "Corps célestes",
+   "desc": "Diana crée trois sphères qui explosent au contact des ennemis et infligent des dégâts dans une zone. Elle obtient aussi un bouclier temporaire qui absorbe les dégâts. Si les trois sphères explosent, le bouclier est renforcé.",
+   "cooldown": "15/13.5/12/10.5/9",
+   "cost": "40/45/50/55/60",
+   "img": "img/spell/DianaOrbs.png"
+  },
+  {
+   "key": "E",
+   "id": "DianaTeleport",
+   "name": "Rush lunaire",
+   "desc": "Devient l'incarnation de la lune vengeresse et se rue sur un ennemi, infligeant des dégâts magiques. Rush lunaire n'a pas de délai de récupération s'il permet de se ruer sur un ennemi affecté par Clair de lune. Tous les autres ennemis perdent l'effet Clair de lune, même s'ils n'ont pas été la cible de Rush lunaire.",
+   "cooldown": "22/20/18/16/14",
+   "cost": "40/45/50/55/60",
+   "img": "img/spell/DianaTeleport.png"
+  },
+  {
+   "key": "R",
+   "id": "DianaR",
+   "name": "Attraction lunaire",
+   "desc": "Diana révèle et attire tous les ennemis proches, puis les ralentit. Si Diana attire au moins un champion ennemi, la lumière de la lune s'abat sur elle après un court délai, infligeant des dégâts magiques dans une zone autour d'elle. Les dégâts sont augmentés à chaque cible secondaire attirée.",
+   "cooldown": "100/90/80",
+   "cost": "100",
+   "img": "img/spell/DianaR.png"
+  }
+ ]
+}

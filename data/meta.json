@@ -1,0 +1,13 @@
+{
+ "ddragon": "16.24.1",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "champions": 173,
+ "sources": {
+  "ddragon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/fr_FR/",
+  "roles": "Meraki Analytics (champ positions) + data/roles-override.json",
+  "regions": "Meraki Analytics (champ faction)",
+  "icons": "https://raw.communitydragon.org/latest (icônes de postes et de mini-carte)",
+  "timers": "data/timers.json (vérifiés à la main)"
+ }
+}

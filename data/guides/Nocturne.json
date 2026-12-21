@@ -1,0 +1,85 @@
+{
+ "id": "Nocturne",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Nocturne, l'éternel cauchemar",
+ "roles": {
+  "jungle": {
+   "intro": "Nocturne est un cauchemar vivant. Son ultime <b>plonge toute la carte dans le noir</b> (les ennemis ne voient presque plus rien) et lui permet de <b>voler</b> jusqu'à un ennemi très loin.",
+   "spells": {
+    "P": {
+     "simple": "Toutes les quelques secondes, ta prochaine attaque frappe tous les ennemis autour et te soigne.",
+     "when": "Automatique.",
+     "short": "Auto : attaque de zone + soin."
+    },
+    "A": {
+     "simple": "Une lame d'ombre en ligne qui laisse une traînée : sur elle, tu cours plus vite et tapes plus fort.",
+     "when": "Sur l'ennemi, puis marche sur la traînée.",
+     "short": "Lame + traînée rapide."
+    },
+    "Z": {
+     "simple": "Un bouclier qui bloque le prochain sort ennemi. S'il en bloque un, tu tapes plus vite.",
+     "when": "Contre un sort dangereux (étourdissement).",
+     "short": "Bloque un sort."
+    },
+    "E": {
+     "simple": "Tu touches un ennemi. S'il reste proche quelques secondes, il a <b>peur</b> et s'enfuit.",
+     "when": "Après ton <kbd>A</kbd>, reste près de lui.",
+     "short": "Peur s'il reste proche."
+    },
+    "R": {
+     "simple": "Tous les ennemis voient beaucoup moins loin. Rappuie : tu <b>voles</b> jusqu'à un ennemi proche, même très loin.",
+     "when": "Quand un ennemi est blessé loin : <kbd>R</kbd> puis rappuie pour voler sur lui.",
+     "short": "Noir + vol sur un ennemi."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Nocturne est simple et très fort pour surprendre.",
+   "mapNotes": {
+    "1": "<kbd>A</kbd>, puis attaques.",
+    "3": "<kbd>A</kbd> sur le groupe.",
+    "7": "<kbd>E</kbd> pour faire peur au crabe."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>A</kbd>, <kbd>E</kbd>, attaques.",
+    "4": "Au niveau 6, regarde la carte : si un ennemi est blessé, <kbd>R</kbd> et vole sur lui."
+   },
+   "combo": "<kbd>R</kbd> → vole sur l'ennemi → <kbd>E</kbd> (peur) → <kbd>A</kbd> → attaques. <kbd>Z</kbd> contre son sort.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3142,
+     6692,
+     3071
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3814,
+     3053
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Lame spectrale de Youmuu</b>, <b>Éclipse</b>, <b>Couperet noir</b>."
+   },
+   "runes": "Conquérant ou Électrocution : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Nocturne est fort seul contre un, mais faible contre un groupe.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "N'utilise pas <kbd>R</kbd> si l'ennemi a des alliés autour."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour bloquer leur sort.",
+     "Marche sur ta traînée pour courir plus vite."
+    ],
+    "teamfight": "Attends que le combat commence. Puis <kbd>R</kbd> et vole sur le tireur ennemi."
+   }
+  }
+ }
+}

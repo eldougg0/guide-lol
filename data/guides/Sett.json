@@ -1,0 +1,79 @@
+{
+ "id": "Sett",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Sett, le patron",
+ "roles": {
+  "top": {
+   "intro": "Sett est un bagarreur aux poings. Il <b>attire</b> les ennemis vers lui, encaisse des dégâts pour remplir une jauge, puis frappe <b>très fort</b> avec ses dégâts encaissés. Son ultime l'écrase sur le sol avec un ennemi.",
+   "spells": {
+    "P": {
+     "simple": "Tu alternes poing gauche et poing droit. Le droit est plus fort.",
+     "when": "Automatique.",
+     "short": "Auto : coups alternés."
+    },
+    "A": {
+     "simple": "Tes 2 prochaines attaques sont plus fortes et tu cours vers l'ennemi.",
+     "when": "Pour aller sur l'ennemi.",
+     "short": "2 coups forts."
+    },
+    "Z": {
+     "simple": "Tes dégâts subis remplissent une jauge. Lance : un gros coup qui fait des <b>dégâts bruts au centre</b> et te donne un bouclier.",
+     "when": "Quand ta jauge est pleine.",
+     "short": "Gros coup avec la jauge."
+    },
+    "E": {
+     "simple": "Tu attires les ennemis des deux côtés vers toi. Si tu en touches des deux côtés, ils sont <b>étourdis</b>.",
+     "when": "Pour attirer l'ennemi.",
+     "short": "Attire et étourdit."
+    },
+    "R": {
+     "simple": "Tu saisis un ennemi et l'écrases au sol : dégâts autour selon sa vie.",
+     "when": "Sur un tank au milieu de ses alliés.",
+     "short": "Écrase un ennemi."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Sett est simple et très solide.",
+   "planNotes": {
+    "1": "Tape l'ennemi quand il vient récolter."
+   },
+   "combo": "<kbd>A</kbd> → <kbd>E</kbd> (attiré) → attaques → <kbd>Z</kbd> au centre.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3071,
+     3053,
+     6333
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3742,
+     3065
+    ],
+    "text": "Des objets de <b>dégâts</b> et de résistance : <b>Couperet noir</b>, <b>Gage de Sterak</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Sett est solide.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour le bouclier.",
+     "<kbd>R</kbd> pour t'enfuir avec un ennemi."
+    ],
+    "teamfight": "Fonce, <kbd>E</kbd> pour attirer, <kbd>R</kbd> sur un tank au milieu."
+   }
+  }
+ }
+}

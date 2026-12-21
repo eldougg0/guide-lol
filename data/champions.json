@@ -1,0 +1,3316 @@
+[
+ {
+  "id": "Aatrox",
+  "name": "Aatrox",
+  "title": "Épée des Darkin",
+  "difficulty": 4,
+  "region": "unaffiliated",
+  "tags": [
+   "Fighter"
+  ],
+  "img": "img/champion/Aatrox.png",
+  "splash": "img/splash/Aatrox_0.jpg",
+  "loading": "img/loading/Aatrox_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Ahri",
+  "name": "Ahri",
+  "title": "Renarde à neuf queues",
+  "difficulty": 5,
+  "region": "ionia",
+  "tags": [
+   "Mage",
+   "Assassin"
+  ],
+  "img": "img/champion/Ahri.png",
+  "splash": "img/splash/Ahri_0.jpg",
+  "loading": "img/loading/Ahri_0.jpg",
+  "roles": [
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Akali",
+  "name": "Akali",
+  "title": "Assassine rebelle",
+  "difficulty": 7,
+  "region": "ionia",
+  "tags": [
+   "Assassin"
+  ],
+  "img": "img/champion/Akali.png",
+  "splash": "img/splash/Akali_0.jpg",
+  "loading": "img/loading/Akali_0.jpg",
+  "roles": [
+   "mid",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Akshan",
+  "name": "Akshan",
+  "title": "Sentinelle rebelle",
+  "difficulty": 0,
+  "region": "shurima",
+  "tags": [
+   "Marksman",
+   "Assassin"
+  ],
+  "img": "img/champion/Akshan.png",
+  "splash": "img/splash/Akshan_0.jpg",
+  "loading": "img/loading/Akshan_0.jpg",
+  "roles": [
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Alistar",
+  "name": "Alistar",
+  "title": "Minotaure",
+  "difficulty": 7,
+  "region": "unaffiliated",
+  "tags": [
+   "Tank",
+   "Support"
+  ],
+  "img": "img/champion/Alistar.png",
+  "splash": "img/splash/Alistar_0.jpg",
+  "loading": "img/loading/Alistar_0.jpg",
+  "roles": [
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Ambessa",
+  "name": "Ambessa",
+  "title": "Matriarche de guerre",
+  "difficulty": 10,
+  "region": "noxus",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "img": "img/champion/Ambessa.png",
+  "splash": "img/splash/Ambessa_0.jpg",
+  "loading": "img/loading/Ambessa_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Amumu",
+  "name": "Amumu",
+  "title": "Momie mélancolique",
+  "difficulty": 3,
+  "region": "shurima",
+  "tags": [
+   "Tank",
+   "Support"
+  ],
+  "img": "img/champion/Amumu.png",
+  "splash": "img/splash/Amumu_0.jpg",
+  "loading": "img/loading/Amumu_0.jpg",
+  "roles": [
+   "jungle",
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Anivia",
+  "name": "Anivia",
+  "title": "Cryophénix",
+  "difficulty": 10,
+  "region": "freljord",
+  "tags": [
+   "Mage"
+  ],
+  "img": "img/champion/Anivia.png",
+  "splash": "img/splash/Anivia_0.jpg",
+  "loading": "img/loading/Anivia_0.jpg",
+  "roles": [
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Annie",
+  "name": "Annie",
+  "title": "Enfant des ténèbres",
+  "difficulty": 6,
+  "region": "unaffiliated",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "img": "img/champion/Annie.png",
+  "splash": "img/splash/Annie_0.jpg",
+  "loading": "img/loading/Annie_0.jpg",
+  "roles": [
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Aphelios",
+  "name": "Aphelios",
+  "title": "Arme des Lunaris",
+  "difficulty": 10,
+  "region": "mount-targon",
+  "tags": [
+   "Marksman"
+  ],
+  "img": "img/champion/Aphelios.png",
+  "splash": "img/splash/Aphelios_0.jpg",
+  "loading": "img/loading/Aphelios_0.jpg",
+  "roles": [
+   "adc"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Ashe",
+  "name": "Ashe",
+  "title": "Archère de givre",
+  "difficulty": 4,
+  "region": "freljord",
+  "tags": [
+   "Marksman",
+   "Support"
+  ],
+  "img": "img/champion/Ashe.png",
+  "splash": "img/splash/Ashe_0.jpg",
+  "loading": "img/loading/Ashe_0.jpg",
+  "roles": [
+   "adc",
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "AurelionSol",
+  "name": "Aurelion Sol",
+  "title": "Forgeur d'étoiles",
+  "difficulty": 7,
+  "region": "unaffiliated",
+  "tags": [
+   "Mage"
+  ],
+  "img": "img/champion/AurelionSol.png",
+  "splash": "img/splash/AurelionSol_0.jpg",
+  "loading": "img/loading/AurelionSol_0.jpg",
+  "roles": [
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Aurora",
+  "name": "Aurora",
+  "title": "Sorcière d'entre les mondes",
+  "difficulty": 5,
+  "region": "freljord",
+  "tags": [
+   "Mage",
+   "Assassin"
+  ],
+  "img": "img/champion/Aurora.png",
+  "splash": "img/splash/Aurora_0.jpg",
+  "loading": "img/loading/Aurora_0.jpg",
+  "roles": [
+   "mid",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Azir",
+  "name": "Azir",
+  "title": "Empereur des sables",
+  "difficulty": 9,
+  "region": "shurima",
+  "tags": [
+   "Mage",
+   "Marksman"
+  ],
+  "img": "img/champion/Azir.png",
+  "splash": "img/splash/Azir_0.jpg",
+  "loading": "img/loading/Azir_0.jpg",
+  "roles": [
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Bard",
+  "name": "Bard",
+  "title": "Gardien errant",
+  "difficulty": 9,
+  "region": "unaffiliated",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "img": "img/champion/Bard.png",
+  "splash": "img/splash/Bard_0.jpg",
+  "loading": "img/loading/Bard_0.jpg",
+  "roles": [
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Belveth",
+  "name": "Bel'Veth",
+  "title": "Impératrice du Néant",
+  "difficulty": 10,
+  "region": "void",
+  "tags": [
+   "Fighter"
+  ],
+  "img": "img/champion/Belveth.png",
+  "splash": "img/splash/Belveth_0.jpg",
+  "loading": "img/loading/Belveth_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Blitzcrank",
+  "name": "Blitzcrank",
+  "title": "Golem de vapeur",
+  "difficulty": 4,
+  "region": "zaun",
+  "tags": [
+   "Tank",
+   "Support"
+  ],
+  "img": "img/champion/Blitzcrank.png",
+  "splash": "img/splash/Blitzcrank_0.jpg",
+  "loading": "img/loading/Blitzcrank_0.jpg",
+  "roles": [
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Brand",
+  "name": "Brand",
+  "title": "Vengeur flamboyant",
+  "difficulty": 4,
+  "region": "unaffiliated",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "img": "img/champion/Brand.png",
+  "splash": "img/splash/Brand_0.jpg",
+  "loading": "img/loading/Brand_0.jpg",
+  "roles": [
+   "jungle",
+   "mid",
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Braum",
+  "name": "Braum",
+  "title": "Cœur de Freljord",
+  "difficulty": 3,
+  "region": "freljord",
+  "tags": [
+   "Tank",
+   "Support"
+  ],
+  "img": "img/champion/Braum.png",
+  "splash": "img/splash/Braum_0.jpg",
+  "loading": "img/loading/Braum_0.jpg",
+  "roles": [
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Briar",
+  "name": "Briar",
+  "title": "Faim insatiable",
+  "difficulty": 3,
+  "region": "noxus",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "img": "img/champion/Briar.png",
+  "splash": "img/splash/Briar_0.jpg",
+  "loading": "img/loading/Briar_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Caitlyn",
+  "name": "Caitlyn",
+  "title": "Shérif de Piltover",
+  "difficulty": 6,
+  "region": "piltover",
+  "tags": [
+   "Marksman"
+  ],
+  "img": "img/champion/Caitlyn.png",
+  "splash": "img/splash/Caitlyn_0.jpg",
+  "loading": "img/loading/Caitlyn_0.jpg",
+  "roles": [
+   "adc"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Camille",
+  "name": "Camille",
+  "title": "Ombre d'acier",
+  "difficulty": 4,
+  "region": "piltover",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "img": "img/champion/Camille.png",
+  "splash": "img/splash/Camille_0.jpg",
+  "loading": "img/loading/Camille_0.jpg",
+  "roles": [
+   "support",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Cassiopeia",
+  "name": "Cassiopeia",
+  "title": "Étreinte du serpent",
+  "difficulty": 10,
+  "region": "noxus",
+  "tags": [
+   "Mage"
+  ],
+  "img": "img/champion/Cassiopeia.png",
+  "splash": "img/splash/Cassiopeia_0.jpg",
+  "loading": "img/loading/Cassiopeia_0.jpg",
+  "roles": [
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Chogath",
+  "name": "Cho'Gath",
+  "title": "Terreur noire",
+  "difficulty": 5,
+  "region": "void",
+  "tags": [
+   "Tank",
+   "Mage"
+  ],
+  "img": "img/champion/Chogath.png",
+  "splash": "img/splash/Chogath_0.jpg",
+  "loading": "img/loading/Chogath_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Corki",
+  "name": "Corki",
+  "title": "Artilleur téméraire",
+  "difficulty": 6,
+  "region": "bandle-city",
+  "tags": [
+   "Marksman",
+   "Mage"
+  ],
+  "img": "img/champion/Corki.png",
+  "splash": "img/splash/Corki_0.jpg",
+  "loading": "img/loading/Corki_0.jpg",
+  "roles": [
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Darius",
+  "name": "Darius",
+  "title": "Main de Noxus",
+  "difficulty": 2,
+  "region": "noxus",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "img": "img/champion/Darius.png",
+  "splash": "img/splash/Darius_0.jpg",
+  "loading": "img/loading/Darius_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Diana",
+  "name": "Diana",
+  "title": "Mépris de la lune",
+  "difficulty": 4,
+  "region": "mount-targon",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "img": "img/champion/Diana.png",
+  "splash": "img/splash/Diana_0.jpg",
+  "loading": "img/loading/Diana_0.jpg",
+  "roles": [
+   "jungle",
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "DrMundo",
+  "name": "Dr. Mundo",
+  "title": "Dément de Zaun",
+  "difficulty": 5,
+  "region": "zaun",
+  "tags": [
+   "Tank",
+   "Fighter"
+  ],
+  "img": "img/champion/DrMundo.png",
+  "splash": "img/splash/DrMundo_0.jpg",
+  "loading": "img/loading/DrMundo_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Draven",
+  "name": "Draven",
+  "title": "Glorieux exécuteur",
+  "difficulty": 8,
+  "region": "noxus",
+  "tags": [
+   "Marksman"
+  ],
+  "img": "img/champion/Draven.png",
+  "splash": "img/splash/Draven_0.jpg",
+  "loading": "img/loading/Draven_0.jpg",
+  "roles": [
+   "adc"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Ekko",
+  "name": "Ekko",
+  "title": "Fractureur du temps",
+  "difficulty": 8,
+  "region": "zaun",
+  "tags": [
+   "Assassin",
+   "Mage"
+  ],
+  "img": "img/champion/Ekko.png",
+  "splash": "img/splash/Ekko_0.jpg",
+  "loading": "img/loading/Ekko_0.jpg",
+  "roles": [
+   "jungle",
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Elise",
+  "name": "Elise",
+  "title": "Reine araignée",
+  "difficulty": 9,
+  "region": "shadow-isles",
+  "tags": [
+   "Assassin",
+   "Mage"
+  ],
+  "img": "img/champion/Elise.png",
+  "splash": "img/splash/Elise_0.jpg",
+  "loading": "img/loading/Elise_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Evelynn",
+  "name": "Evelynn",
+  "title": "Démon sadique",
+  "difficulty": 10,
+  "region": "unaffiliated",
+  "tags": [
+   "Assassin",
+   "Mage"
+  ],
+  "img": "img/champion/Evelynn.png",
+  "splash": "img/splash/Evelynn_0.jpg",
+  "loading": "img/loading/Evelynn_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Ezreal",
+  "name": "Ezreal",
+  "title": "Explorateur prodigue",
+  "difficulty": 7,
+  "region": "piltover",
+  "tags": [
+   "Marksman",
+   "Mage"
+  ],
+  "img": "img/champion/Ezreal.png",
+  "splash": "img/splash/Ezreal_0.jpg",
+  "loading": "img/loading/Ezreal_0.jpg",
+  "roles": [
+   "adc"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Fiddlesticks",
+  "name": "Fiddlesticks",
+  "title": "Effroi nocturne",
+  "difficulty": 9,
+  "region": "unaffiliated",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "img": "img/champion/Fiddlesticks.png",
+  "splash": "img/splash/Fiddlesticks_0.jpg",
+  "loading": "img/loading/Fiddlesticks_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Fiora",
+  "name": "Fiora",
+  "title": "Sublime bretteuse",
+  "difficulty": 3,
+  "region": "demacia",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "img": "img/champion/Fiora.png",
+  "splash": "img/splash/Fiora_0.jpg",
+  "loading": "img/loading/Fiora_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Fizz",
+  "name": "Fizz",
+  "title": "Filou des mers",
+  "difficulty": 6,
+  "region": "unaffiliated",
+  "tags": [
+   "Assassin",
+   "Fighter"
+  ],
+  "img": "img/champion/Fizz.png",
+  "splash": "img/splash/Fizz_0.jpg",
+  "loading": "img/loading/Fizz_0.jpg",
+  "roles": [
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Galio",
+  "name": "Galio",
+  "title": "Colosse",
+  "difficulty": 5,
+  "region": "demacia",
+  "tags": [
+   "Tank",
+   "Mage"
+  ],
+  "img": "img/champion/Galio.png",
+  "splash": "img/splash/Galio_0.jpg",
+  "loading": "img/loading/Galio_0.jpg",
+  "roles": [
+   "mid",
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Gangplank",
+  "name": "Gangplank",
+  "title": "Fléau des mers",
+  "difficulty": 9,
+  "region": "bilgewater",
+  "tags": [
+   "Fighter"
+  ],
+  "img": "img/champion/Gangplank.png",
+  "splash": "img/splash/Gangplank_0.jpg",
+  "loading": "img/loading/Gangplank_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Garen",
+  "name": "Garen",
+  "title": "Force de Demacia",
+  "difficulty": 5,
+  "region": "demacia",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "img": "img/champion/Garen.png",
+  "splash": "img/splash/Garen_0.jpg",
+  "loading": "img/loading/Garen_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Gnar",
+  "name": "Gnar",
+  "title": "Chaînon manquant",
+  "difficulty": 8,
+  "region": "freljord",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "img": "img/champion/Gnar.png",
+  "splash": "img/splash/Gnar_0.jpg",
+  "loading": "img/loading/Gnar_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Gragas",
+  "name": "Gragas",
+  "title": "Agitateur",
+  "difficulty": 5,
+  "region": "freljord",
+  "tags": [
+   "Fighter",
+   "Mage"
+  ],
+  "img": "img/champion/Gragas.png",
+  "splash": "img/splash/Gragas_0.jpg",
+  "loading": "img/loading/Gragas_0.jpg",
+  "roles": [
+   "jungle",
+   "mid",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Graves",
+  "name": "Graves",
+  "title": "Hors-la-loi",
+  "difficulty": 3,
+  "region": "bilgewater",
+  "tags": [
+   "Marksman"
+  ],
+  "img": "img/champion/Graves.png",
+  "splash": "img/splash/Graves_0.jpg",
+  "loading": "img/loading/Graves_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Gwen",
+  "name": "Gwen",
+  "title": "Couturière sacrée",
+  "difficulty": 5,
+  "region": "shadow-isles",
+  "tags": [
+   "Fighter"
+  ],
+  "img": "img/champion/Gwen.png",
+  "splash": "img/splash/Gwen_0.jpg",
+  "loading": "img/loading/Gwen_0.jpg",
+  "roles": [
+   "jungle",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Hecarim",
+  "name": "Hecarim",
+  "title": "Ombre de la guerre",
+  "difficulty": 6,
+  "region": "shadow-isles",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "img": "img/champion/Hecarim.png",
+  "splash": "img/splash/Hecarim_0.jpg",
+  "loading": "img/loading/Hecarim_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Heimerdinger",
+  "name": "Heimerdinger",
+  "title": "Inventeur réputé",
+  "difficulty": 8,
+  "region": "piltover",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "img": "img/champion/Heimerdinger.png",
+  "splash": "img/splash/Heimerdinger_0.jpg",
+  "loading": "img/loading/Heimerdinger_0.jpg",
+  "roles": [
+   "mid",
+   "support",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Hwei",
+  "name": "Hwei",
+  "title": "Visionnaire",
+  "difficulty": 9,
+  "region": "ionia",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "img": "img/champion/Hwei.png",
+  "splash": "img/splash/Hwei_0.jpg",
+  "loading": "img/loading/Hwei_0.jpg",
+  "roles": [
+   "mid",
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Illaoi",
+  "name": "Illaoi",
+  "title": "Prêtresse du kraken",
+  "difficulty": 4,
+  "region": "bilgewater",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "img": "img/champion/Illaoi.png",
+  "splash": "img/splash/Illaoi_0.jpg",
+  "loading": "img/loading/Illaoi_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Irelia",
+  "name": "Irelia",
+  "title": "Danseuse des lames",
+  "difficulty": 5,
+  "region": "ionia",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "img": "img/champion/Irelia.png",
+  "splash": "img/splash/Irelia_0.jpg",
+  "loading": "img/loading/Irelia_0.jpg",
+  "roles": [
+   "mid",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Ivern",
+  "name": "Ivern",
+  "title": "Aîné de la forêt",
+  "difficulty": 7,
+  "region": "ionia",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "img": "img/champion/Ivern.png",
+  "splash": "img/splash/Ivern_0.jpg",
+  "loading": "img/loading/Ivern_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Janna",
+  "name": "Janna",
+  "title": "Avatar de l'air",
+  "difficulty": 7,
+  "region": "zaun",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "img": "img/champion/Janna.png",
+  "splash": "img/splash/Janna_0.jpg",
+  "loading": "img/loading/Janna_0.jpg",
+  "roles": [
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "JarvanIV",
+  "name": "Jarvan IV",
+  "title": "Exemple demacien",
+  "difficulty": 5,
+  "region": "demacia",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "img": "img/champion/JarvanIV.png",
+  "splash": "img/splash/JarvanIV_0.jpg",
+  "loading": "img/loading/JarvanIV_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Jax",
+  "name": "Jax",
+  "title": "Maître d'armes",
+  "difficulty": 5,
+  "region": "unaffiliated",
+  "tags": [
+   "Fighter"
+  ],
+  "img": "img/champion/Jax.png",
+  "splash": "img/splash/Jax_0.jpg",
+  "loading": "img/loading/Jax_0.jpg",
+  "roles": [
+   "jungle",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Jayce",
+  "name": "Jayce",
+  "title": "Protecteur du futur",
+  "difficulty": 7,
+  "region": "piltover",
+  "tags": [
+   "Fighter",
+   "Marksman"
+  ],
+  "img": "img/champion/Jayce.png",
+  "splash": "img/splash/Jayce_0.jpg",
+  "loading": "img/loading/Jayce_0.jpg",
+  "roles": [
+   "mid",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Jhin",
+  "name": "Jhin",
+  "title": "Virtuose",
+  "difficulty": 6,
+  "region": "ionia",
+  "tags": [
+   "Marksman",
+   "Mage"
+  ],
+  "img": "img/champion/Jhin.png",
+  "splash": "img/splash/Jhin_0.jpg",
+  "loading": "img/loading/Jhin_0.jpg",
+  "roles": [
+   "adc"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Jinx",
+  "name": "Jinx",
+  "title": "Gâchette folle",
+  "difficulty": 6,
+  "region": "zaun",
+  "tags": [
+   "Marksman"
+  ],
+  "img": "img/champion/Jinx.png",
+  "splash": "img/splash/Jinx_0.jpg",
+  "loading": "img/loading/Jinx_0.jpg",
+  "roles": [
+   "adc"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "KSante",
+  "name": "K'Santé",
+  "title": "Fierté de Nazumah",
+  "difficulty": 9,
+  "region": "shurima",
+  "tags": [
+   "Tank",
+   "Fighter"
+  ],
+  "img": "img/champion/KSante.png",
+  "splash": "img/splash/KSante_0.jpg",
+  "loading": "img/loading/KSante_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Kaisa",
+  "name": "Kai'Sa",
+  "title": "Fille du Néant",
+  "difficulty": 6,
+  "region": "void",
+  "tags": [
+   "Marksman",
+   "Mage"
+  ],
+  "img": "img/champion/Kaisa.png",
+  "splash": "img/splash/Kaisa_0.jpg",
+  "loading": "img/loading/Kaisa_0.jpg",
+  "roles": [
+   "adc"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Kalista",
+  "name": "Kalista",
+  "title": "Lance de la vengeance",
+  "difficulty": 7,
+  "region": "shadow-isles",
+  "tags": [
+   "Marksman"
+  ],
+  "img": "img/champion/Kalista.png",
+  "splash": "img/splash/Kalista_0.jpg",
+  "loading": "img/loading/Kalista_0.jpg",
+  "roles": [
+   "adc"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Karma",
+  "name": "Karma",
+  "title": "Sagesse incarnée",
+  "difficulty": 5,
+  "region": "ionia",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "img": "img/champion/Karma.png",
+  "splash": "img/splash/Karma_0.jpg",
+  "loading": "img/loading/Karma_0.jpg",
+  "roles": [
+   "mid",
+   "support",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Karthus",
+  "name": "Karthus",
+  "title": "Liche",
+  "difficulty": 7,
+  "region": "shadow-isles",
+  "tags": [
+   "Mage"
+  ],
+  "img": "img/champion/Karthus.png",
+  "splash": "img/splash/Karthus_0.jpg",
+  "loading": "img/loading/Karthus_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Kassadin",
+  "name": "Kassadin",
+  "title": "Chasseur du Néant",
+  "difficulty": 8,
+  "region": "void",
+  "tags": [
+   "Assassin",
+   "Mage"
+  ],
+  "img": "img/champion/Kassadin.png",
+  "splash": "img/splash/Kassadin_0.jpg",
+  "loading": "img/loading/Kassadin_0.jpg",
+  "roles": [
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Katarina",
+  "name": "Katarina",
+  "title": "Lame sinistre",
+  "difficulty": 8,
+  "region": "noxus",
+  "tags": [
+   "Assassin",
+   "Mage"
+  ],
+  "img": "img/champion/Katarina.png",
+  "splash": "img/splash/Katarina_0.jpg",
+  "loading": "img/loading/Katarina_0.jpg",
+  "roles": [
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Kayle",
+  "name": "Kayle",
+  "title": "Vertueuse",
+  "difficulty": 7,
+  "region": "demacia",
+  "tags": [
+   "Marksman",
+   "Mage"
+  ],
+  "img": "img/champion/Kayle.png",
+  "splash": "img/splash/Kayle_0.jpg",
+  "loading": "img/loading/Kayle_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Kayn",
+  "name": "Kayn",
+  "title": "Faucheur de l'ombre",
+  "difficulty": 8,
+  "region": "ionia",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "img": "img/champion/Kayn.png",
+  "splash": "img/splash/Kayn_0.jpg",
+  "loading": "img/loading/Kayn_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Kennen",
+  "name": "Kennen",
+  "title": "Cœur de la tempête",
+  "difficulty": 4,
+  "region": "ionia",
+  "tags": [
+   "Mage"
+  ],
+  "img": "img/champion/Kennen.png",
+  "splash": "img/splash/Kennen_0.jpg",
+  "loading": "img/loading/Kennen_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Khazix",
+  "name": "Kha'Zix",
+  "title": "Faucheur du Néant",
+  "difficulty": 6,
+  "region": "void",
+  "tags": [
+   "Assassin"
+  ],
+  "img": "img/champion/Khazix.png",
+  "splash": "img/splash/Khazix_0.jpg",
+  "loading": "img/loading/Khazix_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Kindred",
+  "name": "Kindred",
+  "title": "Chasseurs éternels",
+  "difficulty": 4,
+  "region": "unaffiliated",
+  "tags": [
+   "Marksman"
+  ],
+  "img": "img/champion/Kindred.png",
+  "splash": "img/splash/Kindred_0.jpg",
+  "loading": "img/loading/Kindred_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Kled",
+  "name": "Kled",
+  "title": "Cavalier colérique",
+  "difficulty": 7,
+  "region": "noxus",
+  "tags": [
+   "Fighter"
+  ],
+  "img": "img/champion/Kled.png",
+  "splash": "img/splash/Kled_0.jpg",
+  "loading": "img/loading/Kled_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "KogMaw",
+  "name": "Kog'Maw",
+  "title": "Gueule des abysses",
+  "difficulty": 6,
+  "region": "void",
+  "tags": [
+   "Marksman",
+   "Mage"
+  ],
+  "img": "img/champion/KogMaw.png",
+  "splash": "img/splash/KogMaw_0.jpg",
+  "loading": "img/loading/KogMaw_0.jpg",
+  "roles": [
+   "adc"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Leblanc",
+  "name": "LeBlanc",
+  "title": "Manipulatrice",
+  "difficulty": 9,
+  "region": "noxus",
+  "tags": [
+   "Assassin",
+   "Mage"
+  ],
+  "img": "img/champion/Leblanc.png",
+  "splash": "img/splash/Leblanc_0.jpg",
+  "loading": "img/loading/Leblanc_0.jpg",
+  "roles": [
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "LeeSin",
+  "name": "Lee Sin",
+  "title": "Moine aveugle",
+  "difficulty": 6,
+  "region": "ionia",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "img": "img/champion/LeeSin.png",
+  "splash": "img/splash/LeeSin_0.jpg",
+  "loading": "img/loading/LeeSin_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Leona",
+  "name": "Leona",
+  "title": "Aube radieuse",
+  "difficulty": 4,
+  "region": "mount-targon",
+  "tags": [
+   "Tank",
+   "Support"
+  ],
+  "img": "img/champion/Leona.png",
+  "splash": "img/splash/Leona_0.jpg",
+  "loading": "img/loading/Leona_0.jpg",
+  "roles": [
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Lillia",
+  "name": "Lillia",
+  "title": "Fleur timide",
+  "difficulty": 8,
+  "region": "ionia",
+  "tags": [
+   "Fighter",
+   "Mage"
+  ],
+  "img": "img/champion/Lillia.png",
+  "splash": "img/splash/Lillia_0.jpg",
+  "loading": "img/loading/Lillia_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Lissandra",
+  "name": "Lissandra",
+  "title": "Sorcière de glace",
+  "difficulty": 6,
+  "region": "freljord",
+  "tags": [
+   "Mage"
+  ],
+  "img": "img/champion/Lissandra.png",
+  "splash": "img/splash/Lissandra_0.jpg",
+  "loading": "img/loading/Lissandra_0.jpg",
+  "roles": [
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Locke",
+  "name": "Locke",
+  "title": "Exorciste cendré",
+  "difficulty": 5,
+  "region": "",
+  "tags": [
+   "Assassin",
+   "Mage"
+  ],
+  "img": "img/champion/Locke.png",
+  "splash": "img/splash/Locke_0.jpg",
+  "loading": "img/loading/Locke_0.jpg",
+  "roles": [
+   "mid"
+  ],
+  "rolesSource": "override",
+  "guide": true
+ },
+ {
+  "id": "Lucian",
+  "name": "Lucian",
+  "title": "Purificateur",
+  "difficulty": 6,
+  "region": "unaffiliated",
+  "tags": [
+   "Marksman",
+   "Assassin"
+  ],
+  "img": "img/champion/Lucian.png",
+  "splash": "img/splash/Lucian_0.jpg",
+  "loading": "img/loading/Lucian_0.jpg",
+  "roles": [
+   "adc"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Lulu",
+  "name": "Lulu",
+  "title": "Sorcière féérique",
+  "difficulty": 5,
+  "region": "bandle-city",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "img": "img/champion/Lulu.png",
+  "splash": "img/splash/Lulu_0.jpg",
+  "loading": "img/loading/Lulu_0.jpg",
+  "roles": [
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Lux",
+  "name": "Lux",
+  "title": "Dame de lumière",
+  "difficulty": 5,
+  "region": "demacia",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "img": "img/champion/Lux.png",
+  "splash": "img/splash/Lux_0.jpg",
+  "loading": "img/loading/Lux_0.jpg",
+  "roles": [
+   "mid",
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "MasterYi",
+  "name": "Maître Yi",
+  "title": "Fine lame Wuju",
+  "difficulty": 4,
+  "region": "ionia",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "img": "img/champion/MasterYi.png",
+  "splash": "img/splash/MasterYi_0.jpg",
+  "loading": "img/loading/MasterYi_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Malphite",
+  "name": "Malphite",
+  "title": "Éclat du monolithe",
+  "difficulty": 2,
+  "region": "ixtal",
+  "tags": [
+   "Tank",
+   "Mage"
+  ],
+  "img": "img/champion/Malphite.png",
+  "splash": "img/splash/Malphite_0.jpg",
+  "loading": "img/loading/Malphite_0.jpg",
+  "roles": [
+   "mid",
+   "support",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Malzahar",
+  "name": "Malzahar",
+  "title": "Prophète du Néant",
+  "difficulty": 6,
+  "region": "void",
+  "tags": [
+   "Mage"
+  ],
+  "img": "img/champion/Malzahar.png",
+  "splash": "img/splash/Malzahar_0.jpg",
+  "loading": "img/loading/Malzahar_0.jpg",
+  "roles": [
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Maokai",
+  "name": "Maokai",
+  "title": "Tréant torturé",
+  "difficulty": 3,
+  "region": "shadow-isles",
+  "tags": [
+   "Tank",
+   "Support"
+  ],
+  "img": "img/champion/Maokai.png",
+  "splash": "img/splash/Maokai_0.jpg",
+  "loading": "img/loading/Maokai_0.jpg",
+  "roles": [
+   "jungle",
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Mel",
+  "name": "Mel",
+  "title": "Reflet de l'âme",
+  "difficulty": 5,
+  "region": "noxus",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "img": "img/champion/Mel.png",
+  "splash": "img/splash/Mel_0.jpg",
+  "loading": "img/loading/Mel_0.jpg",
+  "roles": [
+   "mid",
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Milio",
+  "name": "Milio",
+  "title": "Douce flamme",
+  "difficulty": 5,
+  "region": "ixtal",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "img": "img/champion/Milio.png",
+  "splash": "img/splash/Milio_0.jpg",
+  "loading": "img/loading/Milio_0.jpg",
+  "roles": [
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "MissFortune",
+  "name": "Miss Fortune",
+  "title": "Chasseuse de primes",
+  "difficulty": 1,
+  "region": "bilgewater",
+  "tags": [
+   "Marksman",
+   "Mage"
+  ],
+  "img": "img/champion/MissFortune.png",
+  "splash": "img/splash/MissFortune_0.jpg",
+  "loading": "img/loading/MissFortune_0.jpg",
+  "roles": [
+   "adc"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Mordekaiser",
+  "name": "Mordekaiser",
+  "title": "Revenant de fer",
+  "difficulty": 4,
+  "region": "noxus",
+  "tags": [
+   "Fighter",
+   "Mage"
+  ],
+  "img": "img/champion/Mordekaiser.png",
+  "splash": "img/splash/Mordekaiser_0.jpg",
+  "loading": "img/loading/Mordekaiser_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Morgana",
+  "name": "Morgana",
+  "title": "Déchue",
+  "difficulty": 1,
+  "region": "demacia",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "img": "img/champion/Morgana.png",
+  "splash": "img/splash/Morgana_0.jpg",
+  "loading": "img/loading/Morgana_0.jpg",
+  "roles": [
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Naafiri",
+  "name": "Naafiri",
+  "title": "la meute de fer",
+  "difficulty": 2,
+  "region": "shurima",
+  "tags": [
+   "Assassin",
+   "Fighter"
+  ],
+  "img": "img/champion/Naafiri.png",
+  "splash": "img/splash/Naafiri_0.jpg",
+  "loading": "img/loading/Naafiri_0.jpg",
+  "roles": [
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Nami",
+  "name": "Nami",
+  "title": "Aquamancienne",
+  "difficulty": 5,
+  "region": "unaffiliated",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "img": "img/champion/Nami.png",
+  "splash": "img/splash/Nami_0.jpg",
+  "loading": "img/loading/Nami_0.jpg",
+  "roles": [
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Nasus",
+  "name": "Nasus",
+  "title": "Gardien des sables",
+  "difficulty": 6,
+  "region": "shurima",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "img": "img/champion/Nasus.png",
+  "splash": "img/splash/Nasus_0.jpg",
+  "loading": "img/loading/Nasus_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Nautilus",
+  "name": "Nautilus",
+  "title": "Titan des profondeurs",
+  "difficulty": 6,
+  "region": "bilgewater",
+  "tags": [
+   "Tank",
+   "Support"
+  ],
+  "img": "img/champion/Nautilus.png",
+  "splash": "img/splash/Nautilus_0.jpg",
+  "loading": "img/loading/Nautilus_0.jpg",
+  "roles": [
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Neeko",
+  "name": "Neeko",
+  "title": "Caméléon curieux",
+  "difficulty": 5,
+  "region": "ixtal",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "img": "img/champion/Neeko.png",
+  "splash": "img/splash/Neeko_0.jpg",
+  "loading": "img/loading/Neeko_0.jpg",
+  "roles": [
+   "mid",
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Nidalee",
+  "name": "Nidalee",
+  "title": "Chasseresse bestiale",
+  "difficulty": 8,
+  "region": "ixtal",
+  "tags": [
+   "Assassin",
+   "Mage"
+  ],
+  "img": "img/champion/Nidalee.png",
+  "splash": "img/splash/Nidalee_0.jpg",
+  "loading": "img/loading/Nidalee_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Nilah",
+  "name": "Nilah",
+  "title": "Joie incarnée",
+  "difficulty": 10,
+  "region": "bilgewater",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "img": "img/champion/Nilah.png",
+  "splash": "img/splash/Nilah_0.jpg",
+  "loading": "img/loading/Nilah_0.jpg",
+  "roles": [
+   "adc"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Nocturne",
+  "name": "Nocturne",
+  "title": "Éternel cauchemar",
+  "difficulty": 4,
+  "region": "unaffiliated",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "img": "img/champion/Nocturne.png",
+  "splash": "img/splash/Nocturne_0.jpg",
+  "loading": "img/loading/Nocturne_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Nunu",
+  "name": "Nunu et Willump",
+  "title": "Le Garçon et son yéti",
+  "difficulty": 4,
+  "region": "freljord",
+  "tags": [
+   "Tank",
+   "Mage"
+  ],
+  "img": "img/champion/Nunu.png",
+  "splash": "img/splash/Nunu_0.jpg",
+  "loading": "img/loading/Nunu_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Olaf",
+  "name": "Olaf",
+  "title": "Berzerker",
+  "difficulty": 3,
+  "region": "freljord",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "img": "img/champion/Olaf.png",
+  "splash": "img/splash/Olaf_0.jpg",
+  "loading": "img/loading/Olaf_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Orianna",
+  "name": "Orianna",
+  "title": "Demoiselle mécanique",
+  "difficulty": 7,
+  "region": "piltover",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "img": "img/champion/Orianna.png",
+  "splash": "img/splash/Orianna_0.jpg",
+  "loading": "img/loading/Orianna_0.jpg",
+  "roles": [
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Ornn",
+  "name": "Ornn",
+  "title": "Dieu de la forge volcanique",
+  "difficulty": 5,
+  "region": "freljord",
+  "tags": [
+   "Tank"
+  ],
+  "img": "img/champion/Ornn.png",
+  "splash": "img/splash/Ornn_0.jpg",
+  "loading": "img/loading/Ornn_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Pantheon",
+  "name": "Pantheon",
+  "title": "Lance éternelle",
+  "difficulty": 4,
+  "region": "mount-targon",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "img": "img/champion/Pantheon.png",
+  "splash": "img/splash/Pantheon_0.jpg",
+  "loading": "img/loading/Pantheon_0.jpg",
+  "roles": [
+   "jungle",
+   "mid",
+   "support",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Poppy",
+  "name": "Poppy",
+  "title": "Gardienne du marteau",
+  "difficulty": 6,
+  "region": "demacia",
+  "tags": [
+   "Tank",
+   "Fighter"
+  ],
+  "img": "img/champion/Poppy.png",
+  "splash": "img/splash/Poppy_0.jpg",
+  "loading": "img/loading/Poppy_0.jpg",
+  "roles": [
+   "jungle",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Pyke",
+  "name": "Pyke",
+  "title": "Éventreur des abysses",
+  "difficulty": 7,
+  "region": "bilgewater",
+  "tags": [
+   "Support",
+   "Assassin"
+  ],
+  "img": "img/champion/Pyke.png",
+  "splash": "img/splash/Pyke_0.jpg",
+  "loading": "img/loading/Pyke_0.jpg",
+  "roles": [
+   "support",
+   "mid"
+  ],
+  "rolesSource": "override",
+  "guide": true
+ },
+ {
+  "id": "Qiyana",
+  "name": "Qiyana",
+  "title": "Impératrice des éléments",
+  "difficulty": 8,
+  "region": "ixtal",
+  "tags": [
+   "Assassin"
+  ],
+  "img": "img/champion/Qiyana.png",
+  "splash": "img/splash/Qiyana_0.jpg",
+  "loading": "img/loading/Qiyana_0.jpg",
+  "roles": [
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Quinn",
+  "name": "Quinn",
+  "title": "Ailes de Demacia",
+  "difficulty": 5,
+  "region": "demacia",
+  "tags": [
+   "Marksman",
+   "Assassin"
+  ],
+  "img": "img/champion/Quinn.png",
+  "splash": "img/splash/Quinn_0.jpg",
+  "loading": "img/loading/Quinn_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Rakan",
+  "name": "Rakan",
+  "title": "Charmeur",
+  "difficulty": 5,
+  "region": "ionia",
+  "tags": [
+   "Support"
+  ],
+  "img": "img/champion/Rakan.png",
+  "splash": "img/splash/Rakan_0.jpg",
+  "loading": "img/loading/Rakan_0.jpg",
+  "roles": [
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Rammus",
+  "name": "Rammus",
+  "title": "Tatou blindé",
+  "difficulty": 5,
+  "region": "shurima",
+  "tags": [
+   "Tank"
+  ],
+  "img": "img/champion/Rammus.png",
+  "splash": "img/splash/Rammus_0.jpg",
+  "loading": "img/loading/Rammus_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "RekSai",
+  "name": "Rek'Sai",
+  "title": "Traqueuse du Néant",
+  "difficulty": 3,
+  "region": "void",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "img": "img/champion/RekSai.png",
+  "splash": "img/splash/RekSai_0.jpg",
+  "loading": "img/loading/RekSai_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Rell",
+  "name": "Rell",
+  "title": "Cavalière de fer",
+  "difficulty": 0,
+  "region": "noxus",
+  "tags": [
+   "Tank",
+   "Support"
+  ],
+  "img": "img/champion/Rell.png",
+  "splash": "img/splash/Rell_0.jpg",
+  "loading": "img/loading/Rell_0.jpg",
+  "roles": [
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Renata",
+  "name": "Renata Glasc",
+  "title": "Baronne de la chimie",
+  "difficulty": 8,
+  "region": "zaun",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "img": "img/champion/Renata.png",
+  "splash": "img/splash/Renata_0.jpg",
+  "loading": "img/loading/Renata_0.jpg",
+  "roles": [
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Renekton",
+  "name": "Renekton",
+  "title": "Dévoreur des sables",
+  "difficulty": 3,
+  "region": "shurima",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "img": "img/champion/Renekton.png",
+  "splash": "img/splash/Renekton_0.jpg",
+  "loading": "img/loading/Renekton_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Rengar",
+  "name": "Rengar",
+  "title": "Fier traqueur",
+  "difficulty": 8,
+  "region": "ixtal",
+  "tags": [
+   "Assassin",
+   "Fighter"
+  ],
+  "img": "img/champion/Rengar.png",
+  "splash": "img/splash/Rengar_0.jpg",
+  "loading": "img/loading/Rengar_0.jpg",
+  "roles": [
+   "jungle",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Riven",
+  "name": "Riven",
+  "title": "Exilée brisée",
+  "difficulty": 8,
+  "region": "noxus",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "img": "img/champion/Riven.png",
+  "splash": "img/splash/Riven_0.jpg",
+  "loading": "img/loading/Riven_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Rumble",
+  "name": "Rumble",
+  "title": "Menace mécanisée",
+  "difficulty": 10,
+  "region": "bandle-city",
+  "tags": [
+   "Fighter",
+   "Mage"
+  ],
+  "img": "img/champion/Rumble.png",
+  "splash": "img/splash/Rumble_0.jpg",
+  "loading": "img/loading/Rumble_0.jpg",
+  "roles": [
+   "mid",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Ryze",
+  "name": "Ryze",
+  "title": "Mage runique",
+  "difficulty": 7,
+  "region": "unaffiliated",
+  "tags": [
+   "Mage"
+  ],
+  "img": "img/champion/Ryze.png",
+  "splash": "img/splash/Ryze_0.jpg",
+  "loading": "img/loading/Ryze_0.jpg",
+  "roles": [
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Samira",
+  "name": "Samira",
+  "title": "Rose du désert",
+  "difficulty": 6,
+  "region": "noxus",
+  "tags": [
+   "Marksman",
+   "Assassin"
+  ],
+  "img": "img/champion/Samira.png",
+  "splash": "img/splash/Samira_0.jpg",
+  "loading": "img/loading/Samira_0.jpg",
+  "roles": [
+   "adc"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Sejuani",
+  "name": "Sejuani",
+  "title": "Fureur du nord",
+  "difficulty": 4,
+  "region": "freljord",
+  "tags": [
+   "Tank"
+  ],
+  "img": "img/champion/Sejuani.png",
+  "splash": "img/splash/Sejuani_0.jpg",
+  "loading": "img/loading/Sejuani_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Senna",
+  "name": "Senna",
+  "title": "Rédemptrice",
+  "difficulty": 7,
+  "region": "unaffiliated",
+  "tags": [
+   "Support",
+   "Marksman"
+  ],
+  "img": "img/champion/Senna.png",
+  "splash": "img/splash/Senna_0.jpg",
+  "loading": "img/loading/Senna_0.jpg",
+  "roles": [
+   "adc",
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Seraphine",
+  "name": "Séraphine",
+  "title": "Chanteuse rêveuse",
+  "difficulty": 0,
+  "region": "piltover",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "img": "img/champion/Seraphine.png",
+  "splash": "img/splash/Seraphine_0.jpg",
+  "loading": "img/loading/Seraphine_0.jpg",
+  "roles": [
+   "adc",
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Sett",
+  "name": "Sett",
+  "title": "Patron",
+  "difficulty": 2,
+  "region": "ionia",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "img": "img/champion/Sett.png",
+  "splash": "img/splash/Sett_0.jpg",
+  "loading": "img/loading/Sett_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Shaco",
+  "name": "Shaco",
+  "title": "Bouffon des ténèbres",
+  "difficulty": 9,
+  "region": "unaffiliated",
+  "tags": [
+   "Assassin"
+  ],
+  "img": "img/champion/Shaco.png",
+  "splash": "img/splash/Shaco_0.jpg",
+  "loading": "img/loading/Shaco_0.jpg",
+  "roles": [
+   "jungle",
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Shen",
+  "name": "Shen",
+  "title": "Œil du crépuscule",
+  "difficulty": 4,
+  "region": "ionia",
+  "tags": [
+   "Tank"
+  ],
+  "img": "img/champion/Shen.png",
+  "splash": "img/splash/Shen_0.jpg",
+  "loading": "img/loading/Shen_0.jpg",
+  "roles": [
+   "support",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Shyvana",
+  "name": "Shyvana",
+  "title": "Demi-dragon",
+  "difficulty": 4,
+  "region": "demacia",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "img": "img/champion/Shyvana.png",
+  "splash": "img/splash/Shyvana_0.jpg",
+  "loading": "img/loading/Shyvana_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Singed",
+  "name": "Singed",
+  "title": "Chimiste fou",
+  "difficulty": 5,
+  "region": "zaun",
+  "tags": [
+   "Tank",
+   "Mage"
+  ],
+  "img": "img/champion/Singed.png",
+  "splash": "img/splash/Singed_0.jpg",
+  "loading": "img/loading/Singed_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Sion",
+  "name": "Sion",
+  "title": "Colosse mort-vivant",
+  "difficulty": 5,
+  "region": "noxus",
+  "tags": [
+   "Tank",
+   "Fighter"
+  ],
+  "img": "img/champion/Sion.png",
+  "splash": "img/splash/Sion_0.jpg",
+  "loading": "img/loading/Sion_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Sivir",
+  "name": "Sivir",
+  "title": "Mercenaire du désert",
+  "difficulty": 4,
+  "region": "shurima",
+  "tags": [
+   "Marksman"
+  ],
+  "img": "img/champion/Sivir.png",
+  "splash": "img/splash/Sivir_0.jpg",
+  "loading": "img/loading/Sivir_0.jpg",
+  "roles": [
+   "adc"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Skarner",
+  "name": "Skarner",
+  "title": "Souverain originel",
+  "difficulty": 5,
+  "region": "ixtal",
+  "tags": [
+   "Tank",
+   "Fighter"
+  ],
+  "img": "img/champion/Skarner.png",
+  "splash": "img/splash/Skarner_0.jpg",
+  "loading": "img/loading/Skarner_0.jpg",
+  "roles": [
+   "jungle",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Smolder",
+  "name": "Smolder",
+  "title": "Dragonnet flamboyant",
+  "difficulty": 6,
+  "region": "unaffiliated",
+  "tags": [
+   "Marksman",
+   "Mage"
+  ],
+  "img": "img/champion/Smolder.png",
+  "splash": "img/splash/Smolder_0.jpg",
+  "loading": "img/loading/Smolder_0.jpg",
+  "roles": [
+   "adc",
+   "mid",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Sona",
+  "name": "Sona",
+  "title": "Virtuose de la harpe",
+  "difficulty": 4,
+  "region": "demacia",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "img": "img/champion/Sona.png",
+  "splash": "img/splash/Sona_0.jpg",
+  "loading": "img/loading/Sona_0.jpg",
+  "roles": [
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Soraka",
+  "name": "Soraka",
+  "title": "Enfant des étoiles",
+  "difficulty": 3,
+  "region": "mount-targon",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "img": "img/champion/Soraka.png",
+  "splash": "img/splash/Soraka_0.jpg",
+  "loading": "img/loading/Soraka_0.jpg",
+  "roles": [
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Swain",
+  "name": "Swain",
+  "title": "Grand général noxien",
+  "difficulty": 8,
+  "region": "noxus",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "img": "img/champion/Swain.png",
+  "splash": "img/splash/Swain_0.jpg",
+  "loading": "img/loading/Swain_0.jpg",
+  "roles": [
+   "adc",
+   "mid",
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Sylas",
+  "name": "Sylas",
+  "title": "Révolutionnaire déchaîné",
+  "difficulty": 5,
+  "region": "demacia",
+  "tags": [
+   "Mage",
+   "Assassin"
+  ],
+  "img": "img/champion/Sylas.png",
+  "splash": "img/splash/Sylas_0.jpg",
+  "loading": "img/loading/Sylas_0.jpg",
+  "roles": [
+   "mid",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Syndra",
+  "name": "Syndra",
+  "title": "Souveraine obscure",
+  "difficulty": 8,
+  "region": "ionia",
+  "tags": [
+   "Mage"
+  ],
+  "img": "img/champion/Syndra.png",
+  "splash": "img/splash/Syndra_0.jpg",
+  "loading": "img/loading/Syndra_0.jpg",
+  "roles": [
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "TahmKench",
+  "name": "Tahm Kench",
+  "title": "Roi des rivières",
+  "difficulty": 5,
+  "region": "unaffiliated",
+  "tags": [
+   "Tank",
+   "Support"
+  ],
+  "img": "img/champion/TahmKench.png",
+  "splash": "img/splash/TahmKench_0.jpg",
+  "loading": "img/loading/TahmKench_0.jpg",
+  "roles": [
+   "support",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Taliyah",
+  "name": "Taliyah",
+  "title": "Tisseuse de pierres",
+  "difficulty": 5,
+  "region": "shurima",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "img": "img/champion/Taliyah.png",
+  "splash": "img/splash/Taliyah_0.jpg",
+  "loading": "img/loading/Taliyah_0.jpg",
+  "roles": [
+   "jungle",
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Talon",
+  "name": "Talon",
+  "title": "Lame des ténèbres",
+  "difficulty": 7,
+  "region": "noxus",
+  "tags": [
+   "Assassin"
+  ],
+  "img": "img/champion/Talon.png",
+  "splash": "img/splash/Talon_0.jpg",
+  "loading": "img/loading/Talon_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Taric",
+  "name": "Taric",
+  "title": "Bouclier de Valoran",
+  "difficulty": 3,
+  "region": "mount-targon",
+  "tags": [
+   "Support",
+   "Tank"
+  ],
+  "img": "img/champion/Taric.png",
+  "splash": "img/splash/Taric_0.jpg",
+  "loading": "img/loading/Taric_0.jpg",
+  "roles": [
+   "mid",
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Teemo",
+  "name": "Teemo",
+  "title": "Éclaireur de Bandle",
+  "difficulty": 6,
+  "region": "bandle-city",
+  "tags": [
+   "Marksman",
+   "Mage"
+  ],
+  "img": "img/champion/Teemo.png",
+  "splash": "img/splash/Teemo_0.jpg",
+  "loading": "img/loading/Teemo_0.jpg",
+  "roles": [
+   "jungle",
+   "support",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Thresh",
+  "name": "Thresh",
+  "title": "Garde aux chaînes",
+  "difficulty": 7,
+  "region": "shadow-isles",
+  "tags": [
+   "Support",
+   "Tank"
+  ],
+  "img": "img/champion/Thresh.png",
+  "splash": "img/splash/Thresh_0.jpg",
+  "loading": "img/loading/Thresh_0.jpg",
+  "roles": [
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Tristana",
+  "name": "Tristana",
+  "title": "Canonnière yordle",
+  "difficulty": 4,
+  "region": "bandle-city",
+  "tags": [
+   "Marksman",
+   "Assassin"
+  ],
+  "img": "img/champion/Tristana.png",
+  "splash": "img/splash/Tristana_0.jpg",
+  "loading": "img/loading/Tristana_0.jpg",
+  "roles": [
+   "adc",
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Trundle",
+  "name": "Trundle",
+  "title": "Roi des trolls",
+  "difficulty": 5,
+  "region": "freljord",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "img": "img/champion/Trundle.png",
+  "splash": "img/splash/Trundle_0.jpg",
+  "loading": "img/loading/Trundle_0.jpg",
+  "roles": [
+   "jungle",
+   "top"
+  ],
+  "rolesSource": "override",
+  "guide": true
+ },
+ {
+  "id": "Tryndamere",
+  "name": "Tryndamere",
+  "title": "Roi barbare",
+  "difficulty": 5,
+  "region": "freljord",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "img": "img/champion/Tryndamere.png",
+  "splash": "img/splash/Tryndamere_0.jpg",
+  "loading": "img/loading/Tryndamere_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "TwistedFate",
+  "name": "Twisted Fate",
+  "title": "Maître des cartes",
+  "difficulty": 9,
+  "region": "bilgewater",
+  "tags": [
+   "Mage",
+   "Marksman"
+  ],
+  "img": "img/champion/TwistedFate.png",
+  "splash": "img/splash/TwistedFate_0.jpg",
+  "loading": "img/loading/TwistedFate_0.jpg",
+  "roles": [
+   "adc",
+   "mid",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Twitch",
+  "name": "Twitch",
+  "title": "Semeur de peste",
+  "difficulty": 6,
+  "region": "zaun",
+  "tags": [
+   "Marksman",
+   "Assassin"
+  ],
+  "img": "img/champion/Twitch.png",
+  "splash": "img/splash/Twitch_0.jpg",
+  "loading": "img/loading/Twitch_0.jpg",
+  "roles": [
+   "adc",
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Udyr",
+  "name": "Udyr",
+  "title": "Gardien des esprits",
+  "difficulty": 7,
+  "region": "freljord",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "img": "img/champion/Udyr.png",
+  "splash": "img/splash/Udyr_0.jpg",
+  "loading": "img/loading/Udyr_0.jpg",
+  "roles": [
+   "jungle",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Urgot",
+  "name": "Urgot",
+  "title": "Broyeur",
+  "difficulty": 8,
+  "region": "zaun",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "img": "img/champion/Urgot.png",
+  "splash": "img/splash/Urgot_0.jpg",
+  "loading": "img/loading/Urgot_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Varus",
+  "name": "Varus",
+  "title": "Flèche de la vengeance",
+  "difficulty": 2,
+  "region": "ionia",
+  "tags": [
+   "Marksman",
+   "Mage"
+  ],
+  "img": "img/champion/Varus.png",
+  "splash": "img/splash/Varus_0.jpg",
+  "loading": "img/loading/Varus_0.jpg",
+  "roles": [
+   "adc"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Vayne",
+  "name": "Vayne",
+  "title": "Chasseresse nocturne",
+  "difficulty": 8,
+  "region": "demacia",
+  "tags": [
+   "Marksman",
+   "Assassin"
+  ],
+  "img": "img/champion/Vayne.png",
+  "splash": "img/splash/Vayne_0.jpg",
+  "loading": "img/loading/Vayne_0.jpg",
+  "roles": [
+   "adc",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Veigar",
+  "name": "Veigar",
+  "title": "Seigneur des maléfices",
+  "difficulty": 7,
+  "region": "bandle-city",
+  "tags": [
+   "Mage"
+  ],
+  "img": "img/champion/Veigar.png",
+  "splash": "img/splash/Veigar_0.jpg",
+  "loading": "img/loading/Veigar_0.jpg",
+  "roles": [
+   "mid",
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Velkoz",
+  "name": "Vel'Koz",
+  "title": "Œil du Néant",
+  "difficulty": 8,
+  "region": "void",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "img": "img/champion/Velkoz.png",
+  "splash": "img/splash/Velkoz_0.jpg",
+  "loading": "img/loading/Velkoz_0.jpg",
+  "roles": [
+   "mid",
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Vex",
+  "name": "Vex",
+  "title": "Ombre du désespoir",
+  "difficulty": 0,
+  "region": "shadow-isles",
+  "tags": [
+   "Mage"
+  ],
+  "img": "img/champion/Vex.png",
+  "splash": "img/splash/Vex_0.jpg",
+  "loading": "img/loading/Vex_0.jpg",
+  "roles": [
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Vi",
+  "name": "Vi",
+  "title": "Pacifieuse de Piltover",
+  "difficulty": 4,
+  "region": "piltover",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "img": "img/champion/Vi.png",
+  "splash": "img/splash/Vi_0.jpg",
+  "loading": "img/loading/Vi_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Viego",
+  "name": "Viego",
+  "title": "Roi déchu",
+  "difficulty": 5,
+  "region": "shadow-isles",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "img": "img/champion/Viego.png",
+  "splash": "img/splash/Viego_0.jpg",
+  "loading": "img/loading/Viego_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Viktor",
+  "name": "Viktor",
+  "title": "Héraut de l'arcane",
+  "difficulty": 9,
+  "region": "zaun",
+  "tags": [
+   "Mage"
+  ],
+  "img": "img/champion/Viktor.png",
+  "splash": "img/splash/Viktor_0.jpg",
+  "loading": "img/loading/Viktor_0.jpg",
+  "roles": [
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Vladimir",
+  "name": "Vladimir",
+  "title": "Saigneur pourpre",
+  "difficulty": 7,
+  "region": "noxus",
+  "tags": [
+   "Mage",
+   "Fighter"
+  ],
+  "img": "img/champion/Vladimir.png",
+  "splash": "img/splash/Vladimir_0.jpg",
+  "loading": "img/loading/Vladimir_0.jpg",
+  "roles": [
+   "mid",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Volibear",
+  "name": "Volibear",
+  "title": "Tempête impitoyable",
+  "difficulty": 3,
+  "region": "freljord",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "img": "img/champion/Volibear.png",
+  "splash": "img/splash/Volibear_0.jpg",
+  "loading": "img/loading/Volibear_0.jpg",
+  "roles": [
+   "jungle",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Warwick",
+  "name": "Warwick",
+  "title": "Fureur déchaînée de Zaun",
+  "difficulty": 3,
+  "region": "zaun",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "img": "img/champion/Warwick.png",
+  "splash": "img/splash/Warwick_0.jpg",
+  "loading": "img/loading/Warwick_0.jpg",
+  "roles": [
+   "jungle",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "MonkeyKing",
+  "name": "Wukong",
+  "title": "Roi des singes",
+  "difficulty": 3,
+  "region": "ionia",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "img": "img/champion/MonkeyKing.png",
+  "splash": "img/splash/MonkeyKing_0.jpg",
+  "loading": "img/loading/MonkeyKing_0.jpg",
+  "roles": [
+   "jungle",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Xayah",
+  "name": "Xayah",
+  "title": "Rebelle",
+  "difficulty": 5,
+  "region": "ionia",
+  "tags": [
+   "Marksman"
+  ],
+  "img": "img/champion/Xayah.png",
+  "splash": "img/splash/Xayah_0.jpg",
+  "loading": "img/loading/Xayah_0.jpg",
+  "roles": [
+   "adc"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Xerath",
+  "name": "Xerath",
+  "title": "Mage suprême",
+  "difficulty": 8,
+  "region": "shurima",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "img": "img/champion/Xerath.png",
+  "splash": "img/splash/Xerath_0.jpg",
+  "loading": "img/loading/Xerath_0.jpg",
+  "roles": [
+   "mid",
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "XinZhao",
+  "name": "Xin Zhao",
+  "title": "Sénéchal de Demacia",
+  "difficulty": 2,
+  "region": "demacia",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "img": "img/champion/XinZhao.png",
+  "splash": "img/splash/XinZhao_0.jpg",
+  "loading": "img/loading/XinZhao_0.jpg",
+  "roles": [
+   "jungle"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Yasuo",
+  "name": "Yasuo",
+  "title": "Disgracié",
+  "difficulty": 10,
+  "region": "ionia",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "img": "img/champion/Yasuo.png",
+  "splash": "img/splash/Yasuo_0.jpg",
+  "loading": "img/loading/Yasuo_0.jpg",
+  "roles": [
+   "adc",
+   "mid",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Yone",
+  "name": "Yone",
+  "title": "Inoublié",
+  "difficulty": 8,
+  "region": "ionia",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "img": "img/champion/Yone.png",
+  "splash": "img/splash/Yone_0.jpg",
+  "loading": "img/loading/Yone_0.jpg",
+  "roles": [
+   "mid",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Yorick",
+  "name": "Yorick",
+  "title": "Berger des âmes",
+  "difficulty": 6,
+  "region": "shadow-isles",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "img": "img/champion/Yorick.png",
+  "splash": "img/splash/Yorick_0.jpg",
+  "loading": "img/loading/Yorick_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Yunara",
+  "name": "Yunara",
+  "title": "Foi inébranlable",
+  "difficulty": 4,
+  "region": "ionia",
+  "tags": [
+   "Marksman"
+  ],
+  "img": "img/champion/Yunara.png",
+  "splash": "img/splash/Yunara_0.jpg",
+  "loading": "img/loading/Yunara_0.jpg",
+  "roles": [
+   "adc"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Yuumi",
+  "name": "Yuumi",
+  "title": "Gardienne du Grimoire",
+  "difficulty": 2,
+  "region": "bandle-city",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "img": "img/champion/Yuumi.png",
+  "splash": "img/splash/Yuumi_0.jpg",
+  "loading": "img/loading/Yuumi_0.jpg",
+  "roles": [
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Zaahen",
+  "name": "Zaahen",
+  "title": "Incorruptible",
+  "difficulty": 2,
+  "region": "",
+  "tags": [
+   "Fighter"
+  ],
+  "img": "img/champion/Zaahen.png",
+  "splash": "img/splash/Zaahen_0.jpg",
+  "loading": "img/loading/Zaahen_0.jpg",
+  "roles": [
+   "top"
+  ],
+  "rolesSource": "override",
+  "guide": true
+ },
+ {
+  "id": "Zac",
+  "name": "Zac",
+  "title": "Arme secrète",
+  "difficulty": 8,
+  "region": "zaun",
+  "tags": [
+   "Tank",
+   "Fighter"
+  ],
+  "img": "img/champion/Zac.png",
+  "splash": "img/splash/Zac_0.jpg",
+  "loading": "img/loading/Zac_0.jpg",
+  "roles": [
+   "jungle",
+   "support",
+   "top"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Zed",
+  "name": "Zed",
+  "title": "Maître des ombres",
+  "difficulty": 7,
+  "region": "ionia",
+  "tags": [
+   "Assassin"
+  ],
+  "img": "img/champion/Zed.png",
+  "splash": "img/splash/Zed_0.jpg",
+  "loading": "img/loading/Zed_0.jpg",
+  "roles": [
+   "jungle",
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Zeri",
+  "name": "Zeri",
+  "title": "Étincelle de Zaun",
+  "difficulty": 6,
+  "region": "zaun",
+  "tags": [
+   "Marksman"
+  ],
+  "img": "img/champion/Zeri.png",
+  "splash": "img/splash/Zeri_0.jpg",
+  "loading": "img/loading/Zeri_0.jpg",
+  "roles": [
+   "adc"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Ziggs",
+  "name": "Ziggs",
+  "title": "Expert des Hexplosifs",
+  "difficulty": 4,
+  "region": "zaun",
+  "tags": [
+   "Mage"
+  ],
+  "img": "img/champion/Ziggs.png",
+  "splash": "img/splash/Ziggs_0.jpg",
+  "loading": "img/loading/Ziggs_0.jpg",
+  "roles": [
+   "adc",
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Zilean",
+  "name": "Zilean",
+  "title": "Gardien du Temps",
+  "difficulty": 6,
+  "region": "unaffiliated",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "img": "img/champion/Zilean.png",
+  "splash": "img/splash/Zilean_0.jpg",
+  "loading": "img/loading/Zilean_0.jpg",
+  "roles": [
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Zoe",
+  "name": "Zoé",
+  "title": "Manifestation du Crépuscule",
+  "difficulty": 5,
+  "region": "mount-targon",
+  "tags": [
+   "Mage"
+  ],
+  "img": "img/champion/Zoe.png",
+  "splash": "img/splash/Zoe_0.jpg",
+  "loading": "img/loading/Zoe_0.jpg",
+  "roles": [
+   "mid"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ },
+ {
+  "id": "Zyra",
+  "name": "Zyra",
+  "title": "Dame aux ronces",
+  "difficulty": 7,
+  "region": "ixtal",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "img": "img/champion/Zyra.png",
+  "splash": "img/splash/Zyra_0.jpg",
+  "loading": "img/loading/Zyra_0.jpg",
+  "roles": [
+   "support"
+  ],
+  "rolesSource": "meraki",
+  "guide": true
+ }
+]

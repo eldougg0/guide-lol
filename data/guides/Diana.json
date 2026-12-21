@@ -1,0 +1,153 @@
+{
+ "id": "Diana",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Diana, le mépris de la Lune",
+ "roles": {
+  "jungle": {
+   "intro": "Diana est une guerrière de la Lune. Elle lance un croissant de lumière qui marque l'ennemi, puis fonce sur lui. Son ultime attire tous les ennemis autour d'elle avant de les frapper.",
+   "spells": {
+    "P": {
+     "simple": "Ta 3e attaque frappe aussi les ennemis autour. Après un sort, tu attaques plus vite.",
+     "when": "Sur les camps, alterne sorts et attaques pour aller vite.",
+     "short": "3e attaque en zone."
+    },
+    "A": {
+     "simple": "Tu lances un croissant de lune en arc. Il fait des dégâts et <b>marque</b> les ennemis touchés.",
+     "when": "Toujours avant ton <kbd>E</kbd> : l'ennemi marqué te permet de refaire <kbd>E</kbd> tout de suite.",
+     "short": "Marque l'ennemi."
+    },
+    "Z": {
+     "simple": "Trois orbes tournent autour de toi et explosent au contact des ennemis. Tu gagnes un bouclier.",
+     "when": "Collé à l'ennemi ou sur les camps.",
+     "short": "Orbes + bouclier."
+    },
+    "E": {
+     "simple": "Tu fonces sur un ennemi. S'il est marqué par ton <kbd>A</kbd>, le sort se recharge tout de suite.",
+     "when": "<kbd>A</kbd> puis <kbd>E</kbd> sur la cible marquée, et tu peux refoncer sur une autre.",
+     "short": "Fonce, se recharge si marqué."
+    },
+    "R": {
+     "simple": "Tu attires tous les ennemis autour de toi et les ralentis, puis une explosion les frappe. Plus il y a d'ennemis, plus elle fait mal.",
+     "when": "Au milieu de plusieurs ennemis, ou sur un ennemi seul pour l'empêcher de fuir.",
+     "short": "Attire les ennemis autour."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "mapNotes": {
+    "1": "<kbd>A</kbd> puis <kbd>Z</kbd>, et alterne attaques et sorts.",
+    "3": "<kbd>A</kbd> sur le groupe pour tous les toucher.",
+    "7": "<kbd>A</kbd> puis <kbd>E</kbd> pour le rattraper."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>A</kbd>, <kbd>Z</kbd>, attaques. Tu tues les camps de plusieurs monstres très vite.",
+    "4": "Diana devient très forte au niveau 6 : c'est le bon moment pour aller aider une ligne."
+   },
+   "combo": "<kbd>A</kbd> (marque) → <kbd>E</kbd> (tu fonces) → <kbd>Z</kbd> → attaques. Au niveau 6 : <kbd>A</kbd>, <kbd>E</kbd>, <kbd>R</kbd>, puis <kbd>E</kbd> sur une autre cible marquée.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3115,
+     3157,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     4645,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> et de vitesse d'attaque : <b>Dent de Nashor</b>, <b>Sablier de Zhonya</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Conquérant ou Électrocution : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Diana fonce au milieu des ennemis : si son équipe ne suit pas, elle meurt.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "En fin de partie, reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour le bouclier, puis <kbd>E</kbd> sur un monstre ou un sbire loin des ennemis pour fuir.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Attends ton équipe. Puis <kbd>E</kbd> au milieu de plusieurs ennemis et <kbd>R</kbd>. Le <b>Sablier de Zhonya</b> te protège juste après."
+   }
+  },
+  "mid": {
+   "intro": "Diana est une guerrière de la Lune. Au mid, elle tape de près, marque ses ennemis avec son croissant puis fonce sur eux. Son ultime attire tous les ennemis autour d'elle.",
+   "spells": {
+    "P": {
+     "simple": "Ta 3e attaque frappe aussi les ennemis autour. Après un sort, tu attaques plus vite.",
+     "when": "Sur les camps, alterne sorts et attaques pour aller vite.",
+     "short": "3e attaque en zone."
+    },
+    "A": {
+     "simple": "Tu lances un croissant de lune en arc. Il fait des dégâts et <b>marque</b> les ennemis touchés.",
+     "when": "Toujours avant ton <kbd>E</kbd> : l'ennemi marqué te permet de refaire <kbd>E</kbd> tout de suite.",
+     "short": "Marque l'ennemi."
+    },
+    "Z": {
+     "simple": "Trois orbes tournent autour de toi et explosent au contact des ennemis. Tu gagnes un bouclier.",
+     "when": "Collé à l'ennemi ou sur les camps.",
+     "short": "Orbes + bouclier."
+    },
+    "E": {
+     "simple": "Tu fonces sur un ennemi. S'il est marqué par ton <kbd>A</kbd>, le sort se recharge tout de suite.",
+     "when": "<kbd>A</kbd> puis <kbd>E</kbd> sur la cible marquée, et tu peux refoncer sur une autre.",
+     "short": "Fonce, se recharge si marqué."
+    },
+    "R": {
+     "simple": "Tu attires tous les ennemis autour de toi et les ralentis, puis une explosion les frappe. Plus il y a d'ennemis, plus elle fait mal.",
+     "when": "Au milieu de plusieurs ennemis, ou sur un ennemi seul pour l'empêcher de fuir.",
+     "short": "Attire les ennemis autour."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Récolte tes sbires avec <kbd>A</kbd> et tes attaques. Diana est faible avant le niveau 3.",
+    "6": "Au niveau 6, tu peux aller aider une ligne voisine : <kbd>A</kbd>, <kbd>E</kbd>, <kbd>R</kbd>."
+   },
+   "combo": "<kbd>A</kbd> (marque) → <kbd>E</kbd> (tu fonces) → <kbd>Z</kbd> → attaques. Au niveau 6 : <kbd>A</kbd>, <kbd>E</kbd>, <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     3115,
+     3157,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     4645,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> et de vitesse d'attaque : <b>Dent de Nashor</b>, <b>Sablier de Zhonya</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Électrocution ou Conquérant : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Diana tape de près : elle est souvent au milieu des ennemis. Sans son équipe, elle meurt.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne fonce pas sans savoir où est le jungler ennemi."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour le bouclier, <kbd>E</kbd> sur un sbire loin des ennemis.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Attends ton équipe, puis <kbd>E</kbd> + <kbd>R</kbd> au milieu de plusieurs ennemis, et Zhonya."
+   }
+  }
+ }
+}

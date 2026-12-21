@@ -1,0 +1,56 @@
+{
+ "id": "Riven",
+ "key": "92",
+ "name": "Riven",
+ "title": "Exilée brisée",
+ "tags": [
+  "Fighter",
+  "Assassin"
+ ],
+ "partype": "Aucune",
+ "splash": "img/splash/Riven_0.jpg",
+ "loading": "img/loading/Riven_0.jpg",
+ "passive": {
+  "name": "Lame runique",
+  "desc": "Les compétences de Riven chargent sa lame, ce qui permet à ses attaques de base d'infliger des dégâts supplémentaires en consommant des charges.",
+  "img": "img/passive/RivenRunicBlades.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "RivenTriCleave",
+   "name": "Ailes brisées",
+   "desc": "Riven se déchaîne et lance une série de coups. Cette compétence peut être réactivée trois fois pendant une courte période et le troisième coup repousse les ennemis proches.",
+   "cooldown": "13",
+   "cost": "0",
+   "img": "img/spell/RivenTriCleave.png"
+  },
+  {
+   "key": "Z",
+   "id": "RivenMartyr",
+   "name": "Décharge de ki",
+   "desc": "Riven lance une décharge de ki, blessant et étourdissant les ennemis proches.",
+   "cooldown": "11/10/9/8/7",
+   "cost": "0",
+   "img": "img/spell/RivenMartyr.png"
+  },
+  {
+   "key": "E",
+   "id": "RivenFeint",
+   "name": "Bravoure",
+   "desc": "Riven avance sur une courte distance et bloque des dégâts.",
+   "cooldown": "10/9/8/7/6",
+   "cost": "0",
+   "img": "img/spell/RivenFeint.png"
+  },
+  {
+   "key": "R",
+   "id": "RivenFengShuiEngine",
+   "name": "Lame de l'exilée",
+   "desc": "Riven renforce son arme avec de l'énergie, augmentant ses dégâts d'attaque et sa portée. Pendant la durée de cet effet, Riven peut utiliser une fois Taillade du vent, une puissante attaque à distance.",
+   "cooldown": "120/90/60",
+   "cost": "0",
+   "img": "img/spell/RivenFengShuiEngine.png"
+  }
+ ]
+}

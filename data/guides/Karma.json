@@ -1,0 +1,219 @@
+{
+ "id": "Karma",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Karma, l'illuminée",
+ "roles": {
+  "mid": {
+   "intro": "Karma est une sage qui lance des boules de feu spirituelles. Son <kbd>R</kbd> (le Mantra, disponible dès le niveau 1) <b>renforce</b> son prochain sort : boule de feu plus grosse, lien plus solide, ou bouclier pour toute l'équipe.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu touches un champion avec tes sorts ou tes attaques, le délai de ton <kbd>R</kbd> se réduit.",
+     "when": "Touche l'ennemi souvent : tu pourras renforcer tes sorts plus souvent.",
+     "short": "Toucher = R plus souvent."
+    },
+    "A": {
+     "simple": "Une boule de feu qui explose sur le premier ennemi touché et ralentit. Avec <kbd>R</kbd> : plus de dégâts et un cercle qui explose ensuite.",
+     "when": "Ton sort principal pour taper et récolter. <kbd>R</kbd> + <kbd>A</kbd> pour de gros dégâts.",
+     "short": "Boule de feu (R = plus forte)."
+    },
+    "Z": {
+     "simple": "Tu te lies à un ennemi. S'il reste proche jusqu'à la fin, il est <b>immobilisé</b>. Avec <kbd>R</kbd> : tu te soignes et il est immobilisé plus longtemps.",
+     "when": "Sur un ennemi proche qui ne peut pas s'éloigner vite.",
+     "short": "Lien : immobilise s'il reste proche."
+    },
+    "E": {
+     "simple": "Un bouclier sur un allié (ou toi) qui le fait courir plus vite. Avec <kbd>R</kbd> : tous les alliés autour ont un bouclier et courent plus vite.",
+     "when": "Pour fuir, poursuivre, ou protéger un allié attaqué.",
+     "short": "Bouclier + vitesse."
+    },
+    "R": {
+     "simple": "Le Mantra : ton prochain sort est renforcé. Disponible dès le niveau 1, il monte aux niveaux 6, 11 et 16.",
+     "when": "<kbd>R</kbd> + <kbd>A</kbd> pour taper fort, <kbd>R</kbd> + <kbd>E</kbd> pour protéger toute l'équipe.",
+     "short": "Renforce le prochain sort."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "Ton <kbd>R</kbd> (Mantra) est disponible dès le niveau 1, sans point. Il monte tout seul aux niveaux 6, 11 et 16. Monte <kbd>A</kbd> en premier, puis <kbd>E</kbd>, puis <kbd>Z</kbd>.",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerTeleport"
+   ],
+   "planNotes": {
+    "1": "Tape l'ennemi avec <kbd>R</kbd> + <kbd>A</kbd> dès que ton <kbd>R</kbd> est prêt : Karma est très forte au début."
+   },
+   "combo": "<kbd>R</kbd> + <kbd>A</kbd> (grosse boule de feu) → <kbd>Z</kbd> (lien) → attaques. Pour fuir : <kbd>E</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Écho de Luden</b>, <b>Flamme-ombre</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Comète arcanique (arbre Sorcellerie).",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Karma est fragile mais rapide avec son <kbd>E</kbd>.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Garde <kbd>E</kbd> pour fuir si le jungler n'est pas visible."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur toi pour courir plus vite.",
+     "<kbd>Z</kbd> sur le poursuivant pour l'immobiliser, Flash si besoin."
+    ],
+    "teamfight": "Reste derrière ton équipe et tape avec <kbd>R</kbd> + <kbd>A</kbd>. Si ton équipe fonce ou fuit, <kbd>R</kbd> + <kbd>E</kbd> pour tous."
+   }
+  },
+  "support": {
+   "intro": "Karma est une sage qui lance des boules de feu spirituelles. En support, elle harcèle l'ADC ennemi avec ses boules de feu et protège toute son équipe avec son bouclier renforcé.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu touches un champion avec tes sorts ou tes attaques, le délai de ton <kbd>R</kbd> se réduit.",
+     "when": "Touche l'ennemi souvent : tu pourras renforcer tes sorts plus souvent.",
+     "short": "Toucher = R plus souvent."
+    },
+    "A": {
+     "simple": "Une boule de feu qui explose sur le premier ennemi touché et ralentit. Avec <kbd>R</kbd> : plus de dégâts et un cercle qui explose ensuite.",
+     "when": "Ton sort principal pour taper et récolter. <kbd>R</kbd> + <kbd>A</kbd> pour de gros dégâts.",
+     "short": "Boule de feu (R = plus forte)."
+    },
+    "Z": {
+     "simple": "Tu te lies à un ennemi. S'il reste proche jusqu'à la fin, il est <b>immobilisé</b>. Avec <kbd>R</kbd> : tu te soignes et il est immobilisé plus longtemps.",
+     "when": "Sur un ennemi proche qui ne peut pas s'éloigner vite.",
+     "short": "Lien : immobilise s'il reste proche."
+    },
+    "E": {
+     "simple": "Un bouclier sur un allié (ou toi) qui le fait courir plus vite. Avec <kbd>R</kbd> : tous les alliés autour ont un bouclier et courent plus vite.",
+     "when": "Pour fuir, poursuivre, ou protéger un allié attaqué.",
+     "short": "Bouclier + vitesse."
+    },
+    "R": {
+     "simple": "Le Mantra : ton prochain sort est renforcé. Disponible dès le niveau 1, il monte aux niveaux 6, 11 et 16.",
+     "when": "<kbd>R</kbd> + <kbd>A</kbd> pour taper fort, <kbd>R</kbd> + <kbd>E</kbd> pour protéger toute l'équipe.",
+     "short": "Renforce le prochain sort."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "Ton <kbd>R</kbd> (Mantra) est disponible dès le niveau 1, sans point. Il monte tout seul aux niveaux 6, 11 et 16. Monte <kbd>A</kbd> en premier, puis <kbd>E</kbd>, puis <kbd>Z</kbd>.",
+   "planNotes": {
+    "1": "Harcèle l'ADC ennemi avec <kbd>R</kbd> + <kbd>A</kbd>. Ne tue pas les sbires de ton ADC."
+   },
+   "combo": "<kbd>R</kbd> + <kbd>A</kbd> sur l'ADC ennemi → <kbd>Z</kbd> (lien) → ton ADC tape. Pour protéger : <kbd>R</kbd> + <kbd>E</kbd>.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6617,
+     6616,
+     3107
+    ],
+    "boots": [
+     3158
+    ],
+    "extra": [
+     3222,
+     6620
+    ],
+    "text": "Des objets qui rendent tes <b>boucliers</b> plus forts : <b>Renouveau de pierre-lune</b>, <b>Bâton des flots</b>, <b>Rédemption</b>."
+   },
+   "runes": "Invocation : Aery ou Comète arcanique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Karma fait courir toute son équipe plus vite : c'est parfait pour fuir.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste derrière ton ADC."
+    ],
+    "late": [
+     "<kbd>R</kbd> + <kbd>E</kbd> : bouclier et vitesse pour vous deux.",
+     "<kbd>Z</kbd> sur le poursuivant."
+    ],
+    "teamfight": "Reste derrière. <kbd>R</kbd> + <kbd>E</kbd> sur ton équipe quand elle fonce, ou pour fuir."
+   }
+  },
+  "top": {
+   "intro": "Karma est une sage qui lance des boules de feu spirituelles. Au top, elle tape de loin les combattants au corps à corps et les empêche de s'approcher.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu touches un champion avec tes sorts ou tes attaques, le délai de ton <kbd>R</kbd> se réduit.",
+     "when": "Touche l'ennemi souvent : tu pourras renforcer tes sorts plus souvent.",
+     "short": "Toucher = R plus souvent."
+    },
+    "A": {
+     "simple": "Une boule de feu qui explose sur le premier ennemi touché et ralentit. Avec <kbd>R</kbd> : plus de dégâts et un cercle qui explose ensuite.",
+     "when": "Ton sort principal pour taper et récolter. <kbd>R</kbd> + <kbd>A</kbd> pour de gros dégâts.",
+     "short": "Boule de feu (R = plus forte)."
+    },
+    "Z": {
+     "simple": "Tu te lies à un ennemi. S'il reste proche jusqu'à la fin, il est <b>immobilisé</b>. Avec <kbd>R</kbd> : tu te soignes et il est immobilisé plus longtemps.",
+     "when": "Sur un ennemi proche qui ne peut pas s'éloigner vite.",
+     "short": "Lien : immobilise s'il reste proche."
+    },
+    "E": {
+     "simple": "Un bouclier sur un allié (ou toi) qui le fait courir plus vite. Avec <kbd>R</kbd> : tous les alliés autour ont un bouclier et courent plus vite.",
+     "when": "Pour fuir, poursuivre, ou protéger un allié attaqué.",
+     "short": "Bouclier + vitesse."
+    },
+    "R": {
+     "simple": "Le Mantra : ton prochain sort est renforcé. Disponible dès le niveau 1, il monte aux niveaux 6, 11 et 16.",
+     "when": "<kbd>R</kbd> + <kbd>A</kbd> pour taper fort, <kbd>R</kbd> + <kbd>E</kbd> pour protéger toute l'équipe.",
+     "short": "Renforce le prochain sort."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "Ton <kbd>R</kbd> (Mantra) est disponible dès le niveau 1, sans point. Il monte tout seul aux niveaux 6, 11 et 16. Monte <kbd>A</kbd> en premier, puis <kbd>E</kbd>, puis <kbd>Z</kbd>.",
+   "planNotes": {
+    "1": "Tape l'ennemi de loin avec <kbd>R</kbd> + <kbd>A</kbd> quand il vient récolter."
+   },
+   "combo": "<kbd>R</kbd> + <kbd>A</kbd> → <kbd>Z</kbd> (lien) → attaques. Pour fuir : <kbd>E</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Écho de Luden</b>, <b>Flamme-ombre</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Comète arcanique (arbre Sorcellerie).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Karma est fragile mais rapide.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour courir vers ta tour.",
+     "<kbd>Z</kbd> sur le poursuivant, Flash si besoin."
+    ],
+    "teamfight": "Reste derrière ton équipe. <kbd>R</kbd> + <kbd>E</kbd> pour tous quand ton équipe fonce."
+   }
+  }
+ }
+}

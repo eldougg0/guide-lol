@@ -1,0 +1,79 @@
+{
+ "id": "Riven",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Riven, l'exilée",
+ "roles": {
+  "top": {
+   "intro": "Riven est une guerrière avec une <b>épée brisée</b>. Elle enchaîne 3 sauts avec son <kbd>A</kbd>, étourdit autour d'elle, et son ultime rend son épée géante.",
+   "spells": {
+    "P": {
+     "simple": "Après chaque sort, ta prochaine attaque fait plus de dégâts.",
+     "when": "Alterne : sort, attaque, sort, attaque.",
+     "short": "Sort, puis attaque."
+    },
+    "A": {
+     "simple": "Tu fais jusqu'à 3 petits sauts en frappant. Le 3e <b>projette</b> les ennemis.",
+     "when": "Pour aller sur l'ennemi : <kbd>A</kbd>, attaque, <kbd>A</kbd>, attaque, <kbd>A</kbd>.",
+     "short": "3 sauts, le 3e projette."
+    },
+    "Z": {
+     "simple": "Tu <b>étourdis</b> les ennemis autour de toi.",
+     "when": "Collée à l'ennemi.",
+     "short": "Étourdit autour."
+    },
+    "E": {
+     "simple": "Une petite ruée avec un bouclier.",
+     "when": "Pour esquiver un coup ou t'approcher.",
+     "short": "Ruée + bouclier."
+    },
+    "R": {
+     "simple": "Ton épée devient géante : plus de dégâts et de portée. Relance : une vague qui fait plus mal aux ennemis blessés.",
+     "when": "Au début du combat, puis la vague pour finir.",
+     "short": "Épée géante + vague."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Riven est une championne difficile.",
+   "planNotes": {
+    "1": "Tape l'ennemi quand il vient récolter, puis repars."
+   },
+   "combo": "<kbd>E</kbd> → <kbd>A</kbd> → <kbd>Z</kbd> (étourdi) → attaques → <kbd>A</kbd> <kbd>A</kbd>.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3071,
+     6610,
+     3053
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     6333,
+     3814
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Couperet noir</b>, <b>Ciel éventré</b>, <b>Gage de Sterak</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Riven est très mobile.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>A</kbd> 3 fois et <kbd>E</kbd> pour fuir.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Attends que les ennemis aient lancé leurs contrôles, puis fonce."
+   }
+  }
+ }
+}

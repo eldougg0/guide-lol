@@ -1,0 +1,56 @@
+{
+ "id": "Naafiri",
+ "key": "950",
+ "name": "Naafiri",
+ "title": "la meute de fer",
+ "tags": [
+  "Assassin",
+  "Fighter"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Naafiri_0.jpg",
+ "loading": "img/loading/Naafiri_0.jpg",
+ "passive": {
+  "name": "La meute s'agrandit",
+  "desc": "Naafiri fait apparaître des membres de meute qui attaquent les cibles de ses attaques et de ses compétences.",
+  "img": "img/passive/Icons_Naafiri_P.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "NaafiriQ",
+   "name": "Dagues des Darkin",
+   "desc": "Naafiri lance jusqu'à deux dagues qui appliquent chacune un saignement, ou qui infligent des dégâts supplémentaires si la cible saigne déjà. Les membres de meute bondissent pour attaquer le premier champion ou monstre touché par cette compétence.",
+   "cooldown": "9/8.5/8/7.5/7",
+   "cost": "50/60/70/80/90",
+   "img": "img/spell/NaafiriQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "NaafiriR",
+   "name": "Appel de la meute",
+   "desc": "Naafiri devient impossible à cibler et renforce sa meute, invoquant des membres de meute supplémentaires et gagnant de la vitesse de déplacement et des dégâts d'attaque.",
+   "cooldown": "26/24/22/20/18",
+   "cost": "60",
+   "img": "img/spell/NaafiriR.png"
+  },
+  {
+   "key": "E",
+   "id": "NaafiriE",
+   "name": "Éviscération",
+   "desc": "Naafiri se rue dans une direction et inflige des dégâts aux ennemis dans une zone autour d'elle. Les membres de meute sont rappelés et entièrement soignés.",
+   "cooldown": "11/10/9/8/7",
+   "cost": "40",
+   "img": "img/spell/NaafiriE.png"
+  },
+  {
+   "key": "R",
+   "id": "NaafiriW",
+   "name": "Hallali",
+   "desc": "Naafiri et ses membres de meute se ruent sur un champion, lui infligeant des dégâts. Naafiri révèle les ennemis proches et peut relancer sa compétence une fois si elle réalise une élimination. La deuxième activation de la compétence n'octroie pas de bouclier.",
+   "cooldown": "110/95/80",
+   "cost": "100",
+   "img": "img/spell/NaafiriW.png"
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "id": "Vayne",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Vayne, la chasseresse nocturne",
+ "roles": {
+  "adc": {
+   "intro": "Vayne est une chasseresse avec une arbalète. Elle fait une <b>roulade</b>, sa 3e attaque fait des dégâts selon la vie de l'ennemi (parfaite contre les tanks), et elle peut <b>clouer un ennemi contre un mur</b> pour l'étourdir.",
+   "spells": {
+    "P": {
+     "simple": "Tu cours plus vite vers les ennemis proches.",
+     "when": "Automatique.",
+     "short": "Auto : vitesse vers l'ennemi."
+    },
+    "A": {
+     "simple": "Une petite roulade, et ta prochaine attaque fait plus de dégâts.",
+     "when": "Entre deux attaques, pour esquiver ou te placer.",
+     "short": "Roulade."
+    },
+    "Z": {
+     "simple": "La 3e attaque (ou sort) d'affilée sur la même cible fait des <b>dégâts bruts</b> selon sa vie maximale : parfait contre les tanks.",
+     "when": "Tape 3 fois la même cible.",
+     "short": "3e coup brut."
+    },
+    "E": {
+     "simple": "Un gros carreau qui <b>repousse</b> l'ennemi. S'il touche un mur, il est <b>étourdi</b>.",
+     "when": "Quand l'ennemi est près d'un mur, ou pour repousser celui qui fonce sur toi.",
+     "short": "Repousse ; contre un mur = étourdi."
+    },
+    "R": {
+     "simple": "Tu tapes plus fort, ta roulade se recharge plus vite et tu deviens <b>invisible</b> pendant la roulade.",
+     "when": "Au début d'un combat.",
+     "short": "Plus forte + invisible."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Vayne est faible au début et a une courte portée.",
+   "planNotes": {
+    "1": "Vayne est faible au début : récolte prudemment.",
+    "7": "En fin de partie, elle est très forte."
+   },
+   "combo": "Attaque → <kbd>A</kbd> → attaque → attaque (3e coup). <kbd>E</kbd> contre un mur.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3153,
+     3124,
+     3046
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3031,
+     3026
+    ],
+    "text": "Des objets de <b>vitesse d'attaque</b> : <b>Lame du roi déchu</b>, <b>Guinsoo</b>, <b>Danseur fantôme</b>."
+   },
+   "runes": "Attaque soutenue ou Tempo mortel : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Vayne est fragile, mais sa roulade et son <kbd>E</kbd> la protègent.",
+    "avoid": [
+     "Reste derrière ton support.",
+     "Garde <kbd>E</kbd>."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur celui qui fonce.",
+     "<kbd>A</kbd> pour rouler loin."
+    ],
+    "teamfight": "Tape le plus proche et roule. <kbd>E</kbd> sur ceux qui foncent sur toi."
+   }
+  },
+  "top": {
+   "intro": "Vayne est une chasseresse avec une arbalète. Au top, elle tape de loin les combattants et les cloue contre les murs.",
+   "spells": {
+    "P": {
+     "simple": "Tu cours plus vite vers les ennemis proches.",
+     "when": "Automatique.",
+     "short": "Auto : vitesse vers l'ennemi."
+    },
+    "A": {
+     "simple": "Une petite roulade, et ta prochaine attaque fait plus de dégâts.",
+     "when": "Entre deux attaques, pour esquiver ou te placer.",
+     "short": "Roulade."
+    },
+    "Z": {
+     "simple": "La 3e attaque (ou sort) d'affilée sur la même cible fait des <b>dégâts bruts</b> selon sa vie maximale : parfait contre les tanks.",
+     "when": "Tape 3 fois la même cible.",
+     "short": "3e coup brut."
+    },
+    "E": {
+     "simple": "Un gros carreau qui <b>repousse</b> l'ennemi. S'il touche un mur, il est <b>étourdi</b>.",
+     "when": "Quand l'ennemi est près d'un mur, ou pour repousser celui qui fonce sur toi.",
+     "short": "Repousse ; contre un mur = étourdi."
+    },
+    "R": {
+     "simple": "Tu tapes plus fort, ta roulade se recharge plus vite et tu deviens <b>invisible</b> pendant la roulade.",
+     "when": "Au début d'un combat.",
+     "short": "Plus forte + invisible."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Vayne au top est difficile.",
+   "planNotes": {
+    "1": "Tape l'ennemi de loin."
+   },
+   "combo": "Attaque → <kbd>A</kbd> → attaques. <kbd>E</kbd> contre un mur.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3153,
+     3124,
+     3046
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3031,
+     3026
+    ],
+    "text": "Des objets de <b>vitesse d'attaque</b> : <b>Lame du roi déchu</b>, <b>Guinsoo</b>."
+   },
+   "runes": "Attaque soutenue ou Poigne de l'immortel : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Vayne est fragile.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur le poursuivant.",
+     "<kbd>A</kbd> pour rouler."
+    ],
+    "teamfight": "Tape le plus proche."
+   }
+  }
+ }
+}

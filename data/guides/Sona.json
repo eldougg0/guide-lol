@@ -1,0 +1,79 @@
+{
+ "id": "Sona",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Sona, la virtuose de la harpe",
+ "roles": {
+  "support": {
+   "intro": "Sona joue de la harpe. Chacun de ses 3 sorts est une mélodie : une qui <b>blesse</b>, une qui <b>soigne</b>, une qui fait <b>courir</b> son équipe. Après chaque sort, elle laisse une aura autour d'elle qui aide ses alliés proches. Son ultime force les ennemis à <b>danser</b> : ils sont étourdis.",
+   "spells": {
+    "P": {
+     "simple": "Après 3 sorts, ta prochaine attaque est renforcée : son effet dépend de ton dernier sort (plus de dégâts avec <kbd>A</kbd>, les ennemis tapent moins fort avec <kbd>Z</kbd>, ralenti avec <kbd>E</kbd>).",
+     "when": "Compte tes sorts : au 3e, tape l'ADC ennemi avec ton attaque renforcée.",
+     "short": "3 sorts = attaque renforcée."
+    },
+    "A": {
+     "simple": "Une onde sonore qui touche les <b>2 ennemis les plus proches</b> (les champions en priorité). Ton aura fait aussi taper plus fort tes alliés proches.",
+     "when": "Dès que l'ADC ennemi s'approche de tes sbires. Pas besoin de viser !",
+     "short": "Onde de dégâts automatique."
+    },
+    "Z": {
+     "simple": "Tu te soignes, toi et l'allié le plus blessé autour. Ton aura donne un petit bouclier.",
+     "when": "Après un échange, quand ton ADC a perdu de la vie.",
+     "short": "Soin."
+    },
+    "E": {
+     "simple": "Toi et tes alliés autour courez plus vite.",
+     "when": "Pour fuir, poursuivre, ou rejoindre vite un combat.",
+     "short": "Vitesse pour l'équipe."
+    },
+    "R": {
+     "simple": "Une grande onde en ligne : les ennemis touchés <b>dansent</b> (étourdis) et prennent des dégâts.",
+     "when": "Sur plusieurs ennemis groupés, ou sur celui qui fonce sur ton ADC.",
+     "short": "Étourdit en ligne."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Sona est une support simple. Elle est fragile : reste derrière ton ADC.",
+   "planNotes": {
+    "1": "Tape l'ADC ennemi avec <kbd>A</kbd> chaque fois qu'il vient récolter : c'est automatique, pas besoin de viser.",
+    "6": "Au niveau 6, ton <kbd>R</kbd> peut gagner un combat au Dragon : vise plusieurs ennemis d'un coup."
+   },
+   "combo": "<kbd>A</kbd> (onde) → attaque renforcée sur l'ADC ennemi → <kbd>Z</kbd> pour soigner ton ADC. Au niveau 6 : <kbd>R</kbd> sur les ennemis groupés.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6617,
+     6616,
+     3107
+    ],
+    "boots": [
+     3158
+    ],
+    "extra": [
+     3222,
+     6620
+    ],
+    "text": "Des objets qui rendent tes <b>soins et boucliers</b> plus forts : <b>Renouveau de pierre-lune</b>, <b>Bâton des flots</b>, <b>Rédemption</b>."
+   },
+   "runes": "Invocation : Aery (arbre Sorcellerie).",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Sona est une des championnes les plus fragiles du jeu, mais elle fait courir son équipe très vite.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste derrière ton ADC, jamais devant."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour que vous couriez plus vite tous les deux.",
+     "<kbd>R</kbd> sur les poursuivants s'ils sont proches."
+    ],
+    "teamfight": "Reste loin derrière ton équipe. <kbd>R</kbd> sur plusieurs ennemis, puis <kbd>Z</kbd> pour soigner tes alliés."
+   }
+  }
+ }
+}

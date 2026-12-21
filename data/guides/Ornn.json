@@ -1,0 +1,79 @@
+{
+ "id": "Ornn",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Ornn, le feu sous la montagne",
+ "roles": {
+  "top": {
+   "intro": "Ornn est un demi-dieu forgeron. Il fait des <b>piliers</b> de roche, fonce dedans pour étourdir, et son ultime appelle un <b>bélier de feu</b> qu'il peut renvoyer. Il peut <b>améliorer les objets</b> de ses alliés.",
+   "spells": {
+    "P": {
+     "simple": "Tu peux acheter des objets n'importe où. Plus tard, tu améliores les objets de tes alliés.",
+     "when": "Après le niveau 13, tes alliés reçoivent une amélioration.",
+     "short": "Auto : amélioration d'objets."
+    },
+    "A": {
+     "simple": "Une fissure en ligne qui ralentit, et un pilier apparaît au bout.",
+     "when": "Pour ralentir l'ennemi.",
+     "short": "Fissure + pilier."
+    },
+    "Z": {
+     "simple": "Tu souffles du feu : dégâts, et l'ennemi devient <b>fragile</b> (ta prochaine attaque le repousse).",
+     "when": "Sur l'ennemi au corps à corps.",
+     "short": "Souffle : rend fragile."
+    },
+    "E": {
+     "simple": "Tu fonces. Si tu touches un mur ou un pilier, les ennemis autour sont <b>projetés en l'air</b>.",
+     "when": "Après ton <kbd>A</kbd> : fonce dans le pilier.",
+     "short": "Fonce dans un pilier."
+    },
+    "R": {
+     "simple": "Un bélier de feu arrive vers toi. Rappuie pour foncer dedans et le renvoyer : il projette les ennemis.",
+     "when": "Au début d'un combat.",
+     "short": "Bélier de feu."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Ornn est un tank simple et très utile.",
+   "planNotes": {
+    "1": "Tape l'ennemi avec <kbd>A</kbd> quand il vient récolter."
+   },
+   "combo": "<kbd>A</kbd> (pilier) → <kbd>E</kbd> dans le pilier (projeté) → <kbd>Z</kbd> → attaque.",
+   "build": {
+    "start": [
+     1054,
+     2003
+    ],
+    "core": [
+     6665,
+     3068,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3065,
+     4401
+    ],
+    "text": "Des objets de <b>tank</b> : <b>Jak'Sho</b>, <b>Égide solaire</b>, <b>Cotte épineuse</b>."
+   },
+   "runes": "Poigne de l'immortel (arbre Volonté).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Ornn est solide mais lent.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>E</kbd> dans un mur pour projeter le poursuivant.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "<kbd>R</kbd>, fonce dans le bélier vers les ennemis, puis <kbd>E</kbd> et <kbd>Z</kbd>."
+   }
+  }
+ }
+}

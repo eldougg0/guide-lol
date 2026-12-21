@@ -1,0 +1,155 @@
+{
+ "id": "Maokai",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Maokai, l'ent torturé",
+ "roles": {
+  "jungle": {
+   "intro": "Maokai est un arbre vivant. Il <b>immobilise</b> ses ennemis en devenant racine, plante des pousses qui explosent, et son ultime envoie un mur de racines qui immobilise tous les ennemis touchés.",
+   "spells": {
+    "P": {
+     "simple": "Régulièrement, ta prochaine attaque te soigne. Chaque sort lancé autour de toi charge ce soin plus vite.",
+     "when": "Automatique.",
+     "short": "Auto : attaque qui soigne."
+    },
+    "A": {
+     "simple": "Tu frappes le sol : les ennemis proches sont repoussés et ralentis.",
+     "when": "Après ton <kbd>Z</kbd>, pour repousser l'ennemi vers ton équipe.",
+     "short": "Frappe qui repousse."
+    },
+    "Z": {
+     "simple": "Tu deviens racine et fonces sur un ennemi : il est <b>immobilisé</b>.",
+     "when": "Pour attraper un ennemi en gank.",
+     "short": "Fonce et immobilise."
+    },
+    "E": {
+     "simple": "Tu lances une pousse qui s'enracine et explose quand un ennemi s'approche. Plus forte dans les buissons.",
+     "when": "Lance-les dans les buissons et sur les camps.",
+     "short": "Pousse qui explose."
+    },
+    "R": {
+     "simple": "Un grand mur de racines avance lentement : les ennemis touchés sont <b>immobilisés</b> (plus longtemps s'ils sont loin).",
+     "when": "Au début d'un combat, vers plusieurs ennemis.",
+     "short": "Mur de racines qui immobilise."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Maokai est simple et très solide.",
+   "mapNotes": {
+    "1": "<kbd>E</kbd> sur le camp, puis attaques.",
+    "3": "<kbd>A</kbd> au milieu du groupe.",
+    "7": "<kbd>Z</kbd> pour immobiliser le crabe."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>E</kbd>, <kbd>A</kbd>, attaques.",
+    "4": "En gank : <kbd>Z</kbd> sur l'ennemi, puis <kbd>A</kbd> pour le repousser vers ton allié."
+   },
+   "combo": "<kbd>Z</kbd> (immobilisé) → <kbd>A</kbd> (repoussé vers ton allié) → <kbd>E</kbd>. Au niveau 6 : <kbd>R</kbd> d'abord.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3084,
+     6665,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3065,
+     4401
+    ],
+    "text": "Des objets de <b>tank</b> : <b>Cœuracier</b>, <b>Jak'Sho</b>, <b>Cotte épineuse</b>."
+   },
+   "runes": "Poigne de l'immortel ou Répercussion : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Maokai est solide mais lent.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "En fin de partie, reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>Z</kbd> sur un ennemi, puis <kbd>A</kbd> pour le repousser.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Sois devant ton équipe. <kbd>R</kbd> vers plusieurs ennemis, puis <kbd>Z</kbd> sur le plus dangereux."
+   }
+  },
+  "support": {
+   "intro": "Maokai est un arbre vivant. En support, il plante des pousses dans les buissons, immobilise l'ADC ennemi et protège son ADC.",
+   "spells": {
+    "P": {
+     "simple": "Régulièrement, ta prochaine attaque te soigne. Chaque sort lancé autour de toi charge ce soin plus vite.",
+     "when": "Automatique.",
+     "short": "Auto : attaque qui soigne."
+    },
+    "A": {
+     "simple": "Tu frappes le sol : les ennemis proches sont repoussés et ralentis.",
+     "when": "Après ton <kbd>Z</kbd>, pour repousser l'ennemi vers ton équipe.",
+     "short": "Frappe qui repousse."
+    },
+    "Z": {
+     "simple": "Tu deviens racine et fonces sur un ennemi : il est <b>immobilisé</b>.",
+     "when": "Pour attraper un ennemi en gank.",
+     "short": "Fonce et immobilise."
+    },
+    "E": {
+     "simple": "Tu lances une pousse qui s'enracine et explose quand un ennemi s'approche. Plus forte dans les buissons.",
+     "when": "Lance-les dans les buissons et sur les camps.",
+     "short": "Pousse qui explose."
+    },
+    "R": {
+     "simple": "Un grand mur de racines avance lentement : les ennemis touchés sont <b>immobilisés</b> (plus longtemps s'ils sont loin).",
+     "when": "Au début d'un combat, vers plusieurs ennemis.",
+     "short": "Mur de racines qui immobilise."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Lance tes pousses (<kbd>E</kbd>) dans les buissons de la ligne : elles donnent la vue et blessent les ennemis."
+   },
+   "combo": "<kbd>Z</kbd> sur l'ADC ennemi (immobilisé) → <kbd>A</kbd> pour le repousser vers ton ADC → <kbd>E</kbd>.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     3190,
+     6665,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3109,
+     3065
+    ],
+    "text": "Ton objet de support, puis des objets de <b>tank</b> : <b>Médaillon de l'Iron Solari</b>, <b>Jak'Sho</b>."
+   },
+   "runes": "Poigne de l'immortel ou Répercussion : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Maokai est solide : prends les coups pour ton ADC.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Pose des pousses dans les buissons."
+    ],
+    "late": [
+     "<kbd>Z</kbd> puis <kbd>A</kbd> pour repousser le poursuivant.",
+     "<kbd>R</kbd> pour immobiliser plusieurs poursuivants."
+    ],
+    "teamfight": "Sois devant ton équipe. <kbd>R</kbd> vers les ennemis, <kbd>Z</kbd> sur le plus dangereux."
+   }
+  }
+ }
+}

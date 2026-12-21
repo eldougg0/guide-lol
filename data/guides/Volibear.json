@@ -1,0 +1,155 @@
+{
+ "id": "Volibear",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Volibear, la tempête implacable",
+ "roles": {
+  "jungle": {
+   "intro": "Volibear est un ours-dieu de la foudre. Il court vers l'ennemi pour l'<b>étourdir</b>, le mord deux fois, fait tomber la foudre, et son ultime <b>désactive les tours</b>.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques et tes sorts te font taper de plus en plus vite. Au maximum, tes attaques envoient des <b>éclairs</b> sur les ennemis proches.",
+     "when": "Reste collé à l'ennemi et tape sans t'arrêter.",
+     "short": "Tape de plus en plus vite."
+    },
+    "A": {
+     "simple": "Tu cours plus vite vers les ennemis, et ta prochaine attaque l'<b>étourdit</b> et le blesse.",
+     "when": "Pour arriver sur l'ennemi en gank ou en combat.",
+     "short": "Course + étourdit."
+    },
+    "Z": {
+     "simple": "Tu mords un ennemi et le marques. Si tu le mords à nouveau quand il est marqué, tu fais plus de dégâts et tu te <b>soignes</b>.",
+     "when": "Deux fois de suite sur la même cible.",
+     "short": "Morsure, 2e = soin."
+    },
+    "E": {
+     "simple": "La foudre tombe sur une zone après un délai : dégâts et ralenti. Si tu es dedans, tu gagnes un <b>bouclier</b>.",
+     "when": "Sous l'ennemi, en restant dans la zone pour le bouclier.",
+     "short": "Foudre + bouclier."
+    },
+    "R": {
+     "simple": "Tu bondis sur une zone : tu gagnes de la vie, tu blesses et ralentis les ennemis dessous, et les <b>tours proches ne tirent plus</b> pendant quelques secondes.",
+     "when": "Pour plonger sous une tour ennemie, ou au milieu d'un combat.",
+     "short": "Bondit, désactive les tours."
+    }
+   },
+   "order": "ZAEZZRZEZEREEAARAA",
+   "orderText": "<kbd>Z</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>A</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Volibear est simple.",
+   "mapNotes": {
+    "1": "<kbd>Z</kbd>, attaques.",
+    "3": "<kbd>E</kbd> sur le groupe.",
+    "7": "<kbd>A</kbd>."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>Z</kbd>, attaques.",
+    "4": "En gank : <kbd>A</kbd> pour étourdir."
+   },
+   "combo": "<kbd>A</kbd> (étourdi) → <kbd>Z</kbd> → <kbd>E</kbd> → <kbd>Z</kbd>.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3078,
+     6665,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3065,
+     4401
+    ],
+    "text": "<b>Force de la trinité</b>, puis des objets de <b>tank</b>."
+   },
+   "runes": "Conquérant ou Poigne de l'immortel : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Volibear est solide.",
+    "avoid": [
+     "Regarde la mini-carte.",
+     "Reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>A</kbd> pour courir.",
+     "<kbd>E</kbd> pour le bouclier."
+    ],
+    "teamfight": "<kbd>A</kbd> sur le tireur ennemi."
+   }
+  },
+  "top": {
+   "intro": "Volibear est un ours-dieu de la foudre. Au top, il est solide et peut plonger sous les tours.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques et tes sorts te font taper de plus en plus vite. Au maximum, tes attaques envoient des <b>éclairs</b> sur les ennemis proches.",
+     "when": "Reste collé à l'ennemi et tape sans t'arrêter.",
+     "short": "Tape de plus en plus vite."
+    },
+    "A": {
+     "simple": "Tu cours plus vite vers les ennemis, et ta prochaine attaque l'<b>étourdit</b> et le blesse.",
+     "when": "Pour arriver sur l'ennemi en gank ou en combat.",
+     "short": "Course + étourdit."
+    },
+    "Z": {
+     "simple": "Tu mords un ennemi et le marques. Si tu le mords à nouveau quand il est marqué, tu fais plus de dégâts et tu te <b>soignes</b>.",
+     "when": "Deux fois de suite sur la même cible.",
+     "short": "Morsure, 2e = soin."
+    },
+    "E": {
+     "simple": "La foudre tombe sur une zone après un délai : dégâts et ralenti. Si tu es dedans, tu gagnes un <b>bouclier</b>.",
+     "when": "Sous l'ennemi, en restant dans la zone pour le bouclier.",
+     "short": "Foudre + bouclier."
+    },
+    "R": {
+     "simple": "Tu bondis sur une zone : tu gagnes de la vie, tu blesses et ralentis les ennemis dessous, et les <b>tours proches ne tirent plus</b> pendant quelques secondes.",
+     "when": "Pour plonger sous une tour ennemie, ou au milieu d'un combat.",
+     "short": "Bondit, désactive les tours."
+    }
+   },
+   "order": "ZAEZZRZEZEREEAARAA",
+   "orderText": "<kbd>Z</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>A</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ennemi quand il vient récolter."
+   },
+   "combo": "<kbd>A</kbd> → <kbd>Z</kbd> → <kbd>E</kbd> → <kbd>Z</kbd>.",
+   "build": {
+    "start": [
+     1054,
+     2003
+    ],
+    "core": [
+     3078,
+     6665,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3065,
+     4401
+    ],
+    "text": "<b>Force de la trinité</b>, puis des objets de <b>tank</b>."
+   },
+   "runes": "Poigne de l'immortel : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Volibear est solide.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin."
+    ],
+    "late": [
+     "<kbd>A</kbd> pour courir.",
+     "<kbd>E</kbd> pour le bouclier."
+    ],
+    "teamfight": "<kbd>A</kbd> sur le tireur ennemi."
+   }
+  }
+ }
+}

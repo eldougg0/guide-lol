@@ -1,0 +1,55 @@
+{
+ "id": "Shaco",
+ "key": "35",
+ "name": "Shaco",
+ "title": "Bouffon des ténèbres",
+ "tags": [
+  "Assassin"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Shaco_0.jpg",
+ "loading": "img/loading/Shaco_0.jpg",
+ "passive": {
+  "name": "Traîtrise",
+  "desc": "Les attaques de base et la compétence Poison double de Shaco infligent des dégâts supplémentaires lorsqu'elles frappent dans le dos d'un ennemi.",
+  "img": "img/passive/Jester_CarefulStrikes.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "Deceive",
+   "name": "Tromperie",
+   "desc": "Shaco devient invisible et se téléporte vers la position ciblée. Sa première attaque en étant invisible est renforcée : elle inflige des dégâts supplémentaires et, si Shaco frappe dans le dos d'un ennemi, un coup critique.",
+   "cooldown": "13/12.5/12/11.5/11",
+   "cost": "40",
+   "img": "img/spell/Deceive.png"
+  },
+  {
+   "key": "Z",
+   "id": "JackInTheBox",
+   "name": "Boîte surprise",
+   "desc": "Shaco pose une boîte cachée. Quand elle est déclenchée, elle effraie puis attaque les ennemis proches.",
+   "cooldown": "15",
+   "cost": "70/65/60/55/50",
+   "img": "img/spell/JackInTheBox.png"
+  },
+  {
+   "key": "E",
+   "id": "TwoShivPoison",
+   "name": "Poison double",
+   "desc": "Passivement, Shaco empoisonne les cibles qu'il touche, réduisant leur vitesse de déplacement. Shaco peut lancer son arme pour infliger des dégâts et empoisonner sa cible. Le poignard lancé inflige des dégâts supplémentaires si la cible a moins de 30% de ses PV.",
+   "cooldown": "8",
+   "cost": "75",
+   "img": "img/spell/TwoShivPoison.png"
+  },
+  {
+   "key": "R",
+   "id": "HallucinateFull",
+   "name": "Hallucination",
+   "desc": "Shaco crée un double de lui-même à ses côtés qui peut attaquer les ennemis proches (inflige des dégâts réduits aux tourelles). En mourant, il explose, faisant apparaître trois mini-boîtes surprises et blessant les ennemis à portée.",
+   "cooldown": "100/90/80",
+   "cost": "100",
+   "img": "img/spell/HallucinateFull.png"
+  }
+ ]
+}

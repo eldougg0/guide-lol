@@ -1,0 +1,78 @@
+{
+ "id": "Janna",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Janna, la fureur de la tempête",
+ "roles": {
+  "support": {
+   "intro": "Janna est un esprit du vent. Elle protège son équipe avec des <b>boucliers</b>, projette les ennemis avec une tornade, et repousse tout le monde avec son ultime qui soigne ses alliés.",
+   "spells": {
+    "P": {
+     "simple": "Toi et tes alliés courez plus vite vers toi.",
+     "when": "Automatique.",
+     "short": "Auto : alliés plus rapides."
+    },
+    "A": {
+     "simple": "Une tornade en ligne droite qui <b>projette en l'air</b> les ennemis. Rappuie pour la lancer plus tôt, ou attends pour qu'elle aille plus loin.",
+     "when": "Pour arrêter un ennemi qui fonce sur ton ADC.",
+     "short": "Tornade qui projette."
+    },
+    "Z": {
+     "simple": "Tu ralentis un ennemi et lui fais des dégâts. Passif : tu cours plus vite.",
+     "when": "Pour ralentir l'ADC ennemi, ou un poursuivant.",
+     "short": "Ralentit un ennemi."
+    },
+    "E": {
+     "simple": "Tu donnes un <b>bouclier</b> à un allié (ou une tour). Il fait aussi plus de dégâts pendant ce temps.",
+     "when": "Sur ton ADC quand il échange avec l'ennemi, ou quand on l'attaque.",
+     "short": "Bouclier + dégâts."
+    },
+    "R": {
+     "simple": "Tu crées une tempête : les ennemis autour sont <b>repoussés</b>, puis tu soignes tes alliés autour pendant quelques secondes.",
+     "when": "Quand plusieurs ennemis foncent sur ton équipe : repousse-les loin.",
+     "short": "Repousse + soigne."
+    }
+   },
+   "order": "EAZEEREZEZRZZAARAA",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>A</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Janna est une support simple et très utile.",
+   "planNotes": {
+    "1": "Donne un bouclier à ton ADC quand il échange avec l'ADC ennemi : il fera plus de dégâts."
+   },
+   "combo": "Quand un ennemi fonce sur ton ADC : <kbd>A</kbd> (projeté) → <kbd>Z</kbd> (ralenti) → <kbd>E</kbd> sur ton ADC.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6617,
+     6616,
+     3107
+    ],
+    "boots": [
+     3158
+    ],
+    "extra": [
+     3222,
+     6620
+    ],
+    "text": "Des objets qui rendent tes <b>boucliers et soins</b> plus forts : <b>Renouveau de pierre-lune</b>, <b>Bâton des flots</b>, <b>Rédemption</b>."
+   },
+   "runes": "Invocation : Aery (arbre Sorcellerie).",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Janna est fragile, mais c'est une des meilleures pour protéger et fuir.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste derrière ton ADC."
+    ],
+    "late": [
+     "<kbd>A</kbd> pour projeter le poursuivant, <kbd>Z</kbd> pour le ralentir.",
+     "<kbd>R</kbd> pour repousser tout le monde et vous soigner."
+    ],
+    "teamfight": "Reste derrière ton ADC. Bouclier sur lui, tornade sur ceux qui foncent, <kbd>R</kbd> si plusieurs arrivent."
+   }
+  }
+ }
+}

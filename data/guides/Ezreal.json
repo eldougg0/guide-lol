@@ -1,0 +1,78 @@
+{
+ "id": "Ezreal",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Ezreal, l'explorateur prodigue",
+ "roles": {
+  "adc": {
+   "intro": "Ezreal est un aventurier qui tire avec un gant magique. Il tape surtout avec son <kbd>A</kbd>, un tir en ligne droite, et se téléporte un peu plus loin avec son <kbd>E</kbd>. Il est très sûr, mais il faut bien viser.",
+   "spells": {
+    "P": {
+     "simple": "Chaque sort qui touche te fait taper plus vite, jusqu'à 5 fois.",
+     "when": "Touche avec tes sorts pour taper plus vite ensuite.",
+     "short": "Sorts qui touchent = + vitesse."
+    },
+    "A": {
+     "simple": "Un tir en ligne droite qui touche le premier ennemi. S'il touche, tous tes autres sorts se rechargent un peu.",
+     "when": "Tout le temps : sur l'ennemi quand il n'y a pas de sbire devant, et pour récolter les sbires loin de toi.",
+     "short": "Ton sort principal : vise bien."
+    },
+    "Z": {
+     "simple": "Un orbe qui marque le premier champion touché. Ton prochain sort ou attaque sur lui le fait exploser.",
+     "when": "<kbd>Z</kbd> puis <kbd>A</kbd> sur le même ennemi : gros dégâts.",
+     "short": "Marque, puis A pour exploser."
+    },
+    "E": {
+     "simple": "Tu te téléportes un peu plus loin et tu tires sur l'ennemi le plus proche.",
+     "when": "Pour <b>fuir</b> (garde-le pour ça), ou pour finir un ennemi.",
+     "short": "Téléportation courte : surtout pour fuir."
+    },
+    "R": {
+     "simple": "Une énorme vague d'énergie traverse toute la carte en ligne droite.",
+     "when": "Sur un ennemi loin qui fuit, ou sur plusieurs ennemis groupés (par exemple au Dragon).",
+     "short": "Vague à travers la carte."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Récolte les sbires que tu ne peux pas atteindre avec ton <kbd>A</kbd>, et tape l'ennemi quand il n'y a pas de sbire devant lui.",
+    "7": "Ezreal n'a pas besoin d'être proche : reste loin et touche avec ton <kbd>A</kbd>."
+   },
+   "combo": "<kbd>Z</kbd> (marque) → <kbd>A</kbd> (explosion) → attaque. Garde <kbd>E</kbd> pour fuir.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3078,
+     3004,
+     6694
+    ],
+    "boots": [
+     3158
+    ],
+    "extra": [
+     3156,
+     3026
+    ],
+    "text": "<b>Force de la trinité</b> d'abord, puis <b>Manamune</b> (beaucoup de mana pour tes <kbd>A</kbd>) et <b>Rancune de Serylda</b>."
+   },
+   "runes": "Conquérant ou Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Ezreal est fragile, mais son <kbd>E</kbd> le sauve. Ne le gaspille pas pour attaquer.",
+    "avoid": [
+     "Garde toujours ton <kbd>E</kbd> disponible quand des ennemis dangereux sont proches.",
+     "Reste derrière ton support."
+    ],
+    "late": [
+     "<kbd>E</kbd> loin des ennemis, puis continue à tirer avec <kbd>A</kbd>.",
+     "Flash et Soins si tu vas mourir."
+    ],
+    "teamfight": "Reste loin derrière ton équipe et touche le plus proche avec <kbd>A</kbd>. <kbd>R</kbd> sur les ennemis groupés."
+   }
+  }
+ }
+}

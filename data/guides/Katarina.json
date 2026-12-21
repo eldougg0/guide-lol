@@ -1,0 +1,79 @@
+{
+ "id": "Katarina",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Katarina, la lame sinistre",
+ "roles": {
+  "mid": {
+   "intro": "Katarina est une assassine qui lance des <b>dagues</b>. Elle se téléporte sur ses dagues ou sur n'importe quelle unité. Quand elle participe à un kill, ses sorts se rechargent presque tout de suite : elle enchaîne les ennemis.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu ramasses une dague (en marchant dessus ou en te téléportant dessus), tu frappes tout autour de toi. Si tu participes à un kill, tes sorts se rechargent presque entièrement.",
+     "when": "Ramasse tes dagues près des ennemis. Après un kill, enchaîne sur un autre.",
+     "short": "Ramasse les dagues. Kill = recharge."
+    },
+    "A": {
+     "simple": "Tu lances une dague qui rebondit sur des ennemis puis tombe au sol.",
+     "when": "Sur l'ennemi : la dague tombe derrière lui, puis va la ramasser.",
+     "short": "Dague qui rebondit."
+    },
+    "Z": {
+     "simple": "Tu lances une dague en l'air à tes pieds et tu cours plus vite.",
+     "when": "Au début d'un combat, puis reviens la ramasser.",
+     "short": "Dague à tes pieds + vitesse."
+    },
+    "E": {
+     "simple": "Tu te téléportes sur une dague, un ennemi ou un allié, et tu frappes.",
+     "when": "Pour plonger sur une dague près de l'ennemi, ou pour fuir sur un sbire allié.",
+     "short": "Téléportation."
+    },
+    "R": {
+     "simple": "Tu tournes sur toi-même et lances des dagues sur les ennemis autour pendant quelques secondes (tu ne peux pas bouger).",
+     "when": "Au milieu de plusieurs ennemis blessés. Arrête-le (<kbd>E</kbd>) si quelqu'un fuit.",
+     "short": "Pluie de dagues autour de toi."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Katarina est une championne difficile. Elle demande de bien choisir le moment pour plonger.",
+   "planNotes": {
+    "1": "Récolte avec ton <kbd>A</kbd>. Katarina est faible avant le niveau 6.",
+    "6": "Va dans les autres lignes : Katarina est très forte pour tuer des ennemis déjà blessés."
+   },
+   "combo": "<kbd>A</kbd> → <kbd>E</kbd> sur la dague → <kbd>Z</kbd> → <kbd>R</kbd>. Si un ennemi meurt : <kbd>E</kbd> sur le suivant.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     3152,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Ceinture-roquette Hextech</b>, <b>Flamme-ombre</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Électrocution ou Conquérant : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Katarina est fragile. Un seul contrôle (étourdissement) arrête son ultime.",
+    "avoid": [
+     "Attends que les ennemis aient utilisé leurs contrôles.",
+     "Balise dans la rivière vers 2:45."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur un sbire ou un allié loin des ennemis.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "N'entre pas en premier ! Attends que les ennemis soient blessés et que leurs contrôles soient utilisés. Puis plonge et enchaîne les kills."
+   }
+  }
+ }
+}

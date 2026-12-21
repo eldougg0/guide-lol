@@ -1,0 +1,56 @@
+{
+ "id": "Sylas",
+ "key": "517",
+ "name": "Sylas",
+ "title": "Révolutionnaire déchaîné",
+ "tags": [
+  "Mage",
+  "Assassin"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Sylas_0.jpg",
+ "loading": "img/loading/Sylas_0.jpg",
+ "passive": {
+  "name": "Volée de pétricite",
+  "desc": "Après avoir lancé une compétence, Sylas stocke une charge de Volée de pétricite. Les attaques de base de Sylas dépensent une charge pour donner un coup de chaînes énergisé autour de lui, infligeant des dégâts magiques supplémentaires aux ennemis touchés. Tant que Sylas possède une charge de Volée de pétricite, sa vitesse d'attaque est augmentée.",
+  "img": "img/passive/SylasP.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "SylasQ",
+   "name": "Croix du forçat",
+   "desc": "Sylas donne un coup en croisant ses chaînes, infligeant des dégâts magiques à l'endroit ciblé et ralentissant les ennemis. Après un délai, une explosion d'énergie magique se produit à l'intersection des chaînes, infligeant des dégâts.",
+   "cooldown": "10/9/8/7/6",
+   "cost": "55",
+   "img": "img/spell/SylasQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "SylasW",
+   "name": "Régicide",
+   "desc": "Sylas se jette sur un ennemi pour infliger des dégâts et, contre des champions, récupérer des PV.",
+   "cooldown": "12/10.5/9/7.5/6",
+   "cost": "50/60/70/80/90",
+   "img": "img/spell/SylasW.png"
+  },
+  {
+   "key": "E",
+   "id": "SylasE",
+   "name": "Évasion / Enlèvement",
+   "desc": "Sylas se rue dans une direction. Sylas peut réactiver cette compétence pour lancer ses chaînes et se rapprocher de l'ennemi touché.",
+   "cooldown": "13/12/11/10/9",
+   "cost": "65",
+   "img": "img/spell/SylasE.png"
+  },
+  {
+   "key": "R",
+   "id": "SylasR",
+   "name": "Détournement",
+   "desc": "Sylas vole la compétence ultime de l'ennemi et peut la lancer librement.",
+   "cooldown": "80/55/30",
+   "cost": "75",
+   "img": "img/spell/SylasR.png"
+  }
+ ]
+}

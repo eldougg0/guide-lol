@@ -1,0 +1,215 @@
+{
+ "id": "Heimerdinger",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Heimerdinger, l'inventeur révéré",
+ "roles": {
+  "mid": {
+   "intro": "Heimerdinger est un petit génie inventeur. Il pose des <b>tourelles</b> qui tirent toutes seules, lance des roquettes et une grenade qui étourdit. Son ultime améliore un de ses sorts.",
+   "spells": {
+    "P": {
+     "simple": "Tu cours plus vite près de tes tourelles et des tours alliées.",
+     "when": "Automatique.",
+     "short": "Auto : vitesse près des tourelles."
+    },
+    "A": {
+     "simple": "Tu poses une petite <b>tourelle</b> qui tire toute seule sur les ennemis. Tu peux en avoir 3.",
+     "when": "Pose-les près de la vague de sbires, là où tu te bats. Elles défendent aussi ta ligne.",
+     "short": "Pose des tourelles."
+    },
+    "Z": {
+     "simple": "Tu tires une salve de roquettes devant toi.",
+     "when": "Sur l'ennemi quand il s'approche de tes tourelles.",
+     "short": "Roquettes sur l'ennemi."
+    },
+    "E": {
+     "simple": "Une grenade qui ralentit, et <b>étourdit</b> les ennemis au centre.",
+     "when": "Pour arrêter un ennemi qui fonce sur toi ou sur tes tourelles.",
+     "short": "Grenade : étourdit au centre."
+    },
+    "R": {
+     "simple": "Ton prochain sort est amélioré : une grosse tourelle, une énorme salve de roquettes, ou plusieurs grenades qui rebondissent.",
+     "when": "<kbd>R</kbd> + <kbd>Z</kbd> pour faire beaucoup de dégâts. <kbd>R</kbd> + <kbd>E</kbd> pour étourdir plusieurs ennemis. <kbd>R</kbd> + <kbd>A</kbd> pour défendre une zone.",
+     "short": "Améliore ton prochain sort."
+    }
+   },
+   "order": "AZEZZRZAZARAAEEREE",
+   "orderText": "<kbd>A</kbd> au niveau 1, puis <kbd>Z</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Pose tes tourelles près de la vague : elles tapent l'ennemi s'il s'approche."
+   },
+   "combo": "<kbd>A</kbd> (tourelles) → <kbd>E</kbd> (étourdi) → <kbd>Z</kbd>. Au niveau 6 : <kbd>R</kbd> + <kbd>Z</kbd> ou <kbd>R</kbd> + <kbd>E</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6653,
+     3116,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Tourment de Liandry</b>, <b>Sceptre de Rylai</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Comète arcanique ou Invocation : Aery : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Heimerdinger est fragile et sans saut, mais ses tourelles le protègent.",
+    "avoid": [
+     "Reste près de tes tourelles.",
+     "Balise dans la rivière vers 2:45."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour étourdir le poursuivant, et recule près de tes tourelles.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Pose tes tourelles avant le combat, à l'endroit où il aura lieu (par exemple au Dragon). Puis <kbd>R</kbd> + <kbd>E</kbd> sur les ennemis groupés."
+   }
+  },
+  "support": {
+   "intro": "Heimerdinger est un petit génie inventeur. En support, il pose ses tourelles dans les buissons de la ligne et rend la vie très difficile aux ennemis.",
+   "spells": {
+    "P": {
+     "simple": "Tu cours plus vite près de tes tourelles et des tours alliées.",
+     "when": "Automatique.",
+     "short": "Auto : vitesse près des tourelles."
+    },
+    "A": {
+     "simple": "Tu poses une petite <b>tourelle</b> qui tire toute seule sur les ennemis. Tu peux en avoir 3.",
+     "when": "Pose-les près de la vague de sbires, là où tu te bats. Elles défendent aussi ta ligne.",
+     "short": "Pose des tourelles."
+    },
+    "Z": {
+     "simple": "Tu tires une salve de roquettes devant toi.",
+     "when": "Sur l'ennemi quand il s'approche de tes tourelles.",
+     "short": "Roquettes sur l'ennemi."
+    },
+    "E": {
+     "simple": "Une grenade qui ralentit, et <b>étourdit</b> les ennemis au centre.",
+     "when": "Pour arrêter un ennemi qui fonce sur toi ou sur tes tourelles.",
+     "short": "Grenade : étourdit au centre."
+    },
+    "R": {
+     "simple": "Ton prochain sort est amélioré : une grosse tourelle, une énorme salve de roquettes, ou plusieurs grenades qui rebondissent.",
+     "when": "<kbd>R</kbd> + <kbd>Z</kbd> pour faire beaucoup de dégâts. <kbd>R</kbd> + <kbd>E</kbd> pour étourdir plusieurs ennemis. <kbd>R</kbd> + <kbd>A</kbd> pour défendre une zone.",
+     "short": "Améliore ton prochain sort."
+    }
+   },
+   "order": "AZEZZRZAZARAAEEREE",
+   "orderText": "<kbd>A</kbd> au niveau 1, puis <kbd>Z</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Pose tes tourelles dans les buissons de la ligne : les ennemis n'osent plus s'approcher."
+   },
+   "combo": "<kbd>A</kbd> (tourelles) → <kbd>E</kbd> sur l'ADC ennemi (étourdi) → <kbd>Z</kbd>. Ton ADC tape.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6653,
+     3116,
+     3157
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3089,
+     3165
+    ],
+    "text": "Ton objet de support, puis des objets de <b>puissance</b> : <b>Tourment de Liandry</b>, <b>Sceptre de Rylai</b>."
+   },
+   "runes": "Comète arcanique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Heimerdinger est fragile. Ses tourelles font une zone sûre : reculez vers elles.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Pose une tourelle près de votre tour pour défendre."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur les poursuivants.",
+     "Reculez vers vos tourelles."
+    ],
+    "teamfight": "Pose tes tourelles au Dragon avant le combat. <kbd>R</kbd> + <kbd>E</kbd> sur les ennemis groupés."
+   }
+  },
+  "top": {
+   "intro": "Heimerdinger est un petit génie inventeur. Au top, ses tourelles gênent énormément les combattants au corps à corps.",
+   "spells": {
+    "P": {
+     "simple": "Tu cours plus vite près de tes tourelles et des tours alliées.",
+     "when": "Automatique.",
+     "short": "Auto : vitesse près des tourelles."
+    },
+    "A": {
+     "simple": "Tu poses une petite <b>tourelle</b> qui tire toute seule sur les ennemis. Tu peux en avoir 3.",
+     "when": "Pose-les près de la vague de sbires, là où tu te bats. Elles défendent aussi ta ligne.",
+     "short": "Pose des tourelles."
+    },
+    "Z": {
+     "simple": "Tu tires une salve de roquettes devant toi.",
+     "when": "Sur l'ennemi quand il s'approche de tes tourelles.",
+     "short": "Roquettes sur l'ennemi."
+    },
+    "E": {
+     "simple": "Une grenade qui ralentit, et <b>étourdit</b> les ennemis au centre.",
+     "when": "Pour arrêter un ennemi qui fonce sur toi ou sur tes tourelles.",
+     "short": "Grenade : étourdit au centre."
+    },
+    "R": {
+     "simple": "Ton prochain sort est amélioré : une grosse tourelle, une énorme salve de roquettes, ou plusieurs grenades qui rebondissent.",
+     "when": "<kbd>R</kbd> + <kbd>Z</kbd> pour faire beaucoup de dégâts. <kbd>R</kbd> + <kbd>E</kbd> pour étourdir plusieurs ennemis. <kbd>R</kbd> + <kbd>A</kbd> pour défendre une zone.",
+     "short": "Améliore ton prochain sort."
+    }
+   },
+   "order": "AZEZZRZAZARAAEEREE",
+   "orderText": "<kbd>A</kbd> au niveau 1, puis <kbd>Z</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Pose tes tourelles près de la vague : un combattant ennemi n'ose pas s'approcher."
+   },
+   "combo": "<kbd>A</kbd> (tourelles) → <kbd>E</kbd> (étourdi) → <kbd>Z</kbd>. Au niveau 6 : <kbd>R</kbd> + <kbd>Z</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6653,
+     3116,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Tourment de Liandry</b>, <b>Sceptre de Rylai</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Comète arcanique ou Invocation : Aery : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Heimerdinger est fragile. Ses tourelles l'aident, mais pas contre 2 ennemis.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Reste près de tes tourelles."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour étourdir, recule vers ta tour.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Pose tes tourelles avant le combat, puis <kbd>R</kbd> + <kbd>E</kbd> sur les ennemis groupés."
+   }
+  }
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "id": "Seraphine",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Seraphine, la chanteuse rêveuse",
+ "roles": {
+  "support": {
+   "intro": "Seraphine est une chanteuse. Son <b>3e sort</b> est toujours joué deux fois (écho). Elle soigne et protège ses alliés, et son ultime <b>charme</b> les ennemis.",
+   "spells": {
+    "P": {
+     "simple": "Ton 3e sort est répété (écho). Tes alliés autour te donnent des notes qui renforcent tes attaques.",
+     "when": "Compte tes sorts : le 3e est doublé.",
+     "short": "3e sort = doublé."
+    },
+    "A": {
+     "simple": "Une note qui explose et fait plus de dégâts aux ennemis blessés.",
+     "when": "Sur l'ennemi.",
+     "short": "Note qui explose."
+    },
+    "Z": {
+     "simple": "Un bouclier et de la vitesse pour toi et tes alliés autour (et un soin si ton sort est doublé).",
+     "when": "Pour protéger ton équipe.",
+     "short": "Bouclier + vitesse."
+    },
+    "E": {
+     "simple": "Une onde qui ralentit (ou <b>immobilise</b> si l'ennemi est déjà ralenti).",
+     "when": "Sur l'ennemi.",
+     "short": "Ralentit / immobilise."
+    },
+    "R": {
+     "simple": "Une grande onde qui <b>charme</b> les ennemis. Elle va plus loin si elle traverse un champion.",
+     "when": "Sur plusieurs ennemis.",
+     "short": "Charme en ligne."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ADC ennemi avec <kbd>A</kbd>."
+   },
+   "combo": "<kbd>E</kbd> → <kbd>A</kbd> → <kbd>E</kbd> (écho : immobilisé).",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6617,
+     6616,
+     3107
+    ],
+    "boots": [
+     3158
+    ],
+    "extra": [
+     3222,
+     6620
+    ],
+    "text": "Des objets de <b>soin</b> : <b>Pierre-lune</b>, <b>Bâton des flots</b>, <b>Rédemption</b>."
+   },
+   "runes": "Invocation : Aery ou Comète arcanique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Seraphine est fragile.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste derrière ton ADC."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour courir plus vite.",
+     "<kbd>E</kbd> pour ralentir."
+    ],
+    "teamfight": "Reste derrière. <kbd>R</kbd> sur plusieurs ennemis, <kbd>Z</kbd> pour protéger."
+   }
+  },
+  "adc": {
+   "intro": "Seraphine est une chanteuse. En bas, elle joue comme une mage : elle tue les vagues et tape de loin, avec un support à ses côtés.",
+   "spells": {
+    "P": {
+     "simple": "Ton 3e sort est répété (écho). Tes alliés autour te donnent des notes qui renforcent tes attaques.",
+     "when": "Compte tes sorts : le 3e est doublé.",
+     "short": "3e sort = doublé."
+    },
+    "A": {
+     "simple": "Une note qui explose et fait plus de dégâts aux ennemis blessés.",
+     "when": "Sur l'ennemi.",
+     "short": "Note qui explose."
+    },
+    "Z": {
+     "simple": "Un bouclier et de la vitesse pour toi et tes alliés autour (et un soin si ton sort est doublé).",
+     "when": "Pour protéger ton équipe.",
+     "short": "Bouclier + vitesse."
+    },
+    "E": {
+     "simple": "Une onde qui ralentit (ou <b>immobilise</b> si l'ennemi est déjà ralenti).",
+     "when": "Sur l'ennemi.",
+     "short": "Ralentit / immobilise."
+    },
+    "R": {
+     "simple": "Une grande onde qui <b>charme</b> les ennemis. Elle va plus loin si elle traverse un champion.",
+     "when": "Sur plusieurs ennemis.",
+     "short": "Charme en ligne."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerHeal"
+   ],
+   "planNotes": {
+    "1": "Tue les sbires et tape l'ennemi avec <kbd>A</kbd>."
+   },
+   "combo": "<kbd>E</kbd> → <kbd>A</kbd> → <kbd>E</kbd> (écho : immobilisé).",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6655,
+     6653,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Écho de Luden</b>, <b>Tourment de Liandry</b>."
+   },
+   "runes": "Comète arcanique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Seraphine est fragile.",
+    "avoid": [
+     "Reste derrière ton support.",
+     "Ne t'avance pas seule."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour courir.",
+     "<kbd>E</kbd> pour ralentir."
+    ],
+    "teamfight": "Reste derrière. <kbd>R</kbd> sur plusieurs ennemis."
+   }
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "Yuumi",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Yuumi, la chatte magique",
+ "roles": {
+  "support": {
+   "intro": "Yuumi est une chatte magique qui <b>s'accroche</b> à un allié. Accrochée, elle est <b>intouchable</b> (seules les tours peuvent la viser), soigne son allié et lui donne un bouclier. Son ultime envoie 5 vagues qui blessent et soignent.",
+   "spells": {
+    "P": {
+     "simple": "Régulièrement, ton attaque ou ton sort sur un champion te soigne et soigne ton allié. Tu crées un lien avec ton meilleur ami au fil de la partie.",
+     "when": "Reste avec le même allié.",
+     "short": "Soin régulier."
+    },
+    "A": {
+     "simple": "Un projectile que tu peux diriger avec la souris : dégâts et ralenti (plus fort s'il a volé longtemps).",
+     "when": "Sur l'ADC ennemi.",
+     "short": "Projectile dirigé."
+    },
+    "Z": {
+     "simple": "Tu sautes sur un allié et t'accroches : <b>intouchable</b>. Rappuie pour descendre.",
+     "when": "Sur ton ADC tout le temps.",
+     "short": "S'accroche."
+    },
+    "E": {
+     "simple": "Un bouclier, et ton allié court et tape plus vite.",
+     "when": "Quand ton allié échange ou est attaqué.",
+     "short": "Bouclier + vitesse."
+    },
+    "R": {
+     "simple": "5 vagues qui blessent les ennemis et soignent les alliés. La 3e touche immobilise.",
+     "when": "En combat.",
+     "short": "5 vagues."
+    }
+   },
+   "order": "EAZEEREAEARAAZZRZZ",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Yuumi est simple, mais elle dépend de son allié.",
+   "planNotes": {
+    "1": "Reste accrochée à ton ADC. Descends seulement pour ramasser de la mana ou prendre une âme."
+   },
+   "combo": "Accrochée à ton ADC : <kbd>E</kbd> → <kbd>A</kbd> → <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6617,
+     6616,
+     3107
+    ],
+    "boots": [
+     3158
+    ],
+    "extra": [
+     3222,
+     6620
+    ],
+    "text": "Des objets qui rendent tes <b>soins</b> plus forts : <b>Pierre-lune</b>, <b>Bâton des flots</b>."
+   },
+   "runes": "Invocation : Aery (arbre Sorcellerie).",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Yuumi ne peut pas sauver son ADC seule : elle ne fait que l'aider.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste accrochée."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur ton ADC pour qu'il coure plus vite.",
+     "<kbd>A</kbd> pour ralentir le poursuivant."
+    ],
+    "teamfight": "Accroche-toi au plus fort de ton équipe, bouclier et soins."
+   }
+  }
+ }
+}

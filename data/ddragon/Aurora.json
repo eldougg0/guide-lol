@@ -1,0 +1,56 @@
+{
+ "id": "Aurora",
+ "key": "893",
+ "name": "Aurora",
+ "title": "Sorcière d'entre les mondes",
+ "tags": [
+  "Mage",
+  "Assassin"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Aurora_0.jpg",
+ "loading": "img/loading/Aurora_0.jpg",
+ "passive": {
+  "name": "Abjuration spirituelle",
+  "desc": "Aurora exorcise les esprits des ennemis qu'elle blesse avec ses compétences et ses attaques. Les esprits exorcisés la suivent et la soignent.",
+  "img": "img/passive/AuroraPassive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "AuroraQ",
+   "name": "Maléfice",
+   "desc": "Aurora envoie un projectile qui maudit les ennemis touchés. Elle peut ensuite relancer la compétence pour attirer les maléfices actifs vers elle, ce qui blesse les ennemis touchés au passage.",
+   "cooldown": "9/8.5/8/7.5/7",
+   "cost": "60",
+   "img": "img/spell/AuroraQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "AuroraW",
+   "name": "Derrière le voile",
+   "desc": "Aurora bondit dans la direction de son choix, entre dans le royaume spirituel en retombant, devient invisible et gagne de la vitesse de déplacement pendant un bref instant.",
+   "cooldown": "22/21/20/19/18",
+   "cost": "80",
+   "img": "img/spell/AuroraW.png"
+  },
+  {
+   "key": "E",
+   "id": "AuroraE",
+   "name": "Sortilège",
+   "desc": "Aurora fait converger les royaumes, envoyant une boule de magie spirituelle qui inflige des dégâts magiques aux ennemis touchés et les ralentit. Après quoi, Aurora bondit en arrière pour se mettre à l'abri.",
+   "cooldown": "15/14/13/12/11",
+   "cost": "80",
+   "img": "img/spell/AuroraE.png"
+  },
+  {
+   "key": "R",
+   "id": "AuroraR",
+   "name": "Entre les mondes",
+   "desc": "Aurora bondit dans la direction de son choix, ce qui libère une onde de choc qui blesse et ralentit tous les ennemis touchés. Elle crée ensuite une zone qui ralentit les ennemis à l'intérieur et permet à Aurora de se téléporter d'un bord à l'autre de la zone.",
+   "cooldown": "140/120/100",
+   "cost": "100",
+   "img": "img/spell/AuroraR.png"
+  }
+ ]
+}

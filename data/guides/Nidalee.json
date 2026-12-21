@@ -1,0 +1,84 @@
+{
+ "id": "Nidalee",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Nidalee, la chasseresse bestiale",
+ "roles": {
+  "jungle": {
+   "intro": "Nidalee est une chasseresse qui se transforme en <b>couguar</b> avec <kbd>R</kbd> (dès le niveau 1). Humaine, elle lance des javelots de très loin et se soigne. Couguar, elle bondit et griffe.",
+   "spells": {
+    "P": {
+     "simple": "Tes sorts humains marquent les ennemis (« chassés »). En couguar, tes sorts sont plus forts sur eux et ton bond va plus loin.",
+     "when": "Touche avec un javelot, puis transforme-toi et bondis.",
+     "short": "Marque, puis bondis."
+    },
+    "A": {
+     "simple": "Humaine : un javelot en ligne, plus fort s'il va loin. Couguar : un coup de griffe plus fort sur les ennemis blessés.",
+     "when": "Javelot de loin, puis griffes pour finir.",
+     "short": "Javelot / griffes."
+    },
+    "Z": {
+     "simple": "Humaine : un piège caché. Couguar : un bond en avant (plus loin sur une cible marquée).",
+     "when": "Le bond pour aller sur l'ennemi ou passer un mur.",
+     "short": "Piège / bond."
+    },
+    "E": {
+     "simple": "Humaine : un soin sur un allié (ou toi). Couguar : un coup de griffe en éventail.",
+     "when": "Le soin entre les camps. Les griffes sur les camps de plusieurs monstres.",
+     "short": "Soin / griffes en éventail."
+    },
+    "R": {
+     "simple": "Tu changes de forme (humaine ↔ couguar). Disponible dès le niveau 1.",
+     "when": "Javelot en humaine, puis couguar pour finir.",
+     "short": "Change de forme."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "Ton <kbd>R</kbd> (changer de forme) est disponible dès le niveau 1, sans point. Il monte aux niveaux 6, 11 et 16. Monte <kbd>A</kbd> en premier, puis <kbd>E</kbd>, puis <kbd>Z</kbd>.",
+   "hero": "Attention : Nidalee est une championne difficile, avec 2 formes et 6 sorts.",
+   "mapNotes": {
+    "1": "Humaine : <kbd>A</kbd> et <kbd>Z</kbd>, puis <kbd>R</kbd> et griffes.",
+    "3": "Couguar : <kbd>E</kbd> sur le groupe.",
+    "7": "Javelot, puis bondis."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : humaine <kbd>A</kbd>, puis couguar <kbd>Z</kbd>, <kbd>E</kbd>, <kbd>A</kbd>. Soigne-toi en humaine entre les camps.",
+    "4": "Nidalee est forte au début : aide les lignes vite."
+   },
+   "combo": "Humaine : <kbd>A</kbd> (javelot, marque) → <kbd>R</kbd> (couguar) → <kbd>Z</kbd> (bond) → <kbd>E</kbd> → <kbd>A</kbd>.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3152,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Ceinture-roquette Hextech</b>, <b>Flamme-ombre</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Électrocution ou Moisson noire : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Nidalee est fragile, mais son bond permet de fuir par-dessus les murs.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "En fin de partie, reste avec ton équipe."
+    ],
+    "late": [
+     "Couguar : <kbd>Z</kbd> pour bondir loin ou par-dessus un mur.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe et lance des javelots de loin. Bondis seulement sur un ennemi presque mort."
+   }
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "Nami",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Nami, l'appel des marées",
+ "roles": {
+  "support": {
+   "intro": "Nami est une sirène. Elle <b>enferme</b> les ennemis dans une bulle, soigne ses alliés avec une vague qui rebondit, et son ultime envoie un <b>raz-de-marée</b> qui projette les ennemis en l'air.",
+   "spells": {
+    "P": {
+     "simple": "Tes sorts sur un allié le font courir plus vite.",
+     "when": "Automatique.",
+     "short": "Auto : alliés plus rapides."
+    },
+    "A": {
+     "simple": "Une bulle tombe sur une zone : les ennemis touchés sont <b>projetés en l'air</b> et étourdis un instant. Elle met du temps à tomber.",
+     "when": "Vise devant l'ennemi, ou sur un ennemi immobile.",
+     "short": "Bulle qui projette."
+    },
+    "Z": {
+     "simple": "Une vague qui <b>rebondit</b> entre alliés et ennemis : elle soigne les alliés et blesse les ennemis.",
+     "when": "Sur l'ADC ennemi à côté de ton ADC : elle blesse puis soigne.",
+     "short": "Vague : soigne et blesse."
+    },
+    "E": {
+     "simple": "Tu renforces un allié : ses prochaines attaques ralentissent et font plus mal.",
+     "when": "Sur ton ADC quand il échange.",
+     "short": "Attaques qui ralentissent."
+    },
+    "R": {
+     "simple": "Un grand raz-de-marée en ligne qui <b>projette</b> les ennemis en l'air et les ralentit.",
+     "when": "Sur plusieurs ennemis, ou sur un ennemi qui fonce sur ton ADC.",
+     "short": "Raz-de-marée."
+    }
+   },
+   "order": "ZEAZZRZEZEREEAARAA",
+   "orderText": "<kbd>Z</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>A</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Nami est une support simple et très utile.",
+   "planNotes": {
+    "1": "Tape l'ADC ennemi avec <kbd>Z</kbd> : la vague rebondit sur ton ADC et le soigne."
+   },
+   "combo": "<kbd>E</kbd> sur ton ADC → <kbd>Z</kbd> (rebondit) → <kbd>A</kbd> sur l'ennemi ralenti.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6617,
+     6616,
+     3107
+    ],
+    "boots": [
+     3158
+    ],
+    "extra": [
+     3222,
+     6620
+    ],
+    "text": "Des objets qui rendent tes <b>soins</b> plus forts : <b>Renouveau de pierre-lune</b>, <b>Bâton des flots</b>, <b>Rédemption</b>."
+   },
+   "runes": "Invocation : Aery (arbre Sorcellerie).",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Nami est fragile, mais sa bulle et son <kbd>R</kbd> arrêtent les poursuivants.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste derrière ton ADC."
+    ],
+    "late": [
+     "<kbd>A</kbd> sur le poursuivant.",
+     "<kbd>R</kbd> s'ils sont plusieurs."
+    ],
+    "teamfight": "Reste derrière. Soigne avec <kbd>Z</kbd>, <kbd>E</kbd> sur ton ADC, bulle sur l'ennemi qui fonce."
+   }
+  }
+ }
+}

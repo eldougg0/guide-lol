@@ -1,0 +1,84 @@
+{
+ "id": "RekSai",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Rek'Sai, la terreur du Néant",
+ "roles": {
+  "jungle": {
+   "intro": "Rek'Sai est un monstre du Néant qui <b>creuse sous terre</b>. Sous terre, elle sent les ennemis qui bougent et creuse des tunnels pour voyager vite. Elle sort du sol en <b>projetant</b> les ennemis en l'air.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques et sorts remplissent ta rage. Sous terre, ta rage te soigne.",
+     "when": "Sous terre pour te soigner.",
+     "short": "Rage + soin sous terre."
+    },
+    "A": {
+     "simple": "Hors du sol : tes 3 prochaines attaques frappent autour. Sous terre : un tir qui révèle.",
+     "when": "Sur les camps.",
+     "short": "Attaques en zone / tir."
+    },
+    "Z": {
+     "simple": "Tu entres sous terre ou tu en sors. En sortant, les ennemis au-dessus sont <b>projetés en l'air</b>.",
+     "when": "Sous l'ennemi pour le projeter.",
+     "short": "Creuse / sort + projette."
+    },
+    "E": {
+     "simple": "Hors du sol : une morsure. Sous terre : un tunnel pour voyager.",
+     "when": "Pour aller vite dans la jungle.",
+     "short": "Morsure / tunnel."
+    },
+    "R": {
+     "simple": "Tu fonces sur un ennemi blessé pour l'achever.",
+     "when": "Sur un ennemi blessé.",
+     "short": "Achève."
+    }
+   },
+   "order": "AZEAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "mapNotes": {
+    "1": "<kbd>A</kbd> et attaques.",
+    "3": "<kbd>A</kbd> sur le groupe.",
+    "7": "Sous terre, puis sors sous le crabe."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>A</kbd>, attaques.",
+    "4": "En gank : creuse sous terre, puis sors sous l'ennemi."
+   },
+   "combo": "Sous terre → sors sous l'ennemi (projeté) → <kbd>A</kbd> → <kbd>E</kbd> → <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3071,
+     3053,
+     6333
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3742,
+     6694
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Couperet noir</b>, <b>Gage de Sterak</b>, <b>Danse de la mort</b>."
+   },
+   "runes": "Conquérant ou Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Rek'Sai voyage vite sous terre.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "En fin de partie, reste avec ton équipe."
+    ],
+    "late": [
+     "Tunnel loin des ennemis.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Sors sous plusieurs ennemis pour les projeter."
+   }
+  }
+ }
+}

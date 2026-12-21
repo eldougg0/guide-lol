@@ -1,0 +1,78 @@
+{
+ "id": "Yorick",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Yorick, le berger des âmes",
+ "roles": {
+  "top": {
+   "intro": "Yorick est un fossoyeur qui invoque des <b>goules</b> et une grande <b>Vierge de la brume</b>. Il pousse les lignes tout seul avec son armée et détruit les tours.",
+   "spells": {
+    "P": {
+     "simple": "Tu invoques des <b>goules</b> qui attaquent les ennemis proches (jusqu'à 4).",
+     "when": "Garde tes goules autour de toi : elles font beaucoup de dégâts aux tours.",
+     "short": "Goules."
+    },
+    "A": {
+     "simple": "Ta prochaine attaque fait plus de dégâts et te soigne. Sur un champion ou un grand sbire, elle laisse une <b>tombe</b>. Après plusieurs tombes, relance pour réveiller des goules.",
+     "when": "Sur les sbires pour poser des tombes, puis relance pour appeler tes goules.",
+     "short": "Attaque + soin + tombes."
+    },
+    "Z": {
+     "simple": "Un <b>mur circulaire</b> autour d'une zone : les ennemis dedans ne peuvent pas sortir tant qu'ils ne l'ont pas cassé.",
+     "when": "Pour enfermer un ennemi qui fuit, avec tes goules.",
+     "short": "Mur qui enferme."
+    },
+    "E": {
+     "simple": "Un globe de brume : dégâts, ralenti et marque. Tes goules sautent sur les ennemis marqués.",
+     "when": "Sur l'ennemi, puis tes goules l'attaquent.",
+     "short": "Globe qui marque."
+    },
+    "R": {
+     "simple": "Tu invoques la <b>Vierge de la brume</b>, une grande alliée qui attaque. Tes attaques contre sa cible font plus de dégâts. Relance : elle part pousser une ligne toute seule.",
+     "when": "En combat, ou envoie-la pousser une autre ligne.",
+     "short": "Vierge de la brume."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "7": "En fin de partie, pousse ta ligne du haut avec tes goules."
+   },
+   "combo": "<kbd>E</kbd> → <kbd>Z</kbd> (mur) → <kbd>A</kbd>.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3078,
+     3071,
+     3053
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3742,
+     6333
+    ],
+    "text": "<b>Force de la trinité</b>, puis <b>Couperet noir</b>."
+   },
+   "runes": "Conquérant ou Poigne de l'immortel : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Yorick est lent.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour bloquer les poursuivants.",
+     "Flash si besoin."
+    ],
+    "teamfight": "Pousse une ligne loin du combat."
+   }
+  }
+ }
+}

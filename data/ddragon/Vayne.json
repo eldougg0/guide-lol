@@ -1,0 +1,56 @@
+{
+ "id": "Vayne",
+ "key": "67",
+ "name": "Vayne",
+ "title": "Chasseresse nocturne",
+ "tags": [
+  "Marksman",
+  "Assassin"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Vayne_0.jpg",
+ "loading": "img/loading/Vayne_0.jpg",
+ "passive": {
+  "name": "Chasseresse nocturne",
+  "desc": "Vayne traque sans relâche les êtres malfaisants, gagnant de la vitesse de déplacement vers les champions ennemis proches.",
+  "img": "img/passive/Vayne_NightHunter.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "VayneTumble",
+   "name": "Roulade",
+   "desc": "Vayne fait une roulade et se positionne pour mieux viser. Sa prochaine attaque inflige des dégâts supplémentaires.",
+   "cooldown": "6/5/4/3/2",
+   "cost": "30",
+   "img": "img/spell/VayneTumble.png"
+  },
+  {
+   "key": "Z",
+   "id": "VayneSilveredBolts",
+   "name": "Carreaux d'argent",
+   "desc": "Vayne trempe ses carreaux dans de l'argent, un métal nocif pour les êtres maléfiques. La troisième attaque ou compétence consécutive contre une même cible inflige un pourcentage des PV max de la cible sous forme de dégâts bruts supplémentaires.",
+   "cooldown": "0",
+   "cost": "0",
+   "img": "img/spell/VayneSilveredBolts.png"
+  },
+  {
+   "key": "E",
+   "id": "VayneCondemn",
+   "name": "Condamnation",
+   "desc": "Vayne prend l'arbalète qu'elle porte sur le dos et tire un carreau gigantesque sur sa cible, lui infligeant des dégâts et la projetant en arrière. Si la cible percute le décor, elle est empalée, ce qui lui inflige des dégâts supplémentaires et l'étourdit.",
+   "cooldown": "20/18/16/14/12",
+   "cost": "90",
+   "img": "img/spell/VayneCondemn.png"
+  },
+  {
+   "key": "R",
+   "id": "VayneInquisition",
+   "name": "Combat ultime",
+   "desc": "Vayne se prépare à un combat épique ; ses dégâts d'attaque augmentent, elle devient invisible pendant Roulade, le délai de récupération de Roulade est réduit et le bonus de vitesse de Chasseresse nocturne est augmenté.",
+   "cooldown": "100/85/70",
+   "cost": "80",
+   "img": "img/spell/VayneInquisition.png"
+  }
+ ]
+}

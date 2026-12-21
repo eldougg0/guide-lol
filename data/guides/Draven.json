@@ -1,0 +1,79 @@
+{
+ "id": "Draven",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Draven, le glorieux exécuteur",
+ "roles": {
+  "adc": {
+   "intro": "Draven est un bourreau-showman qui lance des <b>haches tournoyantes</b>. Quand il en lance une, elle rebondit : il faut aller la <b>rattraper</b> pour garder ses gros dégâts. Il gagne aussi beaucoup d'or en tuant.",
+   "spells": {
+    "P": {
+     "simple": "Tu gagnes de l'« adoration » en rattrapant tes haches et en tuant des sbires. Quand tu tues un champion, tu touches un bonus d'or selon ton adoration. Si tu meurs, tu en perds la moitié.",
+     "when": "Ne meurs pas : ton bonus d'or fond. Rattrape tes haches pour le faire grandir.",
+     "short": "Rattrape les haches = bonus d'or."
+    },
+    "A": {
+     "simple": "Ta prochaine attaque fait plus de dégâts, et la hache rebondit en l'air. Si tu la <b>rattrapes</b> (le cercle au sol), tu gardes le bonus pour la suite. Tu peux en avoir deux.",
+     "when": "Tout le temps : attaque, puis marche dans le cercle où la hache va tomber. Ne va pas la chercher sous la tour ennemie !",
+     "short": "Attaque, puis rattrape la hache."
+    },
+    "Z": {
+     "simple": "Tu cours et tapes plus vite. Rattraper une hache recharge ce sort.",
+     "when": "Pour aller rattraper une hache, ou pour poursuivre et fuir.",
+     "short": "Cours plus vite."
+    },
+    "E": {
+     "simple": "Tu lances tes haches en ligne droite : les ennemis sont repoussés sur le côté et ralentis.",
+     "when": "Sur un ennemi qui fonce vers toi, ou qui s'enfuit.",
+     "short": "Repousse et ralentit."
+    },
+    "R": {
+     "simple": "Deux grandes haches traversent toute la carte, font des dégâts, puis reviennent vers toi.",
+     "when": "Pour achever un ennemi qui fuit, même très loin. Relance-le pour les faire revenir plus tôt.",
+     "short": "Haches à travers la carte."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Draven demande de l'entraînement pour rattraper ses haches. Il fait très mal quand on le maîtrise.",
+   "planNotes": {
+    "1": "Entraîne-toi à rattraper tes haches sur les sbires. Garde-en une en l'air en permanence.",
+    "2": "Draven est très fort au niveau 2 : si ton support attaque, suis-le."
+   },
+   "combo": "<kbd>A</kbd> → attaque → rattrape la hache → <kbd>Z</kbd> pour courir après lui → <kbd>E</kbd> s'il fuit → <kbd>R</kbd> pour achever.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3072,
+     3031,
+     3036
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3026,
+     3033
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Soif-de-sang</b> (soin et bouclier), <b>Lame d'infini</b>, <b>Salutations de Dominik</b>."
+   },
+   "runes": "Conquérant ou Attaque soutenue : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Draven est fragile et n'a pas de saut. En plus, aller chercher ses haches le met souvent en danger.",
+    "avoid": [
+     "Ne va jamais chercher une hache sous la tour ennemie ou au milieu des ennemis.",
+     "Reste derrière ton support."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour repousser celui qui te fonce dessus, puis <kbd>Z</kbd> pour fuir.",
+     "Flash et Soins si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe et tape le plus proche. Laisse tomber une hache si elle tombe au mauvais endroit."
+   }
+  }
+ }
+}

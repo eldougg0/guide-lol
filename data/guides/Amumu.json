@@ -1,0 +1,156 @@
+{
+ "id": "Amumu",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Amumu, la momie triste",
+ "roles": {
+  "jungle": {
+   "intro": "Amumu est une petite momie triste et très solide. Il s'accroche aux ennemis avec ses bandages et étourdit tout le monde autour de lui avec son ultime. Un des meilleurs junglers pour débuter.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques maudissent les ennemis : ils prennent plus de dégâts magiques.",
+     "when": "Automatique : tape une fois l'ennemi avant que ton équipe lance ses sorts.",
+     "short": "Auto : ennemis maudits = + de dégâts."
+    },
+    "A": {
+     "simple": "Tu lances un bandage en ligne droite. Si tu touches, tu fonces jusqu'à l'ennemi et tu l'<b>étourdis</b>. Deux charges.",
+     "when": "Pour attraper un ennemi pendant un gank (les sbires bloquent). Sur les camps, pour te déplacer plus vite d'un monstre à l'autre.",
+     "short": "Bandage : fonce et étourdis."
+    },
+    "Z": {
+     "simple": "Tu pleures : tous les ennemis autour de toi prennent des dégâts en continu. Rappuie pour arrêter (ça consomme de la mana).",
+     "when": "Allume-le sur <b>chaque camp</b>, et éteins-le quand le camp est mort.",
+     "short": "Allume sur chaque camp, éteins après."
+    },
+    "E": {
+     "simple": "Tu frappes autour de toi. Passif : tu prends moins de dégâts des attaques, et le sort se recharge plus vite quand on te tape.",
+     "when": "Sur les camps dès qu'il est rechargé, et en combat au milieu des ennemis.",
+     "short": "Frappe autour, souvent."
+    },
+    "R": {
+     "simple": "Tu t'entoures de bandages : tous les ennemis autour de toi sont <b>immobilisés</b> et ne peuvent plus attaquer.",
+     "when": "Quand <b>plusieurs ennemis</b> sont autour de toi (Flash + <kbd>R</kbd> marche très bien). Ton équipe doit être prête à suivre.",
+     "short": "Plusieurs ennemis autour : R."
+    }
+   },
+   "order": "ZEAEEREZEZRZZAARAA",
+   "orderText": "<kbd>Z</kbd> au niveau 1, puis <kbd>E</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>A</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Amumu est un des junglers les plus simples.",
+   "mapNotes": {
+    "1": "Allume ton <kbd>Z</kbd> et tape avec <kbd>E</kbd> dès qu'il est rechargé.",
+    "3": "Mets-toi au milieu des oiseaux : ton <kbd>Z</kbd> et ton <kbd>E</kbd> les touchent tous.",
+    "7": "Éteins ton <kbd>Z</kbd> après le crabe pour garder ta mana."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>Z</kbd> allumé, <kbd>E</kbd> dès qu'il est prêt. Éteins <kbd>Z</kbd> entre les camps.",
+    "6": "Amumu est un des meilleurs pour les combats à 5 : son <kbd>R</kbd> peut gagner la partie."
+   },
+   "combo": "Arrive par un buisson, <kbd>A</kbd> (bandage) sur l'ennemi, <kbd>Z</kbd> allumé, <kbd>E</kbd>. Dès le niveau 6 : <kbd>A</kbd> puis <kbd>R</kbd> quand tu es arrivé sur lui.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     6653,
+     3068,
+     6665
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3075,
+     4401
+    ],
+    "text": "Des objets de <b>tank</b> qui font aussi des dégâts : <b>Tourment de Liandry</b>, <b>Égide solaire</b> (brûle autour de toi), puis <b>Jak'Sho</b>."
+   },
+   "runes": "Répercussion (arbre Volonté) ou Conquérant : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Amumu est solide mais fait peu de dégâts seul. Son rôle : <b>attraper</b> les ennemis pour son équipe, pas les tuer tout seul.",
+    "avoid": [
+     "Ne lance pas ton <kbd>R</kbd> si ton équipe n'est pas à côté.",
+     "En fin de partie, reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>A</kbd> (bandage) sur un monstre ou un sbire loin des ennemis pour t'enfuir.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Attends que ton équipe soit prête. Puis Flash + <kbd>R</kbd> au milieu de plusieurs ennemis, et laisse ton équipe faire les dégâts."
+   }
+  },
+  "support": {
+   "intro": "Amumu est une petite momie solide qui s'accroche aux ennemis avec ses bandages et étourdit tout le monde autour de lui avec son ultime.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques maudissent les ennemis : ils prennent plus de dégâts magiques.",
+     "when": "Automatique : tape une fois l'ennemi avant que ton équipe lance ses sorts.",
+     "short": "Auto : ennemis maudits = + de dégâts."
+    },
+    "A": {
+     "simple": "Tu lances un bandage en ligne droite. Si tu touches, tu fonces jusqu'à l'ennemi et tu l'<b>étourdis</b>. Deux charges.",
+     "when": "Pour attraper un ennemi pendant un gank (les sbires bloquent). Sur les camps, pour te déplacer plus vite d'un monstre à l'autre.",
+     "short": "Bandage : fonce et étourdis."
+    },
+    "Z": {
+     "simple": "Tu pleures : les ennemis autour de toi prennent des dégâts en continu. Rappuie pour arrêter (ça consomme de la mana).",
+     "when": "Seulement pendant un combat contre les champions. Éteins-le ensuite, sinon tu tues les sbires de ton ADC.",
+     "short": "Seulement en combat. Éteins après."
+    },
+    "E": {
+     "simple": "Tu frappes autour de toi. Passif : tu prends moins de dégâts des attaques, et le sort se recharge plus vite quand on te tape.",
+     "when": "Sur les camps dès qu'il est rechargé, et en combat au milieu des ennemis.",
+     "short": "Frappe autour, souvent."
+    },
+    "R": {
+     "simple": "Tu t'entoures de bandages : tous les ennemis autour de toi sont <b>immobilisés</b> et ne peuvent plus attaquer.",
+     "when": "Quand <b>plusieurs ennemis</b> sont autour de toi (Flash + <kbd>R</kbd> marche très bien). Ton équipe doit être prête à suivre.",
+     "short": "Plusieurs ennemis autour : R."
+    }
+   },
+   "order": "AEZEEREAEARAAZZRZZ",
+   "orderText": "<kbd>A</kbd> au niveau 1, puis <kbd>E</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Ne laisse pas ton <kbd>Z</kbd> allumé dans la ligne : tu tuerais les sbires de ton ADC.",
+    "2": "Au niveau 2, si ton <kbd>A</kbd> touche l'ADC ennemi, ton ADC peut le tuer."
+   },
+   "combo": "<kbd>A</kbd> (bandage) sur l'ADC ennemi → <kbd>E</kbd> → <kbd>Z</kbd> le temps du combat. Au niveau 6 : <kbd>A</kbd> puis <kbd>R</kbd> si les deux ennemis sont proches.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     3190,
+     6665,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3109,
+     3050
+    ],
+    "text": "Ton objet de support, puis des objets de <b>tank</b> : <b>Médaillon de l'Iron Solari</b>, <b>Jak'Sho</b>, <b>Cotte épineuse</b>."
+   },
+   "runes": "Répercussion (arbre Volonté).",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Amumu est solide : quand ça tourne mal, c'est toi qui encaisses pendant que ton ADC s'enfuit.",
+    "avoid": [
+     "Ne lance pas ton bandage si ton ADC ne peut pas suivre.",
+     "Balise dans la rivière vers 2:15."
+    ],
+    "late": [
+     "<kbd>R</kbd> sur les ennemis qui poursuivent ton ADC : ils sont bloqués.",
+     "<kbd>A</kbd> sur un sbire ou un monstre loin des ennemis pour fuir."
+    ],
+    "teamfight": "Attends que ton équipe soit prête, puis Flash + <kbd>R</kbd> au milieu de plusieurs ennemis."
+   }
+  }
+ }
+}

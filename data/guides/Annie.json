@@ -1,0 +1,53 @@
+{
+ "id": "Annie",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Annie, l'enfant des ténèbres",
+ "roles": {
+  "mid": {
+   "intro": "Annie est une petite fille qui joue avec le feu… et qui invoque un ours en peluche géant, Tibbers. Elle est simple : des boules de feu, et un étourdissement tous les 4 sorts. Parfaite pour apprendre le mid.",
+   "hero": "Bonne nouvelle, Annie est une des championnes les plus simples du mid.",
+   "spells": {
+    "P": {"simple": "Tous les <b>4 sorts</b>, ton prochain sort <b>étourdit</b> les ennemis touchés. Un petit compteur sous ta barre de vie montre où tu en es (quand il brille, c'est prêt).", "when": "C'est ta meilleure arme. <b>Prépare-le avant un combat</b> : lance <kbd>A</kbd> sur des sbires ou <kbd>E</kbd> sur toi pour remplir le compteur, puis va attaquer avec l'étourdissement prêt.", "short": "4 sorts = le 5e étourdit. Prépare-le avant d'attaquer."},
+    "A": {"simple": "Tu lances une boule de feu sur une cible. Si elle tue la cible, tu récupères la mana et le sort se recharge plus vite.", "when": "Pour donner le <b>dernier coup</b> aux sbires (presque gratuit en mana). Et sur l'ennemi quand il s'approche. Il ne rate jamais.", "short": "Dernier coup sur les sbires, et sur l'ennemi."},
+    "Z": {"simple": "Tu craches du feu devant toi, en éventail. Ça touche tous les ennemis dans la zone.", "when": "Sur plusieurs ennemis ou une vague de sbires que tu veux pousser vite (avant de rentrer ou d'aller au Dragon).", "short": "En éventail : groupes et vagues de sbires."},
+    "E": {"simple": "Tu donnes un bouclier à toi ou à un allié. Ceux qui le tapent prennent des dégâts. Il fait aussi courir plus vite.", "when": "Quand l'ennemi t'attaque, ou pour protéger un allié. Aussi pour <b>remplir ton compteur</b> d'étourdissement sans gâcher ta mana sur l'ennemi.", "short": "Bouclier, et pour préparer l'étourdissement."},
+    "R": {"simple": "Tu invoques <b>Tibbers</b>, ton ours géant, sur une zone : gros dégâts au moment où il tombe, puis il tape les ennemis autour. Si ton étourdissement est prêt, tous les ennemis touchés sont étourdis.", "when": "Avec l'étourdissement prêt, sur <b>plusieurs ennemis groupés</b> (ou un seul ennemi pour le tuer au niveau 6). Ensuite, Tibbers attaque tout seul.", "short": "Étourdissement prêt + ennemis groupés."}
+   },
+   "summonersWhen": {
+    "SummonerDot": "Embrasement : sur un ennemi presque mort qui s'enfuit, ou au début de ton combo au niveau 6 pour être sûr de le tuer."
+   },
+   "order": "AZAEARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Donne le dernier coup aux sbires avec <kbd>A</kbd> : si le sort tue, tu récupères ta mana.",
+    "2": "Annie est très forte au niveau 2 avec l'étourdissement prêt : <kbd>A</kbd> + <kbd>Z</kbd> sur l'ennemi.",
+    "5": "Ton niveau 6 est énorme : étourdissement prêt + <kbd>R</kbd> (Tibbers) + <kbd>A</kbd> + <kbd>Z</kbd> tue souvent l'adversaire."
+   },
+   "combo": "Prépare l'étourdissement (compteur à 4) → <kbd>R</kbd> Tibbers sur l'ennemi (il est étourdi) → <kbd>Z</kbd> → <kbd>A</kbd> → Embrasement s'il fuit. Sans ultime : <kbd>A</kbd> étourdissant, puis <kbd>Z</kbd>.",
+   "build": {
+    "start": [1056, 2003],
+    "core": [6655, 4645, 3089],
+    "boots": [3020],
+    "extra": [3157, 3135],
+    "text": "Des objets de <b>puissance</b> (AP) pour faire plus mal avec tes sorts : l'<b>Écho de Luden</b> d'abord. Le <b>Sablier de Zhonya</b> est ton ami si les ennemis te sautent dessus : il te rend intouchable 2 secondes."
+   },
+   "runes": "Électrocution (arbre Domination), comme dans la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Annie est <b>fragile</b> et doit être assez près pour lancer ses sorts. Les assassins et les combattants qui foncent sur elle sont son pire danger. Ta meilleure défense : <b>l'étourdissement prêt</b>.",
+    "avoid": [
+     "Garde ton compteur d'étourdissement <b>prêt</b> quand tu ne sais pas où sont les ennemis : personne n'aime foncer sur une Annie qui brille.",
+     "Reste derrière tes alliés solides et derrière tes sbires.",
+     "Balise dans la rivière vers 2:45 : le jungler ennemi peut venir des deux côtés."
+    ],
+    "late": [
+     "Si quelqu'un fonce sur toi : <b>étourdis-le</b> (<kbd>A</kbd> avec le compteur prêt), puis recule.",
+     "<kbd>E</kbd> pour le bouclier et la vitesse, et Flash (<kbd>D</kbd>/<kbd>F</kbd>) si tu vas mourir.",
+     "Avec le <b>Sablier de Zhonya</b>, active-le quand tous les ennemis te tapent : tu es intouchable 2 secondes et tes alliés arrivent."
+    ],
+    "teamfight": "Reste derrière ton équipe, compteur prêt. Quand 2 ennemis ou plus sont groupés, Flash + <kbd>R</kbd> dessus (ou <kbd>R</kbd> seul s'ils sont à portée), puis <kbd>Z</kbd> et <kbd>A</kbd>."
+   }
+  }
+ }
+}

@@ -1,0 +1,228 @@
+{
+ "id": "Yasuo",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Yasuo, l'implacable",
+ "roles": {
+  "mid": {
+   "intro": "Yasuo est un épéiste du vent. Il fonce à travers les sbires, lance une <b>tornade</b> qui projette les ennemis en l'air, et son ultime le fait sauter sur les ennemis <b>projetés</b>. Il a un <b>mur de vent</b> qui bloque les projectiles.",
+   "spells": {
+    "P": {
+     "simple": "Tu as deux fois plus de coups critiques. En bougeant, tu remplis un bouclier qui te protège.",
+     "when": "Bouge pour remplir ton bouclier.",
+     "short": "Critiques + bouclier."
+    },
+    "A": {
+     "simple": "Un coup d'estoc. Au 3e coup réussi, tu lances une <b>tornade</b> qui projette.",
+     "when": "Sur les sbires pour charger, puis la tornade sur l'ennemi.",
+     "short": "3e coup = tornade."
+    },
+    "Z": {
+     "simple": "Un <b>mur de vent</b> qui bloque tous les projectiles.",
+     "when": "Contre un sort ou une flèche dangereuse.",
+     "short": "Bloque les projectiles."
+    },
+    "E": {
+     "simple": "Tu fonces à travers un ennemi. Pas deux fois de suite sur le même.",
+     "when": "Pour avancer à travers les sbires.",
+     "short": "Fonce à travers."
+    },
+    "R": {
+     "simple": "Tu sautes sur un ennemi projeté en l'air et le gardes en l'air.",
+     "when": "Après ta tornade ou un sort qui projette.",
+     "short": "Saute sur les projetés."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Yasuo est un champion difficile.",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerDot"
+   ],
+   "planNotes": {
+    "1": "Récolte avec <kbd>A</kbd>."
+   },
+   "combo": "<kbd>A</kbd> → <kbd>A</kbd> → <kbd>E</kbd> sur un sbire → <kbd>A</kbd> (tornade) → <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3032,
+     3031,
+     6675
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3053,
+     3026
+    ],
+    "text": "Des objets de <b>coups critiques</b> : <b>Flèches des Yun Tal</b>, <b>Lame d'infini</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Yasuo peut fuir à travers les sbires.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Garde <kbd>E</kbd> pour fuir."
+    ],
+    "late": [
+     "<kbd>E</kbd> à travers les sbires.",
+     "<kbd>Z</kbd> contre les projectiles."
+    ],
+    "teamfight": "Attends qu'un allié projette les ennemis, puis <kbd>R</kbd>."
+   }
+  },
+  "top": {
+   "intro": "Yasuo est un épéiste du vent. Au top, il tape l'ennemi avec sa tornade.",
+   "spells": {
+    "P": {
+     "simple": "Tu as deux fois plus de coups critiques. En bougeant, tu remplis un bouclier qui te protège.",
+     "when": "Bouge pour remplir ton bouclier.",
+     "short": "Critiques + bouclier."
+    },
+    "A": {
+     "simple": "Un coup d'estoc. Au 3e coup réussi, tu lances une <b>tornade</b> qui projette.",
+     "when": "Sur les sbires pour charger, puis la tornade sur l'ennemi.",
+     "short": "3e coup = tornade."
+    },
+    "Z": {
+     "simple": "Un <b>mur de vent</b> qui bloque tous les projectiles.",
+     "when": "Contre un sort ou une flèche dangereuse.",
+     "short": "Bloque les projectiles."
+    },
+    "E": {
+     "simple": "Tu fonces à travers un ennemi. Pas deux fois de suite sur le même.",
+     "when": "Pour avancer à travers les sbires.",
+     "short": "Fonce à travers."
+    },
+    "R": {
+     "simple": "Tu sautes sur un ennemi projeté en l'air et le gardes en l'air.",
+     "when": "Après ta tornade ou un sort qui projette.",
+     "short": "Saute sur les projetés."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Yasuo est un champion difficile.",
+   "planNotes": {
+    "1": "Récolte avec <kbd>A</kbd>."
+   },
+   "combo": "<kbd>A</kbd> → <kbd>A</kbd> → <kbd>E</kbd> → <kbd>A</kbd> (tornade) → <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3032,
+     3031,
+     6675
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3053,
+     3026
+    ],
+    "text": "Des objets de <b>coups critiques</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Yasuo peut fuir à travers les sbires.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin."
+    ],
+    "late": [
+     "<kbd>E</kbd> à travers les sbires.",
+     "<kbd>Z</kbd> contre les projectiles."
+    ],
+    "teamfight": "Attends qu'un allié projette les ennemis, puis <kbd>R</kbd>."
+   }
+  },
+  "adc": {
+   "intro": "Yasuo est un épéiste du vent. En bas, il joue avec un support qui projette les ennemis (Alistar, Rakan…).",
+   "spells": {
+    "P": {
+     "simple": "Tu as deux fois plus de coups critiques. En bougeant, tu remplis un bouclier qui te protège.",
+     "when": "Bouge pour remplir ton bouclier.",
+     "short": "Critiques + bouclier."
+    },
+    "A": {
+     "simple": "Un coup d'estoc. Au 3e coup réussi, tu lances une <b>tornade</b> qui projette.",
+     "when": "Sur les sbires pour charger, puis la tornade sur l'ennemi.",
+     "short": "3e coup = tornade."
+    },
+    "Z": {
+     "simple": "Un <b>mur de vent</b> qui bloque tous les projectiles.",
+     "when": "Contre un sort ou une flèche dangereuse.",
+     "short": "Bloque les projectiles."
+    },
+    "E": {
+     "simple": "Tu fonces à travers un ennemi. Pas deux fois de suite sur le même.",
+     "when": "Pour avancer à travers les sbires.",
+     "short": "Fonce à travers."
+    },
+    "R": {
+     "simple": "Tu sautes sur un ennemi projeté en l'air et le gardes en l'air.",
+     "when": "Après ta tornade ou un sort qui projette.",
+     "short": "Saute sur les projetés."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Yasuo est un champion difficile.",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerHeal"
+   ],
+   "planNotes": {
+    "1": "Récolte avec <kbd>A</kbd>."
+   },
+   "combo": "<kbd>A</kbd> → <kbd>A</kbd> → <kbd>E</kbd> → <kbd>A</kbd> (tornade) → <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3032,
+     3031,
+     6675
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3053,
+     3026
+    ],
+    "text": "Des objets de <b>coups critiques</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Yasuo peut fuir à travers les sbires.",
+    "avoid": [
+     "Reste près de ton support.",
+     "Garde <kbd>E</kbd>."
+    ],
+    "late": [
+     "<kbd>E</kbd> à travers les sbires.",
+     "<kbd>Z</kbd> contre les projectiles."
+    ],
+    "teamfight": "<kbd>R</kbd> quand ton support projette."
+   }
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "id": "MasterYi",
+ "key": "11",
+ "name": "Maître Yi",
+ "title": "Fine lame Wuju",
+ "tags": [
+  "Fighter",
+  "Assassin"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/MasterYi_0.jpg",
+ "loading": "img/loading/MasterYi_0.jpg",
+ "passive": {
+  "name": "Coup double",
+  "desc": "Après plusieurs attaques consécutives, Maître Yi frappe deux fois.",
+  "img": "img/passive/MasterYi_Passive1.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "AlphaStrike",
+   "name": "Assaut éclair",
+   "desc": "Maître Yi se téléporte sur le champ de bataille à la vitesse de l'éclair, infligeant des dégâts physiques à plusieurs unités sur son chemin tout en étant impossible à cibler. Assaut éclair peut infliger des coups critiques et inflige des dégâts physiques supplémentaires aux monstres. Les attaques de base réduisent le délai de récupération d'Assaut éclair.",
+   "cooldown": "20/19.5/19/18.5/18",
+   "cost": "50/55/60/65/70",
+   "img": "img/spell/AlphaStrike.png"
+  },
+  {
+   "key": "Z",
+   "id": "Meditate",
+   "name": "Méditation",
+   "desc": "Maître Yi médite, régénérant ses PV chaque seconde et subissant moins de dégâts un court moment. De plus, Maître Yi cumule des effets Coup double et met en pause la durée restante de Style Wuju et de Highlander pour chaque seconde de canalisation.",
+   "cooldown": "10",
+   "cost": "40",
+   "img": "img/spell/Meditate.png"
+  },
+  {
+   "key": "E",
+   "id": "WujuStyle",
+   "name": "Style Wuju",
+   "desc": "Permet aux attaques de base d'infliger des dégâts bruts supplémentaires.",
+   "cooldown": "14",
+   "cost": "0",
+   "img": "img/spell/WujuStyle.png"
+  },
+  {
+   "key": "R",
+   "id": "Highlander",
+   "name": "Highlander",
+   "desc": "Maître Yi se déplace avec une agilité sans pareille, ce qui augmente ses vitesses de déplacement et d'attaque et le rend temporairement insensible aux effets qui ralentissent. Pendant la durée de l'effet, tuer un champion ou effectuer une assistance prolonge la durée de Highlander. Passivement, tuer un champion ou effectuer une assistance réduit le délai de récupération des autres compétences.",
+   "cooldown": "85",
+   "cost": "100",
+   "img": "img/spell/Highlander.png"
+  }
+ ]
+}

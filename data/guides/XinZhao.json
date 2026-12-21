@@ -1,0 +1,85 @@
+{
+ "id": "XinZhao",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Xin Zhao, le sénéchal de Demacia",
+ "roles": {
+  "jungle": {
+   "intro": "Xin Zhao est un guerrier à la lance. Il <b>fonce</b> sur l'ennemi, le <b>projette en l'air</b> au 3e coup, et son ultime repousse tous les ennemis autour, sauf un : il ne prend plus les dégâts des ennemis loin de lui.",
+   "spells": {
+    "P": {
+     "simple": "Toutes les 3 attaques, dégâts en plus et soin.",
+     "when": "Tape sans t'arrêter.",
+     "short": "3e attaque soigne."
+    },
+    "A": {
+     "simple": "Tes 3 prochaines attaques sont plus fortes. La 3e <b>projette en l'air</b>.",
+     "when": "Juste après ton <kbd>E</kbd>, pour garder l'ennemi sur place.",
+     "short": "3 coups, le 3e projette."
+    },
+    "Z": {
+     "simple": "Un coup de taille puis un coup d'estoc en ligne : dégâts et ralenti.",
+     "when": "Sur l'ennemi qui s'éloigne.",
+     "short": "Lance qui ralentit."
+    },
+    "E": {
+     "simple": "Tu fonces sur un ennemi : dégâts autour, ralenti, et tu tapes plus vite.",
+     "when": "Pour aller sur l'ennemi.",
+     "short": "Fonce."
+    },
+    "R": {
+     "simple": "Tu frappes autour de toi et repousses tous les ennemis, sauf le dernier que tu as frappé. Ensuite, tu ne prends plus les dégâts des ennemis loin de toi.",
+     "when": "Au milieu d'un combat, pour isoler un ennemi et te protéger des tireurs.",
+     "short": "Repousse + protège."
+    }
+   },
+   "order": "EAZAARAZAZRZZEEREE",
+   "orderText": "<kbd>E</kbd> au niveau 1, puis <kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Xin Zhao est simple et fort en gank.",
+   "mapNotes": {
+    "1": "<kbd>E</kbd>, <kbd>A</kbd>, attaques.",
+    "3": "<kbd>Z</kbd> sur le groupe.",
+    "7": "<kbd>E</kbd> sur le crabe."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>E</kbd>, <kbd>A</kbd>, <kbd>Z</kbd>.",
+    "4": "Xin Zhao est très fort en gank dès le niveau 3."
+   },
+   "combo": "<kbd>E</kbd> (fonce) → <kbd>A</kbd> → 3 attaques (projeté) → <kbd>Z</kbd>.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3071,
+     3053,
+     6333
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3742,
+     6694
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Couperet noir</b>, <b>Gage de Sterak</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Xin Zhao est fort au début.",
+    "avoid": [
+     "Regarde la mini-carte.",
+     "Reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur un monstre loin.",
+     "<kbd>R</kbd> pour repousser."
+    ],
+    "teamfight": "<kbd>E</kbd> sur le tireur ennemi, puis <kbd>R</kbd>."
+   }
+  }
+ }
+}

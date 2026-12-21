@@ -1,0 +1,1310 @@
+{
+ "1001": {
+  "name": "Bottes",
+  "text": "Augmente légèrement la vitesse de déplacement.",
+  "gold": 300,
+  "img": "img/item/1001.png"
+ },
+ "1004": {
+  "name": "Charme féérique",
+  "text": "Augmente légèrement la régénération du mana.",
+  "gold": 200,
+  "img": "img/item/1004.png"
+ },
+ "1006": {
+  "name": "Collier rafraîchissant",
+  "text": "Augmente légèrement la régénération des PV.",
+  "gold": 300,
+  "img": "img/item/1006.png"
+ },
+ "1011": {
+  "name": "Ceinture du géant",
+  "text": "Augmente grandement les PV.",
+  "gold": 900,
+  "img": "img/item/1011.png"
+ },
+ "1018": {
+  "name": "Cape d'agilité",
+  "text": "Augmente les chances de coup critique.",
+  "gold": 600,
+  "img": "img/item/1018.png"
+ },
+ "1026": {
+  "name": "Baguette explosive",
+  "text": "Augmente modérément la puissance.",
+  "gold": 850,
+  "img": "img/item/1026.png"
+ },
+ "1027": {
+  "name": "Cristal de saphir",
+  "text": "Augmente le mana.",
+  "gold": 300,
+  "img": "img/item/1027.png"
+ },
+ "1028": {
+  "name": "Cristal de rubis",
+  "text": "Augmente les PV.",
+  "gold": 400,
+  "img": "img/item/1028.png"
+ },
+ "1029": {
+  "name": "Armure d'étoffe",
+  "text": "Augmente légèrement l'armure.",
+  "gold": 300,
+  "img": "img/item/1029.png"
+ },
+ "1031": {
+  "name": "Cotte de mailles",
+  "text": "Augmente grandement l'armure.",
+  "gold": 800,
+  "img": "img/item/1031.png"
+ },
+ "1033": {
+  "name": "Cape de néant",
+  "text": "Augmente légèrement la résistance magique.",
+  "gold": 400,
+  "img": "img/item/1033.png"
+ },
+ "1036": {
+  "name": "Épée longue",
+  "text": "Augmente légèrement les dégâts d'attaque.",
+  "gold": 350,
+  "img": "img/item/1036.png"
+ },
+ "1037": {
+  "name": "Pioche",
+  "text": "Augmente modérément les dégâts d'attaque.",
+  "gold": 875,
+  "img": "img/item/1037.png"
+ },
+ "1038": {
+  "name": "BF Glaive",
+  "text": "Augmente grandement les dégâts d'attaque.",
+  "gold": 1300,
+  "img": "img/item/1038.png"
+ },
+ "1042": {
+  "name": "Dague",
+  "text": "Augmente légèrement la vitesse d'attaque.",
+  "gold": 250,
+  "img": "img/item/1042.png"
+ },
+ "1043": {
+  "name": "Arc courbe",
+  "text": "Augmente grandement la vitesse d'attaque.",
+  "gold": 700,
+  "img": "img/item/1043.png"
+ },
+ "1052": {
+  "name": "Tome d'amplification",
+  "text": "Augmente légèrement la puissance.",
+  "gold": 400,
+  "img": "img/item/1052.png"
+ },
+ "1053": {
+  "name": "Sceptre vampirique",
+  "text": "Les attaques de base rendent des PV.",
+  "gold": 900,
+  "img": "img/item/1053.png"
+ },
+ "1054": {
+  "name": "Bouclier de Doran",
+  "text": "Bon objet défensif de départ.",
+  "gold": 450,
+  "img": "img/item/1054.png"
+ },
+ "1055": {
+  "name": "Lame de Doran",
+  "text": "Bon objet de départ pour les attaquants.",
+  "gold": 450,
+  "img": "img/item/1055.png"
+ },
+ "1056": {
+  "name": "Anneau de Doran",
+  "text": "Bon objet de départ pour les mages.",
+  "gold": 400,
+  "img": "img/item/1056.png"
+ },
+ "1057": {
+  "name": "Manteau de Négatron",
+  "text": "Augmente modérément la résistance magique.",
+  "gold": 850,
+  "img": "img/item/1057.png"
+ },
+ "1058": {
+  "name": "Baguette trop grosse",
+  "text": "Augmente grandement la puissance.",
+  "gold": 1200,
+  "img": "img/item/1058.png"
+ },
+ "1082": {
+  "name": "Sceau noir",
+  "text": "Octroie de la puissance et du mana. Sa puissance augmente quand vous tuez des ennemis.",
+  "gold": 350,
+  "img": "img/item/1082.png"
+ },
+ "1083": {
+  "name": "Abatteur",
+  "text": "Octroie du Vol de vie à l'impact et augmente les dégâts. Tuer des sbires rapporte des PO supplémentaires.",
+  "gold": 450,
+  "img": "img/item/1083.png"
+ },
+ "1086": {
+  "name": "Arc de Doran",
+  "text": "",
+  "gold": 400,
+  "img": "img/item/1086.png"
+ },
+ "1101": {
+  "name": "Bébé Chardent",
+  "text": "",
+  "gold": 450,
+  "img": "img/item/1101.png"
+ },
+ "1102": {
+  "name": "Bébé Saute-nuages",
+  "text": "",
+  "gold": 450,
+  "img": "img/item/1102.png"
+ },
+ "1103": {
+  "name": "Bébé Ixamandre",
+  "text": "",
+  "gold": 450,
+  "img": "img/item/1103.png"
+ },
+ "1105": {
+  "name": "Bébé Ixamandre",
+  "text": "",
+  "gold": 450,
+  "img": "img/item/1105.png"
+ },
+ "1106": {
+  "name": "Bébé Saute-nuages",
+  "text": "",
+  "gold": 450,
+  "img": "img/item/1106.png"
+ },
+ "1107": {
+  "name": "Bébé Chardent",
+  "text": "",
+  "gold": 450,
+  "img": "img/item/1107.png"
+ },
+ "1120": {
+  "name": "Casque de Doran",
+  "text": "",
+  "gold": 450,
+  "img": "img/item/1120.png"
+ },
+ "2003": {
+  "name": "Potion de soin",
+  "text": "Consommer pour récupérer des PV sur la durée.",
+  "gold": 50,
+  "img": "img/item/2003.png"
+ },
+ "2019": {
+  "name": "Sceau d'acier",
+  "text": "",
+  "gold": 1100,
+  "img": "img/item/2019.png"
+ },
+ "2020": {
+  "name": "Brutaliseur",
+  "text": "",
+  "gold": 1337,
+  "img": "img/item/2020.png"
+ },
+ "2021": {
+  "name": "Foreuse",
+  "text": "",
+  "gold": 1150,
+  "img": "img/item/2021.png"
+ },
+ "2022": {
+  "name": "Poussière luisante",
+  "text": "",
+  "gold": 250,
+  "img": "img/item/2022.png"
+ },
+ "2031": {
+  "name": "Potion rechargeable",
+  "text": "Rend des PV sur la durée. Se recharge à la boutique.",
+  "gold": 150,
+  "img": "img/item/2031.png"
+ },
+ "2051": {
+  "name": "Corne du gardien",
+  "text": "Bon objet de départ pour les tanks.",
+  "gold": 950,
+  "img": "img/item/2051.png"
+ },
+ "2055": {
+  "name": "Balise de contrôle",
+  "text": "Utilisée pour désactiver les balises et les pièges invisibles dans une zone.",
+  "gold": 75,
+  "img": "img/item/2055.png"
+ },
+ "2065": {
+  "name": "Chant de guerre de Shurelya",
+  "text": "Activer pour accélérer les alliés proches.",
+  "gold": 2200,
+  "img": "img/item/2065.png"
+ },
+ "2138": {
+  "name": "Élixir de fer",
+  "text": "Augmente temporairement les défenses. Laisse une piste que peuvent suivre les alliés.",
+  "gold": 500,
+  "img": "img/item/2138.png"
+ },
+ "2139": {
+  "name": "Élixir de sorcellerie",
+  "text": "Augmente temporairement la puissance et les dégâts infligés aux champions et aux tourelles.",
+  "gold": 500,
+  "img": "img/item/2139.png"
+ },
+ "2140": {
+  "name": "Élixir de rage",
+  "text": "Augmente temporairement les dégâts d'attaque et vous soigne quand vous infligez des dégâts physiques à des champions.",
+  "gold": 500,
+  "img": "img/item/2140.png"
+ },
+ "2141": {
+  "name": "Jus chapi-chapo",
+  "text": "",
+  "gold": 300,
+  "img": "img/item/2141.png"
+ },
+ "2420": {
+  "name": "Protège-bras du savant",
+  "text": "Activer pour devenir invincible mais incapable d'agir.",
+  "gold": 1600,
+  "img": "img/item/2420.png"
+ },
+ "2421": {
+  "name": "Protège-bras pulvérisé",
+  "text": "Peut être amélioré en Chronomètre.",
+  "gold": 1600,
+  "img": "img/item/2421.png"
+ },
+ "2501": {
+  "name": "Armure sanguine",
+  "text": "",
+  "gold": 3300,
+  "img": "img/item/2501.png"
+ },
+ "2502": {
+  "name": "Désespoir infini",
+  "text": "",
+  "gold": 2800,
+  "img": "img/item/2502.png"
+ },
+ "2503": {
+  "name": "Torche noire",
+  "text": "",
+  "gold": 2800,
+  "img": "img/item/2503.png"
+ },
+ "2504": {
+  "name": "Rookern kaénique",
+  "text": "",
+  "gold": 2900,
+  "img": "img/item/2504.png"
+ },
+ "2508": {
+  "name": "Cendres fatidiques",
+  "text": "",
+  "gold": 900,
+  "img": "img/item/2508.png"
+ },
+ "2510": {
+  "name": "Aube et crépuscule",
+  "text": "",
+  "gold": 3100,
+  "img": "img/item/2510.png"
+ },
+ "2512": {
+  "name": "Chasseur de monstres",
+  "text": "",
+  "gold": 2650,
+  "img": "img/item/2512.png"
+ },
+ "2517": {
+  "name": "Faim insatiable",
+  "text": "",
+  "gold": 3100,
+  "img": "img/item/2517.png"
+ },
+ "2520": {
+  "name": "Briseur de bastion",
+  "text": "",
+  "gold": 3000,
+  "img": "img/item/2520.png"
+ },
+ "2522": {
+  "name": "Actualisateur",
+  "text": "",
+  "gold": 2800,
+  "img": "img/item/2522.png"
+ },
+ "2523": {
+  "name": "Lunettes Hextech C44",
+  "text": "",
+  "gold": 2800,
+  "img": "img/item/2523.png"
+ },
+ "2524": {
+  "name": "Flûtes de Bandle",
+  "text": "",
+  "gold": 2300,
+  "img": "img/item/2524.png"
+ },
+ "2525": {
+  "name": "Harnais protoplasmique",
+  "text": "",
+  "gold": 2600,
+  "img": "img/item/2525.png"
+ },
+ "2526": {
+  "name": "Diadème des murmures",
+  "text": "",
+  "gold": 2250,
+  "img": "img/item/2526.png"
+ },
+ "3003": {
+  "name": "Bâton de l'archange",
+  "text": "Augmente la puissance en fonction du mana max.",
+  "gold": 2900,
+  "img": "img/item/3003.png"
+ },
+ "3004": {
+  "name": "Manamune",
+  "text": "Augmente les dégâts d'attaque en fonction du mana max.",
+  "gold": 2900,
+  "img": "img/item/3004.png"
+ },
+ "3006": {
+  "name": "Jambières du berzerker",
+  "text": "Augmente les vitesses de déplacement et d'attaque.",
+  "gold": 1100,
+  "img": "img/item/3006.png"
+ },
+ "3008": {
+  "name": "Jambières gloutonnes",
+  "text": "Augmente les dégâts d'attaque en fonction du mana max.",
+  "gold": 1100,
+  "img": "img/item/3008.png"
+ },
+ "3009": {
+  "name": "Bottes de célérité",
+  "text": "Augmente la vitesse de déplacement et réduit les ralentissements.",
+  "gold": 1000,
+  "img": "img/item/3009.png"
+ },
+ "3020": {
+  "name": "Chaussures de sorcier",
+  "text": "Augmente la vitesse de déplacement et les dégâts magiques.",
+  "gold": 1100,
+  "img": "img/item/3020.png"
+ },
+ "3024": {
+  "name": "Bouclier glacial",
+  "text": "Augmente l'armure et la réduction des délais de récupération.",
+  "gold": 900,
+  "img": "img/item/3024.png"
+ },
+ "3026": {
+  "name": "Ange gardien",
+  "text": "Réanime périodiquement votre champion quand il meurt.",
+  "gold": 3200,
+  "img": "img/item/3026.png"
+ },
+ "3031": {
+  "name": "Lame d'infini",
+  "text": "Améliore considérablement les coups critiques.",
+  "gold": 3500,
+  "img": "img/item/3031.png"
+ },
+ "3032": {
+  "name": "Flèches des Yun Tal",
+  "text": "",
+  "gold": 3000,
+  "img": "img/item/3032.png"
+ },
+ "3033": {
+  "name": "Rappel mortel",
+  "text": "Contre les ennemis récupérant beaucoup de PV et ayant beaucoup d'armure.",
+  "gold": 3000,
+  "img": "img/item/3033.png"
+ },
+ "3035": {
+  "name": "Dernier souffle",
+  "text": "Contre les ennemis ayant beaucoup d'armure.",
+  "gold": 1450,
+  "img": "img/item/3035.png"
+ },
+ "3036": {
+  "name": "Salutations de Dominik",
+  "text": "Contre les ennemis ayant beaucoup de PV et beaucoup d'armure.",
+  "gold": 3300,
+  "img": "img/item/3036.png"
+ },
+ "3041": {
+  "name": "Voleur d'âmes de Mejai",
+  "text": "Augmente la puissance à chaque champion tué et assistance.",
+  "gold": 1500,
+  "img": "img/item/3041.png"
+ },
+ "3044": {
+  "name": "Phage",
+  "text": "Les attaques et les champions tués donnent un petit bonus de vitesse.",
+  "gold": 1100,
+  "img": "img/item/3044.png"
+ },
+ "3046": {
+  "name": "Danseur fantôme",
+  "text": "Vous vous déplacez plus vite en attaquant des ennemis et vous obtenez un bouclier quand vos PV sont bas.",
+  "gold": 2650,
+  "img": "img/item/3046.png"
+ },
+ "3047": {
+  "name": "Coques en acier",
+  "text": "Augmente la vitesse de déplacement et réduit les dégâts que vous infligent les attaques de base.",
+  "gold": 1200,
+  "img": "img/item/3047.png"
+ },
+ "3050": {
+  "name": "Convergence de Zeke",
+  "text": "Vous confère des bonus ainsi qu'à votre allié quand vous utilisez votre ultime.",
+  "gold": 2200,
+  "img": "img/item/3050.png"
+ },
+ "3051": {
+  "name": "Hache d'Âtrinsèque",
+  "text": "",
+  "gold": 1200,
+  "img": "img/item/3051.png"
+ },
+ "3053": {
+  "name": "Gage de Sterak",
+  "text": "Protège contre les gros bursts de dégâts.",
+  "gold": 3200,
+  "img": "img/item/3053.png"
+ },
+ "3057": {
+  "name": "Brillance",
+  "text": "Octroie un bonus à votre prochaine attaque après l'utilisation d'une compétence.",
+  "gold": 900,
+  "img": "img/item/3057.png"
+ },
+ "3065": {
+  "name": "Visage spirituel",
+  "text": "Augmente les PV et renforce les effets des soins.",
+  "gold": 2700,
+  "img": "img/item/3065.png"
+ },
+ "3066": {
+  "name": "Plaque de lune ailée",
+  "text": "",
+  "gold": 800,
+  "img": "img/item/3066.png"
+ },
+ "3067": {
+  "name": "Gemme exaltante",
+  "text": "Augmente les PV et la réduction des délais de récupération.",
+  "gold": 800,
+  "img": "img/item/3067.png"
+ },
+ "3068": {
+  "name": "Égide solaire",
+  "text": "Armure élevée. Inflige constamment des dégâts aux ennemis proches. Immobilisez des ennemis pour libérer une vague de feu.",
+  "gold": 2800,
+  "img": "img/item/3068.png"
+ },
+ "3070": {
+  "name": "Larme de la déesse",
+  "text": "Augmente votre mana max quand vous dépensez du mana.",
+  "gold": 400,
+  "img": "img/item/3070.png"
+ },
+ "3071": {
+  "name": "Couperet noir",
+  "text": "Infliger des dégâts physiques aux champions ennemis réduit leur armure.",
+  "gold": 3000,
+  "img": "img/item/3071.png"
+ },
+ "3072": {
+  "name": "Soif-de-sang",
+  "text": "Augmente les dégâts d'attaque et le Vol de vie, et le Vol de vie peut vous surcharger en PV.",
+  "gold": 3400,
+  "img": "img/item/3072.png"
+ },
+ "3073": {
+  "name": "Hexplaque expérimentale",
+  "text": "Augmente votre mana max quand vous dépensez du mana.",
+  "gold": 3000,
+  "img": "img/item/3073.png"
+ },
+ "3074": {
+  "name": "Hydre vorace",
+  "text": "Les attaques de mêlée ont un effet de zone, infligeant des dégâts et rendant des PV.",
+  "gold": 3300,
+  "img": "img/item/3074.png"
+ },
+ "3075": {
+  "name": "Cotte épineuse",
+  "text": "",
+  "gold": 2450,
+  "img": "img/item/3075.png"
+ },
+ "3076": {
+  "name": "Armure roncière",
+  "text": "",
+  "gold": 800,
+  "img": "img/item/3076.png"
+ },
+ "3077": {
+  "name": "Tiamat",
+  "text": "Les attaques en mêlée infligent des dégâts de zone.",
+  "gold": 1200,
+  "img": "img/item/3077.png"
+ },
+ "3078": {
+  "name": "Force de la trinité",
+  "text": "Des tonnes de dégâts.",
+  "gold": 3333,
+  "img": "img/item/3078.png"
+ },
+ "3082": {
+  "name": "Mailles du gardien",
+  "text": "",
+  "gold": 1000,
+  "img": "img/item/3082.png"
+ },
+ "3083": {
+  "name": "Armure de Warmog",
+  "text": "Augmente grandement les PV et la régénération des PV.",
+  "gold": 3100,
+  "img": "img/item/3083.png"
+ },
+ "3084": {
+  "name": "Cœuracier",
+  "text": "Rend des PV à chaque champion tué ou assistance.",
+  "gold": 3000,
+  "img": "img/item/3084.png"
+ },
+ "3085": {
+  "name": "Ouragan de Runaan",
+  "text": "Les attaques à distance tirent deux projectiles sur les ennemis proches.",
+  "gold": 2650,
+  "img": "img/item/3085.png"
+ },
+ "3086": {
+  "name": "Zèle",
+  "text": "Augmente légèrement les chances de coup critique et les vitesses de déplacement et d'attaque.",
+  "gold": 1200,
+  "img": "img/item/3086.png"
+ },
+ "3087": {
+  "name": "Poignard de Statikk",
+  "text": "Les déplacements génèrent des charges libérant des éclairs lors des attaques de base.",
+  "gold": 3000,
+  "img": "img/item/3087.png"
+ },
+ "3089": {
+  "name": "Coiffe de Rabadon",
+  "text": "Augmente considérablement la puissance.",
+  "gold": 3500,
+  "img": "img/item/3089.png"
+ },
+ "3091": {
+  "name": "Au bout du rouleau",
+  "text": "Permet de résister aux dégâts magiques et de récupérer des PV.",
+  "gold": 2800,
+  "img": "img/item/3091.png"
+ },
+ "3094": {
+  "name": "Canon ultrarapide",
+  "text": "Les déplacements génèrent des charges qui améliorent votre force de frappe lors des sièges.",
+  "gold": 2650,
+  "img": "img/item/3094.png"
+ },
+ "3095": {
+  "name": "Lame tempête",
+  "text": "Renforce grandement les autres effets énergisés.",
+  "gold": 3200,
+  "img": "img/item/3095.png"
+ },
+ "3100": {
+  "name": "Fléau de liche",
+  "text": "Octroie un bonus à votre prochaine attaque après l'utilisation d'une compétence.",
+  "gold": 2900,
+  "img": "img/item/3100.png"
+ },
+ "3102": {
+  "name": "Voile de la banshee",
+  "text": "Bloque périodiquement les compétences ennemies.",
+  "gold": 3000,
+  "img": "img/item/3102.png"
+ },
+ "3107": {
+  "name": "Rédemption",
+  "text": "Activer pour soigner des alliés et blesser des ennemis dans une zone.",
+  "gold": 2300,
+  "img": "img/item/3107.png"
+ },
+ "3108": {
+  "name": "Codex méphitique",
+  "text": "Augmente la puissance et la réduction des délais de récupération.",
+  "gold": 850,
+  "img": "img/item/3108.png"
+ },
+ "3109": {
+  "name": "Vœu du chevalier",
+  "text": "Désignez un partenaire et protégez-vous l'un l'autre.",
+  "gold": 2300,
+  "img": "img/item/3109.png"
+ },
+ "3110": {
+  "name": "Cœur gelé",
+  "text": "Augmente considérablement l'armure et ralentit les attaques de base ennemies.",
+  "gold": 2500,
+  "img": "img/item/3110.png"
+ },
+ "3111": {
+  "name": "Sandales de Mercure",
+  "text": "Augmente la vitesse de déplacement et réduit la durée des effets entravants.",
+  "gold": 1250,
+  "img": "img/item/3111.png"
+ },
+ "3112": {
+  "name": "Orbe du gardien",
+  "text": "Bon objet de départ pour les mages.",
+  "gold": 950,
+  "img": "img/item/3112.png"
+ },
+ "3113": {
+  "name": "Feu follet éthéré",
+  "text": "Augmente la puissance et la vitesse de déplacement.",
+  "gold": 900,
+  "img": "img/item/3113.png"
+ },
+ "3114": {
+  "name": "Idole interdite",
+  "text": "Augmente l'efficacité des soins et boucliers, la régénération du mana et la réduction des délais de récupération.",
+  "gold": 600,
+  "img": "img/item/3114.png"
+ },
+ "3115": {
+  "name": "Dent de Nashor",
+  "text": "Augmente la vitesse d'attaque, la puissance et les délais de récupération.",
+  "gold": 2900,
+  "img": "img/item/3115.png"
+ },
+ "3116": {
+  "name": "Sceptre de Rylai",
+  "text": "Les compétences ralentissent les ennemis.",
+  "gold": 2600,
+  "img": "img/item/3116.png"
+ },
+ "3118": {
+  "name": "Malfaisance",
+  "text": "Désignez un partenaire et protégez-vous l'un l'autre.",
+  "gold": 2700,
+  "img": "img/item/3118.png"
+ },
+ "3119": {
+  "name": "Approche de l'hiver",
+  "text": "",
+  "gold": 2400,
+  "img": "img/item/3119.png"
+ },
+ "3123": {
+  "name": "Marque du bourreau",
+  "text": "Contre les ennemis récupérant beaucoup de PV.",
+  "gold": 800,
+  "img": "img/item/3123.png"
+ },
+ "3124": {
+  "name": "Lame enragée de Guinsoo",
+  "text": "",
+  "gold": 3000,
+  "img": "img/item/3124.png"
+ },
+ "3133": {
+  "name": "Marteau de Caulfield",
+  "text": "Augmente les dégâts d'attaque et la réduction des délais de récupération.",
+  "gold": 1050,
+  "img": "img/item/3133.png"
+ },
+ "3134": {
+  "name": "Dague dentelée",
+  "text": "Augmente les dégâts d'attaque et la létalité.",
+  "gold": 1000,
+  "img": "img/item/3134.png"
+ },
+ "3135": {
+  "name": "Bâton du vide",
+  "text": "Augmente les dégâts magiques.",
+  "gold": 3000,
+  "img": "img/item/3135.png"
+ },
+ "3137": {
+  "name": "Fleur de crypte",
+  "text": "Activer pour dissiper tous les sortilèges et augmenter considérablement la vitesse de déplacement.",
+  "gold": 3000,
+  "img": "img/item/3137.png"
+ },
+ "3139": {
+  "name": "Cimeterre mercuriel",
+  "text": "Activer pour dissiper tous les contrôles de foule et augmenter considérablement la vitesse de déplacement.",
+  "gold": 3200,
+  "img": "img/item/3139.png"
+ },
+ "3140": {
+  "name": "Ceinture de mercure",
+  "text": "Activer pour dissiper tous les contrôles de foule.",
+  "gold": 1300,
+  "img": "img/item/3140.png"
+ },
+ "3142": {
+  "name": "Lame spectre de Youmuu",
+  "text": "Activer pour augmenter grandement la vitesse de déplacement.",
+  "gold": 2800,
+  "img": "img/item/3142.png"
+ },
+ "3143": {
+  "name": "Présage de Randuin",
+  "text": "Augmente grandement les défenses, activer pour ralentir les ennemis proches.",
+  "gold": 2700,
+  "img": "img/item/3143.png"
+ },
+ "3144": {
+  "name": "Fronde de l'éclaireur",
+  "text": "Activer pour infliger des dégâts magiques et ralentir le champion ciblé.",
+  "gold": 600,
+  "img": "img/item/3144.png"
+ },
+ "3145": {
+  "name": "Alternateur Hextech",
+  "text": "Augmente la puissance. Inflige périodiquement des dégâts magiques supplémentaires quand vous attaquez.",
+  "gold": 1100,
+  "img": "img/item/3145.png"
+ },
+ "3146": {
+  "name": "Pistolame Hextech",
+  "text": "Augmente les dégâts d'attaque et la puissance, activer pour ralentir une cible.",
+  "gold": 3000,
+  "img": "img/item/3146.png"
+ },
+ "3147": {
+  "name": "Déguisement hanté",
+  "text": "Inflige des dégâts physiques supplémentaires quand vous tendez une embuscade.",
+  "gold": 1300,
+  "img": "img/item/3147.png"
+ },
+ "3152": {
+  "name": "Ceinture-roquette Hextech",
+  "text": "Activer pour foncer vers l'avant et provoquer une terrible explosion.",
+  "gold": 2650,
+  "img": "img/item/3152.png"
+ },
+ "3153": {
+  "name": "Lame du roi déchu",
+  "text": "Inflige des dégâts en fonction des PV de l'ennemi et peut voler sa vitesse de déplacement.",
+  "gold": 3200,
+  "img": "img/item/3153.png"
+ },
+ "3155": {
+  "name": "Hexterminateur",
+  "text": "Augmente les dégâts d'attaque et la résistance magique.",
+  "gold": 1300,
+  "img": "img/item/3155.png"
+ },
+ "3156": {
+  "name": "Gueule de Malmortius",
+  "text": "Augmente les dégâts d'attaque quand les PV sont faibles.",
+  "gold": 3100,
+  "img": "img/item/3156.png"
+ },
+ "3157": {
+  "name": "Sablier de Zhonya",
+  "text": "Activer pour devenir invincible mais incapable d'agir.",
+  "gold": 3250,
+  "img": "img/item/3157.png"
+ },
+ "3158": {
+  "name": "Bottes de lucidité",
+  "text": "Augmente la vitesse de déplacement et la réduction des délais de récupération.",
+  "gold": 900,
+  "img": "img/item/3158.png"
+ },
+ "3161": {
+  "name": "Lance de Shojin",
+  "text": "Réduit d'un montant fixe les dégâts que vous infligent les champions ennemis. Attaquez près de plusieurs champions ennemis pour augmenter brièvement ce montant.",
+  "gold": 3100,
+  "img": "img/item/3161.png"
+ },
+ "3165": {
+  "name": "Morellonomicon",
+  "text": "Augmente les dégâts magiques.",
+  "gold": 2850,
+  "img": "img/item/3165.png"
+ },
+ "3168": {
+  "name": "Voie immortelle",
+  "text": "",
+  "gold": 1100,
+  "img": "img/item/3168.png"
+ },
+ "3170": {
+  "name": "Célérité martiale",
+  "text": "Améliore la défense et réduit la durée des effets entravants.",
+  "gold": 1000,
+  "img": "img/item/3170.png"
+ },
+ "3171": {
+  "name": "Lucidité pourpre",
+  "text": "",
+  "gold": 900,
+  "img": "img/item/3171.png"
+ },
+ "3172": {
+  "name": "Jambières de métal",
+  "text": "Mobilité et Ténacité.",
+  "gold": 1100,
+  "img": "img/item/3172.png"
+ },
+ "3173": {
+  "name": "Broyeuses à chaînes",
+  "text": "Augmente la vitesse de déplacement et réduit les délais de récupération.",
+  "gold": 1250,
+  "img": "img/item/3173.png"
+ },
+ "3174": {
+  "name": "Avancée blindée",
+  "text": "Infliger des dégâts renforce vos soins et boucliers.",
+  "gold": 1200,
+  "img": "img/item/3174.png"
+ },
+ "3175": {
+  "name": "Chaussures de lanceur de sorts",
+  "text": "",
+  "gold": 1100,
+  "img": "img/item/3175.png"
+ },
+ "3177": {
+  "name": "Lame du gardien",
+  "text": "Bon objet de départ pour les attaquants.",
+  "gold": 950,
+  "img": "img/item/3177.png"
+ },
+ "3179": {
+  "name": "Glaive d'ombre",
+  "text": "Permet périodiquement de détecter les pièges et les balises.",
+  "gold": 2800,
+  "img": "img/item/3179.png"
+ },
+ "3181": {
+  "name": "Brise-coques",
+  "text": "",
+  "gold": 3000,
+  "img": "img/item/3181.png"
+ },
+ "3184": {
+  "name": "Marteau du gardien",
+  "text": "Bon objet de départ pour les attaquants.",
+  "gold": 950,
+  "img": "img/item/3184.png"
+ },
+ "3190": {
+  "name": "Médaillon de l'Iron Solari",
+  "text": "Activer pour protéger vos alliés proches contre les dégâts.",
+  "gold": 2200,
+  "img": "img/item/3190.png"
+ },
+ "3211": {
+  "name": "Manteau de spectre",
+  "text": "Améliore la défense et offre une régénération en cas de dégâts subis.",
+  "gold": 1250,
+  "img": "img/item/3211.png"
+ },
+ "3222": {
+  "name": "Bénédiction de Mikael",
+  "text": "Activer pour dissiper les effets entravants qui affectent un champion allié.",
+  "gold": 2300,
+  "img": "img/item/3222.png"
+ },
+ "3302": {
+  "name": "Terminus",
+  "text": "Tue périodiquement des sbires pour soigner un allié proche et lui conférer des PO.",
+  "gold": 3000,
+  "img": "img/item/3302.png"
+ },
+ "3330": {
+  "name": "Effigie d'épouvantail",
+  "text": "Pose périodiquement une Balise camouflée.",
+  "gold": 0,
+  "img": "img/item/3330.png"
+ },
+ "3340": {
+  "name": "Balise camouflée",
+  "text": "Pose périodiquement une Balise camouflée.",
+  "gold": 0,
+  "img": "img/item/3340.png"
+ },
+ "3363": {
+  "name": "Altération divinatoire",
+  "text": "Augmente la portée et révèle la zone ciblée.",
+  "gold": 0,
+  "img": "img/item/3363.png"
+ },
+ "3364": {
+  "name": "Brouilleur oraculaire",
+  "text": "Désactive temporairement les pièges et balises invisibles proches.",
+  "gold": 0,
+  "img": "img/item/3364.png"
+ },
+ "3504": {
+  "name": "Encensoir ardent",
+  "text": "Les soins et boucliers que vous lancez sur d'autres unités augmentent leur vitesse d'attaque et la vôtre et permettent à leurs attaques d'infliger des dégâts magiques supplémentaires à l'impact.",
+  "gold": 2200,
+  "img": "img/item/3504.png"
+ },
+ "3508": {
+  "name": "Faux spectrale",
+  "text": "",
+  "gold": 3050,
+  "img": "img/item/3508.png"
+ },
+ "3599": {
+  "name": "Lance noire de Kalista",
+  "text": "La lance de Kalista qui lie un pactisant.",
+  "gold": 0,
+  "img": "img/item/3599.png"
+ },
+ "3600": {
+  "name": "Lance noire de Kalista",
+  "text": "La lance de Kalista qui lie un pactisant.",
+  "gold": 0,
+  "img": "img/item/3600.png"
+ },
+ "3742": {
+  "name": "Plaque du mort",
+  "text": "Vous générez de l'élan en vous déplaçant pour percuter les ennemis.",
+  "gold": 2900,
+  "img": "img/item/3742.png"
+ },
+ "3748": {
+  "name": "Hydre titanesque",
+  "text": "Inflige des dégâts de zone en fonction des PV du propriétaire.",
+  "gold": 3300,
+  "img": "img/item/3748.png"
+ },
+ "3801": {
+  "name": "Bracelet cristallin",
+  "text": "Augmente les PV et la régénération des PV.",
+  "gold": 800,
+  "img": "img/item/3801.png"
+ },
+ "3802": {
+  "name": "Chapitre perdu",
+  "text": "Rend du mana quand vous gagnez un niveau.",
+  "gold": 1200,
+  "img": "img/item/3802.png"
+ },
+ "3803": {
+  "name": "Catalyseur de l'éternité",
+  "text": "",
+  "gold": 1300,
+  "img": "img/item/3803.png"
+ },
+ "3814": {
+  "name": "Manteau de la nuit",
+  "text": "Vous protège périodiquement contre les compétences ennemies.",
+  "gold": 3000,
+  "img": "img/item/3814.png"
+ },
+ "3865": {
+  "name": "Atlas",
+  "text": "",
+  "gold": 400,
+  "img": "img/item/3865.png"
+ },
+ "3869": {
+  "name": "Opposition céleste",
+  "text": "",
+  "gold": 400,
+  "img": "img/item/3869.png"
+ },
+ "3870": {
+  "name": "Rêve éveillé",
+  "text": "",
+  "gold": 400,
+  "img": "img/item/3870.png"
+ },
+ "3871": {
+  "name": "Pique dimensionnelle de Zaz'Zak",
+  "text": "",
+  "gold": 400,
+  "img": "img/item/3871.png"
+ },
+ "3876": {
+  "name": "Traîneau du solstice",
+  "text": "",
+  "gold": 400,
+  "img": "img/item/3876.png"
+ },
+ "3877": {
+  "name": "Mélodie du sang",
+  "text": "",
+  "gold": 400,
+  "img": "img/item/3877.png"
+ },
+ "3916": {
+  "name": "Orbe de l'oubli",
+  "text": "Augmente les dégâts magiques.",
+  "gold": 800,
+  "img": "img/item/3916.png"
+ },
+ "4005": {
+  "name": "Mandat impérial",
+  "text": "Diffère les dégâts.",
+  "gold": 2400,
+  "img": "img/item/4005.png"
+ },
+ "4401": {
+  "name": "Force de la nature",
+  "text": "Vitesse de déplacement, résistance magique et régénération des PV.",
+  "gold": 2800,
+  "img": "img/item/4401.png"
+ },
+ "4628": {
+  "name": "Concentration lointaine",
+  "text": "Immobiliser un champion lui lance des éclairs.",
+  "gold": 2700,
+  "img": "img/item/4628.png"
+ },
+ "4629": {
+  "name": "Volonté cosmique",
+  "text": "Énorme réduction des délais de récupération.",
+  "gold": 3000,
+  "img": "img/item/4629.png"
+ },
+ "4630": {
+  "name": "Joyau putréfiant",
+  "text": "",
+  "gold": 1100,
+  "img": "img/item/4630.png"
+ },
+ "4632": {
+  "name": "Barrière verdoyante",
+  "text": "",
+  "gold": 1600,
+  "img": "img/item/4632.png"
+ },
+ "4633": {
+  "name": "Créateur de failles",
+  "text": "",
+  "gold": 3100,
+  "img": "img/item/4633.png"
+ },
+ "4642": {
+  "name": "Miroir en verre de Bandle",
+  "text": "",
+  "gold": 900,
+  "img": "img/item/4642.png"
+ },
+ "4645": {
+  "name": "Flamme-ombre",
+  "text": "",
+  "gold": 3200,
+  "img": "img/item/4645.png"
+ },
+ "4646": {
+  "name": "Onde orageuse",
+  "text": "",
+  "gold": 2800,
+  "img": "img/item/4646.png"
+ },
+ "6333": {
+  "name": "Danse de la mort",
+  "text": "",
+  "gold": 3300,
+  "img": "img/item/6333.png"
+ },
+ "6609": {
+  "name": "Épée dentelée chimico-punk",
+  "text": "",
+  "gold": 3000,
+  "img": "img/item/6609.png"
+ },
+ "6610": {
+  "name": "Ciel éventré",
+  "text": "",
+  "gold": 3100,
+  "img": "img/item/6610.png"
+ },
+ "6616": {
+  "name": "Bâton des flots",
+  "text": "Vos soins et boucliers réduisent les effets de contrôle de foule et augmentent la vitesse de déplacement.",
+  "gold": 2250,
+  "img": "img/item/6616.png"
+ },
+ "6617": {
+  "name": "Régénérateur de pierre de lune",
+  "text": "Vos soins et boucliers ont des délais de récupération plus courts et sont plus efficaces sur les alliés gravement blessés.",
+  "gold": 2200,
+  "img": "img/item/6617.png"
+ },
+ "6620": {
+  "name": "Échos d'Helia",
+  "text": "Blessez des ennemis qui ont peu de PV pour déclencher une explosion maudite qui blesse et ralentit les ennemis proches.",
+  "gold": 2200,
+  "img": "img/item/6620.png"
+ },
+ "6621": {
+  "name": "Cœur de l'aube",
+  "text": "",
+  "gold": 2500,
+  "img": "img/item/6621.png"
+ },
+ "6631": {
+  "name": "Estropieur",
+  "text": "",
+  "gold": 3300,
+  "img": "img/item/6631.png"
+ },
+ "6653": {
+  "name": "Tourment de Liandry",
+  "text": "Se charge en combat pour infliger d'importants dégâts sur la durée, surtout contre les ennemis résistants.",
+  "gold": 3000,
+  "img": "img/item/6653.png"
+ },
+ "6655": {
+  "name": "Écho de Luden",
+  "text": "D'importants dégâts instantanés. Bon contre les ennemis fragiles.",
+  "gold": 2750,
+  "img": "img/item/6655.png"
+ },
+ "6657": {
+  "name": "Bâton séculaire",
+  "text": "",
+  "gold": 2600,
+  "img": "img/item/6657.png"
+ },
+ "6660": {
+  "name": "Cendres de Bami",
+  "text": "",
+  "gold": 900,
+  "img": "img/item/6660.png"
+ },
+ "6662": {
+  "name": "Gantelet givrant",
+  "text": "Résistance magique élevée. Ralentit passivement les ennemis proches. Quand des compétences sont lancées près de vous, vous libérez une vague d'énergie qui blesse et ralentit les ennemis.",
+  "gold": 2900,
+  "img": "img/item/6662.png"
+ },
+ "6664": {
+  "name": "Rayonnement du vide",
+  "text": "Immobilisez des ennemis pour gagner un bouclier. Activez pour courir plus vite vers les ennemis.",
+  "gold": 2800,
+  "img": "img/item/6664.png"
+ },
+ "6665": {
+  "name": "Jak'Sho, le Protéiforme",
+  "text": "",
+  "gold": 3200,
+  "img": "img/item/6665.png"
+ },
+ "6670": {
+  "name": "Carquois zénithien",
+  "text": "",
+  "gold": 1300,
+  "img": "img/item/6670.png"
+ },
+ "6672": {
+  "name": "Tueur de krakens",
+  "text": "",
+  "gold": 3000,
+  "img": "img/item/6672.png"
+ },
+ "6673": {
+  "name": "Arc-bouclier immortel",
+  "text": "",
+  "gold": 3000,
+  "img": "img/item/6673.png"
+ },
+ "6675": {
+  "name": "Tremblelame navori",
+  "text": "",
+  "gold": 2650,
+  "img": "img/item/6675.png"
+ },
+ "6676": {
+  "name": "Percepteur",
+  "text": "",
+  "gold": 3000,
+  "img": "img/item/6676.png"
+ },
+ "6690": {
+  "name": "Rectrix",
+  "text": "",
+  "gold": 775,
+  "img": "img/item/6690.png"
+ },
+ "6692": {
+  "name": "Éclipse",
+  "text": "",
+  "gold": 2900,
+  "img": "img/item/6692.png"
+ },
+ "6694": {
+  "name": "Rancune de Serylda",
+  "text": "",
+  "gold": 3000,
+  "img": "img/item/6694.png"
+ },
+ "6695": {
+  "name": "Crochet de serpent",
+  "text": "",
+  "gold": 2500,
+  "img": "img/item/6695.png"
+ },
+ "6696": {
+  "name": "Arc axiomatique",
+  "text": "",
+  "gold": 2750,
+  "img": "img/item/6696.png"
+ },
+ "6697": {
+  "name": "Orgueil",
+  "text": "",
+  "gold": 2800,
+  "img": "img/item/6697.png"
+ },
+ "6698": {
+  "name": "Hydre profane",
+  "text": "",
+  "gold": 2850,
+  "img": "img/item/6698.png"
+ },
+ "6699": {
+  "name": "Cyclosabre voltaïque",
+  "text": "",
+  "gold": 3000,
+  "img": "img/item/6699.png"
+ },
+ "8010": {
+  "name": "Malédiction du sanguinaire",
+  "text": "",
+  "gold": 2900,
+  "img": "img/item/8010.png"
+ },
+ "8020": {
+  "name": "Masque abyssal",
+  "text": "",
+  "gold": 2650,
+  "img": "img/item/8020.png"
+ }
+}

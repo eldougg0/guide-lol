@@ -1,0 +1,56 @@
+{
+ "id": "Nunu",
+ "key": "20",
+ "name": "Nunu et Willump",
+ "title": "Le Garçon et son yéti",
+ "tags": [
+  "Tank",
+  "Mage"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Nunu_0.jpg",
+ "loading": "img/loading/Nunu_0.jpg",
+ "passive": {
+  "name": "Appel de Freljord",
+  "desc": "Nunu augmente les vitesses d'attaque et de déplacement de Willump et d'un allié proche, et les attaques de base de Willump infligent des dégâts aux ennemis proches de la cible.",
+  "img": "img/passive/NunuPassive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "NunuQ",
+   "name": "Voracité",
+   "desc": "Willump mord un sbire, un monstre ou un champion ennemi, lui infligeant d'importants dégâts et récupérant des PV.",
+   "cooldown": "13/12/11/10/9",
+   "cost": "60",
+   "img": "img/spell/NunuQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "NunuW",
+   "name": "Boule de neige géante !",
+   "desc": "Willump crée une boule de neige qui grossit et accélère à mesure qu'il la fait rouler. La boule de neige blesse et projette en l'air les ennemis.",
+   "cooldown": "14",
+   "cost": "50/55/60/65/70",
+   "img": "img/spell/NunuW.png"
+  },
+  {
+   "key": "E",
+   "id": "NunuE",
+   "name": "Rafale de boules de neige",
+   "desc": "Nunu lance plusieurs boules de neige qui blessent les ennemis. Ensuite, Willump immobilise les champions et les grands monstres qui ont été touchés par une boule de neige.",
+   "cooldown": "14/13/12/11/10",
+   "cost": "50/55/60/65/70",
+   "img": "img/spell/NunuE.png"
+  },
+  {
+   "key": "R",
+   "id": "NunuR",
+   "name": "Zéro absolu",
+   "desc": "Nunu et Willump créent un puissant blizzard dans une zone, ce qui ralentit les ennemis et inflige d'importants dégâts à la fin du sort.",
+   "cooldown": "110/100/90",
+   "cost": "100",
+   "img": "img/spell/NunuR.png"
+  }
+ ]
+}

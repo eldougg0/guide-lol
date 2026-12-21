@@ -1,0 +1,56 @@
+{
+ "id": "Illaoi",
+ "key": "420",
+ "name": "Illaoi",
+ "title": "Prêtresse du kraken",
+ "tags": [
+  "Fighter",
+  "Tank"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Illaoi_0.jpg",
+ "loading": "img/loading/Illaoi_0.jpg",
+ "passive": {
+  "name": "Prophétesse d'un dieu ancestral",
+  "desc": "Illaoi et les réceptacles qu'elle crée font apparaître des tentacules sur les éléments de décor infranchissables à proximité. Les tentacules frappent les esprits, les réceptacles et les victimes de l'Âpre leçon d'Illaoi. Les tentacules infligent des dégâts physiques aux ennemis touchés, et ils soignent Illaoi s'ils blessent un champion.",
+  "img": "img/passive/Illaoi_P.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "IllaoiQ",
+   "name": "Coup de tentacule",
+   "desc": "Augmente les dégâts infligés par les tentacules. À l'activation, Illaoi fait s'abattre un tentacule qui inflige des dégâts physiques.",
+   "cooldown": "10/9/8/7/6",
+   "cost": "40/45/50/55/60",
+   "img": "img/spell/IllaoiQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "IllaoiW",
+   "name": "Âpre leçon",
+   "desc": "Illaoi bondit sur sa cible, infligeant des dégâts physiques et poussant tous les tentacules proches à frapper la cible.",
+   "cooldown": "4",
+   "cost": "30",
+   "img": "img/spell/IllaoiW.png"
+  },
+  {
+   "key": "E",
+   "id": "IllaoiE",
+   "name": "Épreuve de l'esprit",
+   "desc": "Illaoi arrache l'esprit d'un ennemi et l'attire jusqu'à elle. L'esprit transmet un pourcentage des dégâts qu'il subit à la cible originale. S'il est détruit ou si la cible s'éloigne trop de son esprit, la cible devient un réceptacle et commence à faire apparaître des tentacules.",
+   "cooldown": "16/15/14/13/12",
+   "cost": "35/40/45/50/55",
+   "img": "img/spell/IllaoiE.png"
+  },
+  {
+   "key": "R",
+   "id": "IllaoiR",
+   "name": "Acte de foi",
+   "desc": "Illaoi écrase son idole au sol, infligeant des dégâts physiques aux ennemis proches. Un tentacule apparaît pour chaque champion ennemi touché.",
+   "cooldown": "120/95/70",
+   "cost": "100",
+   "img": "img/spell/IllaoiR.png"
+  }
+ ]
+}

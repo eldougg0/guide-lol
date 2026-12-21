@@ -1,0 +1,56 @@
+{
+ "id": "Ekko",
+ "key": "245",
+ "name": "Ekko",
+ "title": "Fractureur du temps",
+ "tags": [
+  "Assassin",
+  "Mage"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Ekko_0.jpg",
+ "loading": "img/loading/Ekko_0.jpg",
+ "passive": {
+  "name": "RéZonance",
+  "desc": "Toutes les trois attaques ou compétences infligeant des dégâts sur une même cible, Ekko inflige des dégâts magiques supplémentaires. Si la cible est un champion, il gagne en plus un bref bonus en vitesse de déplacement.",
+  "img": "img/passive/Ekko_P.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "EkkoQ",
+   "name": "Rétrobang",
+   "desc": "Ekko lance une grenade temporelle qui crée un champ de distorsion quand elle touche un champion ennemi, ralentissant toutes les unités prises à l'intérieur et leur infligeant des dégâts. Ensuite, la grenade se contracte et revient vers Ekko, infligeant des dégâts sur sa route.",
+   "cooldown": "9/8.5/8/7.5/7",
+   "cost": "40/50/60/70/80",
+   "img": "img/spell/EkkoQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "EkkoW",
+   "name": "Convergence parallèle",
+   "desc": "Les attaques de base d'Ekko infligent des dégâts magiques supplémentaires aux champions dont les PV sont bas. Ekko peut lancer Convergence parallèle pour fracturer la ligne temporelle, créant après quelques secondes une anomalie qui ralentit les ennemis pris à l'intérieur. Si Ekko entre dans l'anomalie, il obtient un bouclier et étourdit les ennemis en suspendant dans le temps leur existence.",
+   "cooldown": "22/20/18/16/14",
+   "cost": "30/35/40/45/50",
+   "img": "img/spell/EkkoW.png"
+  },
+  {
+   "key": "E",
+   "id": "EkkoE",
+   "name": "Rush déphasé",
+   "desc": "Ekko esquive tout en chargeant sa clepsydre-zéro. Sa prochaine attaque infligera des dégâts supplémentaires et le téléportera près de sa cible en distordant la réalité.",
+   "cooldown": "9/8.5/8/7.5/7",
+   "cost": "40/45/50/55/60",
+   "img": "img/spell/EkkoE.png"
+  },
+  {
+   "key": "R",
+   "id": "EkkoR",
+   "name": "Chronofracture",
+   "desc": "Ekko fracture sa ligne du temps, ce qui le rend impossible à cibler et lui permet de retourner à un moment qui lui est plus favorable. Il retourne là où il était quelques secondes plus tôt et récupère un pourcentage des PV qu'il a perdus pendant ces quelques secondes. Les ennemis proches de sa zone d'arrivée subissent d'importants dégâts.",
+   "cooldown": "110/80/50",
+   "cost": "100",
+   "img": "img/spell/EkkoR.png"
+  }
+ ]
+}

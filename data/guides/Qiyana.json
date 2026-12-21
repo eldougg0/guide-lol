@@ -1,0 +1,83 @@
+{
+ "id": "Qiyana",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Qiyana, l'impératrice des éléments",
+ "roles": {
+  "mid": {
+   "intro": "Qiyana est une assassine qui prend le pouvoir des <b>éléments</b> autour d'elle : un mur (roche), une rivière (eau) ou un buisson (herbe). Son ultime envoie une onde qui <b>étourdit</b> les ennemis près des murs.",
+   "spells": {
+    "P": {
+     "simple": "Ta première attaque ou ton premier sort sur chaque ennemi fait plus de dégâts.",
+     "when": "Automatique.",
+     "short": "Auto : 1er coup fort."
+    },
+    "A": {
+     "simple": "Un coup de lame. Avec un élément : roche = plus de dégâts aux blessés, eau = immobilise, herbe = invisible.",
+     "when": "Avec l'eau pour immobiliser l'ennemi.",
+     "short": "Coup + effet de l'élément."
+    },
+    "Z": {
+     "simple": "Tu fonces vers un mur, une rivière ou un buisson et tu prends son élément.",
+     "when": "Prends l'eau (rivière) ou l'herbe (buisson) avant d'attaquer.",
+     "short": "Prend un élément."
+    },
+    "E": {
+     "simple": "Tu fonces sur un ennemi.",
+     "when": "Pour aller sur l'ennemi.",
+     "short": "Fonce sur l'ennemi."
+    },
+    "R": {
+     "simple": "Une onde qui repousse. Les ennemis qui touchent un mur, une rivière ou un buisson sont <b>étourdis</b>.",
+     "when": "Quand les ennemis sont près d'un mur.",
+     "short": "Repousse et étourdit près des murs."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Qiyana est une championne difficile.",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerDot"
+   ],
+   "planNotes": {
+    "6": "Au niveau 6, va aider les lignes voisines."
+   },
+   "combo": "<kbd>Z</kbd> (prends l'eau) → <kbd>E</kbd> sur l'ennemi → <kbd>A</kbd> (immobilisé) → <kbd>R</kbd> près d'un mur.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3142,
+     6692,
+     3814
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     6694,
+     3156
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Lame spectrale de Youmuu</b>, <b>Éclipse</b>, <b>Manteau de la nuit</b>."
+   },
+   "runes": "Électrocution (arbre Domination).",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Qiyana est fragile mais rapide.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Garde <kbd>Z</kbd> pour fuir."
+    ],
+    "late": [
+     "<kbd>Z</kbd> dans un buisson puis <kbd>A</kbd> pour devenir invisible.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Attends que les ennemis soient près d'un mur, puis <kbd>R</kbd>."
+   }
+  }
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "id": "Ekko",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Ekko, le garçon qui a brisé le temps",
+ "roles": {
+  "jungle": {
+   "intro": "Ekko est un jeune inventeur qui joue avec le temps. Il lance un disque qui va et revient, crée une zone qui étourdit, et peut <b>revenir quelques secondes en arrière</b> pour se soigner et échapper au danger.",
+   "spells": {
+    "P": {
+     "simple": "Ta 3e attaque ou ton 3e sort sur la même cible fait des dégâts en plus. Sur un champion, tu cours aussi plus vite.",
+     "when": "Enchaîne attaques et sorts sur la même cible.",
+     "short": "3 coups = bonus."
+    },
+    "A": {
+     "simple": "Tu lances un disque qui avance, ralentit au premier champion touché, puis revient vers toi.",
+     "when": "Sur les camps de plusieurs monstres, et sur l'ennemi : il est touché à l'aller et au retour.",
+     "short": "Disque aller-retour."
+    },
+    "Z": {
+     "simple": "Passif : tes attaques font plus mal aux ennemis blessés. Actif : tu crées une zone qui apparaît après quelques secondes et <b>étourdit</b> les ennemis dedans. Si tu es dedans, tu gagnes un bouclier.",
+     "when": "Pose-la là où l'ennemi va être (elle met du temps à apparaître). Puis marche dedans avec lui.",
+     "short": "Zone lente : étourdit + bouclier."
+    },
+    "E": {
+     "simple": "Tu fais une petite roulade, et ta prochaine attaque te téléporte sur la cible.",
+     "when": "Pour te rapprocher de l'ennemi d'un coup, ou pour fuir en roulant.",
+     "short": "Roule, puis attaque qui téléporte."
+    },
+    "R": {
+     "simple": "Tu reviens à l'endroit où tu étais il y a 4 secondes (ton ombre le montre). Tu récupères de la vie perdue et fais des dégâts autour de ton arrivée.",
+     "when": "Quand tu as pris beaucoup de dégâts : tu reviens en arrière et te soignes. Aussi pour fuir.",
+     "short": "Retour 4 s en arrière + soin."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "mapNotes": {
+    "1": "<kbd>A</kbd> pour toucher le monstre deux fois, puis attaques.",
+    "3": "<kbd>A</kbd> à travers tout le groupe.",
+    "7": "<kbd>Z</kbd> sous le crabe pour l'étourdir."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>A</kbd>, attaques, <kbd>E</kbd> pour le 3e coup.",
+    "4": "Ekko gank bien après le niveau 3 : <kbd>Z</kbd> d'abord, puis <kbd>E</kbd> pour sauter dessus."
+   },
+   "combo": "<kbd>Z</kbd> devant l'ennemi → <kbd>E</kbd> (roulade + téléportation sur lui) → <kbd>A</kbd> → attaques. Si ça tourne mal : <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3152,
+     4645,
+     3157
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3089,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Ceinture-roquette Hextech</b>, <b>Flamme-ombre</b>, puis <b>Sablier de Zhonya</b>."
+   },
+   "runes": "Électrocution ou Moisson noire : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Ekko est fragile mais son <kbd>R</kbd> le fait revenir en arrière avec de la vie. Garde-le pour te sauver.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "Avant de foncer, regarde où est ton ombre : c'est là que <kbd>R</kbd> te ramènera."
+    ],
+    "late": [
+     "<kbd>R</kbd> pour revenir en arrière et te soigner.",
+     "<kbd>E</kbd> pour rouler loin, Flash si besoin."
+    ],
+    "teamfight": "Attends que les ennemis lancent leurs contrôles. Puis <kbd>Z</kbd> sur plusieurs ennemis, fonce sur le plus fragile, et <kbd>R</kbd> pour revenir."
+   }
+  },
+  "mid": {
+   "intro": "Ekko est un jeune inventeur qui joue avec le temps. Au mid, il tape avec son disque, piège l'ennemi dans une zone qui étourdit, et revient en arrière avec son ultime.",
+   "spells": {
+    "P": {
+     "simple": "Ta 3e attaque ou ton 3e sort sur la même cible fait des dégâts en plus. Sur un champion, tu cours aussi plus vite.",
+     "when": "Enchaîne attaques et sorts sur la même cible.",
+     "short": "3 coups = bonus."
+    },
+    "A": {
+     "simple": "Tu lances un disque qui avance, ralentit au premier champion touché, puis revient vers toi.",
+     "when": "Sur les camps de plusieurs monstres, et sur l'ennemi : il est touché à l'aller et au retour.",
+     "short": "Disque aller-retour."
+    },
+    "Z": {
+     "simple": "Passif : tes attaques font plus mal aux ennemis blessés. Actif : tu crées une zone qui apparaît après quelques secondes et <b>étourdit</b> les ennemis dedans. Si tu es dedans, tu gagnes un bouclier.",
+     "when": "Pose-la là où l'ennemi va être (elle met du temps à apparaître). Puis marche dedans avec lui.",
+     "short": "Zone lente : étourdit + bouclier."
+    },
+    "E": {
+     "simple": "Tu fais une petite roulade, et ta prochaine attaque te téléporte sur la cible.",
+     "when": "Pour te rapprocher de l'ennemi d'un coup, ou pour fuir en roulant.",
+     "short": "Roule, puis attaque qui téléporte."
+    },
+    "R": {
+     "simple": "Tu reviens à l'endroit où tu étais il y a 4 secondes (ton ombre le montre). Tu récupères de la vie perdue et fais des dégâts autour de ton arrivée.",
+     "when": "Quand tu as pris beaucoup de dégâts : tu reviens en arrière et te soignes. Aussi pour fuir.",
+     "short": "Retour 4 s en arrière + soin."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ennemi avec <kbd>A</kbd> : il est touché à l'aller et au retour.",
+    "6": "Avec ton <kbd>R</kbd>, tu peux tenter des combats risqués : tu reviens en arrière si ça tourne mal."
+   },
+   "combo": "<kbd>Z</kbd> devant l'ennemi → <kbd>E</kbd> → <kbd>A</kbd> → attaques. Si ça tourne mal : <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     3152,
+     4645,
+     3157
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3089,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Ceinture-roquette Hextech</b>, <b>Flamme-ombre</b>, puis <b>Sablier de Zhonya</b>."
+   },
+   "runes": "Électrocution (arbre Domination).",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Ekko est fragile, mais son <kbd>R</kbd> le sauve souvent.",
+    "avoid": [
+     "Garde ton <kbd>R</kbd> si le jungler ennemi n'est pas visible.",
+     "Balise dans la rivière vers 2:45."
+    ],
+    "late": [
+     "<kbd>R</kbd> pour revenir en arrière et te soigner.",
+     "<kbd>E</kbd> pour rouler, Flash si besoin."
+    ],
+    "teamfight": "Attends les contrôles ennemis, puis <kbd>Z</kbd> sur plusieurs ennemis et fonce sur le plus fragile."
+   }
+  }
+ }
+}

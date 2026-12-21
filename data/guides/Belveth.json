@@ -1,0 +1,88 @@
+{
+ "id": "Belveth",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Bel'Veth, l'impératrice du Néant",
+ "roles": {
+  "jungle": {
+   "intro": "Bel'Veth est un monstre du Néant qui attaque très vite. Elle fonce dans 4 directions, et devient de plus en plus rapide en tuant des monstres et des ennemis.",
+   "spells": {
+    "P": {
+     "simple": "Chaque grand monstre, gros sbire ou champion tué te donne de la <b>vitesse d'attaque</b> pour toujours. Après un sort, tes attaques suivantes sont aussi plus rapides.",
+     "when": "Automatique : fais bien tous tes camps, chaque grand monstre te rend plus forte.",
+     "short": "Auto : tu tapes de plus en plus vite."
+    },
+    "A": {
+     "simple": "Tu fonces dans une direction en blessant les ennemis traversés. Chaque direction (avant, arrière, gauche, droite) a son propre temps de recharge.",
+     "when": "Sur les camps, entre deux attaques. En combat, pour coller à l'ennemi ou pour fuir dans une direction encore disponible.",
+     "short": "Fonce : 4 directions."
+    },
+    "Z": {
+     "simple": "Un coup de queue en ligne droite : dégâts, ennemis <b>projetés en l'air</b> puis ralentis.",
+     "when": "Pour arrêter l'ennemi au début d'un gank, ou pour bloquer un ennemi qui fuit.",
+     "short": "Projette en l'air."
+    },
+    "E": {
+     "simple": "Tu t'immobilises et frappes en rafale autour de toi, en visant l'ennemi qui a le moins de vie. Tu prends moins de dégâts et tu te soignes pendant ce temps.",
+     "when": "Quand tu te fais taper fort, ou pour achever un ennemi blessé. Aussi sur les camps qui tapent fort.",
+     "short": "Rafale qui protège et soigne."
+    },
+    "R": {
+     "simple": "Mange le corail violet laissé par un ennemi ou un grand monstre mort : tu prends ta vraie forme, avec plus de vie, de portée et de vitesse d'attaque.",
+     "when": "Après avoir tué un grand monstre (Dragon, Héraut, Baron) ou un champion, mange le corail pour te transformer avant un combat.",
+     "short": "Mange le corail : vraie forme."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "summoners": [
+    "SummonerSmite",
+    "SummonerFlash"
+   ],
+   "mapNotes": {
+    "1": "Tape vite et utilise <kbd>A</kbd> entre deux attaques.",
+    "6": "<kbd>E</kbd> si le Gromp te tape fort.",
+    "7": "Mange le corail des grands monstres avec <kbd>R</kbd> quand il y en a."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : attaque, <kbd>A</kbd> pour enchaîner, <kbd>E</kbd> sur le gros monstre si tu perds trop de vie.",
+    "5": "Après chaque Dragon ou Héraut, mange le corail (<kbd>R</kbd>) : tu deviens beaucoup plus forte."
+   },
+   "combo": "Arrive par derrière, <kbd>A</kbd> pour coller à l'ennemi, <kbd>Z</kbd> pour le projeter, attaques. Si tu te fais taper : <kbd>E</kbd>.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3153,
+     3091,
+     3053
+    ],
+    "boots": [
+     3006,
+     3047
+    ],
+    "extra": [
+     3065,
+     3026
+    ],
+    "text": "Des objets de <b>vitesse d'attaque</b> et de résistance : <b>Lame du roi déchu</b>, <b>Au bout du rouleau</b>, puis <b>Gage de Sterak</b>."
+   },
+   "runes": "Conquérant ou Tempo mortel : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Bel'Veth devient très forte avec le temps, mais à 2 contre 1 elle se fait bloquer. Ne t'aventure pas seule chez l'ennemi.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "En fin de partie, reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>A</kbd> dans une direction libre pour t'éloigner, plusieurs fois.",
+     "<kbd>E</kbd> pour prendre moins de dégâts, Flash si besoin."
+    ],
+    "teamfight": "Attends que les ennemis utilisent leurs contrôles, puis fonce sur un ennemi fragile. Mange le corail des ennemis tués pour te transformer."
+   }
+  }
+ }
+}

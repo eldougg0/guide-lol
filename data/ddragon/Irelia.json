@@ -1,0 +1,56 @@
+{
+ "id": "Irelia",
+ "key": "39",
+ "name": "Irelia",
+ "title": "Danseuse des lames",
+ "tags": [
+  "Fighter",
+  "Assassin"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Irelia_0.jpg",
+ "loading": "img/loading/Irelia_0.jpg",
+ "passive": {
+  "name": "Ferveur ionienne",
+  "desc": "Quand Irelia frappe des ennemis avec ses compétences, elle gagne un bonus de vitesse d'attaque cumulable. Au maximum d'effets cumulés, elle gagne aussi des dégâts à l'impact supplémentaires.",
+  "img": "img/passive/Irelia_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "IreliaQ",
+   "name": "Rush fatal",
+   "desc": "Irelia fonce vers l'avant pour frapper sa cible tout en récupérant des PV. Si la cible était marquée ou si elle est tuée par Rush fatal, le délai de récupération de la compétence est annulé.",
+   "cooldown": "10/9/8/7/6",
+   "cost": "15",
+   "img": "img/spell/IreliaQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "IreliaW",
+   "name": "Danse de défi",
+   "desc": "Irelia charge une attaque. Plus la charge dure longtemps, plus les dégâts augmentent. Irelia subit moins de dégâts physiques pendant la charge.",
+   "cooldown": "20/18/16/14/12",
+   "cost": "70/75/80/85/90",
+   "img": "img/spell/IreliaW.png"
+  },
+  {
+   "key": "E",
+   "id": "IreliaE",
+   "name": "Duo parfait",
+   "desc": "Irelia envoie deux lames qui volent ensuite l'une vers l'autre. Les ennemis pris entre les lames sont blessés, étourdis et marqués.",
+   "cooldown": "16/14.5/13/11.5/10",
+   "cost": "50",
+   "img": "img/spell/IreliaE.png"
+  },
+  {
+   "key": "R",
+   "id": "IreliaR",
+   "name": "Pointe de l'avant-garde",
+   "desc": "Irelia tire un grand nombre de lames qui se dispersent en touchant un champion ennemi. Les ennemis touchés par les lames sont blessés et marqués. Les lames forment ensuite un mur qui blesse et ralentit les ennemis qui le traversent.",
+   "cooldown": "125/105/85",
+   "cost": "100",
+   "img": "img/spell/IreliaR.png"
+  }
+ ]
+}

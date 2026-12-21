@@ -1,0 +1,146 @@
+{
+ "id": "Velkoz",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Vel'Koz, l'œil du Néant",
+ "roles": {
+  "mid": {
+   "intro": "Vel'Koz est un œil géant du Néant. Il tire du plasma qui <b>se divise</b> en deux, ouvre des <b>failles</b> qui explosent, <b>projette</b> les ennemis en l'air, et son ultime est un énorme <b>rayon</b> qu'il dirige avec la souris. Tous ses sorts portent très loin.",
+   "spells": {
+    "P": {
+     "simple": "Tes sorts marquent l'ennemi. À 3 marques, il prend des <b>dégâts bruts</b> (ils ignorent sa résistance).",
+     "when": "Touche le même ennemi avec 3 sorts.",
+     "short": "3 sorts = dégâts bruts."
+    },
+    "A": {
+     "simple": "Un tir de plasma qui ralentit. Rappuie (ou quand il touche) : il se <b>divise</b> en deux tirs sur les côtés.",
+     "when": "Pour toucher un ennemi caché derrière ses sbires : divise le tir à côté de lui.",
+     "short": "Plasma qui se divise."
+    },
+    "Z": {
+     "simple": "Une faille en ligne qui fait des dégâts, puis explose après un court délai. 2 charges.",
+     "when": "Sur la vague (deux fois), et sur l'ennemi.",
+     "short": "Faille qui explose."
+    },
+    "E": {
+     "simple": "Une explosion sur une zone après un court délai : les ennemis au centre sont <b>projetés en l'air</b>.",
+     "when": "Sur l'ennemi qui fonce vers toi.",
+     "short": "Projette."
+    },
+    "R": {
+     "simple": "Un énorme rayon pendant 2,5 secondes, que tu diriges avec la souris. Tu ne bouges pas pendant ce temps.",
+     "when": "Sur un ennemi projeté, ou sur des ennemis groupés loin de toi.",
+     "short": "Rayon géant."
+    }
+   },
+   "order": "ZAEZZRZAZARAAEEREE",
+   "orderText": "<kbd>Z</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tue les vagues avec <kbd>Z</kbd> et tape l'ennemi de loin avec <kbd>A</kbd>."
+   },
+   "combo": "<kbd>E</kbd> (projeté) → <kbd>Z</kbd> → <kbd>A</kbd> (3 marques). Au niveau 6 : ajoute <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Écho de Luden</b>, <b>Flamme-ombre</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Comète arcanique (arbre Sorcellerie).",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Vel'Koz est fragile et sans saut, mais il tape de très loin.",
+    "avoid": [
+     "Reste très loin derrière tes sbires.",
+     "Balise dans la rivière vers 2:45."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur le poursuivant pour le projeter.",
+     "<kbd>A</kbd> pour le ralentir, Flash si besoin."
+    ],
+    "teamfight": "Reste loin derrière. <kbd>E</kbd> sur l'ennemi qui fonce, <kbd>R</kbd> sur les ennemis groupés."
+   }
+  },
+  "support": {
+   "intro": "Vel'Koz est un œil géant du Néant. En support, il harcèle l'ADC ennemi de très loin avec son plasma et projette les ennemis qui s'approchent.",
+   "spells": {
+    "P": {
+     "simple": "Tes sorts marquent l'ennemi. À 3 marques, il prend des <b>dégâts bruts</b> (ils ignorent sa résistance).",
+     "when": "Touche le même ennemi avec 3 sorts.",
+     "short": "3 sorts = dégâts bruts."
+    },
+    "A": {
+     "simple": "Un tir de plasma qui ralentit. Rappuie (ou quand il touche) : il se <b>divise</b> en deux tirs sur les côtés.",
+     "when": "Pour toucher un ennemi caché derrière ses sbires : divise le tir à côté de lui.",
+     "short": "Plasma qui se divise."
+    },
+    "Z": {
+     "simple": "Une faille en ligne qui fait des dégâts, puis explose après un court délai. 2 charges.",
+     "when": "Sur la vague (deux fois), et sur l'ennemi.",
+     "short": "Faille qui explose."
+    },
+    "E": {
+     "simple": "Une explosion sur une zone après un court délai : les ennemis au centre sont <b>projetés en l'air</b>.",
+     "when": "Sur l'ennemi qui fonce vers toi.",
+     "short": "Projette."
+    },
+    "R": {
+     "simple": "Un énorme rayon pendant 2,5 secondes, que tu diriges avec la souris. Tu ne bouges pas pendant ce temps.",
+     "when": "Sur un ennemi projeté, ou sur des ennemis groupés loin de toi.",
+     "short": "Rayon géant."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ADC ennemi avec <kbd>A</kbd> divisé derrière ses sbires. Ne tue pas les sbires avec <kbd>Z</kbd>."
+   },
+   "combo": "<kbd>E</kbd> (projeté) → <kbd>A</kbd> → <kbd>Z</kbd>.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3165
+    ],
+    "text": "Ton objet de support, puis des objets de <b>puissance</b> : <b>Écho de Luden</b>."
+   },
+   "runes": "Comète arcanique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Vel'Koz est fragile.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste derrière ton ADC."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur le poursuivant.",
+     "<kbd>A</kbd> pour ralentir."
+    ],
+    "teamfight": "Reste loin. <kbd>R</kbd> sur les ennemis groupés."
+   }
+  }
+ }
+}

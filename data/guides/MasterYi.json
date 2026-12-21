@@ -1,0 +1,84 @@
+{
+ "id": "MasterYi",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Maître Yi, le fine lame Wuju",
+ "roles": {
+  "jungle": {
+   "intro": "Maître Yi est un épéiste très rapide. Il <b>disparaît</b> en frappant plusieurs ennemis, tape très vite, et quand il participe à un kill, ses sorts se rechargent. En fin de partie, il peut tuer toute une équipe seul.",
+   "spells": {
+    "P": {
+     "simple": "Toutes les quelques attaques, tu frappes deux fois.",
+     "when": "Automatique.",
+     "short": "Auto : double coup."
+    },
+    "A": {
+     "simple": "Tu disparais et frappes plusieurs ennemis autour, puis tu réapparais. Pendant ce temps, <b>personne ne peut te toucher</b>.",
+     "when": "Pour esquiver un sort dangereux, ou pour arriver sur un ennemi.",
+     "short": "Disparais : intouchable."
+    },
+    "Z": {
+     "simple": "Tu médites : tu te soignes et prends beaucoup moins de dégâts, mais tu ne bouges pas.",
+     "when": "Quand tu prends beaucoup de dégâts (une tour, un sort), ou après un camp pour récupérer.",
+     "short": "Médite : soin + résistance."
+    },
+    "E": {
+     "simple": "Tes attaques font des dégâts bruts en plus (ils ignorent l'armure).",
+     "when": "Allume-le au début de chaque combat.",
+     "short": "Dégâts en plus."
+    },
+    "R": {
+     "simple": "Tu cours et tapes beaucoup plus vite, et les ralentissements ne te touchent plus. Chaque kill prolonge l'effet.",
+     "when": "Pour poursuivre un ennemi, ou au début d'un combat.",
+     "short": "Très rapide, ignore les ralentis."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Maître Yi est simple à jouer. Attention aux contrôles ennemis, ils l'arrêtent net.",
+   "mapNotes": {
+    "1": "<kbd>E</kbd> et attaques. <kbd>Z</kbd> si ta vie baisse.",
+    "3": "<kbd>A</kbd> au milieu du groupe.",
+    "7": "<kbd>A</kbd> sur le crabe."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>E</kbd>, <kbd>A</kbd>, attaques. <kbd>Z</kbd> pour te soigner entre deux camps.",
+    "4": "Maître Yi aide mieux les lignes où l'ennemi est déjà blessé, ou après le niveau 6."
+   },
+   "combo": "<kbd>R</kbd> → <kbd>A</kbd> sur l'ennemi → <kbd>E</kbd> → attaques. Si un sort dangereux arrive : <kbd>A</kbd> pour l'esquiver.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3153,
+     3124,
+     3091
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3046,
+     3026
+    ],
+    "text": "Des objets de <b>vitesse d'attaque</b> : <b>Lame du roi déchu</b>, <b>Lame enragée de Guinsoo</b>, <b>Au bout du rouleau</b>."
+   },
+   "runes": "Attaque soutenue ou Tempo mortel : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Maître Yi meurt très vite si on l'étourdit.",
+    "avoid": [
+     "Attends que les ennemis aient utilisé leurs contrôles.",
+     "Regarde la mini-carte avant d'aller chez l'ennemi."
+    ],
+    "late": [
+     "<kbd>R</kbd> pour courir très vite.",
+     "<kbd>A</kbd> pour esquiver un sort."
+    ],
+    "teamfight": "N'entre <b>jamais</b> en premier ! Attends que les ennemis aient lancé leurs contrôles, puis va tuer leur tireur."
+   }
+  }
+ }
+}

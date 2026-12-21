@@ -1,0 +1,79 @@
+{
+ "id": "Kayle",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Kayle, la vertueuse",
+ "roles": {
+  "top": {
+   "intro": "Kayle est un ange qui devient de plus en plus forte avec les niveaux. Au niveau 1, elle tape au corps à corps. Au niveau 6, elle tape <b>de loin</b>. Au niveau 11, ses attaques font des vagues de feu. Au niveau 16, elle devient un monstre.",
+   "spells": {
+    "P": {
+     "simple": "Tu évolues avec les niveaux : portée lointaine au niveau 6, vagues de feu au niveau 11, encore plus fort au niveau 16.",
+     "when": "Récolte un maximum de sbires pour monter de niveau vite.",
+     "short": "Évolue aux niveaux 6, 11, 16."
+    },
+    "A": {
+     "simple": "Une épée magique en ligne qui ralentit et réduit la résistance de l'ennemi.",
+     "when": "Sur l'ennemi pour le ralentir, ou sur les sbires de loin.",
+     "short": "Épée qui ralentit."
+    },
+    "Z": {
+     "simple": "Tu te soignes, toi et un allié, et vous courez plus vite.",
+     "when": "Pour fuir ou te soigner.",
+     "short": "Soin + vitesse."
+    },
+    "E": {
+     "simple": "Ta prochaine attaque fait des dégâts selon la vie manquante de la cible.",
+     "when": "Pour achever un sbire ou un ennemi blessé.",
+     "short": "Attaque qui achève."
+    },
+    "R": {
+     "simple": "Tu rends un allié (ou toi) <b>invincible</b> pendant quelques secondes, puis des épées tombent autour de lui.",
+     "when": "Sur toi ou un allié qui va mourir.",
+     "short": "Invincible quelques secondes."
+    }
+   },
+   "order": "EAZEEREAEARAAZZRZZ",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Kayle est très faible au début. Sois patient : elle devient une des plus fortes du jeu en fin de partie.",
+   "planNotes": {
+    "1": "Avant le niveau 6, récolte seulement, même sous ta tour. Ne te bats pas.",
+    "7": "Au niveau 16, Kayle gagne presque tous les combats. Reste en vie jusque-là."
+   },
+   "combo": "<kbd>A</kbd> (ralenti) → attaques → <kbd>E</kbd> pour achever. Si tu vas mourir : <kbd>R</kbd> sur toi.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     3115,
+     3124,
+     3089
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> et de vitesse d'attaque : <b>Dent de Nashor</b>, <b>Lame enragée de Guinsoo</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Tempo mortel ou Conquérant : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Kayle est très faible au début. Mais son <kbd>R</kbd> la rend invincible.",
+    "avoid": [
+     "Ne te bats pas avant le niveau 6.",
+     "Balise dans la rivière vers 2:45."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour courir plus vite vers ta tour.",
+     "<kbd>R</kbd> sur toi si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe et tape le plus proche. Garde <kbd>R</kbd> pour sauver toi ou un allié."
+   }
+  }
+ }
+}

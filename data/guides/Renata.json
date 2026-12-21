@@ -1,0 +1,78 @@
+{
+ "id": "Renata",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Renata Glasc, la baronne de la chimie",
+ "roles": {
+  "support": {
+   "intro": "Renata est une patronne de la chimie. Elle <b>immobilise</b> un ennemi puis peut le <b>lancer</b>, empêche un allié de mourir, et son ultime rend les ennemis <b>fous furieux</b> : ils attaquent leurs propres alliés.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques font des dégâts en plus et marquent l'ennemi. Tes alliés font plus de dégâts sur lui.",
+     "when": "Automatique.",
+     "short": "Auto : marque."
+    },
+    "A": {
+     "simple": "Un tir qui <b>immobilise</b> le premier ennemi touché. Rappuie pour le <b>lancer</b> dans une direction.",
+     "when": "Sur l'ADC ennemi, puis lance-le vers ton ADC.",
+     "short": "Immobilise, puis lance."
+    },
+    "Z": {
+     "simple": "Un allié ne meurt pas tout de suite. S'il participe à un kill, il <b>survit</b>.",
+     "when": "Sur ton ADC au milieu d'un combat.",
+     "short": "Empêche un allié de mourir."
+    },
+    "E": {
+     "simple": "Deux tirs : bouclier pour les alliés, dégâts et ralenti pour les ennemis.",
+     "when": "Sur ton ADC et l'ennemi.",
+     "short": "Bouclier + ralenti."
+    },
+    "R": {
+     "simple": "Un nuage chimique : les ennemis touchés deviennent <b>fous</b> et attaquent leurs alliés.",
+     "when": "Sur plusieurs ennemis groupés.",
+     "short": "Ennemis fous."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Renata est une support assez simple, avec un ultime très fort.",
+   "planNotes": {
+    "1": "Tape l'ADC ennemi, sans tuer les sbires de ton ADC."
+   },
+   "combo": "<kbd>A</kbd> (immobilisé) → rappuie pour le lancer → <kbd>E</kbd>. Au niveau 6 : <kbd>R</kbd> sur les ennemis groupés.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6617,
+     3107,
+     3190
+    ],
+    "boots": [
+     3158
+    ],
+    "extra": [
+     3222,
+     6620
+    ],
+    "text": "Des objets qui protègent ton équipe : <b>Pierre-lune</b>, <b>Rédemption</b>, <b>Iron Solari</b>."
+   },
+   "runes": "Gardien ou Invocation : Aery : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Renata est fragile mais arrête les poursuivants.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste derrière ton ADC."
+    ],
+    "late": [
+     "<kbd>A</kbd> sur le poursuivant.",
+     "<kbd>Z</kbd> sur ton ADC."
+    ],
+    "teamfight": "Reste derrière. <kbd>R</kbd> sur les ennemis groupés."
+   }
+  }
+ }
+}

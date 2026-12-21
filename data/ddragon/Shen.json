@@ -1,0 +1,55 @@
+{
+ "id": "Shen",
+ "key": "98",
+ "name": "Shen",
+ "title": "Œil du crépuscule",
+ "tags": [
+  "Tank"
+ ],
+ "partype": "Énergie",
+ "splash": "img/splash/Shen_0.jpg",
+ "loading": "img/loading/Shen_0.jpg",
+ "passive": {
+  "name": "Barrière de ki",
+  "desc": "Après avoir lancé une compétence, Shen gagne un bouclier. Affecter d'autres champions réduit le délai de récupération de cet effet.",
+  "img": "img/passive/Shen_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "ShenQ",
+   "name": "Assaut crépusculaire",
+   "desc": "Shen rappelle sa lame spirituelle pour attaquer avec elle, infligeant des dégâts basés sur les PV max de sa cible. Les attaques sont grandement renforcées si la lame touche un champion ennemi. Tous les ennemis touchés par la lame sont ralentis quand ils s'éloignent de Shen.",
+   "cooldown": "8/7.25/6.5/5.75/5",
+   "cost": "140/130/120/110/100",
+   "img": "img/spell/ShenQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "ShenW",
+   "name": "Refuge spirituel",
+   "desc": "Les attaques qui ciblent Shen ou ses alliés sont bloquées quand ils sont près de la lame spirituelle.",
+   "cooldown": "16/14.5/13/11.5/10",
+   "cost": "40",
+   "img": "img/spell/ShenW.png"
+  },
+  {
+   "key": "E",
+   "id": "ShenE",
+   "name": "Rush des ombres",
+   "desc": "Shen fonce dans une direction en provoquant les ennemis sur son passage.",
+   "cooldown": "18/16/14/12/10",
+   "cost": "150",
+   "img": "img/spell/ShenE.png"
+  },
+  {
+   "key": "R",
+   "id": "ShenR",
+   "name": "Soutien indéfectible",
+   "desc": "Shen offre un bouclier absorbant les dégâts à un champion allié, puis se téléporte jusqu'à lui.",
+   "cooldown": "200/180/160",
+   "cost": "0",
+   "img": "img/spell/ShenR.png"
+  }
+ ]
+}

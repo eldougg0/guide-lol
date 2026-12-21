@@ -1,0 +1,146 @@
+{
+ "id": "Xerath",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Xerath, le mage arcanique",
+ "roles": {
+  "mid": {
+   "intro": "Xerath est un mage d'énergie pure. Il tire de <b>très loin</b> : un rayon chargé, une explosion qui ralentit, un orbe qui <b>étourdit</b>, et son ultime le fait tirer plusieurs barrages à l'autre bout de l'écran.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques te rendent de la mana régulièrement (plus souvent en tuant).",
+     "when": "Tape un sbire quand ta mana est basse.",
+     "short": "Attaques qui rendent de la mana."
+    },
+    "A": {
+     "simple": "Maintiens pour charger un rayon : plus tu charges, plus il va loin.",
+     "when": "Sur l'ennemi et la vague.",
+     "short": "Rayon chargé."
+    },
+    "Z": {
+     "simple": "Une explosion sur une zone qui ralentit. Le <b>centre</b> fait plus mal et ralentit plus.",
+     "when": "Vise le centre sur l'ennemi.",
+     "short": "Explosion : vise le centre."
+    },
+    "E": {
+     "simple": "Un orbe qui <b>étourdit</b> le premier ennemi touché (plus longtemps de loin).",
+     "when": "Sur l'ennemi qui fonce sur toi.",
+     "short": "Étourdit."
+    },
+    "R": {
+     "simple": "Tu t'immobilises et tires plusieurs barrages très loin.",
+     "when": "Pour achever un ennemi loin.",
+     "short": "Barrages lointains."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ennemi de très loin avec <kbd>A</kbd> et <kbd>Z</kbd>."
+   },
+   "combo": "<kbd>E</kbd> (étourdi) → <kbd>Z</kbd> → <kbd>A</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Écho de Luden</b>, <b>Flamme-ombre</b>."
+   },
+   "runes": "Comète arcanique (arbre Sorcellerie).",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Xerath est très fragile et sans saut.",
+    "avoid": [
+     "Reste très loin.",
+     "Balise dans la rivière vers 2:45."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur le poursuivant.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Reste tout derrière ton équipe et tire de loin."
+   }
+  },
+  "support": {
+   "intro": "Xerath est un mage d'énergie pure. En support, il harcèle l'ADC ennemi de très loin.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques te rendent de la mana régulièrement (plus souvent en tuant).",
+     "when": "Tape un sbire quand ta mana est basse.",
+     "short": "Attaques qui rendent de la mana."
+    },
+    "A": {
+     "simple": "Maintiens pour charger un rayon : plus tu charges, plus il va loin.",
+     "when": "Sur l'ennemi et la vague.",
+     "short": "Rayon chargé."
+    },
+    "Z": {
+     "simple": "Une explosion sur une zone qui ralentit. Le <b>centre</b> fait plus mal et ralentit plus.",
+     "when": "Vise le centre sur l'ennemi.",
+     "short": "Explosion : vise le centre."
+    },
+    "E": {
+     "simple": "Un orbe qui <b>étourdit</b> le premier ennemi touché (plus longtemps de loin).",
+     "when": "Sur l'ennemi qui fonce sur toi.",
+     "short": "Étourdit."
+    },
+    "R": {
+     "simple": "Tu t'immobilises et tires plusieurs barrages très loin.",
+     "when": "Pour achever un ennemi loin.",
+     "short": "Barrages lointains."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ADC ennemi de loin, sans tuer les sbires."
+   },
+   "combo": "<kbd>E</kbd> → <kbd>Z</kbd> → <kbd>A</kbd>.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3165
+    ],
+    "text": "Ton objet de support, puis des objets de <b>puissance</b>."
+   },
+   "runes": "Comète arcanique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Xerath est très fragile.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste derrière ton ADC."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur le poursuivant.",
+     "Flash si besoin."
+    ],
+    "teamfight": "Reste loin derrière et tire."
+   }
+  }
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "id": "Rengar",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Rengar, le chasseur fier",
+ "roles": {
+  "jungle": {
+   "intro": "Rengar est un chasseur félin. Dans un <b>buisson</b>, il peut <b>bondir</b> sur un ennemi. Son ultime le rend invisible pour chasser un ennemi.",
+   "spells": {
+    "P": {
+     "simple": "Dans un <b>buisson</b> (ou invisible), ton attaque te fait <b>bondir</b> sur l'ennemi. Tes sorts remplissent ta férocité : à 4, ton prochain sort est renforcé.",
+     "when": "Cache-toi dans un buisson avant d'attaquer.",
+     "short": "Bondit depuis les buissons."
+    },
+    "A": {
+     "simple": "Tes 2 prochaines attaques sont plus fortes. Renforcé : la 1re fait beaucoup plus de dégâts.",
+     "when": "Juste après ton bond.",
+     "short": "2 attaques fortes."
+    },
+    "Z": {
+     "simple": "Un cri : dégâts autour et soin. Renforcé : il enlève aussi les contrôles.",
+     "when": "Pour te soigner, ou te libérer d'un étourdissement.",
+     "short": "Cri + soin."
+    },
+    "E": {
+     "simple": "Des bolas qui ralentissent. Renforcé : elles <b>immobilisent</b>.",
+     "when": "Pour bloquer l'ennemi qui fuit.",
+     "short": "Bolas."
+    },
+    "R": {
+     "simple": "Tu deviens <b>invisible</b>, cours plus vite, et tu vois l'ennemi le plus proche. Ton attaque suivante est un bond.",
+     "when": "Pour chasser un ennemi isolé.",
+     "short": "Invisible + chasse."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Rengar est un champion difficile.",
+   "mapNotes": {
+    "1": "<kbd>A</kbd>, puis <kbd>Z</kbd>.",
+    "3": "<kbd>Z</kbd> sur le groupe.",
+    "7": "<kbd>E</kbd> pour ralentir."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : bondis depuis un buisson, <kbd>A</kbd>, <kbd>Z</kbd>.",
+    "4": "En gank, cache-toi dans un buisson près de l'ennemi."
+   },
+   "combo": "Buisson → bondis → <kbd>A</kbd> → <kbd>E</kbd> → <kbd>Z</kbd>.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3142,
+     6692,
+     3814
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     6694,
+     3156
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Lame spectrale de Youmuu</b>, <b>Éclipse</b>, <b>Manteau de la nuit</b>."
+   },
+   "runes": "Électrocution ou Conquérant : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Rengar est fragile si on le rattrape.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "Attaque les ennemis seuls."
+    ],
+    "late": [
+     "Fuis par un buisson.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Attends un ennemi fragile seul, puis bondis."
+   }
+  },
+  "top": {
+   "intro": "Rengar est un chasseur félin. Au top, il bondit depuis les buissons de la ligne pour surprendre l'ennemi.",
+   "spells": {
+    "P": {
+     "simple": "Dans un <b>buisson</b> (ou invisible), ton attaque te fait <b>bondir</b> sur l'ennemi. Tes sorts remplissent ta férocité : à 4, ton prochain sort est renforcé.",
+     "when": "Cache-toi dans un buisson avant d'attaquer.",
+     "short": "Bondit depuis les buissons."
+    },
+    "A": {
+     "simple": "Tes 2 prochaines attaques sont plus fortes. Renforcé : la 1re fait beaucoup plus de dégâts.",
+     "when": "Juste après ton bond.",
+     "short": "2 attaques fortes."
+    },
+    "Z": {
+     "simple": "Un cri : dégâts autour et soin. Renforcé : il enlève aussi les contrôles.",
+     "when": "Pour te soigner, ou te libérer d'un étourdissement.",
+     "short": "Cri + soin."
+    },
+    "E": {
+     "simple": "Des bolas qui ralentissent. Renforcé : elles <b>immobilisent</b>.",
+     "when": "Pour bloquer l'ennemi qui fuit.",
+     "short": "Bolas."
+    },
+    "R": {
+     "simple": "Tu deviens <b>invisible</b>, cours plus vite, et tu vois l'ennemi le plus proche. Ton attaque suivante est un bond.",
+     "when": "Pour chasser un ennemi isolé.",
+     "short": "Invisible + chasse."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Rengar est un champion difficile.",
+   "planNotes": {
+    "1": "Tape l'ennemi en bondissant depuis un buisson."
+   },
+   "combo": "Buisson → bondis → <kbd>A</kbd> → <kbd>E</kbd> → <kbd>Z</kbd>.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3142,
+     6692,
+     3814
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     6694,
+     3156
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Lame spectrale de Youmuu</b>, <b>Éclipse</b>, <b>Manteau de la nuit</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Rengar est fragile si on le rattrape.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "Fuis par un buisson.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Attends un ennemi fragile seul, puis bondis."
+   }
+  }
+ }
+}

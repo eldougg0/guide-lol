@@ -1,0 +1,149 @@
+{
+ "id": "TahmKench",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Tahm Kench, le roi des rivières",
+ "roles": {
+  "support": {
+   "intro": "Tahm Kench est un énorme poisson-chat démon. Il fouette les ennemis avec sa langue, plonge sous terre pour réapparaître en projetant tout le monde, et peut <b>avaler</b> un allié pour le protéger… ou un ennemi pour l'emmener avec lui.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques font plus de dégâts selon ta vie. Chaque coup sur un champion ajoute une marque : à 3 marques, tu peux l'avaler avec <kbd>R</kbd>.",
+     "when": "Tape l'ADC ennemi 3 fois (attaques et <kbd>A</kbd>) pour pouvoir l'avaler.",
+     "short": "3 marques = avaler un ennemi."
+    },
+    "A": {
+     "simple": "Un coup de langue en ligne : dégâts et ralenti sur la 1re unité touchée. Sur un champion, tu te soignes.",
+     "when": "Sur l'ADC ennemi.",
+     "short": "Langue qui ralentit."
+    },
+    "Z": {
+     "simple": "Tu plonges sous terre et réapparais plus loin : les ennemis à l'arrivée sont <b>projetés en l'air</b>.",
+     "when": "Pour arriver sur l'ennemi par surprise, ou pour fuir.",
+     "short": "Plonge et projette."
+    },
+    "E": {
+     "simple": "Une partie des dégâts que tu reçois est stockée. Active : elle devient un <b>bouclier</b>.",
+     "when": "Quand tu prends beaucoup de dégâts d'un coup.",
+     "short": "Bouclier avec les dégâts reçus."
+    },
+    "R": {
+     "simple": "Tu <b>avales</b> un champion. Un allié avalé est protégé et reçoit un bouclier. Un ennemi (avec 3 marques) prend des dégâts et tu peux marcher avec lui dans la bouche.",
+     "when": "Sur ton ADC quand il va mourir, ou sur l'ADC ennemi pour l'emmener vers ta tour.",
+     "short": "Avale allié ou ennemi."
+    }
+   },
+   "order": "AEZAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Tahm Kench est simple et très solide.",
+   "planNotes": {
+    "1": "Tape l'ADC ennemi avec <kbd>A</kbd> quand il s'approche, puis colle-le avec des attaques."
+   },
+   "combo": "<kbd>A</kbd> (ralenti) → 2 attaques (3 marques) → <kbd>R</kbd> pour l'avaler et l'emmener.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     3190,
+     3084,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3065,
+     4401
+    ],
+    "text": "Ton objet de support, puis des objets de <b>tank</b> avec beaucoup de vie : <b>Iron Solari</b>, <b>Cœuracier</b>."
+   },
+   "runes": "Poigne de l'immortel (arbre Volonté).",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Tahm Kench est solide et peut avaler son ADC pour le sauver.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste près de ton ADC."
+    ],
+    "late": [
+     "<kbd>R</kbd> sur ton ADC, puis marche vers ta tour.",
+     "<kbd>E</kbd> pour le bouclier."
+    ],
+    "teamfight": "Reste près de ton ADC. Avale-le s'il va mourir, sinon fouette les ennemis qui foncent."
+   }
+  },
+  "top": {
+   "intro": "Tahm Kench est un énorme poisson-chat démon. Au top, il est très solide grâce à sa vie, se soigne avec sa langue, et peut avaler son adversaire pour l'emmener sous sa tour.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques font plus de dégâts selon ta vie. Chaque coup sur un champion ajoute une marque : à 3 marques, tu peux l'avaler avec <kbd>R</kbd>.",
+     "when": "Tape l'ADC ennemi 3 fois (attaques et <kbd>A</kbd>) pour pouvoir l'avaler.",
+     "short": "3 marques = avaler un ennemi."
+    },
+    "A": {
+     "simple": "Un coup de langue en ligne : dégâts et ralenti sur la 1re unité touchée. Sur un champion, tu te soignes.",
+     "when": "Sur l'ADC ennemi.",
+     "short": "Langue qui ralentit."
+    },
+    "Z": {
+     "simple": "Tu plonges sous terre et réapparais plus loin : les ennemis à l'arrivée sont <b>projetés en l'air</b>.",
+     "when": "Pour arriver sur l'ennemi par surprise, ou pour fuir.",
+     "short": "Plonge et projette."
+    },
+    "E": {
+     "simple": "Une partie des dégâts que tu reçois est stockée. Active : elle devient un <b>bouclier</b>.",
+     "when": "Quand tu prends beaucoup de dégâts d'un coup.",
+     "short": "Bouclier avec les dégâts reçus."
+    },
+    "R": {
+     "simple": "Tu <b>avales</b> un champion. Un allié avalé est protégé et reçoit un bouclier. Un ennemi (avec 3 marques) prend des dégâts et tu peux marcher avec lui dans la bouche.",
+     "when": "Sur ton ADC quand il va mourir, ou sur l'ADC ennemi pour l'emmener vers ta tour.",
+     "short": "Avale allié ou ennemi."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ennemi avec <kbd>A</kbd> quand il vient récolter : tu te soignes."
+   },
+   "combo": "<kbd>A</kbd> → attaques (3 marques) → <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1054,
+     2003
+    ],
+    "core": [
+     3084,
+     3075,
+     3065
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3143,
+     4401
+    ],
+    "text": "Des objets de <b>tank</b> avec beaucoup de vie : <b>Cœuracier</b>, <b>Cotte épineuse</b>, <b>Visage spirituel</b>."
+   },
+   "runes": "Poigne de l'immortel (arbre Volonté).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Tahm Kench est solide.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour plonger loin.",
+     "<kbd>E</kbd> pour le bouclier."
+    ],
+    "teamfight": "Protège ton tireur : avale-le s'il va mourir."
+   }
+  }
+ }
+}

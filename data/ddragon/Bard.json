@@ -1,0 +1,56 @@
+{
+ "id": "Bard",
+ "key": "432",
+ "name": "Bard",
+ "title": "Gardien errant",
+ "tags": [
+  "Support",
+  "Mage"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Bard_0.jpg",
+ "loading": "img/loading/Bard_0.jpg",
+ "passive": {
+  "name": "Instinct du voyageur",
+  "desc": "Meeps : Bard attire des esprits inférieurs qui soutiennent ses attaques de base en infligeant des dégâts magiques supplémentaires. Quand Bard a collecté suffisamment de carillons, ses Meeps infligeront en plus des dégâts dans une zone et ralentiront les ennemis touchés. Carillons : d'antiques carillons que peut collecter Bard apparaissent aléatoirement. Ils lui font gagner de l'expérience, lui rendent du mana et lui octroient un bonus en vitesse de déplacement en dehors des combats.",
+  "img": "img/passive/Bard_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "BardQ",
+   "name": "Lien cosmique",
+   "desc": "Bard tire un projectile qui ralentit le premier ennemi touché et qui continue sur sa lancée. S'il touche un mur, il étourdit la cible initiale ; s'il touche un deuxième ennemi, il étourdit les deux cibles.",
+   "cooldown": "11/10/9/8/7",
+   "cost": "60",
+   "img": "img/spell/BardQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "BardW",
+   "name": "Don du gardien",
+   "desc": "Révèle un sanctuaire de soin qui gagne en puissance pendant quelques secondes. Il disparaît après avoir soigné et accéléré le premier allié qui le touche.",
+   "cooldown": "0",
+   "cost": "70",
+   "img": "img/spell/BardW.png"
+  },
+  {
+   "key": "E",
+   "id": "BardE",
+   "name": "Route magique",
+   "desc": "Bard ouvre un portail dans un élément du décor proche. Les alliés et les ennemis peuvent emprunter la route à sens unique ainsi créée en passant par le portail.",
+   "cooldown": "22/20.5/19/17.5/16",
+   "cost": "30",
+   "img": "img/spell/BardE.png"
+  },
+  {
+   "key": "R",
+   "id": "BardR",
+   "name": "Destin tempéré",
+   "desc": "Bard envoie de l'énergie spirituelle dans une zone, ce qui met brièvement en stase toutes les unités et toutes les tourelles.",
+   "cooldown": "110/95/80",
+   "cost": "100",
+   "img": "img/spell/BardR.png"
+  }
+ ]
+}

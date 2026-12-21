@@ -1,0 +1,85 @@
+{
+ "id": "Briar",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Briar, la faim insatiable",
+ "roles": {
+  "jungle": {
+   "intro": "Briar est une vampire enragée, enchaînée à un pilori. Quand elle entre en <b>frénésie</b>, elle fonce sur l'ennemi le plus proche et ne contrôle plus ses déplacements. Elle se soigne en mordant.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques et sorts font saigner les ennemis, et ce saignement te soigne. Plus ta vie est basse, plus tu te soignes.",
+     "when": "Automatique : continue de taper même avec peu de vie, tu récupères beaucoup.",
+     "short": "Auto : le saignement te soigne."
+    },
+    "A": {
+     "simple": "Tu bondis sur une cible et tu lui donnes un coup de pied qui l'<b>étourdit</b>.",
+     "when": "Pour commencer un gank : bondis sur l'ennemi, il est étourdi.",
+     "short": "Bond qui étourdit."
+    },
+    "Z": {
+     "simple": "Tu bondis et entres en <b>frénésie</b> : tu tapes très vite l'ennemi le plus proche, mais tu ne contrôles plus tes déplacements. Rappuie pour mordre (gros dégâts et soin).",
+     "when": "Sur les camps pour les tuer vite. En combat, attention : tu poursuis l'ennemi le plus proche, même sous une tour.",
+     "short": "Frénésie : tu tapes seule, rappuie = morsure."
+    },
+    "E": {
+     "simple": "Tu sors de la frénésie et tu cries : dégâts et ralentissement. Si tu charges le cri, les ennemis sont repoussés (et étourdis contre un mur). Tu prends moins de dégâts pendant que tu cries.",
+     "when": "Pour <b>arrêter ta frénésie</b> quand tu vas trop loin, ou pour repousser un ennemi contre un mur.",
+     "short": "Arrête la frénésie, repousse."
+    },
+    "R": {
+     "simple": "Tu lances une pierre très loin. Si elle touche un champion, tu voles jusqu'à lui, les autres ennemis ont peur, et tu entres en grande frénésie.",
+     "when": "Pour sauter sur un ennemi blessé loin de toi, quand ton équipe peut suivre.",
+     "short": "Vole sur un ennemi lointain."
+    }
+   },
+   "order": "ZAEZZRZAZARAAEEREE",
+   "orderText": "<kbd>Z</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : la frénésie de Briar demande de l'habitude. Teste-la contre des bots d'abord.",
+   "mapNotes": {
+    "1": "<kbd>Z</kbd> sur le monstre, et rappuie pour mordre.",
+    "6": "Si tu perds trop de vie, ton passif te soigne : continue.",
+    "7": "<kbd>A</kbd> pour l'étourdir et l'empêcher de courir."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>Z</kbd> (frénésie), rappuie pour mordre, <kbd>A</kbd>. Pas besoin de cliquer pendant la frénésie.",
+    "4": "En gank, garde ton <kbd>E</kbd> pour arrêter ta frénésie si l'ennemi fuit sous sa tour."
+   },
+   "combo": "<kbd>A</kbd> (bond, étourdi) → <kbd>Z</kbd> (frénésie) → rappuie <kbd>Z</kbd> (morsure) → <kbd>E</kbd> chargé pour le repousser contre un mur ou pour te calmer.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     6692,
+     6610,
+     3053
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3071,
+     3065
+    ],
+    "text": "Des objets de <b>dégâts d'attaque</b> qui te gardent en vie : <b>Éclipse</b>, <b>Ciel éventré</b>, puis <b>Gage de Sterak</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Briar fonce sur l'ennemi le plus proche en frénésie : elle peut facilement se jeter dans un piège.",
+    "avoid": [
+     "Ne lance pas ta frénésie près d'une tour ennemie.",
+     "Regarde la mini-carte avant d'entrer dans un combat."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour sortir de la frénésie et ralentir, puis fuis.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Attends que ton équipe soit là. <kbd>R</kbd> sur un ennemi fragile, puis frénésie et morsures."
+   }
+  }
+ }
+}

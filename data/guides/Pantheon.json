@@ -1,0 +1,298 @@
+{
+ "id": "Pantheon",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Pantheon, la lance inflexible",
+ "roles": {
+  "top": {
+   "intro": "Pantheon est un guerrier divin avec une lance et un bouclier. Il saute sur un ennemi pour l'<b>étourdir</b>, lance sa lance de loin, et bloque tous les dégâts devant lui avec son bouclier. Son ultime le fait <b>tomber du ciel</b> n'importe où à proximité.",
+   "spells": {
+    "P": {
+     "simple": "Après 5 attaques ou sorts, ton prochain sort est <b>renforcé</b>.",
+     "when": "Regarde le compteur : à 5, ton sort sera plus fort.",
+     "short": "5 coups = sort renforcé."
+    },
+    "A": {
+     "simple": "Un coup de lance devant toi, ou maintiens pour la lancer loin.",
+     "when": "Sur l'ennemi presque mort, ou sur les sbires.",
+     "short": "Lance."
+    },
+    "Z": {
+     "simple": "Tu sautes sur une cible et l'<b>étourdis</b>.",
+     "when": "Pour commencer un combat.",
+     "short": "Saute et étourdit."
+    },
+    "E": {
+     "simple": "Ton bouclier bloque <b>tous les dégâts</b> qui viennent de devant toi pendant quelques secondes.",
+     "when": "Face à une tour ou à l'ennemi.",
+     "short": "Bloque les dégâts devant."
+    },
+    "R": {
+     "simple": "Tu sautes très haut et retombes sur une zone loin (assez loin sur la carte).",
+     "when": "Pour aider une ligne voisine.",
+     "short": "Tombe du ciel."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Pantheon est simple et très fort au début.",
+   "planNotes": {
+    "1": "Pantheon est très fort au début : attaque avec <kbd>Z</kbd> + <kbd>A</kbd> renforcé."
+   },
+   "combo": "<kbd>Z</kbd> (étourdi) → <kbd>A</kbd> renforcé → attaques → <kbd>E</kbd> si besoin.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3142,
+     6692,
+     3071
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3814,
+     3053
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Lame spectrale de Youmuu</b>, <b>Éclipse</b>, <b>Couperet noir</b>."
+   },
+   "runes": "Conquérant ou Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Pantheon est fort au début mais faiblit plus tard.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>E</kbd> face aux poursuivants en reculant.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "<kbd>Z</kbd> sur le plus fragile, puis tape."
+   }
+  },
+  "jungle": {
+   "intro": "Pantheon est un guerrier divin. En jungle, il saute sur l'ennemi pour l'étourdir en gank, et son ultime lui permet de tomber du ciel sur une ligne.",
+   "spells": {
+    "P": {
+     "simple": "Après 5 attaques ou sorts, ton prochain sort est <b>renforcé</b>.",
+     "when": "Regarde le compteur : à 5, ton sort sera plus fort.",
+     "short": "5 coups = sort renforcé."
+    },
+    "A": {
+     "simple": "Un coup de lance devant toi, ou maintiens pour la lancer loin.",
+     "when": "Sur l'ennemi presque mort, ou sur les sbires.",
+     "short": "Lance."
+    },
+    "Z": {
+     "simple": "Tu sautes sur une cible et l'<b>étourdis</b>.",
+     "when": "Pour commencer un combat.",
+     "short": "Saute et étourdit."
+    },
+    "E": {
+     "simple": "Ton bouclier bloque <b>tous les dégâts</b> qui viennent de devant toi pendant quelques secondes.",
+     "when": "Face à une tour ou à l'ennemi.",
+     "short": "Bloque les dégâts devant."
+    },
+    "R": {
+     "simple": "Tu sautes très haut et retombes sur une zone loin (assez loin sur la carte).",
+     "when": "Pour aider une ligne voisine.",
+     "short": "Tombe du ciel."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "mapNotes": {
+    "1": "<kbd>A</kbd> et attaques.",
+    "3": "<kbd>A</kbd> sur le groupe.",
+    "7": "<kbd>Z</kbd> pour étourdir le crabe."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>A</kbd>, <kbd>Z</kbd>, attaques.",
+    "4": "Pantheon est très fort en gank dès le niveau 3."
+   },
+   "combo": "<kbd>Z</kbd> (étourdi) → <kbd>A</kbd> → attaques.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3142,
+     6692,
+     3071
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3814,
+     3053
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Lame spectrale de Youmuu</b>, <b>Éclipse</b>, <b>Couperet noir</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Pantheon est fort au début mais faiblit plus tard.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "Aide beaucoup les lignes au début."
+    ],
+    "late": [
+     "<kbd>E</kbd> face aux poursuivants.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "<kbd>Z</kbd> sur le plus fragile, puis tape."
+   }
+  },
+  "mid": {
+   "intro": "Pantheon est un guerrier divin. Au mid, il tape l'ennemi avec sa lance de loin, et son ultime lui permet d'aider les lignes voisines.",
+   "spells": {
+    "P": {
+     "simple": "Après 5 attaques ou sorts, ton prochain sort est <b>renforcé</b>.",
+     "when": "Regarde le compteur : à 5, ton sort sera plus fort.",
+     "short": "5 coups = sort renforcé."
+    },
+    "A": {
+     "simple": "Un coup de lance devant toi, ou maintiens pour la lancer loin.",
+     "when": "Sur l'ennemi presque mort, ou sur les sbires.",
+     "short": "Lance."
+    },
+    "Z": {
+     "simple": "Tu sautes sur une cible et l'<b>étourdis</b>.",
+     "when": "Pour commencer un combat.",
+     "short": "Saute et étourdit."
+    },
+    "E": {
+     "simple": "Ton bouclier bloque <b>tous les dégâts</b> qui viennent de devant toi pendant quelques secondes.",
+     "when": "Face à une tour ou à l'ennemi.",
+     "short": "Bloque les dégâts devant."
+    },
+    "R": {
+     "simple": "Tu sautes très haut et retombes sur une zone loin (assez loin sur la carte).",
+     "when": "Pour aider une ligne voisine.",
+     "short": "Tombe du ciel."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerDot"
+   ],
+   "planNotes": {
+    "6": "Au niveau 6, utilise ton <kbd>R</kbd> pour aider une autre ligne."
+   },
+   "combo": "<kbd>Z</kbd> (étourdi) → <kbd>A</kbd> → attaques.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3142,
+     6692,
+     3071
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3814,
+     3053
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Lame spectrale de Youmuu</b>, <b>Éclipse</b>, <b>Couperet noir</b>."
+   },
+   "runes": "Conquérant ou Électrocution : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Pantheon peut bloquer les dégâts avec son <kbd>E</kbd>.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>E</kbd> face aux poursuivants.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "<kbd>Z</kbd> sur le plus fragile, puis tape."
+   }
+  },
+  "support": {
+   "intro": "Pantheon est un guerrier divin. En support, il saute sur l'ADC ennemi pour l'étourdir et lance sa lance de loin.",
+   "spells": {
+    "P": {
+     "simple": "Après 5 attaques ou sorts, ton prochain sort est <b>renforcé</b>.",
+     "when": "Regarde le compteur : à 5, ton sort sera plus fort.",
+     "short": "5 coups = sort renforcé."
+    },
+    "A": {
+     "simple": "Un coup de lance devant toi, ou maintiens pour la lancer loin.",
+     "when": "Sur l'ennemi presque mort, ou sur les sbires.",
+     "short": "Lance."
+    },
+    "Z": {
+     "simple": "Tu sautes sur une cible et l'<b>étourdis</b>.",
+     "when": "Pour commencer un combat.",
+     "short": "Saute et étourdit."
+    },
+    "E": {
+     "simple": "Ton bouclier bloque <b>tous les dégâts</b> qui viennent de devant toi pendant quelques secondes.",
+     "when": "Face à une tour ou à l'ennemi.",
+     "short": "Bloque les dégâts devant."
+    },
+    "R": {
+     "simple": "Tu sautes très haut et retombes sur une zone loin (assez loin sur la carte).",
+     "when": "Pour aider une ligne voisine.",
+     "short": "Tombe du ciel."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Saute sur l'ADC ennemi avec <kbd>Z</kbd> quand ton ADC peut taper."
+   },
+   "combo": "<kbd>Z</kbd> sur l'ADC ennemi (étourdi) → <kbd>A</kbd> → ton ADC tape.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     3142,
+     3071,
+     6692
+    ],
+    "boots": [
+     3047
+    ],
+    "extra": [
+     3190,
+     3814
+    ],
+    "text": "Ton objet de support, puis des objets de <b>dégâts</b> : <b>Lame spectrale de Youmuu</b>, <b>Couperet noir</b>."
+   },
+   "runes": "Électrocution ou Répercussion : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Pantheon peut bloquer les dégâts pour son ADC.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste près de ton ADC."
+    ],
+    "late": [
+     "<kbd>E</kbd> face aux poursuivants, devant ton ADC.",
+     "<kbd>Z</kbd> sur le poursuivant."
+    ],
+    "teamfight": "<kbd>Z</kbd> sur le plus fragile, puis tape."
+   }
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "id": "Quinn",
+ "key": "133",
+ "name": "Quinn",
+ "title": "Ailes de Demacia",
+ "tags": [
+  "Marksman",
+  "Assassin"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Quinn_0.jpg",
+ "loading": "img/loading/Quinn_0.jpg",
+ "passive": {
+  "name": "Busard",
+  "desc": "Valor, l'aigle demacien de Quinn, marque périodiquement des ennemis avec Busard. La première attaque de base de Quinn contre une cible marquée par le Busard inflige des dégâts physiques bonus.",
+  "img": "img/passive/Quinn_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "QuinnQ",
+   "name": "Assaut aveuglant",
+   "desc": "Quinn fait appel à Valor pour marquer un ennemi et limiter sa vision avant de blesser tous les ennemis proches.",
+   "cooldown": "11/10.5/10/9.5/9",
+   "cost": "50/55/60/65/70",
+   "img": "img/spell/QuinnQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "QuinnW",
+   "name": "Œil d'aigle",
+   "desc": "Confère passivement à Quinn de la vitesse d'attaque et de la vitesse de déplacement après qu'elle a attaqué une cible marquée par Busard. Activez pour que Valor révèle une grande zone à proximité.",
+   "cooldown": "50/45/40/35/30",
+   "cost": "0",
+   "img": "img/spell/QuinnW.png"
+  },
+  {
+   "key": "E",
+   "id": "QuinnE",
+   "name": "Salto",
+   "desc": "Quinn charge un ennemi, lui infligeant des dégâts physiques et réduisant sa vitesse de déplacement. Après avoir atteint sa cible, elle prend appui sur celle-ci, l'interrompt brièvement et se projette en arrière sur une distance équivalente à sa portée d'attaque max.",
+   "cooldown": "12/11/10/9/8",
+   "cost": "50",
+   "img": "img/spell/QuinnE.png"
+  },
+  {
+   "key": "R",
+   "id": "QuinnR",
+   "name": "En territoire ennemi",
+   "desc": "Quinn et Valor s'unissent pour voler à grande vitesse. Mettre fin à la compétence lance Volée fatale, qui inflige des dégâts aux ennemis proches et marque les champions avec Busard.",
+   "cooldown": "3",
+   "cost": "50/25/0",
+   "img": "img/spell/QuinnR.png"
+  }
+ ]
+}

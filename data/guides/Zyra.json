@@ -1,0 +1,77 @@
+{
+ "id": "Zyra",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Zyra, l'ascension des ronces",
+ "roles": {
+  "support": {
+   "intro": "Zyra est une mage-plante. Des <b>graines</b> apparaissent autour d'elle ; quand elle lance un sort près d'une graine, celle-ci devient une <b>plante</b> qui tire sur les ennemis. Elle <b>immobilise</b> avec des racines, et son ultime fait pousser des ronces qui <b>projettent</b> les ennemis.",
+   "spells": {
+    "P": {
+     "simple": "Des graines apparaissent autour de toi. Marche dessus pour les ramasser (charges de <kbd>Z</kbd>).",
+     "when": "Ramasse-les.",
+     "short": "Graines."
+    },
+    "A": {
+     "simple": "Des épines dans une zone. Une graine touchée devient une plante qui tire de loin.",
+     "when": "Sur l'ADC ennemi, sur une graine.",
+     "short": "Épines + plante tireuse."
+    },
+    "Z": {
+     "simple": "Tu poses une graine. Tes sorts la transforment en plante.",
+     "when": "Avant <kbd>A</kbd> ou <kbd>E</kbd>, là où tu vises.",
+     "short": "Pose une graine."
+    },
+    "E": {
+     "simple": "Des racines en ligne qui <b>immobilisent</b> les ennemis. Une graine touchée devient une plante qui ralentit.",
+     "when": "Sur l'ADC ennemi, ou sur celui qui fonce.",
+     "short": "Racines qui immobilisent."
+    },
+    "R": {
+     "simple": "Des ronces poussent dans une zone, puis <b>projettent</b> les ennemis. Tes plantes dans la zone deviennent plus fortes.",
+     "when": "Sur plusieurs ennemis.",
+     "short": "Ronces qui projettent."
+    }
+   },
+   "order": "EAZEEREAEARAAZZRZZ",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ADC ennemi avec tes plantes : graine + <kbd>A</kbd>."
+   },
+   "combo": "<kbd>Z</kbd> (graine) → <kbd>E</kbd> (immobilisé, plante) → <kbd>A</kbd> (plante tireuse).",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6653,
+     3116,
+     3157
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3089,
+     3165
+    ],
+    "text": "Ton objet de support, puis <b>Tourment de Liandry</b> et <b>Sceptre de Rylai</b>."
+   },
+   "runes": "Comète arcanique ou Moisson noire : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Zyra est fragile, mais ses plantes protègent.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste derrière ton ADC."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur le poursuivant.",
+     "Pose des graines derrière toi."
+    ],
+    "teamfight": "Reste loin. <kbd>R</kbd> sur plusieurs ennemis."
+   }
+  }
+ }
+}

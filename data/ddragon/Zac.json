@@ -1,0 +1,56 @@
+{
+ "id": "Zac",
+ "key": "154",
+ "name": "Zac",
+ "title": "Arme secrète",
+ "tags": [
+  "Tank",
+  "Fighter"
+ ],
+ "partype": "Aucune",
+ "splash": "img/splash/Zac_0.jpg",
+ "loading": "img/loading/Zac_0.jpg",
+ "passive": {
+  "name": "Division cellulaire",
+  "desc": "À chaque fois que Zac frappe un ennemi avec une compétence, il perd un bout de lui-même qu'il peut absorber pour récupérer des PV. S'il subit des dégâts mortels, Zac se divise en 4 blobs qui tentent de se recombiner. S'il reste des blobs, Zac revient à la vie avec un nombre de PV qui dépend des PV des blobs survivants. Chaque blob a un pourcentage des PV max, de l'armure et de la résistance magique de Zac. Cette compétence a un délai de récupération de 5 minutes.",
+  "img": "img/passive/ZacPassive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "ZacQ",
+   "name": "Étirements",
+   "desc": "Zac étend un bras et attrape un ennemi. S'il attaque ensuite un ennemi différent, il envoie les deux cibles l'une contre l'autre.",
+   "cooldown": "14/12.5/11/9.5/8",
+   "cost": "0",
+   "img": "img/spell/ZacQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "ZacW",
+   "name": "Matière instable",
+   "desc": "Zac explose en direction des ennemis proches, leur infligeant des dégâts magiques équivalents à un pourcentage de leurs PV max.",
+   "cooldown": "5",
+   "cost": "0",
+   "img": "img/spell/ZacW.png"
+  },
+  {
+   "key": "E",
+   "id": "ZacE",
+   "name": "Fronde",
+   "desc": "Zac fixe ses bras au sol et prend de l'élan pour se projeter vers l'avant.",
+   "cooldown": "21/18/15/12/9",
+   "cost": "0",
+   "img": "img/spell/ZacE.png"
+  },
+  {
+   "key": "R",
+   "id": "ZacR",
+   "name": "Boing !",
+   "desc": "Zac rebondit quatre fois, projetant en l'air les ennemis touchés et les ralentissant.",
+   "cooldown": "120/105/90",
+   "cost": "0",
+   "img": "img/spell/ZacR.png"
+  }
+ ]
+}

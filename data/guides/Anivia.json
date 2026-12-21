@@ -1,0 +1,83 @@
+{
+ "id": "Anivia",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Anivia, le cryophénix",
+ "roles": {
+  "mid": {
+   "intro": "Anivia est un oiseau de glace. Elle étourdit avec une boule de glace, bloque le chemin avec un mur, et fait de très gros dégâts aux ennemis gelés. Quand elle meurt, elle se transforme en <b>œuf</b> et peut revivre.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu devrais mourir, tu te transformes en œuf. Si l'œuf survit quelques secondes, tu reviens avec toute ta vie. Ensuite, il faut attendre longtemps pour que ça marche à nouveau.",
+     "when": "Automatique. Si tu deviens un œuf, recule tes alliés vers toi : les ennemis vont essayer de le casser.",
+     "short": "Auto : œuf = 2e vie."
+    },
+    "A": {
+     "simple": "Tu lances une boule de glace lente. Rappuie sur <kbd>A</kbd> quand elle passe sur un ennemi pour la faire exploser : il est <b>étourdi</b> et gelé.",
+     "when": "Pour étourdir l'ennemi. Fais-la exploser au bon moment, puis enchaîne avec <kbd>E</kbd> (dégâts doublés sur un ennemi gelé).",
+     "short": "Explose sur l'ennemi : étourdi."
+    },
+    "Z": {
+     "simple": "Tu fais apparaître un mur de glace qui bloque le passage pendant quelques secondes.",
+     "when": "Pour bloquer un ennemi qui fuit (pose le mur <b>derrière</b> lui), ou pour bloquer un ennemi qui te fonce dessus.",
+     "short": "Mur derrière l'ennemi qui fuit."
+    },
+    "E": {
+     "simple": "Tu lances un pic de glace sur un ennemi. Il fait <b>double</b> dégâts si l'ennemi est gelé.",
+     "when": "Toujours <b>après</b> ton <kbd>A</kbd> ou dans ta tempête (<kbd>R</kbd>), quand l'ennemi est gelé.",
+     "short": "Sur un ennemi gelé : double dégâts."
+    },
+    "R": {
+     "simple": "Tu crées une tempête de neige autour d'un point. Elle fait des dégâts en continu, ralentit et gèle les ennemis. Elle grandit avec le temps. Rappuie pour l'arrêter.",
+     "when": "Sur les vagues de sbires pour les tuer d'un coup, et en combat pour ralentir et geler les ennemis. Coupe-la si tu n'en as plus besoin (elle coûte beaucoup de mana).",
+     "short": "Tempête : sbires et combats. Coupe-la après."
+    }
+   },
+   "order": "AEZEEREAEARAAZZRZZ",
+   "orderText": "<kbd>A</kbd> au niveau 1, puis <kbd>E</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Anivia est un peu lente à prendre en main, mais très forte quand elle grandit.",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerTeleport"
+   ],
+   "planNotes": {
+    "1": "Anivia est faible au tout début : récolte tes sbires, et garde ton <kbd>A</kbd> pour te défendre.",
+    "5": "Avec ta tempête (<kbd>R</kbd>), tu tues les vagues de sbires très vite : pousse puis va au Dragon."
+   },
+   "combo": "<kbd>A</kbd> → explose sur l'ennemi (étourdi) → <kbd>E</kbd> (double dégâts). Niveau 6 : <kbd>R</kbd> sur lui, <kbd>A</kbd>, <kbd>E</kbd>, et <kbd>Z</kbd> derrière lui s'il fuit.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     3003,
+     3157,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3135,
+     3116
+    ],
+    "text": "Commence par le <b>Bâton de l'archange</b> (beaucoup de mana pour ta tempête), puis <b>Sablier de Zhonya</b> et <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Électrocution ou Comète arcanique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Anivia est lente et fragile, mais son <b>œuf</b> lui donne une deuxième chance et son mur l'aide à fuir.",
+    "avoid": [
+     "Garde ton <kbd>A</kbd> pour te défendre si un ennemi dangereux est proche.",
+     "Balise dans la rivière vers 2:45."
+    ],
+    "late": [
+     "<kbd>Z</kbd> (mur) entre toi et l'ennemi, puis recule.",
+     "<kbd>A</kbd> pour l'étourdir, et Flash si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe. Tempête (<kbd>R</kbd>) sur les ennemis groupés, et mur pour couper l'ennemi en deux groupes ou bloquer un fuyard."
+   }
+  }
+ }
+}

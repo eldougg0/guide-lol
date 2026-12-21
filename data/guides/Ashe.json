@@ -1,0 +1,156 @@
+{
+ "id": "Ashe",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Ashe, l'archère de givre",
+ "roles": {
+  "adc": {
+   "intro": "Ashe est une archère avec des flèches de glace. Toutes ses attaques <b>ralentissent</b>, elle voit loin grâce à son faucon, et elle tire une flèche géante qui traverse toute la carte pour étourdir un ennemi. Simple et très utile à l'équipe.",
+   "hero": "Bonne nouvelle, Ashe est une des tireuses les plus simples pour débuter.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques et ton <kbd>Z</kbd> <b>ralentissent</b> les ennemis touchés.",
+     "when": "Automatique. Grâce à ça, un ennemi qui fuit ou qui fonce sur toi va moins vite : continue de le taper.",
+     "short": "Auto : tes attaques ralentissent."
+    },
+    "A": {
+     "simple": "Chaque attaque remplit un compteur. Quand il est plein (4), appuie sur <kbd>A</kbd> : tu tapes beaucoup plus vite et tu tires plusieurs flèches d'un coup pendant quelques secondes.",
+     "when": "Au début d'un vrai combat contre un champion, ou pour casser une tour plus vite. Pas pour tuer les sbires.",
+     "short": "Compteur plein : combat ou tour."
+    },
+    "Z": {
+     "simple": "Tu tires une salve de flèches en éventail devant toi. Elles font des dégâts et ralentissent.",
+     "when": "Pour taper l'ennemi <b>de loin</b> pendant la phase de ligne (vise entre les sbires), pour ralentir un ennemi qui fuit, ou pour récolter un sbire hors de portée.",
+     "short": "Taper de loin, ralentir un fuyard."
+    },
+    "E": {
+     "simple": "Tu envoies ton faucon voler vers un endroit de la carte : il te donne la vue sur la zone pendant quelques secondes.",
+     "when": "Pour regarder <b>sans risque</b> un buisson ou la jungle avant d'y aller. Très utile juste avant le Dragon (5:00) ou le Baron (20:00).",
+     "short": "Regarder un buisson ou un objectif sans risque."
+    },
+    "R": {
+     "simple": "Tu tires une flèche géante qui traverse <b>toute la carte</b>. Le premier champion ennemi touché est <b>étourdi</b> : plus la flèche a volé loin, plus il reste étourdi longtemps.",
+     "when": "Pour <b>commencer un combat</b> (étourdis un ennemi, tes alliés foncent), pour attraper un ennemi qui fuit, ou pour aider une autre ligne de loin. Aussi pour te sauver : sur l'ennemi qui te fonce dessus.",
+     "short": "Étourdir pour lancer un combat ou te sauver."
+    }
+   },
+   "summonersWhen": {
+    "SummonerHeal": "Soins : quand tu vas mourir dans un combat. Il soigne aussi ton support si il est près de toi, et vous fait courir plus vite."
+   },
+   "order": "ZAEZZRZAZARAAEEREE",
+   "orderText": "<kbd>Z</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Ton <kbd>Z</kbd> touche de loin : tape l'ADC ennemi avec quand il s'approche des sbires, sans te mettre en danger.",
+    "3": "Envoie ton faucon (<kbd>E</kbd>) dans la rivière si tu n'as pas de balise.",
+    "5": "Avant le Dragon, faucon (<kbd>E</kbd>) dans le nid pour voir si les ennemis y sont déjà.",
+    "6": "Ta flèche (<kbd>R</kbd>) peut aider tes alliés partout sur la carte : regarde la mini-carte quand un combat commence ailleurs."
+   },
+   "combo": "Quand ton support attaque : <kbd>Z</kbd> sur l'ennemi (ralenti), puis attaques avec <kbd>A</kbd> activé. Dès le niveau 6 : <kbd>R</kbd> (étourdi), puis tout le reste. Pense à taper en reculant.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     6672,
+     3085,
+     3031
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3033,
+     3026
+    ],
+    "text": "Des objets de <b>dégâts d'attaque</b> et de <b>vitesse d'attaque</b>. D'abord le <b>Tueur de krakens</b>, puis l'<b>Ouragan de Runaan</b> (tu tires sur plusieurs cibles) et la <b>Lame d'infini</b>. Les jambières du berzerker font taper plus vite."
+   },
+   "runes": "Attaque soutenue ou Tempo mortel (arbre Précision) : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Ashe est <b>fragile</b> et n'a <b>aucun saut</b> pour fuir. Sa force : elle <b>ralentit</b> tout ce qu'elle touche. Quand un ennemi fonce sur toi, tu peux souvent le tenir à distance.",
+    "avoid": [
+     "Reste derrière tes sbires et derrière ton support.",
+     "Envoie ton faucon (<kbd>E</kbd>) dans un buisson suspect avant d'y passer.",
+     "En fin de partie, ne pars jamais seule dans une ligne loin de ton équipe."
+    ],
+    "late": [
+     "<kbd>Z</kbd> sur l'ennemi qui fonce sur toi (il est ralenti), puis tape en reculant : tes attaques le ralentissent encore.",
+     "S'il est trop dangereux : <kbd>R</kbd> sur lui à bout portant (étourdi), et fuis. Flash (<kbd>D</kbd>/<kbd>F</kbd>) et Soins si tu vas mourir.",
+     "Recule vers ton équipe, pas vers le vide : tes alliés peuvent t'aider."
+    ],
+    "teamfight": "Reste derrière ton équipe. Une flèche <kbd>R</kbd> bien placée sur un ennemi isolé peut lancer le combat. Ensuite, tape <b>l'ennemi le plus proche</b> que tu peux toucher sans risque."
+   }
+  },
+  "support": {
+   "intro": "Ashe est une archère avec des flèches de glace. En support, elle ralentit les ennemis de loin, voit tout avec son faucon, et lance des combats avec sa flèche géante qui étourdit.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques et ton <kbd>Z</kbd> <b>ralentissent</b> les ennemis touchés.",
+     "when": "Automatique : tape l'ADC ennemi quand il s'approche de ses sbires, il est ralenti.",
+     "short": "Auto : tes attaques ralentissent."
+    },
+    "A": {
+     "simple": "Après 4 attaques, appuie sur <kbd>A</kbd> : tu tapes beaucoup plus vite pendant quelques secondes.",
+     "when": "Quand ton ADC et toi attaquez l'ennemi ensemble.",
+     "short": "Compteur plein : combat."
+    },
+    "Z": {
+     "simple": "Une salve de flèches en éventail qui fait des dégâts et ralentit.",
+     "when": "Sur l'ADC ennemi quand il vient récolter, en visant entre les sbires. Ne tue pas les sbires.",
+     "short": "Ralentit l'ennemi de loin."
+    },
+    "E": {
+     "simple": "Ton faucon vole vers un endroit et te donne la vue quelques secondes.",
+     "when": "Pour regarder la rivière ou un buisson sans y aller. Très utile avant le Dragon.",
+     "short": "Regarde de loin."
+    },
+    "R": {
+     "simple": "Une flèche géante qui traverse la carte et <b>étourdit</b> le premier champion touché (plus longtemps si elle a volé loin).",
+     "when": "Pour lancer un combat avec ton ADC, ou pour aider une autre ligne de loin.",
+     "short": "Étourdit de loin."
+    }
+   },
+   "order": "ZAEZZRZAZARAAEEREE",
+   "orderText": "<kbd>Z</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Ne tue pas les sbires avec ton <kbd>Z</kbd> : vise seulement l'ADC ennemi.",
+    "3": "Envoie ton faucon (<kbd>E</kbd>) dans la rivière pour voir arriver le jungler."
+   },
+   "combo": "<kbd>Z</kbd> sur l'ADC ennemi (ralenti) → ton ADC attaque → <kbd>R</kbd> pour l'étourdir s'il essaie de fuir.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     4005,
+     3190,
+     3109
+    ],
+    "boots": [
+     3158
+    ],
+    "extra": [
+     3110,
+     2065
+    ],
+    "text": "Ton objet de support, puis le <b>Mandat impérial</b> (tes ralentissements font plus mal avec ton équipe) et des objets qui protègent."
+   },
+   "runes": "Invocation : Aery ou Comète arcanique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Ashe est fragile et n'a aucun saut. Son ralentissement est sa défense.",
+    "avoid": [
+     "Reste derrière ton ADC si le jungler ennemi n'est pas visible.",
+     "Faucon (<kbd>E</kbd>) dans les buissons suspects."
+    ],
+    "late": [
+     "<kbd>Z</kbd> sur les poursuivants, puis tape en reculant.",
+     "<kbd>R</kbd> sur l'ennemi le plus dangereux, Flash si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe. Une flèche (<kbd>R</kbd>) sur un ennemi isolé peut lancer le combat."
+   }
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "Yunara",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Yunara, la flamme inébranlable",
+ "roles": {
+  "adc": {
+   "intro": "Yunara est une tireuse spirituelle. Son ultime la met en <b>transe</b> : tous ses sorts deviennent plus forts. Ses attaques rebondissent, elle ralentit avec son <kbd>Z</kbd>, et fait une ruée avec son <kbd>E</kbd> en transe.",
+   "spells": {
+    "P": {
+     "simple": "Tes coups critiques font des dégâts magiques en plus.",
+     "when": "Achète des objets de coups critiques.",
+     "short": "Critiques + magie."
+    },
+    "A": {
+     "simple": "Tu tapes plus vite, plus fort, et tes attaques rebondissent sur les ennemis proches.",
+     "when": "Au début d'un combat.",
+     "short": "Attaques qui rebondissent."
+    },
+    "Z": {
+     "simple": "Un grain de chapelet qui ralentit. En transe : un rayon qui ralentit.",
+     "when": "Sur l'ennemi qui fuit ou fonce.",
+     "short": "Ralentit."
+    },
+    "E": {
+     "simple": "Tu cours plus vite et traverses les unités. En transe : une ruée.",
+     "when": "Pour fuir ou te placer.",
+     "short": "Vitesse / ruée."
+    },
+    "R": {
+     "simple": "Tu entres en <b>transe</b> : tes sorts sont améliorés.",
+     "when": "En combat.",
+     "short": "Transe."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Yunara est une championne récente : ce guide décrit son kit d'après les données officielles.",
+   "planNotes": {
+    "1": "Récolte et tape l'ADC ennemi quand il s'approche."
+   },
+   "combo": "<kbd>Z</kbd> (ralenti) → <kbd>A</kbd> → attaques. Au niveau 6 : <kbd>R</kbd> d'abord.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3032,
+     3031,
+     6675
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3036,
+     3026
+    ],
+    "text": "Yunara est récente : suis l'onglet <b>« Recommandé »</b>. Base sûre : des objets de <b>coups critiques</b>."
+   },
+   "runes": "Attaque soutenue (arbre Précision) : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Yunara est fragile.",
+    "avoid": [
+     "Reste derrière ton support.",
+     "Garde <kbd>E</kbd> pour fuir."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour courir.",
+     "<kbd>Z</kbd> pour ralentir."
+    ],
+    "teamfight": "Reste derrière ton équipe, <kbd>R</kbd>, puis tape le plus proche."
+   }
+  }
+ }
+}

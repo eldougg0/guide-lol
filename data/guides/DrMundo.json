@@ -1,0 +1,80 @@
+{
+ "id": "DrMundo",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Dr. Mundo, le dément de Zaun",
+ "roles": {
+  "top": {
+   "intro": "Dr. Mundo est un docteur fou, énorme et violet. Il lance des scies, se soigne énormément avec son ultime, et devient presque impossible à tuer. Il ne fait rien de compliqué : il marche vers l'ennemi et ne meurt pas.",
+   "spells": {
+    "P": {
+     "simple": "Tu résistes au premier contrôle (étourdissement, ralentissement fort…) qui te touche, mais tu perds de la vie et une bonbonne tombe. Ramasse-la pour récupérer ta vie. Tu te soignes aussi en continu.",
+     "when": "Si une bonbonne tombe près de toi, marche dessus pour la ramasser.",
+     "short": "Auto : résiste au 1er contrôle."
+    },
+    "A": {
+     "simple": "Tu lances une scie en ligne droite. Elle ralentit et fait des dégâts selon la vie de la cible. Elle coûte de la vie, pas de mana.",
+     "when": "Sur l'ennemi qui s'approche, et pour récolter les sbires de loin.",
+     "short": "Scie qui ralentit."
+    },
+    "Z": {
+     "simple": "Tu t'électrocutes : dégâts autour de toi en continu. Une partie des dégâts que tu reçois est stockée et te soigne à la fin.",
+     "when": "Pendant un échange ou au milieu des ennemis : tu fais mal et tu récupères.",
+     "short": "Électrocution autour + soin."
+    },
+    "E": {
+     "simple": "Passif : plus tu as de vie, plus tu tapes fort. Actif : un gros coup avec ta sacoche.",
+     "when": "Pour un échange rapide après une scie, ou pour finir un sbire.",
+     "short": "Gros coup de sacoche."
+    },
+    "R": {
+     "simple": "Tu récupères tout de suite une grosse partie de ta vie manquante, puis tu te soignes et cours plus vite pendant quelques secondes.",
+     "when": "Quand ta vie est basse en combat : tu reviens presque à fond. Ne l'utilise pas trop tôt.",
+     "short": "Gros soin quand ta vie est basse."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Dr. Mundo est un des champions les plus simples du jeu.",
+   "planNotes": {
+    "1": "Récolte avec ta scie (<kbd>A</kbd>) de loin. Mundo est faible au début, il devient monstrueux plus tard.",
+    "7": "En fin de partie, tu es presque impossible à tuer : avance devant ton équipe et prends les coups."
+   },
+   "combo": "<kbd>A</kbd> (scie, ralenti) → marche vers lui → <kbd>Z</kbd> → <kbd>E</kbd>. Quand ta vie baisse : <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1054,
+     2003
+    ],
+    "core": [
+     3084,
+     3083,
+     3065
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3075,
+     4401
+    ],
+    "text": "Des objets avec <b>beaucoup de vie</b> : <b>Cœuracier</b>, <b>Armure de Warmog</b>, <b>Visage spirituel</b> (soins plus forts)."
+   },
+   "runes": "Poigne de l'immortel ou Conquérant : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Mundo est très solide, mais l'<b>anti-soin</b> ennemi (blessure grave) réduit ses soins.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Garde ton <kbd>R</kbd> pour les moments où ta vie baisse vraiment."
+    ],
+    "late": [
+     "<kbd>R</kbd> pour te soigner et courir plus vite vers ta tour.",
+     "<kbd>A</kbd> pour ralentir le poursuivant, Flash si besoin."
+    ],
+    "teamfight": "Avance devant ton équipe et prends les coups. Scie sur les ennemis fragiles, <kbd>R</kbd> quand ta vie baisse."
+   }
+  }
+ }
+}

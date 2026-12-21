@@ -1,0 +1,83 @@
+{
+ "id": "Graves",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Graves, le hors-la-loi",
+ "roles": {
+  "jungle": {
+   "intro": "Graves est un bandit avec un gros <b>fusil à pompe</b>. Ses tirs se dispersent comme des plombs : collé à l'ennemi, il fait très mal. Il doit <b>recharger</b> après deux tirs.",
+   "spells": {
+    "P": {
+     "simple": "Ton fusil tire plusieurs plombs en éventail : plus tu es près, plus ça fait mal. Tu as 2 tirs, puis tu dois recharger.",
+     "when": "Tape de près. Après 2 tirs, utilise <kbd>E</kbd> pour recharger tout de suite.",
+     "short": "Tire de près. 2 tirs puis recharge."
+    },
+    "A": {
+     "simple": "Tu tires une poudre qui explose après un moment (plus vite si elle touche un mur).",
+     "when": "Sur les camps en visant pour toucher un mur derrière les monstres.",
+     "short": "Explose, plus vite contre un mur."
+    },
+    "Z": {
+     "simple": "Un nuage de fumée : les ennemis dedans sont ralentis et ne voient presque plus rien.",
+     "when": "Pour aveugler les ennemis pendant un gank ou une fuite.",
+     "short": "Fumée qui aveugle."
+    },
+    "E": {
+     "simple": "Une petite ruée qui <b>recharge</b> une balle et te donne de l'armure (plus en touchant des ennemis).",
+     "when": "Entre deux tirs, sur chaque camp et en combat : tu recharges et tu deviens plus solide.",
+     "short": "Ruée + recharge."
+    },
+    "R": {
+     "simple": "Un gros tir qui te repousse en arrière et explose sur le premier ennemi touché.",
+     "when": "Pour achever un ennemi ou pour t'éloigner en tirant.",
+     "short": "Gros tir + recul."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "mapNotes": {
+    "1": "Tire, <kbd>E</kbd> pour recharger, tire encore.",
+    "3": "<kbd>A</kbd> contre le mur derrière les oiseaux.",
+    "7": "<kbd>Z</kbd> pour le ralentir."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : 2 tirs, <kbd>E</kbd>, 2 tirs. Graves tue ses camps très vite.",
+    "4": "Graves est fort pour voler les camps de l'ennemi : si tu vois le jungler ennemi de l'autre côté, va prendre ses camps."
+   },
+   "combo": "<kbd>E</kbd> pour te rapprocher → 2 tirs → <kbd>A</kbd> → <kbd>E</kbd> (recharge) → <kbd>R</kbd> pour achever.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     6676,
+     3031,
+     3036
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3026,
+     3156
+    ],
+    "text": "Des objets de <b>dégâts</b> et de <b>coups critiques</b> : <b>Percepteur</b>, <b>Lame d'infini</b>, <b>Salutations de Dominik</b>."
+   },
+   "runes": "Premier coup ou Tempo mortel : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Graves est solide grâce à son <kbd>E</kbd>, mais il doit être proche pour faire mal.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "En fin de partie, reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>Z</kbd> (fumée) sur les poursuivants, puis <kbd>E</kbd> pour t'éloigner.",
+     "<kbd>R</kbd> te fait reculer en tirant."
+    ],
+    "teamfight": "Reste derrière ton équipe et tire sur le plus proche. <kbd>E</kbd> entre chaque paire de tirs."
+   }
+  }
+ }
+}

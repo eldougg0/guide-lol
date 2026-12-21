@@ -1,0 +1,77 @@
+{
+ "id": "Vex",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Vex, la sombre lumière",
+ "roles": {
+  "mid": {
+   "intro": "Vex est une yordle déprimée avec une <b>ombre</b>. Son ombre fait <b>peur</b> aux ennemis, surtout à ceux qui <b>sautent</b>. Son ultime marque un ennemi et la fait voler jusqu'à lui.",
+   "spells": {
+    "P": {
+     "simple": "Régulièrement, ton prochain sort fait <b>peur</b> aux ennemis touchés et interrompt leurs sauts. Les ennemis qui sautent près de toi sont marqués : ta prochaine attaque sur eux fait plus mal.",
+     "when": "Garde ton sort renforcé pour l'ennemi qui fonce sur toi.",
+     "short": "Peur régulière."
+    },
+    "A": {
+     "simple": "Un tir qui accélère en vol.",
+     "when": "Sur l'ennemi et la vague.",
+     "short": "Tir qui accélère."
+    },
+    "Z": {
+     "simple": "Un bouclier et une onde qui blesse les ennemis autour de toi.",
+     "when": "Quand un ennemi fonce sur toi (surtout avec la peur prête).",
+     "short": "Bouclier + onde."
+    },
+    "E": {
+     "simple": "Une zone qui blesse, ralentit et marque les ennemis.",
+     "when": "Sur l'ennemi, puis attaque-le.",
+     "short": "Zone qui ralentit."
+    },
+    "R": {
+     "simple": "Un tir qui marque un champion ennemi. Rappuie : tu <b>voles</b> jusqu'à lui et il prend des dégâts. S'il meurt vite, le sort se recharge.",
+     "when": "Pour achever un ennemi blessé.",
+     "short": "Vole jusqu'à l'ennemi."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tue les vagues avec <kbd>A</kbd>."
+   },
+   "combo": "<kbd>E</kbd> → <kbd>A</kbd> → <kbd>Z</kbd>. Au niveau 6 : <kbd>R</kbd> → rappuie.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Écho de Luden</b>, <b>Flamme-ombre</b>."
+   },
+   "runes": "Électrocution ou Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Vex est fragile, mais très forte contre ceux qui sautent.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Reste loin."
+    ],
+    "late": [
+     "<kbd>Z</kbd> avec la peur.",
+     "Flash si besoin."
+    ],
+    "teamfight": "Garde ta peur pour l'ennemi qui fonce."
+   }
+  }
+ }
+}

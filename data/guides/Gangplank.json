@@ -1,0 +1,79 @@
+{
+ "id": "Gangplank",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Gangplank, le fléau des mers",
+ "roles": {
+  "top": {
+   "intro": "Gangplank est un pirate. Il pose des <b>barils de poudre</b> qui explosent en chaîne, tire au pistolet, et peut bombarder n'importe quel endroit de la carte avec ses canons.",
+   "spells": {
+    "P": {
+     "simple": "Régulièrement, ta prochaine attaque brûle la cible et te fait courir plus vite.",
+     "when": "Automatique : utilise-la sur l'ennemi quand elle est prête.",
+     "short": "Attaque qui brûle."
+    },
+    "A": {
+     "simple": "Tu tires au pistolet sur une cible. Si elle meurt, tu gagnes de l'or en plus. Tirer sur un baril le fait exploser.",
+     "when": "Pour donner le dernier coup aux sbires (plus d'or), taper l'ennemi de loin et faire exploser tes barils.",
+     "short": "Pistolet : sbires et barils."
+    },
+    "Z": {
+     "simple": "Tu manges des oranges : tu enlèves tous les contrôles sur toi et tu te soignes.",
+     "when": "Quand tu es étourdi ou ralenti, ou quand ta vie baisse.",
+     "short": "Enlève les contrôles + soin."
+    },
+    "E": {
+     "simple": "Tu poses un baril de poudre. Quand il explose (tu tires dessus), il blesse et ralentit les ennemis autour, et fait exploser les barils proches.",
+     "when": "Pose un baril près de l'ennemi, attends qu'il ait une seule barre de vie (il clignote), puis tire dessus avec <kbd>A</kbd>.",
+     "short": "Baril, puis tire dessus."
+    },
+    "R": {
+     "simple": "Tu fais pleuvoir des boulets de canon sur une zone, n'importe où sur la carte.",
+     "when": "Pour aider un combat loin de toi, ou pour finir un ennemi qui fuit.",
+     "short": "Bombarde partout sur la carte."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Gangplank est un champion difficile, à cause de ses barils. Joue-le si tu aimes viser et préparer tes coups.",
+   "planNotes": {
+    "1": "Donne le dernier coup avec ton <kbd>A</kbd> : chaque sbire tué au pistolet rapporte plus d'or.",
+    "7": "Ton <kbd>R</kbd> aide les combats partout : regarde la mini-carte."
+   },
+   "combo": "Pose un baril près de l'ennemi → attends → <kbd>A</kbd> sur le baril (explosion) → <kbd>R</kbd> s'il fuit. Si on te contrôle : <kbd>Z</kbd>.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3078,
+     6675,
+     3031
+    ],
+    "boots": [
+     3158
+    ],
+    "extra": [
+     3036,
+     3026
+    ],
+    "text": "<b>Force de la trinité</b>, puis <b>Tremblelame navori</b> et <b>Lame d'infini</b> pour des barils qui font très mal."
+   },
+   "runes": "Poigne de l'immortel ou Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Gangplank n'a aucun saut. Son <kbd>Z</kbd> enlève les contrôles, c'est sa seule défense.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour enlever les contrôles, puis cours vers ta tour.",
+     "Baril derrière toi pour ralentir les poursuivants."
+    ],
+    "teamfight": "Reste derrière ton équipe. Barils sur les ennemis groupés, et <kbd>R</kbd> sur le combat."
+   }
+  }
+ }
+}

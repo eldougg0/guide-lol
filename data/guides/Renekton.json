@@ -1,0 +1,79 @@
+{
+ "id": "Renekton",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Renekton, le boucher des sables",
+ "roles": {
+  "top": {
+   "intro": "Renekton est un crocodile géant. Il gagne de la <b>rage</b> en tapant, et sa rage rend ses sorts plus forts. Il fonce sur l'ennemi, l'<b>étourdit</b> et repart.",
+   "spells": {
+    "P": {
+     "simple": "Tu gagnes de la rage en tapant. À 50 rage, ton prochain sort est <b>renforcé</b>. Quand ta vie est basse, tu gagnes plus de rage.",
+     "when": "Garde 50 rage pour un <kbd>Z</kbd> renforcé.",
+     "short": "Rage = sort renforcé."
+    },
+    "A": {
+     "simple": "Tu tournes ton arme : dégâts autour et soin. Renforcé : plus de dégâts et de soin.",
+     "when": "Sur les sbires et l'ennemi.",
+     "short": "Tourne + soin."
+    },
+    "Z": {
+     "simple": "Ta prochaine attaque frappe 2 fois et <b>étourdit</b> (3 fois et plus longtemps si renforcé).",
+     "when": "Après ton <kbd>E</kbd>.",
+     "short": "Étourdit."
+    },
+    "E": {
+     "simple": "Tu fonces en avant. Si tu touches un ennemi, tu peux refoncer.",
+     "when": "Pour aller sur l'ennemi, puis repartir.",
+     "short": "Fonce, puis refonce."
+    },
+    "R": {
+     "simple": "Tu deviens plus grand : plus de vie, rage qui monte, et dégâts autour de toi.",
+     "when": "En combat, ou quand tu vas perdre un duel.",
+     "short": "Plus grand."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Renekton est simple et très fort au début.",
+   "planNotes": {
+    "1": "Renekton est très fort au début : attaque avec <kbd>E</kbd> + <kbd>Z</kbd>."
+   },
+   "combo": "<kbd>E</kbd> → <kbd>Z</kbd> (étourdi) → <kbd>A</kbd> → <kbd>E</kbd> pour repartir.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3071,
+     3053,
+     6333
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3742,
+     6694
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Couperet noir</b>, <b>Gage de Sterak</b>, <b>Danse de la mort</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Renekton est solide.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>E</kbd> loin, relance.",
+     "<kbd>R</kbd> si tu vas mourir."
+    ],
+    "teamfight": "<kbd>E</kbd> sur le plus fragile, <kbd>Z</kbd>, puis repars."
+   }
+  }
+ }
+}

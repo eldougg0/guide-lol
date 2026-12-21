@@ -1,0 +1,223 @@
+{
+ "id": "Gragas",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Gragas, l'agitateur",
+ "roles": {
+  "jungle": {
+   "intro": "Gragas est un gros brasseur de bière. Il lance un tonneau qui explose, fonce le ventre en avant pour étourdir, et peut <b>repousser</b> les ennemis vers son équipe avec un énorme tonneau.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu lances un sort, tu bois un coup et tu te soignes un peu (pas trop souvent).",
+     "when": "Automatique : utilise tes sorts sur les camps pour te soigner.",
+     "short": "Auto : sort = petit soin."
+    },
+    "A": {
+     "simple": "Tu fais rouler un tonneau qui explose quand tu rappuies, ou tout seul après un moment (plus fort s'il attend).",
+     "when": "Sur les camps et sur l'ennemi. Rappuie pour le faire exploser au bon moment.",
+     "short": "Tonneau qui explose."
+    },
+    "Z": {
+     "simple": "Tu bois : tu prends moins de dégâts, et ta prochaine attaque fait des dégâts en zone.",
+     "when": "Avant d'attaquer un camp, ou quand tu prends des coups.",
+     "short": "Bois : moins de dégâts."
+    },
+    "E": {
+     "simple": "Tu fonces le ventre en avant. Le premier ennemi touché est <b>étourdi</b>, et ceux autour aussi.",
+     "when": "Pour commencer un gank ou un combat (les sbires bloquent). Aussi pour passer par-dessus certains petits murs avec Flash.",
+     "short": "Fonce et étourdit."
+    },
+    "R": {
+     "simple": "Tu lances un énorme tonneau : les ennemis dans la zone sont <b>repoussés</b> loin du centre.",
+     "when": "Lance-le <b>derrière</b> l'ennemi pour le repousser vers ton équipe ou ta tour.",
+     "short": "Repousse : vise derrière l'ennemi."
+    }
+   },
+   "order": "AEZAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "mapNotes": {
+    "1": "<kbd>Z</kbd>, puis <kbd>A</kbd> et attaques.",
+    "3": "<kbd>A</kbd> au milieu du groupe.",
+    "7": "<kbd>E</kbd> pour l'étourdir."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>Z</kbd>, <kbd>A</kbd>, <kbd>E</kbd>. Tes sorts te soignent.",
+    "4": "En gank, passe derrière l'ennemi et repousse-le vers ton allié avec <kbd>R</kbd>."
+   },
+   "combo": "Passe derrière l'ennemi → <kbd>R</kbd> (repoussé vers ton allié) → <kbd>E</kbd> (étourdi) → <kbd>A</kbd> → <kbd>Z</kbd>.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     6653,
+     3157,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     4645,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Tourment de Liandry</b>, <b>Sablier de Zhonya</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Comète arcanique ou Moisson noire : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Gragas peut fuir avec son <kbd>E</kbd> et repousser les ennemis avec son <kbd>R</kbd>.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "En fin de partie, reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>R</kbd> pour repousser les poursuivants loin de toi.",
+     "<kbd>E</kbd> pour foncer loin, Flash si besoin."
+    ],
+    "teamfight": "Cherche un ennemi fragile au fond : <kbd>R</kbd> derrière lui pour l'envoyer vers ton équipe, puis <kbd>E</kbd>."
+   }
+  },
+  "mid": {
+   "intro": "Gragas est un gros brasseur de bière. Au mid, il tape avec son tonneau, étourdit avec son ventre, et repousse les ennemis vers son équipe avec son ultime.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu lances un sort, tu bois un coup et tu te soignes un peu (pas trop souvent).",
+     "when": "Automatique : utilise tes sorts sur les camps pour te soigner.",
+     "short": "Auto : sort = petit soin."
+    },
+    "A": {
+     "simple": "Tu fais rouler un tonneau qui explose quand tu rappuies, ou tout seul après un moment (plus fort s'il attend).",
+     "when": "Sur les camps et sur l'ennemi. Rappuie pour le faire exploser au bon moment.",
+     "short": "Tonneau qui explose."
+    },
+    "Z": {
+     "simple": "Tu bois : tu prends moins de dégâts, et ta prochaine attaque fait des dégâts en zone.",
+     "when": "Avant d'attaquer un camp, ou quand tu prends des coups.",
+     "short": "Bois : moins de dégâts."
+    },
+    "E": {
+     "simple": "Tu fonces le ventre en avant. Le premier ennemi touché est <b>étourdi</b>, et ceux autour aussi.",
+     "when": "Pour commencer un gank ou un combat (les sbires bloquent). Aussi pour passer par-dessus certains petits murs avec Flash.",
+     "short": "Fonce et étourdit."
+    },
+    "R": {
+     "simple": "Tu lances un énorme tonneau : les ennemis dans la zone sont <b>repoussés</b> loin du centre.",
+     "when": "Lance-le <b>derrière</b> l'ennemi pour le repousser vers ton équipe ou ta tour.",
+     "short": "Repousse : vise derrière l'ennemi."
+    }
+   },
+   "order": "AEZAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tue les sbires et tape l'ennemi avec ton tonneau (<kbd>A</kbd>).",
+    "6": "Avec ton <kbd>R</kbd>, va aider ton jungler : repousse un ennemi vers lui."
+   },
+   "combo": "<kbd>E</kbd> (étourdi) → <kbd>A</kbd> → <kbd>Z</kbd>. Au niveau 6 : <kbd>R</kbd> derrière l'ennemi pour le repousser vers toi.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     3152,
+     3157,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     4645,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Ceinture-roquette Hextech</b>, <b>Sablier de Zhonya</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Comète arcanique ou Électrocution : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Gragas peut fuir avec son <kbd>E</kbd> et repousser avec son <kbd>R</kbd>.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Garde ton <kbd>E</kbd> si le jungler ennemi n'est pas visible."
+    ],
+    "late": [
+     "<kbd>R</kbd> pour repousser les poursuivants.",
+     "<kbd>E</kbd> pour foncer loin, Flash si besoin."
+    ],
+    "teamfight": "<kbd>R</kbd> derrière un ennemi fragile pour l'envoyer vers ton équipe."
+   }
+  },
+  "top": {
+   "intro": "Gragas est un gros brasseur de bière. Au top, il est solide grâce à ses soins et à son <kbd>Z</kbd>, et il aide beaucoup son équipe avec son ultime.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu lances un sort, tu bois un coup et tu te soignes un peu (pas trop souvent).",
+     "when": "Automatique : utilise tes sorts sur les camps pour te soigner.",
+     "short": "Auto : sort = petit soin."
+    },
+    "A": {
+     "simple": "Tu fais rouler un tonneau qui explose quand tu rappuies, ou tout seul après un moment (plus fort s'il attend).",
+     "when": "Sur les camps et sur l'ennemi. Rappuie pour le faire exploser au bon moment.",
+     "short": "Tonneau qui explose."
+    },
+    "Z": {
+     "simple": "Tu bois : tu prends moins de dégâts, et ta prochaine attaque fait des dégâts en zone.",
+     "when": "Avant d'attaquer un camp, ou quand tu prends des coups.",
+     "short": "Bois : moins de dégâts."
+    },
+    "E": {
+     "simple": "Tu fonces le ventre en avant. Le premier ennemi touché est <b>étourdi</b>, et ceux autour aussi.",
+     "when": "Pour commencer un gank ou un combat (les sbires bloquent). Aussi pour passer par-dessus certains petits murs avec Flash.",
+     "short": "Fonce et étourdit."
+    },
+    "R": {
+     "simple": "Tu lances un énorme tonneau : les ennemis dans la zone sont <b>repoussés</b> loin du centre.",
+     "when": "Lance-le <b>derrière</b> l'ennemi pour le repousser vers ton équipe ou ta tour.",
+     "short": "Repousse : vise derrière l'ennemi."
+    }
+   },
+   "order": "AEZAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ennemi avec ton tonneau quand il vient récolter un sbire."
+   },
+   "combo": "<kbd>E</kbd> (étourdi) → <kbd>Z</kbd> → attaque → <kbd>A</kbd>. Au niveau 6 : <kbd>R</kbd> derrière l'ennemi.",
+   "build": {
+    "start": [
+     1054,
+     2003
+    ],
+    "core": [
+     6653,
+     6665,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3157,
+     4401
+    ],
+    "text": "Un mélange de <b>puissance</b> et de <b>résistance</b> : <b>Tourment de Liandry</b>, <b>Jak'Sho</b>, <b>Cotte épineuse</b>."
+   },
+   "runes": "Poigne de l'immortel ou Conquérant : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Gragas peut fuir avec son <kbd>E</kbd> et repousser avec son <kbd>R</kbd>.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>R</kbd> pour repousser les poursuivants.",
+     "<kbd>E</kbd> vers ta tour."
+    ],
+    "teamfight": "<kbd>R</kbd> derrière un ennemi fragile pour l'envoyer vers ton équipe, puis <kbd>E</kbd>."
+   }
+  }
+ }
+}

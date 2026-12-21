@@ -1,0 +1,85 @@
+{
+ "id": "Viego",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Viego, le roi déchu",
+ "roles": {
+  "jungle": {
+   "intro": "Viego est un roi maudit. Quand un ennemi meurt, il peut <b>prendre sa forme</b> et utiliser ses sorts. Il se cache dans la brume et étourdit avec un coup chargé.",
+   "spells": {
+    "P": {
+     "simple": "Quand un ennemi meurt près de toi, il laisse un <b>spectre</b>. Attaque-le : tu prends la forme de ce champion et peux utiliser ses sorts quelques secondes.",
+     "when": "Après un kill, prends la forme la plus utile.",
+     "short": "Possession."
+    },
+    "A": {
+     "simple": "Passif : tes attaques font des dégâts en plus selon la vie de la cible. Activé : un coup d'estoc en ligne.",
+     "when": "Sur les camps et sur l'ennemi.",
+     "short": "Coup d'estoc."
+    },
+    "Z": {
+     "simple": "Maintiens pour charger, puis tu fonces : le premier ennemi touché est <b>étourdi</b>.",
+     "when": "Pour attraper l'ennemi en gank.",
+     "short": "Charge + étourdit."
+    },
+    "E": {
+     "simple": "Tu entoures un mur de brume. Dedans, tu es <b>invisible</b> et cours plus vite.",
+     "when": "Pour approcher sans être vu.",
+     "short": "Brume : invisible."
+    },
+    "R": {
+     "simple": "Tu te téléportes sur une zone proche et frappes l'ennemi le plus blessé : énormes dégâts et repousse ceux autour.",
+     "when": "Pour achever un ennemi blessé.",
+     "short": "Achève."
+    }
+   },
+   "order": "AZEAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Viego est un champion difficile.",
+   "mapNotes": {
+    "1": "<kbd>A</kbd>, attaques.",
+    "3": "<kbd>A</kbd> sur le groupe.",
+    "7": "<kbd>Z</kbd>."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>A</kbd>, attaques.",
+    "4": "En gank : <kbd>Z</kbd> chargé."
+   },
+   "combo": "<kbd>Z</kbd> → <kbd>A</kbd> → attaques → <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3153,
+     6672,
+     3071
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3053,
+     3026
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Lame du roi déchu</b>, <b>Kraken</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Viego est fragile.",
+    "avoid": [
+     "Regarde la mini-carte.",
+     "Reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour devenir invisible.",
+     "Flash si besoin."
+    ],
+    "teamfight": "Attends un kill, puis prends sa forme."
+   }
+  }
+ }
+}

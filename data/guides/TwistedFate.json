@@ -1,0 +1,223 @@
+{
+ "id": "TwistedFate",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Twisted Fate, le maître des cartes",
+ "roles": {
+  "mid": {
+   "intro": "Twisted Fate est un joueur de cartes. Il lance 3 cartes en éventail, choisit une <b>carte magique</b> (or = étourdit, rouge = ralentit en zone, bleue = rend de la mana), et son ultime le <b>téléporte</b> n'importe où pour aider ses alliés.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu tues une unité, tu gagnes un peu d'or en plus.",
+     "when": "Automatique.",
+     "short": "Auto : un peu plus d'or."
+    },
+    "A": {
+     "simple": "Tu lances 3 cartes en éventail.",
+     "when": "Sur la vague et sur l'ennemi.",
+     "short": "3 cartes."
+    },
+    "Z": {
+     "simple": "Les cartes défilent : rappuie pour en choisir une. <b>Or</b> = étourdit. <b>Rouge</b> = ralentit en zone. <b>Bleue</b> = mana.",
+     "when": "Or sur l'ennemi, rouge sur la vague, bleue pour la mana.",
+     "short": "Choisis une carte."
+    },
+    "E": {
+     "simple": "Toutes les 4 attaques, dégâts en plus. Tu tapes plus vite.",
+     "when": "Automatique.",
+     "short": "4e attaque forte."
+    },
+    "R": {
+     "simple": "Tu vois tous les ennemis, puis tu peux te <b>téléporter</b> près d'un endroit.",
+     "when": "Pour aider une ligne : <kbd>R</kbd>, carte or, puis téléporte.",
+     "short": "Vois tout + téléporte."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerTeleport"
+   ],
+   "planNotes": {
+    "6": "Au niveau 6, regarde la carte : quand un allié se bat, <kbd>R</kbd> et va l'aider avec une carte or."
+   },
+   "combo": "<kbd>Z</kbd> (carte or, étourdi) → <kbd>A</kbd>. Au niveau 6 : <kbd>R</kbd> → carte or → téléporte sur l'ennemi.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Écho de Luden</b>, <b>Flamme-ombre</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Premier coup ou Comète arcanique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Twisted Fate est fragile et n'a aucun saut.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Reste loin derrière tes sbires."
+    ],
+    "late": [
+     "Carte or sur le poursuivant.",
+     "<kbd>R</kbd> pour te téléporter loin."
+    ],
+    "teamfight": "Reste derrière ton équipe. Carte or sur l'ennemi le plus dangereux."
+   }
+  },
+  "top": {
+   "intro": "Twisted Fate est un joueur de cartes. Au top, il tape de loin et utilise son <kbd>R</kbd> pour aider le reste de l'équipe.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu tues une unité, tu gagnes un peu d'or en plus.",
+     "when": "Automatique.",
+     "short": "Auto : un peu plus d'or."
+    },
+    "A": {
+     "simple": "Tu lances 3 cartes en éventail.",
+     "when": "Sur la vague et sur l'ennemi.",
+     "short": "3 cartes."
+    },
+    "Z": {
+     "simple": "Les cartes défilent : rappuie pour en choisir une. <b>Or</b> = étourdit. <b>Rouge</b> = ralentit en zone. <b>Bleue</b> = mana.",
+     "when": "Or sur l'ennemi, rouge sur la vague, bleue pour la mana.",
+     "short": "Choisis une carte."
+    },
+    "E": {
+     "simple": "Toutes les 4 attaques, dégâts en plus. Tu tapes plus vite.",
+     "when": "Automatique.",
+     "short": "4e attaque forte."
+    },
+    "R": {
+     "simple": "Tu vois tous les ennemis, puis tu peux te <b>téléporter</b> près d'un endroit.",
+     "when": "Pour aider une ligne : <kbd>R</kbd>, carte or, puis téléporte.",
+     "short": "Vois tout + téléporte."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ennemi avec la carte or quand il vient récolter."
+   },
+   "combo": "<kbd>Z</kbd> (carte or) → <kbd>A</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Écho de Luden</b>, <b>Flamme-ombre</b>."
+   },
+   "runes": "Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Twisted Fate est fragile.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "Carte or sur le poursuivant.",
+     "<kbd>R</kbd> pour te téléporter."
+    ],
+    "teamfight": "Carte or sur l'ennemi le plus dangereux."
+   }
+  },
+  "adc": {
+   "intro": "Twisted Fate est un joueur de cartes. En bas, il tape avec ses attaques et ses cartes, avec un support à ses côtés.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu tues une unité, tu gagnes un peu d'or en plus.",
+     "when": "Automatique.",
+     "short": "Auto : un peu plus d'or."
+    },
+    "A": {
+     "simple": "Tu lances 3 cartes en éventail.",
+     "when": "Sur la vague et sur l'ennemi.",
+     "short": "3 cartes."
+    },
+    "Z": {
+     "simple": "Les cartes défilent : rappuie pour en choisir une. <b>Or</b> = étourdit. <b>Rouge</b> = ralentit en zone. <b>Bleue</b> = mana.",
+     "when": "Or sur l'ennemi, rouge sur la vague, bleue pour la mana.",
+     "short": "Choisis une carte."
+    },
+    "E": {
+     "simple": "Toutes les 4 attaques, dégâts en plus. Tu tapes plus vite.",
+     "when": "Automatique.",
+     "short": "4e attaque forte."
+    },
+    "R": {
+     "simple": "Tu vois tous les ennemis, puis tu peux te <b>téléporter</b> près d'un endroit.",
+     "when": "Pour aider une ligne : <kbd>R</kbd>, carte or, puis téléporte.",
+     "short": "Vois tout + téléporte."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerHeal"
+   ],
+   "planNotes": {
+    "1": "Carte or sur l'ADC ennemi quand ton support attaque."
+   },
+   "combo": "<kbd>Z</kbd> (carte or) → attaques.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3115,
+     3124,
+     3091
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3089,
+     3026
+    ],
+    "text": "Des objets <b>hybrides</b> : <b>Dent de Nashor</b>, <b>Lame enragée de Guinsoo</b>."
+   },
+   "runes": "Attaque soutenue : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Twisted Fate est fragile.",
+    "avoid": [
+     "Reste derrière ton support.",
+     "Ne t'avance pas seul."
+    ],
+    "late": [
+     "Carte or sur le poursuivant.",
+     "Flash et Soins si besoin."
+    ],
+    "teamfight": "Reste derrière et tape le plus proche."
+   }
+  }
+ }
+}

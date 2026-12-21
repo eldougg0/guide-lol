@@ -1,0 +1,79 @@
+{
+ "id": "KSante",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "K'Santé, la fierté de Nazumah",
+ "roles": {
+  "top": {
+   "intro": "K'Santé est un guerrier géant avec deux boucliers. Il est très <b>résistant</b>, attire et repousse les ennemis, et son ultime le transforme : il fait beaucoup plus de dégâts, mais devient moins résistant.",
+   "spells": {
+    "P": {
+     "simple": "Tes sorts marquent les ennemis : ta prochaine attaque sur eux fait plus de dégâts.",
+     "when": "Sort, puis attaque.",
+     "short": "Sort, puis attaque."
+    },
+    "A": {
+     "simple": "Tu frappes le sol en ligne courte : dégâts et ralenti. Au 2e coup réussi, une onde <b>attire</b> les ennemis vers toi.",
+     "when": "Spamme-le : au 3e lancer, tu ramènes l'ennemi vers toi.",
+     "short": "Frappe ; 3e = attire."
+    },
+    "Z": {
+     "simple": "Tu charges (moins de dégâts reçus), puis tu fonces en avant : les ennemis sont <b>repoussés et étourdis</b>.",
+     "when": "Après avoir attiré l'ennemi, ou pour l'envoyer vers ton équipe.",
+     "short": "Charge : repousse + étourdit."
+    },
+    "E": {
+     "simple": "Une ruée courte avec un bouclier. Sur un allié, elle va plus loin et protège aussi l'allié.",
+     "when": "Pour te placer ou protéger un allié.",
+     "short": "Ruée + bouclier."
+    },
+    "R": {
+     "simple": "Tu repousses un ennemi (même à travers un mur), puis tu te transformes : beaucoup plus de dégâts et de soins, mais moins de résistance.",
+     "when": "Pour séparer un ennemi de son équipe et le tuer. Attention : tu deviens plus fragile.",
+     "short": "Repousse + transformation."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : K'Santé est un champion difficile, avec beaucoup de façons d'utiliser ses sorts.",
+   "planNotes": {
+    "1": "K'Santé est solide au début : tape l'ennemi avec <kbd>A</kbd> quand il vient récolter."
+   },
+   "combo": "<kbd>A</kbd> → <kbd>A</kbd> → <kbd>A</kbd> (attiré) → <kbd>Z</kbd> (étourdi). Au niveau 6 : <kbd>R</kbd> pour l'envoyer loin de son équipe, puis tape.",
+   "build": {
+    "start": [
+     1054,
+     2003
+    ],
+    "core": [
+     6662,
+     3075,
+     3065
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3143,
+     6665
+    ],
+    "text": "Des objets de <b>tank</b> : <b>Gantelet givrant</b>, <b>Cotte épineuse</b>, <b>Visage spirituel</b>."
+   },
+   "runes": "Poigne de l'immortel (arbre Volonté).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "K'Santé est très résistant, mais il devient fragile après son <kbd>R</kbd>.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne lance pas <kbd>R</kbd> quand plusieurs ennemis sont là."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour repousser le poursuivant.",
+     "<kbd>E</kbd> sur un allié ou loin des ennemis."
+    ],
+    "teamfight": "Sois devant ton équipe. <kbd>A</kbd> pour attirer, <kbd>Z</kbd> pour étourdir. <kbd>R</kbd> pour envoyer le plus dangereux loin des siens."
+   }
+  }
+ }
+}

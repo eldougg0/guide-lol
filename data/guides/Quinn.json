@@ -1,0 +1,77 @@
+{
+ "id": "Quinn",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Quinn, les ailes de Demacia",
+ "roles": {
+  "top": {
+   "intro": "Quinn est une tireuse accompagnée d'un aigle, Valor. Elle <b>aveugle</b> les ennemis, saute sur eux puis rebondit en arrière, et son ultime la fait <b>voler très vite</b> sur la carte.",
+   "spells": {
+    "P": {
+     "simple": "Valor marque régulièrement un ennemi. Ta prochaine attaque sur lui fait plus de dégâts.",
+     "when": "Tape l'ennemi marqué.",
+     "short": "Marque = attaque forte."
+    },
+    "A": {
+     "simple": "Valor attaque : l'ennemi est <b>aveuglé</b> (ses attaques ratent) un court instant.",
+     "when": "Contre un combattant qui t'attaque.",
+     "short": "Aveugle."
+    },
+    "Z": {
+     "simple": "Tu vois autour de toi. Passif : tu tapes et cours plus vite après une attaque marquée.",
+     "when": "Pour vérifier les buissons.",
+     "short": "Vue."
+    },
+    "E": {
+     "simple": "Tu sautes sur un ennemi, puis tu rebondis en arrière : il est ralenti.",
+     "when": "Pour repousser l'ennemi ou fuir.",
+     "short": "Saute et rebondit."
+    },
+    "R": {
+     "simple": "Tu voles avec Valor : tu cours très vite.",
+     "when": "Pour aller vite d'une ligne à l'autre.",
+     "short": "Vole très vite."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Quinn tape de loin : tape l'ennemi quand il vient récolter."
+   },
+   "combo": "<kbd>E</kbd> (saut, marque) → attaque → <kbd>A</kbd> (aveuglé) → attaques.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     6676,
+     3142,
+     3031
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3036,
+     3026
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Percepteur</b>, <b>Lame spectrale de Youmuu</b>, <b>Lame d'infini</b>."
+   },
+   "runes": "Premier coup ou Attaque soutenue : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Quinn est fragile.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur le poursuivant pour rebondir.",
+     "<kbd>R</kbd> pour voler loin."
+    ],
+    "teamfight": "Reste derrière ton équipe et tape le plus proche."
+   }
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "Illaoi",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Illaoi, la prêtresse du Kraken",
+ "roles": {
+  "top": {
+   "intro": "Illaoi est une prêtresse géante qui fait sortir des <b>tentacules</b> du sol. Elle arrache l'esprit de ses ennemis : en tapant cet esprit, ses tentacules frappent l'ennemi. Elle est très forte quand elle se bat au milieu de ses tentacules.",
+   "spells": {
+    "P": {
+     "simple": "Des tentacules apparaissent régulièrement près des murs. Ils frappent quand tes sorts les déclenchent, et te soignent quand ils touchent un champion.",
+     "when": "Bats-toi près de tes tentacules : c'est là que tu es la plus forte.",
+     "short": "Bats-toi près des tentacules."
+    },
+    "A": {
+     "simple": "Passif : tes tentacules font plus de dégâts. Actif : un tentacule frappe en ligne droite devant toi.",
+     "when": "Sur les sbires et l'ennemi, en visant bien.",
+     "short": "Tentacule en ligne."
+    },
+    "Z": {
+     "simple": "Ta prochaine attaque te fait sauter sur la cible, et les tentacules proches la frappent aussi.",
+     "when": "Pour taper l'ennemi en déclenchant tes tentacules.",
+     "short": "Saute + tentacules frappent."
+    },
+    "E": {
+     "simple": "Tu lances un esprit en ligne droite. S'il touche un champion, tu arraches son <b>esprit</b>. Tape l'esprit : l'ennemi prend une partie des dégâts, et tes tentacules frappent l'esprit.",
+     "when": "Le cœur d'Illaoi : arrache l'esprit, puis tape-le. Si l'ennemi s'éloigne trop de son esprit, il est ralenti.",
+     "short": "Arrache l'esprit, tape-le."
+    },
+    "R": {
+     "simple": "Tu frappes le sol : des tentacules apparaissent pour chaque ennemi touché, et tes tentacules frappent plus vite.",
+     "when": "Quand plusieurs ennemis sont autour de toi, ou après avoir arraché un esprit.",
+     "short": "Plein de tentacules."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Récolte près de tes tentacules (vers les murs). Ton <kbd>E</kbd> est ton sort le plus important : vise bien."
+   },
+   "combo": "<kbd>E</kbd> (esprit arraché) → <kbd>Z</kbd> sur l'esprit → <kbd>A</kbd>. Au niveau 6 : <kbd>E</kbd>, <kbd>R</kbd>, puis <kbd>Z</kbd> et <kbd>A</kbd>.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     6610,
+     3071,
+     3053
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3065,
+     3742
+    ],
+    "text": "Des objets de <b>dégâts</b> et de résistance : <b>Ciel éventré</b>, <b>Couperet noir</b>, <b>Gage de Sterak</b>."
+   },
+   "runes": "Poigne de l'immortel ou Conquérant : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Illaoi est très forte au milieu de ses tentacules, mais lente et sans saut.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne t'éloigne pas trop de tes tentacules."
+    ],
+    "late": [
+     "Recule vers tes tentacules, puis <kbd>R</kbd> pour en faire apparaître plein.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "<kbd>E</kbd> sur un ennemi, puis <kbd>R</kbd> au milieu de plusieurs ennemis. Tes tentacules se soignent sur eux."
+   }
+  }
+ }
+}

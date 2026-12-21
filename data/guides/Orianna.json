@@ -1,0 +1,81 @@
+{
+ "id": "Orianna",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Orianna, la demoiselle mécanique",
+ "roles": {
+  "mid": {
+   "intro": "Orianna est une poupée mécanique qui contrôle une <b>boule</b>. Tous ses sorts partent de la boule. Son ultime <b>attire</b> tous les ennemis autour de la boule.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques font des dégâts magiques en plus, et encore plus si tu tapes plusieurs fois la même cible.",
+     "when": "Tape la même cible.",
+     "short": "Dégâts qui montent."
+    },
+    "A": {
+     "simple": "Tu envoies ta boule à un endroit : elle blesse les ennemis sur son chemin et y reste.",
+     "when": "Pour placer ta boule près des ennemis.",
+     "short": "Déplace la boule."
+    },
+    "Z": {
+     "simple": "Autour de la boule : les ennemis sont blessés et ralentis, tes alliés accélèrent.",
+     "when": "Quand la boule est sur l'ennemi.",
+     "short": "Ralentit / accélère."
+    },
+    "E": {
+     "simple": "Tu envoies la boule sur un allié (ou toi) : il gagne un bouclier, et la boule reste sur lui.",
+     "when": "Sur un allié qui fonce au milieu des ennemis.",
+     "short": "Boule sur un allié."
+    },
+    "R": {
+     "simple": "La boule <b>attire</b> tous les ennemis autour d'elle vers son centre et les blesse.",
+     "when": "Quand la boule est au milieu de plusieurs ennemis.",
+     "short": "Attire autour de la boule."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerTeleport"
+   ],
+   "planNotes": {
+    "1": "Récolte avec <kbd>A</kbd> et <kbd>Z</kbd>, et tape l'ennemi quand il vient récolter."
+   },
+   "combo": "<kbd>A</kbd> sur l'ennemi → <kbd>Z</kbd> → attaques. Au niveau 6 : <kbd>E</kbd> sur ton allié qui fonce, puis <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Écho de Luden</b>, <b>Flamme-ombre</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Comète arcanique (arbre Sorcellerie).",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Orianna est fragile et n'a aucun saut.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Reste loin derrière tes sbires."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur toi pour un bouclier, puis <kbd>Z</kbd> pour courir plus vite.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe. Pose la boule sur ton allié qui fonce, puis <kbd>R</kbd>."
+   }
+  }
+ }
+}

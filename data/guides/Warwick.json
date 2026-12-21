@@ -1,0 +1,164 @@
+{
+ "id": "Warwick",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Warwick, la fureur déchaînée de Zaun",
+ "roles": {
+  "jungle": {
+   "intro": "Warwick est un loup-garou. Il se soigne en mordant, il sent les ennemis blessés de loin, et il saute sur sa proie pour la bloquer au sol. Simple et efficace pour apprendre la jungle.",
+   "hero": "Bonne nouvelle, Warwick est un des junglers les plus faciles pour débuter.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques font des dégâts en plus. Quand ta vie est basse, tes attaques te soignent.",
+     "when": "Automatique. C'est pour ça que tu tiens bien dans la jungle : continue de taper, même avec peu de vie.",
+     "short": "Auto : tes attaques te soignent quand tu as peu de vie."
+    },
+    "A": {
+     "simple": "Tu mords un ennemi : ça lui fait des dégâts et ça te soigne. Si tu <b>gardes la touche enfoncée</b>, tu sautes derrière lui et tu le suis s'il se déplace d'un coup.",
+     "when": "Sur les monstres pour te soigner pendant ton tour de jungle. Sur un ennemi : appui court pour mordre, appui long pour sauter derrière lui (pratique pour le pousser vers ton allié).",
+     "short": "Mords pour te soigner. Appui long = saut derrière."
+    },
+    "Z": {
+     "simple": "Passif : tu tapes beaucoup plus vite les monstres et les ennemis blessés. Tu vois les champions ennemis qui ont moins de la moitié de leur vie, et tu cours plus vite vers eux. Actif : te montre un ennemi proche et te fait courir vers lui.",
+     "when": "Le passif marche tout seul. Quand tu vois une <b>trace de sang</b> sur la carte, un ennemi blessé est proche : c'est une occasion de gank.",
+     "short": "Trace de sang = ennemi blessé à attaquer."
+    },
+    "E": {
+     "simple": "Pendant 2 secondes, tu reçois beaucoup moins de dégâts. À la fin (ou si tu rappuies), tu hurles et les ennemis autour s'enfuient de peur un court instant.",
+     "when": "Au milieu d'un combat quand tu prends des dégâts. Rappuie sur <kbd>E</kbd> collé aux ennemis pour les faire fuir. Aussi sur les camps qui tapent fort (Gromp).",
+     "short": "Quand tu prends cher. Rappuie collé à eux."
+    },
+    "R": {
+     "simple": "Tu bondis loin dans une direction. Le premier champion ennemi touché est <b>bloqué au sol</b> et ne peut plus rien faire pendant que tu le mords. Plus tu cours vite, plus tu bondis loin.",
+     "when": "Pour <b>attraper</b> un ennemi : vise-le bien, il ne faut pas le rater. Le mieux : quand ton allié est à côté pour taper avec toi.",
+     "short": "Bondis sur l'ennemi pour le bloquer."
+    }
+   },
+   "summonersWhen": {
+    "SummonerSmite": "Au début, sur ton premier buff pour aller plus vite. Ensuite, garde-le pour le crabe et les gros monstres (Dragon…). Utilise-le quand la vie du monstre est presque finie, pour être sûr que l'ennemi ne te le vole pas."
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "mapNotes": {
+    "1": "Tape-le, et utilise ta morsure (<kbd>A</kbd>) dès que tu perds de la vie.",
+    "6": "Il tape fort : <kbd>E</kbd> pour prendre moins de dégâts.",
+    "7": "Grâce à ton <kbd>Z</kbd>, tu le tues très vite."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : tape, <kbd>A</kbd> quand tu perds de la vie. Ton passif et ta morsure te gardent en vie.",
+    "4": "Regarde la carte : si une <b>trace de sang</b> apparaît près d'une ligne, un ennemi est blessé. C'est le moment de gank."
+   },
+   "combo": "Arrive par derrière, <kbd>A</kbd> (appui long) pour sauter derrière l'ennemi, <kbd>E</kbd> collé à lui pour le faire fuir de peur vers ton allié. Dès le niveau 6, commence par <kbd>R</kbd> pour le bloquer, puis <kbd>A</kbd>.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3153,
+     3053,
+     3065
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3075,
+     6631
+    ],
+    "text": "D'abord la <b>Lame du roi déchu</b> (dégâts et soins), puis des objets pour <b>survivre</b> au milieu des combats : Gage de Sterak et Visage spirituel (qui renforce tes soins). Bottes : coques en acier contre les attaques, Mercure contre les mages et les contrôles."
+   },
+   "runes": "Conquérant (arbre Précision), comme dans la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Warwick est très fort en <b>1 contre 1</b>, surtout contre un ennemi blessé. À 1 contre 2, il se fait souvent bloquer et tuer. Le meilleur moyen de gagner ce combat, c'est de ne pas le faire.",
+    "avoid": [
+     "Avant de suivre une trace de sang, regarde la mini-carte : où sont les autres ennemis ?",
+     "En fin de partie, <b>reste avec ton équipe</b>. Ne pars pas seul dans la jungle ennemie.",
+     "Pose des balises (<kbd>4</kbd>) pour voir arriver les ennemis."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour réduire les dégâts, puis rappuie pour les faire fuir de peur, et cours dans l'autre sens.",
+     "Ton <kbd>R</kbd> peut aussi servir à <b>fuir</b> : bondis vers un mur ou vers tes alliés. Flash (<kbd>D</kbd>/<kbd>F</kbd>) si tu vas mourir.",
+     "Fuir n'est pas une honte. Un mort, ça leur donne de l'or et du temps pour prendre un objectif."
+    ],
+    "teamfight": "Attends que les ennemis utilisent leurs contrôles. Puis <kbd>R</kbd> sur un ennemi fragile (mage ou tireur), <kbd>A</kbd>, <kbd>E</kbd>. Avec tes soins, tu peux rester longtemps au milieu."
+   }
+  },
+  "top": {
+   "intro": "Warwick est un loup-garou qui <b>sent le sang</b>. Au top, il mord l'ennemi pour se soigner, court plus vite vers les ennemis blessés, et son ultime <b>bloque</b> un ennemi sur place.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques font des dégâts en plus. Quand ta vie est sous la moitié, elles te soignent (encore plus sous un quart).",
+     "when": "Bats-toi même blessé : tu te soignes en tapant.",
+     "short": "Soin quand ta vie est basse."
+    },
+    "A": {
+     "simple": "Tu sautes sur l'ennemi et le mords : dégâts selon sa vie et soin. Maintiens pour te coller derrière lui.",
+     "when": "Pour échanger et te soigner.",
+     "short": "Morsure + soin."
+    },
+    "Z": {
+     "simple": "Tu sens les ennemis blessés (moins de la moitié de leur vie) : tu cours et tapes plus vite contre eux.",
+     "when": "Quand l'ennemi est blessé, il ne peut plus te fuir.",
+     "short": "Chasse les blessés."
+    },
+    "E": {
+     "simple": "Tu prends moins de dégâts quelques secondes, puis tu hurles : les ennemis autour ont <b>peur</b>.",
+     "when": "Quand l'ennemi t'attaque, ou pour l'empêcher de fuir.",
+     "short": "Moins de dégâts + peur."
+    },
+    "R": {
+     "simple": "Tu bondis en avant (plus loin si tu cours vite) et <b>bloques</b> le premier champion touché pendant que tu le mords.",
+     "when": "Sur l'ennemi qui fuit.",
+     "short": "Bond qui bloque."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerTeleport"
+   ],
+   "planNotes": {
+    "1": "Warwick gagne beaucoup d'échanges au début grâce à son soin : mords l'ennemi quand il vient récolter."
+   },
+   "combo": "<kbd>A</kbd> (morsure) → attaques → <kbd>E</kbd> (peur). Au niveau 6 : <kbd>R</kbd> sur l'ennemi qui fuit.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3153,
+     3748,
+     3053
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3742,
+     3065
+    ],
+    "text": "Des objets de <b>dégâts</b> et de résistance : <b>Lame du roi déchu</b>, <b>Hydre titanesque</b>, <b>Gage de Sterak</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Warwick se soigne bien mais n'a pas de vraie fuite avant le niveau 6.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour prendre moins de dégâts, puis cours vers ta tour.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Attends que les ennemis soient blessés, puis <kbd>R</kbd> sur le tireur ennemi."
+   }
+  }
+ }
+}

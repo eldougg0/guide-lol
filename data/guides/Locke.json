@@ -1,0 +1,78 @@
+{
+ "id": "Locke",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Locke, l'exorciste cendré",
+ "roles": {
+  "mid": {
+   "intro": "Locke est un exorciste qui chasse les esprits. Il marque ses ennemis avec des clous, se téléporte puis fonce sur sa cible, et son ultime peut <b>achever</b> les ennemis blessés. Ses attaques font plus mal aux ennemis qui ont perdu de la vie.",
+   "spells": {
+    "P": {
+     "simple": "Tes attaques font des dégâts magiques en plus, et encore plus aux ennemis qui ont perdu de la vie.",
+     "when": "Automatique : tape les ennemis déjà blessés.",
+     "short": "Plus fort sur les blessés."
+    },
+    "A": {
+     "simple": "Tu lances des clous devant toi : dégâts et <b>marque</b>. Tes attaques consomment les marques pour plus de dégâts.",
+     "when": "Sur l'ennemi, puis attaque-le.",
+     "short": "Clous qui marquent."
+    },
+    "Z": {
+     "simple": "Tu enflammes ton âme : tu tapes et cours plus vite, mais tu perds un peu de vie. À la fin, tu récupères une partie de la vie perdue.",
+     "when": "Au début d'un combat, ou pour poursuivre et fuir.",
+     "short": "Vitesse, mais coûte de la vie."
+    },
+    "E": {
+     "simple": "Tu te téléportes un peu plus loin, puis tu fonces sur ta prochaine cible et blesses ceux que tu traverses.",
+     "when": "Pour arriver sur l'ennemi, ou pour fuir.",
+     "short": "Téléportation + ruée."
+    },
+    "R": {
+     "simple": "Tu lances un artefact qui fait des dégâts et peut <b>achever</b> les ennemis touchés. Tu deviens plus fort à chaque champion « scellé » ainsi.",
+     "when": "Sur un ennemi blessé pour l'achever.",
+     "short": "Achève les blessés."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Locke est un champion récent : ce guide décrit son kit d'après les données officielles. Pour les objets, aide-toi aussi de l'onglet « Recommandé ».",
+   "planNotes": {
+    "1": "Tape l'ennemi avec <kbd>A</kbd> quand il vient récolter, puis attaque-le."
+   },
+   "combo": "<kbd>A</kbd> (marque) → <kbd>E</kbd> (tu fonces) → <kbd>Z</kbd> → attaques → <kbd>R</kbd> pour achever.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     3152,
+     4645,
+     3157
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3089,
+     3135
+    ],
+    "text": "Locke est récent : suis l'onglet <b>« Recommandé »</b> de la boutique. Base sûre : des objets de <b>puissance</b> pour assassin comme la <b>Ceinture-roquette Hextech</b> et la <b>Flamme-ombre</b>."
+   },
+   "runes": "Électrocution (arbre Domination) : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Locke est un assassin : il est fragile si on le rattrape.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Garde <kbd>E</kbd> pour fuir si le jungler n'est pas visible."
+    ],
+    "late": [
+     "<kbd>E</kbd> loin des ennemis.",
+     "<kbd>Z</kbd> pour courir plus vite, Flash si besoin."
+    ],
+    "teamfight": "Attends que les ennemis soient blessés, puis fonce sur le plus fragile et achève-le avec <kbd>R</kbd>."
+   }
+  }
+ }
+}

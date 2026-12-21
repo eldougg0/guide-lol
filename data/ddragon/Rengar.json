@@ -1,0 +1,56 @@
+{
+ "id": "Rengar",
+ "key": "107",
+ "name": "Rengar",
+ "title": "Fier traqueur",
+ "tags": [
+  "Assassin",
+  "Fighter"
+ ],
+ "partype": "Férocité",
+ "splash": "img/splash/Rengar_0.jpg",
+ "loading": "img/loading/Rengar_0.jpg",
+ "passive": {
+  "name": "Prédateur invisible",
+  "desc": "Quand Rengar est dans les hautes herbes, son attaque de base le fait bondir sur un ennemi. Rengar génère de la Férocité chaque fois qu'il lance une compétence. Au maximum de Férocité, sa prochaine compétence est renforcée. Tuer des champions ennemis ajoute des trophées au Collier de dents de Rengar, ce qui augmente ses dégâts d'attaque.",
+  "img": "img/passive/Rengar_P.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "RengarQ",
+   "name": "Esprit sauvage",
+   "desc": "La prochaine attaque de Rengar poignarde brutalement sa cible pour lui infliger des dégâts bonus. Férocité : inflige encore plus de dégâts et augmente la vitesse d'attaque de Rengar.",
+   "cooldown": "0.25",
+   "cost": "0",
+   "img": "img/spell/RengarQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "RengarW",
+   "name": "Rugissement",
+   "desc": "Rengar émet un rugissement qui inflige des dégâts aux ennemis et lui permet de récupérer des PV équivalents à une partie des dégâts qu'il a subis récemment. Férocité : brise également les effets de contrôle de foule.",
+   "cooldown": "0.25",
+   "cost": "0",
+   "img": "img/spell/RengarW.png"
+  },
+  {
+   "key": "E",
+   "id": "RengarE",
+   "name": "Bolas",
+   "desc": "Rengar lance des bolas, ralentissant la première cible touchée pendant un court instant. Férocité : immobilise la cible.",
+   "cooldown": "0.25",
+   "cost": "0",
+   "img": "img/spell/RengarE.png"
+  },
+  {
+   "key": "R",
+   "id": "RengarR",
+   "name": "Chasseur-né",
+   "desc": "Rengar fait appel à tous ses sens de prédateur. Il se camoufle et révèle le champion ennemi le plus proche à une très longue distance. Pendant Chasseur-né, Rengar gagne de la vitesse de déplacement, peut bondir sur l'ennemi traqué sans avoir à être dans les hautes herbes et réduit l'armure de sa cible.",
+   "cooldown": "100/90/80",
+   "cost": "0",
+   "img": "img/spell/RengarR.png"
+  }
+ ]
+}

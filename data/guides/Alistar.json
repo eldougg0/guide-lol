@@ -1,0 +1,79 @@
+{
+ "id": "Alistar",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Alistar, le minotaure",
+ "roles": {
+  "support": {
+   "intro": "Alistar est un minotaure très solide. Il projette les ennemis en l'air, les envoie valser d'un coup de tête, et devient presque invincible avec son ultime. Parfait pour lancer les combats.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu étourdis ou projettes des ennemis, tu cries et tu soignes tes alliés proches (et toi).",
+     "when": "Automatique : chaque contrôle réussi soigne ton ADC un peu.",
+     "short": "Auto : contrôle = soin des alliés."
+    },
+    "A": {
+     "simple": "Tu frappes le sol : les ennemis autour de toi sont <b>projetés en l'air</b>.",
+     "when": "Juste après ton <kbd>Z</kbd> (combo célèbre) ou quand des ennemis sont collés à toi.",
+     "short": "Projette les ennemis autour."
+    },
+    "Z": {
+     "simple": "Tu fonces sur un ennemi et tu le <b>repousses</b> d'un coup de tête.",
+     "when": "Combo : <kbd>Z</kbd> puis <kbd>A</kbd> tout de suite (pendant que tu fonces), l'ennemi est projeté au lieu de reculer. Seul, sers-t'en pour repousser un ennemi qui fonce sur ton ADC.",
+     "short": "Z puis A tout de suite."
+    },
+    "E": {
+     "simple": "Tu piétines le sol autour de toi pendant quelques secondes. Après avoir touché des champions plusieurs fois, ta prochaine attaque les <b>étourdit</b>.",
+     "when": "Au milieu des ennemis, après ton combo, pour enchaîner un étourdissement.",
+     "short": "Piétine, puis attaque qui étourdit."
+    },
+    "R": {
+     "simple": "Tu enlèves tous les contrôles sur toi et tu prends <b>beaucoup moins de dégâts</b> pendant quelques secondes.",
+     "when": "Quand tous les ennemis te tapent, ou quand tu es étourdi au milieu d'eux. Tu peux alors rester devant et protéger ton équipe.",
+     "short": "Moins de dégâts : reste devant."
+    }
+   },
+   "order": "AZEAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "2": "Au niveau 2, tu as <kbd>Z</kbd> et <kbd>A</kbd> : ton combo est prêt. Si ton ADC est à côté, fonce !",
+    "6": "Au Dragon, ton combo <kbd>Z</kbd> + <kbd>A</kbd> peut repousser un ennemi loin de la fosse."
+   },
+   "combo": "<kbd>Z</kbd> sur l'ennemi puis <kbd>A</kbd> tout de suite → il est projeté. Puis <kbd>E</kbd> pour l'étourdir encore. <kbd>R</kbd> si tous les ennemis te tapent.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     3190,
+     3109,
+     3050
+    ],
+    "boots": [
+     3111,
+     3047
+    ],
+    "extra": [
+     3075,
+     6665
+    ],
+    "text": "Ton objet de support, puis des objets de <b>tank</b> qui protègent aussi tes alliés : <b>Médaillon de l'Iron Solari</b>, <b>Vœu du chevalier</b>, <b>Convergence de Zeke</b>."
+   },
+   "runes": "Répercussion ou Gardien : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Alistar est très solide. Ton rôle quand ça tourne mal : <b>protéger ton ADC</b> pendant qu'il s'enfuit.",
+    "avoid": [
+     "Regarde si ton ADC peut suivre avant de foncer.",
+     "Balise dans la rivière vers 2:15."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour repousser l'ennemi qui poursuit ton ADC, ou <kbd>A</kbd> s'il est collé.",
+     "<kbd>R</kbd> et reste entre les ennemis et ton ADC."
+    ],
+    "teamfight": "C'est souvent toi qui lances le combat : <kbd>Z</kbd> + <kbd>A</kbd> sur un ennemi, puis <kbd>R</kbd>. Si un ennemi fonce sur ton ADC, repousse-le."
+   }
+  }
+ }
+}

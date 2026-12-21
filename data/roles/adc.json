@@ -1,0 +1,316 @@
+{
+ "role": "adc",
+ "label": "ADC",
+ "subtitle": "Guide ADC · débutant",
+ "roleWhere": "tu joues dans la ligne du bas avec ton support, et c'est toi qui fais le plus de dégâts en fin de partie.",
+ "summoners": [
+  "SummonerFlash",
+  "SummonerHeal"
+ ],
+ "missions": [
+  [
+   "Mission 1 : récolter tes sbires",
+   "Ton or vient des sbires. Donne le dernier coup à chacun. Ton support te les laisse : c'est ton travail."
+  ],
+  [
+   "Mission 2 : taper de loin",
+   "Tu fais énormément de dégâts mais tu es fragile. Tape ce qui est à portée, sans jamais passer devant."
+  ],
+  [
+   "Mission 3 : ne pas mourir bêtement",
+   "Un ADC mort ne fait aucun dégât. Dans le doute, recule derrière ton équipe."
+  ]
+ ],
+ "whatTitle": "C'est quoi, jouer ADC ?",
+ "what": [
+  "Tu joues dans la <b>ligne du bas</b>, à deux : toi, le <b>tireur</b> (ADC), et ton <b>support</b> qui te protège. Tu attaques <b>de loin</b> avec tes attaques de base (le clic droit), et tes dégâts grandissent avec tes objets.",
+  "Au début, tu es faible. Ta mission : <b>récolter le plus de sbires possible</b> (dernier coup) sans mourir, pour acheter tes objets. En fin de partie, tu deviens le joueur qui fait le plus de dégâts de l'équipe.",
+  "Tu es <b>fragile</b> : quelques sorts suffisent à te tuer. Ta règle d'or en combat : <b>tape la cible la plus proche que tu peux toucher sans risque</b>, et laisse toujours tes alliés solides devant toi."
+ ],
+ "map": {
+  "kind": "lane",
+  "lane": "bot",
+  "title": "La carte : ta ligne et où te placer",
+  "intro": [
+   "Ta ligne est surlignée en doré. Les numéros montrent, dans l'ordre, <b>où te placer</b>, les <b>buissons</b> dangereux, où poser tes <b>balises</b> (touche <kbd>4</kbd>), la <b>tour à ne pas dépasser</b> et ton <b>chemin de retour</b>. Les objectifs de la carte sont aussi affichés, avec ce que tu dois faire quand ils apparaissent."
+  ],
+  "legendTitle": "Légende de ta ligne",
+  "bushes": [
+   [
+    82,
+    88
+   ],
+   [
+    87,
+    84
+   ],
+   [
+    84,
+    72
+   ],
+   [
+    95,
+    82
+   ]
+  ],
+  "points": [
+   {
+    "type": "stand",
+    "pos": [
+     77,
+     92
+    ],
+    "title": "Ta place au début",
+    "time": "dès 1:00",
+    "text": "Reste <b>derrière tes sbires</b>, ton support un peu devant toi ou à côté. Donne le dernier coup aux sbires ennemis. Tu tapes de loin : garde toujours de la distance avec l'ennemi.",
+    "short": "Derrière tes sbires, support à côté."
+   },
+   {
+    "type": "bush",
+    "pos": [
+     82,
+     88
+    ],
+    "title": "Les buissons de la ligne",
+    "time": "toute la partie",
+    "text": "Deux buissons au milieu de ta ligne. Le support ennemi s'y cache souvent pour t'attraper. Si les deux ennemis disparaissent dedans, recule.",
+    "short": "Les 2 ennemis disparus dedans ? Recule."
+   },
+   {
+    "type": "ward",
+    "pos": [
+     87,
+     84
+    ],
+    "title": "Balise 1 : la rivière",
+    "time": "vers 2:30",
+    "text": "Le buisson de la rivière, là où la rivière touche ta ligne. Le jungler ennemi arrive souvent par là vers 3:00. Si ton support y a déjà mis une balise, garde la tienne pour plus tard.",
+    "short": "2:30 : buisson de la rivière."
+   },
+   {
+    "type": "ward",
+    "pos": [
+     84,
+     72
+    ],
+    "title": "Balise 2 : l'entrée de la jungle ennemie",
+    "time": "quand ta balise est rechargée",
+    "text": "Le buisson à l'entrée de la jungle ennemie, près de ta ligne. Le jungler ennemi passe par là quand ta vague est poussée vers sa tour.",
+    "short": "Entrée de la jungle ennemie."
+   },
+   {
+    "type": "ward",
+    "pos": [
+     67,
+     75
+    ],
+    "title": "Balise 3 : près du Dragon",
+    "time": "vers 4:30",
+    "text": "Juste avant que le Dragon apparaisse (5:00), pose une balise près de son nid (une <b>balise de contrôle</b>, le petit œil rose, est encore mieux).",
+    "short": "4:30 : près du Dragon."
+   },
+   {
+    "type": "tower",
+    "pos": [
+     92,
+     70
+    ],
+    "title": "La tour à ne pas dépasser",
+    "time": "jusqu'à 14:00 au moins",
+    "text": "La première tour ennemie. Ne passe jamais devant, même pour finir un ennemi presque mort. Avec ton support, vous pouvez taper cette tour seulement quand vos sbires sont dessous et que les ennemis sont loin.",
+    "short": "Ne passe jamais devant."
+   },
+   {
+    "type": "retreat",
+    "pos": [
+     58,
+     92
+    ],
+    "path": [
+     [
+      77,
+      92
+     ],
+     [
+      70,
+      92
+     ],
+     [
+      48,
+      92
+     ],
+     [
+      16,
+      92
+     ]
+    ],
+    "title": "Le chemin de retour sûr",
+    "time": "peu de vie ou assez d'or",
+    "text": "Recule le long de ta ligne jusque derrière ta tour, puis appuie sur <kbd>B</kbd>. Rentrez de préférence <b>en même temps que ton support</b> : seul, il se ferait tuer.",
+    "short": "Derrière ta tour, puis B, avec ton support."
+   }
+  ],
+  "note": "Carte simplifiée : les positions sont approximatives. Les carrés bleus sont les tours de ton équipe, les rouges celles de l'ennemi.",
+  "practice": "<b>Pour t'entraîner :</b> dans l'<b>outil d'entraînement</b> (Practice Tool, menu « Jouer »), va en bas et entraîne-toi au dernier coup pendant 5 minutes, puis à taper en reculant (clic droit sur la cible, puis clic droit derrière toi, et on recommence). Objectif : 40 sbires à 5:00."
+ },
+ "objectives": {
+  "buffs": {
+   "do": "Ce sont les monstres de ton jungler. Ne les prends pas.",
+   "short": "Pas pour toi."
+  },
+  "scut": {
+   "do": "Vers 2:55, si ton jungler se bat au crabe du bas et que votre vague est poussée, ton support et toi pouvez venir l'aider.",
+   "short": "2:55 : aide ton jungler si la vague est poussée."
+  },
+  "drag": {
+   "do": "À 5:00, pousse ta vague avec ton support, puis allez au Dragon avec votre jungler. Reste derrière et tape le Dragon de loin. Laisse le Châtiment (le coup final) à ton jungler.",
+   "short": "5:00 : pousse, puis Dragon. Tape de loin."
+  },
+  "grubs": {
+   "do": "Loin de toi. À 8:00, reste en bas et récolte tes sbires pendant que ton jungler et ton top s'en occupent.",
+   "short": "Loin : reste en bas et farm."
+  },
+  "herald": {
+   "do": "Loin de toi. À 15:00, reste dans ta ligne ou va casser une tour avec ton support pendant que l'ennemi est en haut.",
+   "short": "Loin : farm ou tape une tour."
+  },
+  "baron": {
+   "do": "Dès 20:00. Ton équipe a besoin de tes dégâts pour le tuer vite. Tape-le de loin, derrière tes alliés solides, et regarde autour pour voir si l'ennemi arrive.",
+   "short": "20:00 : avec l'équipe, derrière, de loin."
+  }
+ },
+ "plan": [
+  {
+   "t": "0:00 — dans la base",
+   "p": "Ouvre la boutique (<kbd>P</kbd>) et achète l'objet de départ proposé dans l'onglet recommandé, avec une potion. Va en bas avec ton support et attends devant ta tour."
+  },
+  {
+   "t": "Vers 1:00 — les premières vagues",
+   "p": "Reste derrière tes sbires et donne le <b>dernier coup</b> à chaque sbire ennemi. Ton support te les laisse. Si l'ennemi s'approche de toi, tape-le, puis reviens aux sbires."
+  },
+  {
+   "t": "Vers 1:45 — le niveau 2",
+   "p": "Vous passez niveau 2 après la 1re vague et les 3 premiers sbires de la 2e vague. Le premier duo niveau 2 peut attaquer l'autre : si ton support fonce, suis-le et tape !"
+  },
+  {
+   "t": "Vers 2:45 — attention au jungler",
+   "p": "Une balise dans la rivière (toi ou ton support). Le jungler ennemi finit son premier tour vers 3:00. Si tu vois les 2 ennemis avancer tous les deux vers toi, il est peut-être caché pas loin."
+  },
+  {
+   "t": "Quand rentrer à la base",
+   "p": "Rentre (<kbd>B</kbd>) <b>avec ton support</b>, juste après avoir poussé votre vague sous la tour ennemie. Bons moments : quand tu as assez d'or pour un vrai composant (environ 1 300 or), ou peu de vie."
+  },
+  {
+   "t": "5:00 — le premier Dragon",
+   "p": "Avec ton support, poussez la vague puis allez au Dragon avec votre jungler. Tape le Dragon de loin, et si l'équipe ennemie arrive, tape les ennemis les plus proches."
+  },
+  {
+   "t": "Après la première tour (vers 14:00)",
+   "p": "Quand la tour du bas tombe, ton équipe va souvent au milieu. Va avec eux, mais <b>prends les vagues de sbires</b> qui arrivent sur les lignes vides : tu as besoin d'or plus que les autres."
+  },
+  {
+   "t": "Après 20:00 — fin de partie",
+   "p": "<b>Reste toujours avec ton équipe</b>, derrière les joueurs solides. Dans les combats : tape la cible la plus proche que tu peux toucher sans risque. Ne pars jamais seul dans une ligne loin de ton équipe."
+  }
+ ],
+ "extra": {
+  "title": "Taper en reculant (kiter), concrètement",
+  "html": "<p>1. Clic droit sur l'ennemi : ton personnage tire. 2. Juste après le tir, clic droit <b>derrière toi</b> : tu recules un peu. 3. Clic droit sur l'ennemi à nouveau, et ainsi de suite. Tu restes hors de portée des ennemis qui tapent au corps à corps. Entraîne-toi sur les sbires dans l'outil d'entraînement. Le dernier coup sur les sbires reste ta priorité : objectif débutant, <b>50 sbires à 10:00</b>.</p>"
+ },
+ "shop": "Au début, un objet de <b>Doran</b> (souvent la Lame) et une potion. Ensuite, regarde la liste ci-dessous. Achète tes objets dans l'ordre : chaque objet terminé te rend beaucoup plus fort.",
+ "mistakes": {
+  "title": "Pourquoi tu perds ta ligne",
+  "intro": "Au début, l'ADC est le rôle le plus fragile : c'est normal de mourir souvent. Voici les erreurs les plus courantes.",
+  "list": [
+   [
+    "Tu rates beaucoup de sbires",
+    "Ton or vient presque entièrement des sbires. Concentre-toi sur le dernier coup avant tout."
+   ],
+   [
+    "Tu te places trop devant",
+    "Reste derrière tes sbires et derrière ton support. Si tu es le joueur le plus proche de l'ennemi, tu es mal placé."
+   ],
+   [
+    "Tu ne suis pas ton support",
+    "Quand ton support attaque, tape avec lui. Seul, il ne peut pas tuer un ennemi."
+   ],
+   [
+    "Tu te fais attraper par un sort",
+    "Les supports ennemis visent souvent l'ADC. Reste derrière tes sbires : ils bloquent beaucoup de sorts."
+   ],
+   [
+    "Tu restes seul en bas",
+    "Si ton support part, recule près de ta tour : à 1 contre 2, tu perds."
+   ],
+   [
+    "Tu restes en bas pendant le Dragon",
+    "À 5:00, va au Dragon avec ton équipe. Pousse ta vague avant."
+   ],
+   [
+    "Tu fonces en premier dans les combats",
+    "Attends que tes alliés solides entrent, puis tape ce qui est à portée."
+   ]
+  ]
+ },
+ "reflexes": [
+  "Jette un œil à la <b>mini-carte</b> toutes les 5 secondes : où est le jungler ennemi ?",
+  "Reste <b>derrière</b> ton support et tes sbires.",
+  "Rentre à la base <b>avec ton support</b>, après avoir poussé la vague.",
+  "Garde <b>Saut éclair</b> (Flash) pour fuir, pas pour attaquer.",
+  "Dans les combats, tape la cible la plus proche, pas forcément la plus belle."
+ ],
+ "classic": [
+  "Poursuivre un ennemi sous sa tour.",
+  "Se placer devant son support ou devant ses sbires.",
+  "Rester seul en bas quand le support est parti.",
+  "Foncer sur l'ADC ennemi au fond du combat et mourir en chemin.",
+  "Partir seul en fin de partie dans une ligne éloignée."
+ ],
+ "reminders": [
+  "Dernier coup sur chaque sbire : c'est ton or.",
+  "Derrière tes sbires et derrière ton support.",
+  "Jamais devant la tour ennemie avant 14:00.",
+  "5:00 : pousse ta vague puis va au Dragon.",
+  "En combat : la cible la plus proche, sans risque."
+ ],
+ "compact": {
+  "deb": {
+   "early": [
+    "Derrière ton support",
+    "Dernier coup sur chaque sbire"
+   ],
+   "mid": [
+    "Pousse puis va au Dragon",
+    "Reste avec ton support"
+   ],
+   "late": [
+    "Derrière ton équipe",
+    "Tape le plus proche"
+   ],
+   "keys": [
+    "Ton or : les sbires",
+    "Jamais devant sans vision",
+    "La cible la plus proche"
+   ]
+  },
+  "adv": {
+   "early": [
+    "Farm, trade sur CC",
+    "Niveau 2 avant eux"
+   ],
+   "mid": [
+    "Hard push avant Dragon",
+    "Groupe pour les tours"
+   ],
+   "late": [
+    "Limite de portée",
+    "Frappe le plus proche"
+   ],
+   "keys": [
+    "Positionnement avant les dégâts",
+    "Prio avant chaque Dragon",
+    "Jamais de facecheck"
+   ]
+  }
+ }
+}

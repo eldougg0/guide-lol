@@ -1,0 +1,56 @@
+{
+ "id": "KogMaw",
+ "key": "96",
+ "name": "Kog'Maw",
+ "title": "Gueule des abysses",
+ "tags": [
+  "Marksman",
+  "Mage"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/KogMaw_0.jpg",
+ "loading": "img/loading/KogMaw_0.jpg",
+ "passive": {
+  "name": "Surprise d'Icathia",
+  "desc": "4 sec après sa mort, Kog'Maw explose, infligeant des dégâts bruts aux ennemis proches.",
+  "img": "img/passive/KogMaw_IcathianSurprise.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "KogMawQ",
+   "name": "Bave caustique",
+   "desc": "Kog'Maw lance un projectile corrosif qui inflige des dégâts magiques et ronge l'armure et la résistance magique de la cible pendant un court instant. Kog'Maw gagne aussi de la vitesse d'attaque.",
+   "cooldown": "7",
+   "cost": "40",
+   "img": "img/spell/KogMawQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "KogMawBioArcaneBarrage",
+   "name": "Barrage bio-arcanique",
+   "desc": "Kog'Maw dispose d'une portée d'attaque augmentée et ses attaques infligent des dégâts magiques %i:OnHit% à l'impact équivalents à un pourcentage des PV max de la cible.",
+   "cooldown": "17",
+   "cost": "40",
+   "img": "img/spell/KogMawBioArcaneBarrage.png"
+  },
+  {
+   "key": "E",
+   "id": "KogMawVoidOoze",
+   "name": "Limon du Néant",
+   "desc": "Kog'Maw projette un limon particulier qui blesse tous les ennemis touchés. Le limon laisse derrière lui une traînée qui ralentit les ennemis le traversant.",
+   "cooldown": "12",
+   "cost": "40/55/70/85/100",
+   "img": "img/spell/KogMawVoidOoze.png"
+  },
+  {
+   "key": "R",
+   "id": "KogMawLivingArtillery",
+   "name": "Artillerie vivante",
+   "desc": "Kog'Maw tire un projectile d'artillerie à longue portée, infligeant des dégâts magiques (grandement augmentés contre les ennemis à qui il reste peu de PV) et révélant les cibles non-camouflées. Utiliser plusieurs fois Artillerie vivante en peu de temps augmente progressivement le coût en mana des tirs supplémentaires.",
+   "cooldown": "2/1.5/1",
+   "cost": "40",
+   "img": "img/spell/KogMawLivingArtillery.png"
+  }
+ ]
+}

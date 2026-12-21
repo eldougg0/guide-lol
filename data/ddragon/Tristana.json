@@ -1,0 +1,56 @@
+{
+ "id": "Tristana",
+ "key": "18",
+ "name": "Tristana",
+ "title": "Canonnière yordle",
+ "tags": [
+  "Marksman",
+  "Assassin"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Tristana_0.jpg",
+ "loading": "img/loading/Tristana_0.jpg",
+ "passive": {
+  "name": "Tir de précision",
+  "desc": "Augmente la portée d'attaque de Tristana quand elle gagne un niveau.",
+  "img": "img/passive/Tristana_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "TristanaQ",
+   "name": "Tir rapide",
+   "desc": "Tristana tire plus rapidement avec son arme ; sa vitesse d'attaque est augmentée temporairement.",
+   "cooldown": "20/19/18/17/16",
+   "cost": "15/20/25/30/35",
+   "img": "img/spell/TristanaQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "TristanaW",
+   "name": "Saut roquette",
+   "desc": "Tristana pointe son arme vers le sol et tire pour se propulser jusqu'à une destination éloignée, infligeant des dégâts aux unités proches et les ralentissant pendant un court instant à l'atterrissage.",
+   "cooldown": "22/20/18/16/14",
+   "cost": "30/35/40/45/50",
+   "img": "img/spell/TristanaW.png"
+  },
+  {
+   "key": "E",
+   "id": "TristanaE",
+   "name": "Charge explosive",
+   "desc": "Lorsque Tristana élimine une unité, ses projectiles explosent et infligent des dégâts aux ennemis proches. Peut être activé pour placer sur une cible ennemie une bombe qui explose après un court moment, infligeant des dégâts aux unités proches.",
+   "cooldown": "16/15.5/15/14.5/14",
+   "cost": "50/55/60/65/70",
+   "img": "img/spell/TristanaE.png"
+  },
+  {
+   "key": "R",
+   "id": "TristanaR",
+   "name": "Tir à impact",
+   "desc": "Tristana charge un énorme boulet de canon dans son arme et tire sur une unité ennemie, ce qui inflige des dégâts magiques et repousse la cible. Si la cible porte une Charge explosive, le rayon de déflagration de la charge est doublé.",
+   "cooldown": "100",
+   "cost": "100",
+   "img": "img/spell/TristanaR.png"
+  }
+ ]
+}

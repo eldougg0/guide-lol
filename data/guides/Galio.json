@@ -1,0 +1,152 @@
+{
+ "id": "Galio",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Galio, le colosse",
+ "roles": {
+  "mid": {
+   "intro": "Galio est une statue géante qui protège ses alliés. Il fait des dégâts avec des tornades, provoque les ennemis pour qu'ils l'attaquent, et peut <b>voler</b> jusqu'à un allié n'importe où pour le protéger.",
+   "spells": {
+    "P": {
+     "simple": "Toutes les quelques secondes, ta prochaine attaque frappe tous les ennemis autour de toi.",
+     "when": "Automatique : utilise cette attaque sur les sbires ou l'ennemi quand elle est prête.",
+     "short": "Attaque de zone régulière."
+    },
+    "A": {
+     "simple": "Tu lances deux souffles de vent qui se rejoignent en une tornade.",
+     "when": "Pour tuer les vagues de sbires et taper l'ennemi de loin.",
+     "short": "Tornade : sbires et ennemi."
+    },
+    "Z": {
+     "simple": "Tu te protèges (moins de dégâts magiques), puis en relâchant, les ennemis autour sont <b>provoqués</b> : ils marchent vers toi et t'attaquent.",
+     "when": "Quand plusieurs ennemis sont autour de toi : ils sont provoqués pendant que ton équipe les tape.",
+     "short": "Provoque les ennemis autour."
+    },
+    "E": {
+     "simple": "Tu fonces en avant et le premier champion touché est <b>projeté en l'air</b>.",
+     "when": "Pour commencer un combat ou rattraper un ennemi. Les murs t'arrêtent.",
+     "short": "Fonce et projette."
+    },
+    "R": {
+     "simple": "Tu choisis un allié, tu voles jusqu'à lui, tu lui donnes un bouclier (et à ceux autour), puis tu atterris en projetant les ennemis autour.",
+     "when": "Regarde la mini-carte : quand un allié se fait attaquer ailleurs, vole jusqu'à lui.",
+     "short": "Vole vers un allié en danger."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Galio est simple et très utile à l'équipe.",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerTeleport"
+   ],
+   "planNotes": {
+    "1": "Tue les vagues avec ton <kbd>A</kbd> : Galio pousse vite sa ligne.",
+    "6": "Ton <kbd>R</kbd> permet d'aider les autres lignes : regarde souvent la mini-carte."
+   },
+   "combo": "<kbd>E</kbd> (projeté) → <kbd>Z</kbd> (provoqué) → <kbd>A</kbd>. Ou <kbd>R</kbd> sur un allié attaqué, puis <kbd>Z</kbd> en arrivant.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6664,
+     3157,
+     4401
+    ],
+    "boots": [
+     3111
+    ],
+    "extra": [
+     3065,
+     3102
+    ],
+    "text": "Des objets qui mélangent <b>puissance</b> et <b>résistance magique</b> : <b>Rayonnement du vide</b>, <b>Sablier de Zhonya</b>, <b>Force de la nature</b>."
+   },
+   "runes": "Poigne de l'immortel ou Répercussion : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Galio est solide contre les mages. Quand ça tourne mal, il peut provoquer ses ennemis pour gagner du temps.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Garde ton <kbd>E</kbd> pour fuir si le jungler ennemi n'est pas visible."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour provoquer les poursuivants, puis recule.",
+     "<kbd>R</kbd> sur un allié loin d'ici pour t'enfuir."
+    ],
+    "teamfight": "Vole (<kbd>R</kbd>) au milieu des ennemis à côté d'un allié, puis <kbd>Z</kbd> pour les provoquer tous."
+   }
+  },
+  "support": {
+   "intro": "Galio est une statue géante qui protège ses alliés. En support, il provoque les ennemis, les projette en l'air, et vole au secours de n'importe quel allié.",
+   "spells": {
+    "P": {
+     "simple": "Toutes les quelques secondes, ta prochaine attaque frappe tous les ennemis autour de toi.",
+     "when": "Automatique : utilise cette attaque sur les sbires ou l'ennemi quand elle est prête.",
+     "short": "Attaque de zone régulière."
+    },
+    "A": {
+     "simple": "Tu lances deux souffles de vent qui se rejoignent en une tornade.",
+     "when": "Sur l'ADC ennemi quand il s'approche, pas sur les sbires (ils sont à ton ADC).",
+     "short": "Tornade sur l'ennemi."
+    },
+    "Z": {
+     "simple": "Tu te protèges (moins de dégâts magiques), puis en relâchant, les ennemis autour sont <b>provoqués</b> : ils marchent vers toi et t'attaquent.",
+     "when": "Quand plusieurs ennemis sont autour de toi : ils sont provoqués pendant que ton équipe les tape.",
+     "short": "Provoque les ennemis autour."
+    },
+    "E": {
+     "simple": "Tu fonces en avant et le premier champion touché est <b>projeté en l'air</b>.",
+     "when": "Pour commencer un combat ou rattraper un ennemi. Les murs t'arrêtent.",
+     "short": "Fonce et projette."
+    },
+    "R": {
+     "simple": "Tu choisis un allié, tu voles jusqu'à lui, tu lui donnes un bouclier (et à ceux autour), puis tu atterris en projetant les ennemis autour.",
+     "when": "Regarde la mini-carte : quand un allié se fait attaquer ailleurs, vole jusqu'à lui.",
+     "short": "Vole vers un allié en danger."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "7": "Ton <kbd>R</kbd> peut sauver n'importe quel allié sur la carte : regarde la mini-carte pendant les combats."
+   },
+   "combo": "<kbd>E</kbd> sur l'ADC ennemi (projeté) → <kbd>Z</kbd> (provoqué) → ton ADC tape.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     3190,
+     6664,
+     3109
+    ],
+    "boots": [
+     3111
+    ],
+    "extra": [
+     3050,
+     4401
+    ],
+    "text": "Ton objet de support, puis des objets de <b>tank</b> qui protègent ton équipe : <b>Médaillon de l'Iron Solari</b>, <b>Rayonnement du vide</b>."
+   },
+   "runes": "Répercussion (arbre Volonté).",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Galio est solide et peut provoquer les poursuivants pour protéger son ADC.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Ne fonce pas si ton ADC ne peut pas suivre."
+    ],
+    "late": [
+     "<kbd>Z</kbd> sur les poursuivants pour qu'ils te tapent toi, pas ton ADC.",
+     "<kbd>R</kbd> sur ton ADC pour le protéger avec un bouclier."
+    ],
+    "teamfight": "Vole (<kbd>R</kbd>) sur un allié au milieu du combat, puis <kbd>Z</kbd> pour provoquer les ennemis."
+   }
+  }
+ }
+}

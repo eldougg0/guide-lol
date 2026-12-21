@@ -1,0 +1,79 @@
+{
+ "id": "Singed",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Singed, le chimiste fou",
+ "roles": {
+  "top": {
+   "intro": "Singed est un chimiste fou. Il court en laissant derrière lui une <b>traînée de poison</b>, et il projette les ennemis <b>par-dessus son épaule</b> dans une flaque de colle. Les ennemis le poursuivent… et respirent son poison.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu passes à côté d'un champion, tu cours un peu plus vite.",
+     "when": "Automatique.",
+     "short": "Auto : vitesse près des champions."
+    },
+    "A": {
+     "simple": "Tu laisses une traînée de poison derrière toi. Allume-la et éteins-la quand tu veux.",
+     "when": "Allume-la en courant autour des sbires et devant l'ennemi qui te poursuit.",
+     "short": "Traînée de poison."
+    },
+    "Z": {
+     "simple": "Une flaque de colle : les ennemis dedans sont ralentis et ne peuvent plus sauter.",
+     "when": "Sous l'ennemi, puis <kbd>E</kbd> pour le jeter dedans.",
+     "short": "Colle qui ralentit."
+    },
+    "E": {
+     "simple": "Tu projettes un ennemi <b>derrière toi</b>. S'il tombe dans ta colle, il est immobilisé.",
+     "when": "Pour ramener un ennemi vers ta tour ou ton équipe.",
+     "short": "Projette derrière toi."
+    },
+    "R": {
+     "simple": "Tu deviens beaucoup plus fort et rapide, et ton poison réduit les soins.",
+     "when": "En combat, ou pour courir très vite.",
+     "short": "Plus fort et rapide."
+    }
+   },
+   "order": "AEAZARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Singed est très différent : tu ne tapes presque pas, tu cours et tu empoisonnes.",
+   "planNotes": {
+    "1": "Cours au milieu des sbires avec ton poison allumé. Ne le gaspille pas : il coûte de la mana."
+   },
+   "combo": "<kbd>Z</kbd> (colle) → <kbd>E</kbd> (projeté dans la colle) → <kbd>A</kbd> en courant autour de lui.",
+   "build": {
+    "start": [
+     1054,
+     2003
+    ],
+    "core": [
+     6653,
+     3116,
+     3083
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     6665,
+     3065
+    ],
+    "text": "<b>Tourment de Liandry</b>, <b>Sceptre de Rylai</b>, puis des objets de <b>vie</b>."
+   },
+   "runes": "Poigne de l'immortel ou Rush phasique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Singed est très rapide et difficile à rattraper.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "Cours en laissant du poison derrière toi.",
+     "<kbd>Z</kbd> derrière toi pour ralentir les poursuivants."
+    ],
+    "teamfight": "Cours autour des ennemis avec ton poison. <kbd>E</kbd> le tireur ennemi vers ton équipe."
+   }
+  }
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "id": "Ryze",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Ryze, le mage runique",
+ "roles": {
+  "mid": {
+   "intro": "Ryze est un vieux mage qui enchaîne ses sorts très vite. Son <kbd>A</kbd> se recharge quand il utilise ses autres sorts. Son ultime crée un <b>portail</b> qui téléporte son équipe.",
+   "spells": {
+    "P": {
+     "simple": "Tes sorts font plus de dégâts selon ta mana maximale.",
+     "when": "Achète des objets de mana : tu tapes plus fort.",
+     "short": "Mana = dégâts."
+    },
+    "A": {
+     "simple": "Un tir en ligne qui touche le premier ennemi. Chaque <kbd>Z</kbd> ou <kbd>E</kbd> le <b>recharge</b> tout de suite.",
+     "when": "Après chaque <kbd>Z</kbd> ou <kbd>E</kbd> : c'est ton sort principal.",
+     "short": "Tir rechargé par Z et E."
+    },
+    "Z": {
+     "simple": "Une prison runique sur un ennemi : dégâts et ralenti. S'il est marqué par ton <kbd>E</kbd>, il est <b>immobilisé</b>.",
+     "when": "Juste après <kbd>E</kbd>.",
+     "short": "Prison (immobilise si marqué)."
+    },
+    "E": {
+     "simple": "Un orbe qui marque l'ennemi. La marque se propage aux ennemis proches si la cible meurt ou est déjà marquée.",
+     "when": "En premier sur la vague ou l'ennemi : tes autres sorts font plus mal sur les marqués.",
+     "short": "Marque."
+    },
+    "R": {
+     "simple": "Tu ouvres un portail : après un délai, toi et les alliés dedans êtes <b>téléportés</b> loin.",
+     "when": "Pour aider un combat loin avec tes alliés, ou fuir.",
+     "short": "Portail de groupe."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Ryze demande de l'entraînement pour enchaîner ses sorts.",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerTeleport"
+   ],
+   "planNotes": {
+    "1": "Tue les vagues avec <kbd>E</kbd> + <kbd>A</kbd>."
+   },
+   "combo": "<kbd>E</kbd> → <kbd>A</kbd> → <kbd>Z</kbd> (immobilisé) → <kbd>A</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     3003,
+     3116,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "La <b>Larme</b> puis <b>Bâton de l'archange</b>, <b>Sceptre de Rylai</b>."
+   },
+   "runes": "Comète arcanique ou Électrocution : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Ryze n'a aucun saut.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Reste loin derrière tes sbires."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour immobiliser.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe et enchaîne tes sorts."
+   }
+  }
+ }
+}

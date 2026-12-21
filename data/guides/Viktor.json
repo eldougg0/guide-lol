@@ -1,0 +1,78 @@
+{
+ "id": "Viktor",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Viktor, le héraut des machines",
+ "roles": {
+  "mid": {
+   "intro": "Viktor est un inventeur qui a remplacé une partie de son corps par des machines. Il tire un <b>rayon laser</b> en ligne, crée un champ qui ralentit puis <b>étourdit</b>, et son ultime fait apparaître une <b>tempête</b> qui poursuit les ennemis. Ses sorts s'<b>améliorent</b> au fil de la partie.",
+   "spells": {
+    "P": {
+     "simple": "Tu gagnes des fragments en tuant des sbires et des champions. Tous les 100 fragments, un de tes sorts s'<b>améliore</b> pour toujours.",
+     "when": "Tue beaucoup de sbires : tes sorts deviennent plus forts.",
+     "short": "Fragments = sorts améliorés."
+    },
+    "A": {
+     "simple": "Une décharge sur un ennemi : dégâts, et tu gagnes un <b>bouclier</b>. Ta prochaine attaque fait plus de dégâts.",
+     "when": "Sur l'ennemi pour échanger, puis une attaque.",
+     "short": "Décharge + bouclier."
+    },
+    "Z": {
+     "simple": "Un champ gravitationnel qui ralentit. Les ennemis qui restent dedans trop longtemps sont <b>étourdis</b>.",
+     "when": "Sous un ennemi qui fonce sur toi, ou en combat sur plusieurs ennemis.",
+     "short": "Ralentit puis étourdit."
+    },
+    "E": {
+     "simple": "Un <b>rayon laser</b> en ligne droite : il blesse tous les ennemis touchés. Clique là où il commence, puis glisse dans la direction voulue.",
+     "when": "Ton sort principal : sur la vague et sur l'ennemi derrière.",
+     "short": "Laser en ligne."
+    },
+    "R": {
+     "simple": "Une tempête apparaît sur une zone : dégâts, et elle suit les ennemis. Elle interrompt les sorts canalisés.",
+     "when": "Sur plusieurs ennemis, ou sur un ennemi étourdi par ton <kbd>Z</kbd>.",
+     "short": "Tempête qui suit."
+    }
+   },
+   "order": "EAZEEREAEARAAZZRZZ",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tue les vagues avec ton laser <kbd>E</kbd> en touchant aussi l'ennemi derrière.",
+    "6": "Plus tu tues de sbires, plus tes sorts s'améliorent : Viktor devient très fort en fin de partie."
+   },
+   "combo": "<kbd>Z</kbd> (étourdi) → <kbd>E</kbd> (laser) → <kbd>A</kbd> → attaque. Au niveau 6 : <kbd>R</kbd> sur lui.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Écho de Luden</b>, <b>Flamme-ombre</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Comète arcanique ou Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Viktor n'a aucun saut. Son <kbd>Z</kbd> est sa défense.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Reste loin derrière tes sbires."
+    ],
+    "late": [
+     "<kbd>Z</kbd> sous tes pieds : le poursuivant est ralenti puis étourdi.",
+     "<kbd>A</kbd> pour le bouclier, Flash si besoin."
+    ],
+    "teamfight": "Reste derrière ton équipe. <kbd>Z</kbd> devant toi, laser sur les ennemis groupés, <kbd>R</kbd> au milieu."
+   }
+  }
+ }
+}

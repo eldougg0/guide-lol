@@ -1,0 +1,78 @@
+{
+ "id": "Ahri",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Ahri, la renarde à neuf queues",
+ "roles": {
+  "mid": {
+   "intro": "Ahri est une renarde magique, très mobile. Elle lance une orbe qui va et revient, elle charme ses ennemis pour les attirer, et elle bondit trois fois avec son ultime.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu tues des sbires ou participes à la mort d'un ennemi, tu récupères de la vie.",
+     "when": "Automatique : récolte tes sbires avec ton <kbd>A</kbd> pour te soigner un peu.",
+     "short": "Auto : soin en tuant."
+    },
+    "A": {
+     "simple": "Tu lances une orbe en ligne droite. Elle fait des dégâts à l'aller, puis revient vers toi et fait de gros dégâts au retour.",
+     "when": "Sur une vague de sbires pour les tuer tous, et sur l'ennemi. Place-toi pour que l'orbe le touche <b>aussi au retour</b>.",
+     "short": "Orbe aller-retour : touche 2 fois."
+    },
+    "Z": {
+     "simple": "Trois flammes tournent autour de toi puis foncent sur les ennemis proches. Tu cours aussi plus vite un instant.",
+     "when": "Quand tu es assez près d'un ennemi, souvent juste après un charme réussi. Aussi pour courir plus vite.",
+     "short": "Flammes auto-guidées, de près."
+    },
+    "E": {
+     "simple": "Tu lances un baiser en ligne droite. L'ennemi touché est <b>charmé</b> : il marche vers toi sans pouvoir rien faire.",
+     "when": "Ton sort le plus important. Lance-le quand l'ennemi s'approche de ses sbires (les sbires bloquent le baiser). S'il touche : <kbd>A</kbd> et <kbd>Z</kbd> tout de suite.",
+     "short": "Charme : il marche vers toi. Puis tout."
+    },
+    "R": {
+     "simple": "Tu bondis jusqu'à trois fois de suite, et à chaque bond tu tires sur les ennemis proches.",
+     "when": "Pour te rapprocher d'un ennemi et le finir, ou pour <b>fuir</b>. Garde un bond pour t'échapper.",
+     "short": "3 bonds : attaquer ou fuir."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tue les sbires avec ton <kbd>A</kbd> en visant pour toucher l'ennemi en même temps.",
+    "6": "Avec ton <kbd>R</kbd>, Ahri est excellente pour aller aider les autres lignes : pousse, puis pars."
+   },
+   "combo": "<kbd>E</kbd> (charme) → <kbd>A</kbd> → <kbd>Z</kbd>. Au niveau 6 : <kbd>R</kbd> pour te rapprocher, <kbd>E</kbd>, <kbd>A</kbd>, <kbd>Z</kbd>, puis les bonds qui restent pour finir ou partir.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     3118,
+     4646,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3135,
+     3157
+    ],
+    "text": "Des objets de <b>puissance</b> (AP) : <b>Malfaisance</b> d'abord, puis l'<b>Onde orageuse</b> et la <b>Coiffe de Rabadon</b>. Le <b>Sablier de Zhonya</b> si on te saute dessus."
+   },
+   "runes": "Électrocution (arbre Domination).",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Ahri est fragile, mais elle a <b>3 bonds</b> pour fuir. Garde ton ultime en réserve quand des ennemis dangereux sont proches.",
+    "avoid": [
+     "Ne gaspille pas tout ton <kbd>R</kbd> pour attaquer : garde au moins un bond.",
+     "Balise dans la rivière vers 2:45 : le jungler peut venir des deux côtés."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur celui qui fonce sur toi pour l'arrêter, puis <kbd>R</kbd> loin de lui.",
+     "Flash (<kbd>D</kbd>/<kbd>F</kbd>) si tu n'as plus de bonds."
+    ],
+    "teamfight": "Reste derrière ton équipe. Cherche un charme sur un ennemi isolé, puis tout sur lui. Ne bondis pas au milieu des 5 ennemis."
+   }
+  }
+ }
+}

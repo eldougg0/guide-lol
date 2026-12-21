@@ -1,0 +1,220 @@
+{
+ "id": "Brand",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Brand, la vengeance flamboyante",
+ "roles": {
+  "mid": {
+   "intro": "Brand est un mage de feu. Tous ses sorts mettent le feu aux ennemis. Au bout de 3 brûlures, l'ennemi <b>explose</b> et blesse tous ceux autour. Simple et très puissant.",
+   "spells": {
+    "P": {
+     "simple": "Tes sorts enflamment les ennemis. Après 3 sorts sur la même cible, elle explose et fait de gros dégâts autour d'elle.",
+     "when": "Enchaîne tes sorts sur le même ennemi pour le faire exploser.",
+     "short": "3 sorts = explosion."
+    },
+    "A": {
+     "simple": "Une boule de feu en ligne droite. Si l'ennemi est déjà en feu, il est <b>étourdi</b>.",
+     "when": "Toujours <b>après</b> un autre sort (<kbd>Z</kbd> ou <kbd>E</kbd>) : l'ennemi en feu sera étourdi.",
+     "short": "Après un autre sort : étourdit."
+    },
+    "Z": {
+     "simple": "Après un court délai, une colonne de feu sort du sol dans une zone. Plus de dégâts sur un ennemi en feu.",
+     "when": "Sur les vagues de sbires, et sur l'ennemi (vise là où il va marcher).",
+     "short": "Zone de feu avec délai."
+    },
+    "E": {
+     "simple": "Tu brûles directement un ennemi. S'il est déjà en feu, les flammes se propagent aux ennemis proches.",
+     "when": "Pour commencer ton combo de près (il ne rate jamais), puis <kbd>A</kbd> pour étourdir.",
+     "short": "Brûle à coup sûr, se propage."
+    },
+    "R": {
+     "simple": "Une grosse boule de feu qui rebondit entre les ennemis (et sur toi si l'ennemi est seul avec des sbires).",
+     "when": "Quand plusieurs ennemis sont proches les uns des autres : elle rebondit sur eux.",
+     "short": "Rebondit entre les ennemis groupés."
+    }
+   },
+   "order": "ZEAZZRZEZEREEAARAA",
+   "orderText": "<kbd>Z</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>A</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Ton <kbd>Z</kbd> tue les sbires et touche l'ennemi en même temps. Surveille ta mana."
+   },
+   "combo": "<kbd>E</kbd> (en feu) → <kbd>A</kbd> (étourdi) → <kbd>Z</kbd> (explosion). En combat : <kbd>R</kbd> au milieu des ennemis groupés.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6653,
+     3116,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3135,
+     3157
+    ],
+    "text": "Des objets de <b>puissance</b> qui brûlent : <b>Tourment de Liandry</b>, <b>Sceptre de Rylai</b> (tes sorts ralentissent), <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Comète arcanique ou Électrocution : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Brand fait beaucoup de dégâts mais n'a <b>aucun saut</b>. Sa défense : l'étourdissement de son <kbd>A</kbd>.",
+    "avoid": [
+     "Reste loin derrière tes sbires et tes alliés.",
+     "Balise dans la rivière vers 2:45."
+    ],
+    "late": [
+     "<kbd>E</kbd> puis <kbd>A</kbd> sur celui qui fonce sur toi : il est étourdi.",
+     "Flash (<kbd>D</kbd>/<kbd>F</kbd>) si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe. <kbd>R</kbd> quand les ennemis sont groupés, puis <kbd>Z</kbd> et <kbd>E</kbd> sur eux."
+   }
+  },
+  "jungle": {
+   "intro": "Brand est un mage de feu. En jungle, il tue les camps très vite grâce à ses sorts de zone, et ses explosions brûlent tout le monde.",
+   "spells": {
+    "P": {
+     "simple": "Tes sorts enflamment les ennemis. Après 3 sorts sur la même cible, elle explose et fait de gros dégâts autour d'elle.",
+     "when": "Enchaîne tes sorts sur le même ennemi pour le faire exploser.",
+     "short": "3 sorts = explosion."
+    },
+    "A": {
+     "simple": "Une boule de feu en ligne droite. Si l'ennemi est déjà en feu, il est <b>étourdi</b>.",
+     "when": "Toujours <b>après</b> un autre sort (<kbd>Z</kbd> ou <kbd>E</kbd>) : l'ennemi en feu sera étourdi.",
+     "short": "Après un autre sort : étourdit."
+    },
+    "Z": {
+     "simple": "Après un court délai, une colonne de feu sort du sol dans une zone. Plus de dégâts sur un ennemi en feu.",
+     "when": "Sur les vagues de sbires, et sur l'ennemi (vise là où il va marcher).",
+     "short": "Zone de feu avec délai."
+    },
+    "E": {
+     "simple": "Tu brûles directement un ennemi. S'il est déjà en feu, les flammes se propagent aux ennemis proches.",
+     "when": "Pour commencer ton combo de près (il ne rate jamais), puis <kbd>A</kbd> pour étourdir.",
+     "short": "Brûle à coup sûr, se propage."
+    },
+    "R": {
+     "simple": "Une grosse boule de feu qui rebondit entre les ennemis (et sur toi si l'ennemi est seul avec des sbires).",
+     "when": "Quand plusieurs ennemis sont proches les uns des autres : elle rebondit sur eux.",
+     "short": "Rebondit entre les ennemis groupés."
+    }
+   },
+   "order": "ZEAZZRZEZEREEAARAA",
+   "orderText": "<kbd>Z</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>A</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "mapNotes": {
+    "1": "<kbd>Z</kbd> sous le monstre, puis <kbd>E</kbd> : il brûle et explose.",
+    "3": "<kbd>Z</kbd> au milieu des oiseaux pour les toucher tous.",
+    "7": "Garde de la mana pour le crabe."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>Z</kbd>, <kbd>E</kbd>, attaques. Les explosions de ton passif tuent les camps de plusieurs monstres très vite."
+   },
+   "combo": "Arrive par un buisson, <kbd>E</kbd> sur l'ennemi, <kbd>A</kbd> (étourdi), <kbd>Z</kbd> sous lui. Au niveau 6, <kbd>R</kbd> si plusieurs ennemis sont proches.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     6653,
+     3116,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3135,
+     3157
+    ],
+    "text": "Des objets de <b>puissance</b> qui brûlent : <b>Tourment de Liandry</b>, <b>Sceptre de Rylai</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Comète arcanique ou Électrocution : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Brand est fragile et n'a aucun saut. Seul dans la jungle, il se fait attraper facilement.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "En fin de partie, reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>E</kbd> puis <kbd>A</kbd> pour étourdir celui qui te poursuit, puis fuis.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe. <kbd>R</kbd> sur les ennemis groupés."
+   }
+  },
+  "support": {
+   "intro": "Brand est un mage de feu. En support, il fait énormément de dégâts : il aide son ADC à tuer en brûlant les ennemis de loin.",
+   "spells": {
+    "P": {
+     "simple": "Tes sorts enflamment les ennemis. Après 3 sorts sur la même cible, elle explose et fait de gros dégâts autour d'elle.",
+     "when": "Enchaîne tes sorts sur le même ennemi pour le faire exploser.",
+     "short": "3 sorts = explosion."
+    },
+    "A": {
+     "simple": "Une boule de feu en ligne droite. Si l'ennemi est déjà en feu, il est <b>étourdi</b>.",
+     "when": "Toujours <b>après</b> un autre sort (<kbd>Z</kbd> ou <kbd>E</kbd>) : l'ennemi en feu sera étourdi.",
+     "short": "Après un autre sort : étourdit."
+    },
+    "Z": {
+     "simple": "Après un court délai, une colonne de feu sort du sol dans une zone. Plus de dégâts sur un ennemi en feu.",
+     "when": "Sur l'ennemi quand il vient récolter un sbire. Évite de tuer les sbires : ils sont à ton ADC.",
+     "short": "Sur l'ennemi, pas sur les sbires."
+    },
+    "E": {
+     "simple": "Tu brûles directement un ennemi. S'il est déjà en feu, les flammes se propagent aux ennemis proches.",
+     "when": "Pour commencer ton combo de près (il ne rate jamais), puis <kbd>A</kbd> pour étourdir.",
+     "short": "Brûle à coup sûr, se propage."
+    },
+    "R": {
+     "simple": "Une grosse boule de feu qui rebondit entre les ennemis (et sur toi si l'ennemi est seul avec des sbires).",
+     "when": "Quand plusieurs ennemis sont proches les uns des autres : elle rebondit sur eux.",
+     "short": "Rebondit entre les ennemis groupés."
+    }
+   },
+   "order": "ZEAZZRZEZEREEAARAA",
+   "orderText": "<kbd>Z</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>A</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Ne tue pas les sbires avec ton <kbd>Z</kbd> : vise l'ADC ennemi quand il s'approche des sbires."
+   },
+   "combo": "<kbd>E</kbd> (en feu) → <kbd>A</kbd> (étourdi) → <kbd>Z</kbd>. Ton ADC tape pendant l'étourdissement.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6653,
+     3116,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3135,
+     3157
+    ],
+    "text": "Ton objet de support, puis des objets de <b>puissance</b> : <b>Tourment de Liandry</b>, <b>Sceptre de Rylai</b>."
+   },
+   "runes": "Comète arcanique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Brand est fragile : quand le jungler ennemi arrive, c'est souvent lui qu'on vise.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste derrière ton ADC si le jungler ennemi n'est pas visible."
+    ],
+    "late": [
+     "<kbd>E</kbd> puis <kbd>A</kbd> pour étourdir le poursuivant.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe. <kbd>R</kbd> sur les ennemis groupés."
+   }
+  }
+ }
+}

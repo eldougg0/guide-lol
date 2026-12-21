@@ -1,0 +1,56 @@
+{
+ "id": "Zilean",
+ "key": "26",
+ "name": "Zilean",
+ "title": "Gardien du Temps",
+ "tags": [
+  "Support",
+  "Mage"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Zilean_0.jpg",
+ "loading": "img/loading/Zilean_0.jpg",
+ "passive": {
+  "name": "Temps dans une bouteille",
+  "desc": "Zilean stocke du temps sous forme d'expérience et peut l'offrir à ses alliés. Quand il a suffisamment d'expérience pour augmenter le niveau d'un allié, il peut la lui offrir en lui cliquant dessus avec le bouton droit. Zilean reçoit autant d'expérience qu'il en donne.",
+  "img": "img/passive/Zilean_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "ZileanQ",
+   "name": "Bombe à retardement",
+   "desc": "Lance une bombe dans une zone. La bombe se colle sur une unité qui s'en approche (en priorité les champions) et explose après 3 secondes, infligeant des dégâts de zone. Si une Bombe à retardement explose prématurément à cause d'une autre Bombe à retardement, les ennemis sont également étourdis.",
+   "cooldown": "10/9.5/9/8.5/8",
+   "cost": "60/65/70/75/80",
+   "img": "img/spell/ZileanQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "ZileanW",
+   "name": "Retour rapide",
+   "desc": "Zilean se prépare à de futures confrontations, réduisant le délai de récupération de ses autres compétences.",
+   "cooldown": "14/12/10/8/6",
+   "cost": "35",
+   "img": "img/spell/ZileanW.png"
+  },
+  {
+   "key": "E",
+   "id": "TimeWarp",
+   "name": "Distorsion temporelle",
+   "desc": "Zilean distord le temps autour d'une unité, réduisant la vitesse de déplacement d'un ennemi ou augmentant celle d'un allié pendant un court moment.",
+   "cooldown": "15",
+   "cost": "50",
+   "img": "img/spell/TimeWarp.png"
+  },
+  {
+   "key": "R",
+   "id": "ChronoShift",
+   "name": "Retour temporel",
+   "desc": "Zilean place une rune temporelle sur un champion allié, le renvoyant dans le passé s'il subit des dégâts mortels.",
+   "cooldown": "120/90/60",
+   "cost": "125/150/175",
+   "img": "img/spell/ChronoShift.png"
+  }
+ ]
+}

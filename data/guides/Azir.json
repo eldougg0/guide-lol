@@ -1,0 +1,83 @@
+{
+ "id": "Azir",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Azir, l'empereur des sables",
+ "roles": {
+  "mid": {
+   "intro": "Azir est un empereur qui commande des <b>soldats de sable</b>. Il ne tape pas lui-même : il fait apparaître des soldats, et ce sont eux qui attaquent quand tu cliques sur un ennemi proche d'eux.",
+   "spells": {
+    "P": {
+     "simple": "Sur les ruines d'une tour alliée détruite, tu peux construire une tour temporaire qui tire sur les ennemis.",
+     "when": "Rarement utile au début. Plus tard, si une tour de ton équipe tombe, clique sur ses ruines pour défendre la zone.",
+     "short": "Tour sur les ruines d'une tour alliée."
+    },
+    "A": {
+     "simple": "Tes soldats foncent vers l'endroit visé. Ils font des dégâts et ralentissent les ennemis traversés.",
+     "when": "Pour déplacer tes soldats vers l'ennemi, ou pour faire ton saut avec <kbd>E</kbd> (voir combo).",
+     "short": "Envoie tes soldats."
+    },
+    "Z": {
+     "simple": "Tu fais apparaître un soldat. Quand tu attaques un ennemi proche d'un soldat, c'est le soldat qui le frappe (en ligne droite). Deux charges.",
+     "when": "Pose un soldat près des sbires et de l'ennemi, puis clique sur l'ennemi pour que ton soldat tape.",
+     "short": "Pose un soldat, clique pour taper."
+    },
+    "E": {
+     "simple": "Tu fonces jusqu'à un de tes soldats. Le premier champion ennemi touché sur le chemin arrête ton saut.",
+     "when": "Le saut célèbre : <kbd>Z</kbd> (soldat), <kbd>E</kbd> (tu fonces dessus), puis <kbd>A</kbd> pendant le saut pour aller encore plus loin. Pour fuir ou pour te placer.",
+     "short": "Fonce jusqu'à ton soldat."
+    },
+    "R": {
+     "simple": "Un mur de soldats sort du sol et <b>repousse</b> tous les ennemis devant lui.",
+     "when": "Pour repousser un ennemi qui te fonce dessus, ou pour envoyer un ennemi vers ton équipe ou ta tour (après le saut).",
+     "short": "Mur qui repousse les ennemis."
+    }
+   },
+   "order": "ZAEAARAZAZRZZEEREE",
+   "orderText": "<kbd>Z</kbd> au niveau 1, puis <kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Azir est un champion difficile. Entraîne-toi longtemps dans l'outil d'entraînement avant de le jouer en partie.",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerTeleport"
+   ],
+   "planNotes": {
+    "1": "Pose un soldat (<kbd>Z</kbd>) près des sbires et récolte avec lui. Garde une charge pour te défendre.",
+    "6": "Avec ton <kbd>R</kbd>, tu peux repousser un ennemi qui fonce sur ton équipe."
+   },
+   "combo": "Le saut : <kbd>Z</kbd> → <kbd>E</kbd> → <kbd>A</kbd> pendant le saut. Pour attraper : passe derrière l'ennemi avec ce saut, puis <kbd>R</kbd> pour le repousser vers ton équipe.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     3115,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> et de <b>vitesse d'attaque</b> : <b>Dent de Nashor</b> d'abord (tes soldats tapent plus vite), puis <b>Flamme-ombre</b> et <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Tempo mortel ou Conquérant : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Azir est fragile, mais son <kbd>R</kbd> repousse tout le monde. C'est ta meilleure défense.",
+    "avoid": [
+     "Reste loin derrière tes soldats.",
+     "Balise dans la rivière vers 2:45."
+    ],
+    "late": [
+     "<kbd>R</kbd> pour repousser ceux qui foncent sur toi.",
+     "Saut <kbd>Z</kbd> + <kbd>E</kbd> + <kbd>A</kbd> pour fuir, Flash si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe et tape avec tes soldats. Garde ton <kbd>R</kbd> pour protéger ton équipe ou pour repousser un ennemi vers elle."
+   }
+  }
+ }
+}

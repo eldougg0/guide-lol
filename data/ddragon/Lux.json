@@ -1,0 +1,56 @@
+{
+ "id": "Lux",
+ "key": "99",
+ "name": "Lux",
+ "title": "Dame de lumière",
+ "tags": [
+  "Mage",
+  "Support"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Lux_0.jpg",
+ "loading": "img/loading/Lux_0.jpg",
+ "passive": {
+  "name": "Illumination",
+  "desc": "Les compétences de Lux infligeant des dégâts chargent la cible en énergie pendant quelques secondes. La prochaine attaque de Lux embrase l'énergie, infligeant des dégâts magiques supplémentaires à la cible (en fonction du niveau de Lux).",
+  "img": "img/passive/LuxIlluminatingFraulein.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "LuxLightBinding",
+   "name": "Entrave de lumière",
+   "desc": "Lux projette une sphère de lumière qui immobilise et blesse jusqu'à deux unités ennemies.",
+   "cooldown": "10",
+   "cost": "50",
+   "img": "img/spell/LuxLightBinding.png"
+  },
+  {
+   "key": "Z",
+   "id": "LuxPrismaticWave",
+   "name": "Barrière prismatique",
+   "desc": "Lux lance son bâton et courbe la lumière autour des cibles alliées touchées, les protégeant contre les dégâts.",
+   "cooldown": "12/11.5/11/10.5/10",
+   "cost": "60/65/70/75/80",
+   "img": "img/spell/LuxPrismaticWave.png"
+  },
+  {
+   "key": "E",
+   "id": "LuxLightStrikeKugel",
+   "name": "Anomalie radieuse",
+   "desc": "Crée une anomalie composée de lumière dans une zone, ralentissant les ennemis proches. Lux peut la faire exploser pour blesser les ennemis dans la zone d'effet.",
+   "cooldown": "10/9.5/9/8.5/8",
+   "cost": "70/80/90/100/110",
+   "img": "img/spell/LuxLightStrikeKugel.png"
+  },
+  {
+   "key": "R",
+   "id": "LuxR",
+   "name": "Éclat final",
+   "desc": "Après avoir chargé de l'énergie, Lux tire un rayon lumineux qui inflige des dégâts à toutes les cibles dans la zone. En outre, Éclat final déclenche la compétence passive de Lux et rafraîchit la durée du sortilège d'Illumination.",
+   "cooldown": "60/50/40",
+   "cost": "100",
+   "img": "img/spell/LuxR.png"
+  }
+ ]
+}

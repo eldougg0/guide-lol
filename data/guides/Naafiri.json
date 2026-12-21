@@ -1,0 +1,79 @@
+{
+ "id": "Naafiri",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Naafiri, la meute aux cent morsures",
+ "roles": {
+  "mid": {
+   "intro": "Naafiri est une chienne-guerrière à la tête d'une <b>meute</b>. Ses chiens attaquent ce qu'elle attaque. Elle lance des dagues, devient intouchable en appelant sa meute, et bondit sur sa cible avec tous ses chiens.",
+   "spells": {
+    "P": {
+     "simple": "Des chiens de ta meute t'accompagnent et attaquent ce que tu attaques.",
+     "when": "Garde tes chiens en vie : ils font une grande partie de tes dégâts.",
+     "short": "Auto : ta meute attaque avec toi."
+    },
+    "A": {
+     "simple": "Tu lances jusqu'à 2 dagues qui font saigner (ou plus de dégâts si l'ennemi saigne déjà). Tes chiens bondissent sur le premier champion touché.",
+     "when": "Sur l'ennemi, deux fois de suite.",
+     "short": "Dagues qui font saigner."
+    },
+    "Z": {
+     "simple": "Tu deviens <b>intouchable</b> un instant, tu appelles plus de chiens, et tu cours plus vite.",
+     "when": "Au début d'un combat, ou pour esquiver un sort.",
+     "short": "Intouchable + plus de chiens."
+    },
+    "E": {
+     "simple": "Une ruée qui blesse les ennemis autour. Tes chiens reviennent vers toi et sont soignés.",
+     "when": "Pour te rapprocher ou t'éloigner.",
+     "short": "Ruée + soigne tes chiens."
+    },
+    "R": {
+     "simple": "Toi et ta meute bondissez sur un champion. Si tu fais un kill, tu peux relancer une fois.",
+     "when": "Sur un ennemi blessé ou isolé.",
+     "short": "Bondis sur un champion."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ennemi avec tes dagues quand il vient récolter.",
+    "6": "Au niveau 6, va aider les lignes voisines : <kbd>R</kbd> sur un ennemi blessé."
+   },
+   "combo": "<kbd>A</kbd> → <kbd>A</kbd> → <kbd>R</kbd> (bond) → <kbd>E</kbd> → attaques.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3142,
+     6692,
+     3814
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     6694,
+     3156
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Lame spectrale de Youmuu</b>, <b>Éclipse</b>, <b>Manteau de la nuit</b>."
+   },
+   "runes": "Électrocution ou Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Naafiri est fragile sans sa meute.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Garde <kbd>E</kbd> pour fuir."
+    ],
+    "late": [
+     "<kbd>E</kbd> loin des ennemis.",
+     "<kbd>Z</kbd> pour courir plus vite, Flash si besoin."
+    ],
+    "teamfight": "Attends que les ennemis aient utilisé leurs contrôles, puis bondis sur un ennemi fragile."
+   }
+  }
+ }
+}

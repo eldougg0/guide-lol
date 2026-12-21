@@ -1,0 +1,56 @@
+{
+ "id": "Galio",
+ "key": "3",
+ "name": "Galio",
+ "title": "Colosse",
+ "tags": [
+  "Tank",
+  "Mage"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Galio_0.jpg",
+ "loading": "img/loading/Galio_0.jpg",
+ "passive": {
+  "name": "Frappe colossale",
+  "desc": "Toutes les quelques secondes, la prochaine attaque de base de Galio inflige des dégâts magiques supplémentaires dans une zone.",
+  "img": "img/passive/Galio_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "GalioQ",
+   "name": "Vents de guerre",
+   "desc": "Galio tire deux rafales de vent qui convergent pour créer une grande tornade infligeant des dégâts sur la durée.",
+   "cooldown": "11/10/9/8/7",
+   "cost": "60/65/70/75/80",
+   "img": "img/spell/GalioQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "GalioW",
+   "name": "Bouclier de Durand",
+   "desc": "Galio canalise une posture défensive, ce qui ralentit ses déplacements. Au relâchement de la canalisation, Galio provoque et blesse les ennemis proches.",
+   "cooldown": "18/17/16/15/14",
+   "cost": "50",
+   "img": "img/spell/GalioW.png"
+  },
+  {
+   "key": "E",
+   "id": "GalioE",
+   "name": "Horion de la justice",
+   "desc": "Galio fait un pas en arrière et charge, projetant en l'air le premier champion ennemi qu'il touche.",
+   "cooldown": "11/10/9/8/7",
+   "cost": "50",
+   "img": "img/spell/GalioE.png"
+  },
+  {
+   "key": "R",
+   "id": "GalioR",
+   "name": "Entrée héroïque",
+   "desc": "Galio désigne la position d'un allié comme zone d'atterrissage, octroyant un bouclier anti-dégâts magiques à tous les alliés dans la zone. Après un délai, Galio s'abat sur cet emplacement, projetant en l'air les ennemis proches.",
+   "cooldown": "180/160/140",
+   "cost": "100",
+   "img": "img/spell/GalioR.png"
+  }
+ ]
+}

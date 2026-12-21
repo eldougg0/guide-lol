@@ -1,0 +1,83 @@
+{
+ "id": "Fiddlesticks",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Fiddlesticks, l'effroi nocturne",
+ "roles": {
+  "jungle": {
+   "intro": "Fiddlesticks est un épouvantail démoniaque. Il <b>terrifie</b> ses ennemis, aspire leur vie, et apparaît soudain au milieu d'eux avec une nuée de corbeaux. Il remplace ta balise jaune par des épouvantails.",
+   "spells": {
+    "P": {
+     "simple": "Ta babiole (touche <kbd>4</kbd>) pose des <b>épouvantails</b> qui ressemblent à toi. Ils donnent la vue comme une balise et trompent les ennemis.",
+     "when": "Pose-les comme des balises, aux entrées de ta jungle.",
+     "short": "Balises = épouvantails."
+    },
+    "A": {
+     "simple": "Tu fais peur à un ennemi : il s'enfuit, terrifié, un court instant. Si tu le blesses en étant invisible pour lui (dans le brouillard), il est aussi terrifié.",
+     "when": "Pour commencer un gank ou pour arrêter un ennemi qui fuit.",
+     "short": "Terrifie un ennemi."
+    },
+    "Z": {
+     "simple": "Tu aspires la vie des ennemis autour de toi pendant quelques secondes. Ça te soigne et fait de gros dégâts à la fin.",
+     "when": "Sur <b>chaque camp</b>. En combat, quand les ennemis ne peuvent pas s'éloigner de toi.",
+     "short": "Aspire la vie autour."
+    },
+    "E": {
+     "simple": "Un coup de faux sur une zone : ralentit, et <b>silence</b> les ennemis au centre.",
+     "when": "Pour garder les ennemis près de toi pendant ton <kbd>Z</kbd>.",
+     "short": "Ralentit + silence au centre."
+    },
+    "R": {
+     "simple": "Après une courte attente, tu te téléportes sur une zone avec une nuée de corbeaux qui blesse tous les ennemis autour de toi.",
+     "when": "Depuis un endroit où les ennemis ne te voient pas, sur un groupe d'ennemis. Flash juste après te permet de mieux viser.",
+     "short": "Téléporte au milieu des ennemis."
+    }
+   },
+   "order": "ZEAZZRZEZEREEAARAA",
+   "orderText": "<kbd>Z</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>A</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "mapNotes": {
+    "1": "<kbd>Z</kbd> sous le monstre et reste à côté.",
+    "3": "<kbd>Z</kbd> au milieu du groupe.",
+    "6": "<kbd>Z</kbd> te soigne bien contre le Gromp."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>Z</kbd>, <kbd>E</kbd>, attaques. Ton <kbd>Z</kbd> te soigne.",
+    "4": "Après le niveau 6, cache-toi près d'un objectif et attends que les ennemis se groupent pour ton <kbd>R</kbd>."
+   },
+   "combo": "Depuis un buisson : <kbd>R</kbd> → Flash au milieu → <kbd>E</kbd> → <kbd>Z</kbd> → <kbd>A</kbd> sur celui qui fuit.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     6653,
+     3157,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3135,
+     3165
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Tourment de Liandry</b>, <b>Sablier de Zhonya</b> (parfait après ton <kbd>R</kbd>), <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Moisson noire ou Électrocution : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Fiddlesticks est lent et fragile. Sans son <kbd>R</kbd>, il a du mal à fuir.",
+    "avoid": [
+     "Ne lance pas ton <kbd>R</kbd> si ton équipe n'est pas prête à suivre.",
+     "Regarde la mini-carte avant d'aller chez l'ennemi."
+    ],
+    "late": [
+     "<kbd>A</kbd> pour terrifier le poursuivant, puis fuis.",
+     "<kbd>E</kbd> pour ralentir, Flash si besoin."
+    ],
+    "teamfight": "Cache-toi pendant le combat. Quand les ennemis sont groupés, <kbd>R</kbd> au milieu, puis <b>Sablier de Zhonya</b> pour survivre."
+   }
+  }
+ }
+}

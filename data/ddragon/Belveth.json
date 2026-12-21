@@ -1,0 +1,55 @@
+{
+ "id": "Belveth",
+ "key": "200",
+ "name": "Bel'Veth",
+ "title": "Impératrice du Néant",
+ "tags": [
+  "Fighter"
+ ],
+ "partype": "",
+ "splash": "img/splash/Belveth_0.jpg",
+ "loading": "img/loading/Belveth_0.jpg",
+ "passive": {
+  "name": "Mer de lavande ",
+  "desc": "Bel'Veth gagne définitivement des bonus cumulables en vitesse d'attaque après avoir tué des grands monstres, des grands sbires et des champions. Elle gagne aussi un bonus temporaire en vitesse d'attaque après avoir utilisé une compétence.",
+  "img": "img/passive/Belveth_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "BelvethQ",
+   "name": "Charge du Néant",
+   "desc": "Bel'Veth se rue dans la direction choisie et blesse tous les ennemis qu'elle traverse.",
+   "cooldown": "4/3.25/2.5/1.75/1",
+   "cost": "0",
+   "img": "img/spell/BelvethQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "BelvethW",
+   "name": "Projection cinglante",
+   "desc": "Bel'Veth donne un coup de queue au sol, ce qui blesse, projette dans les airs et ralentit les ennemis.",
+   "cooldown": "12/11/10/9/8",
+   "cost": "0",
+   "img": "img/spell/BelvethW.png"
+  },
+  {
+   "key": "E",
+   "id": "BelvethE",
+   "name": "Maelström impérial",
+   "desc": "Bel'Veth s'immobilise et canalise une tempête de coups autour d'elle qui cible l'ennemi ayant le moins de PV. De plus, elle gagne du vol de vie et de la réduction des dégâts.",
+   "cooldown": "24/21/18/15/12",
+   "cost": "0",
+   "img": "img/spell/BelvethE.png"
+  },
+  {
+   "key": "R",
+   "id": "BelvethR",
+   "name": "Banquet infini",
+   "desc": "Bel'Veth consomme du corail du Néant. Elle prend alors sa véritable forme, ce qui augmente ses PV max, sa portée d'attaque et sa vitesse d'attaque. Consommer du corail du Néant généré par un monstre épique du Néant lui donne le pouvoir d'invoquer des rémoras du Néant.",
+   "cooldown": "1",
+   "cost": "0",
+   "img": "img/spell/BelvethR.png"
+  }
+ ]
+}

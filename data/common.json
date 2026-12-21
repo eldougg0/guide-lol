@@ -1,0 +1,1289 @@
+{
+ "_comment": "Textes communs à tous les guides. {champ} = nom du champion, {role} = nom du rôle, {roleWhere} = phrase du modèle de rôle.",
+ "hero": "Tu as commencé il y a quelques jours, et c'est normal d'être perdu : LoL est un jeu très chargé. Ce guide t'explique tout depuis le début, pour jouer <b>{champ}</b> en <b>{role}</b>. Chaque mot bizarre est expliqué dans le <a href=\"#lexique\">lexique</a> en bas de page.",
+ "bases": [
+  [
+   "Le but du jeu",
+   "Deux équipes de 5. Il faut détruire le <b>Nexus</b> adverse, le gros cristal au fond de leur base. Pour y arriver, on casse les tours une par une. Tuer des ennemis aide, mais ce n'est pas le but en soi."
+  ],
+  [
+   "La carte",
+   "Trois chemins (les <b>lignes</b> ou <b>lanes</b>) : en haut (top), au milieu (mid) et en bas (bot). Entre les lignes, la <b>jungle</b>, pleine de monstres neutres. Une <b>rivière</b> coupe la carte en deux en diagonale."
+  ],
+  [
+   "Les 5 rôles",
+   "Top, Jungle, Mid, ADC et Support (les deux derniers ensemble en bas). Chacun a sa place sur la carte. Toi, tu joues <b>{role}</b> : {roleWhere}"
+  ],
+  [
+   "Niveaux et or",
+   "Tuer des monstres, des sbires (les petits soldats qui marchent dans les lignes) ou des ennemis donne de l'<b>XP</b> (pour monter de niveau, max 18) et de l'<b>or</b> (pour acheter des objets). Plus de niveaux et d'objets = plus fort."
+  ],
+  [
+   "Les tours",
+   "Une tour ennemie tape <b>très</b> fort. Au début, ne rentre jamais sous une tour ennemie, même pour finir un ennemi presque mort. C'est la mort n°1 des débutants."
+  ],
+  [
+   "Mourir",
+   "Tu réapparais dans ta base après un temps d'attente, qui s'allonge au fil de la partie. Pendant ce temps, tu ne gagnes rien et l'ennemi gagne de l'or grâce à toi."
+  ]
+ ],
+ "keysIntro": "Sur un clavier français (AZERTY), les sorts sont sur <kbd>A</kbd> <kbd>Z</kbd> <kbd>E</kbd> <kbd>R</kbd>. Dans les guides anglais, ils s'appellent Q, W, E, R : ce sont les mêmes touches, à la même place sur le clavier.",
+ "keys": [
+  [
+   "<kbd>Clic droit</kbd>",
+   "Se déplacer, et attaquer ce que tu cliques."
+  ],
+  [
+   "<kbd>A</kbd> <kbd>Z</kbd> <kbd>E</kbd> <kbd>R</kbd>",
+   "Tes 4 sorts (R = ton sort ultime, dispo au niveau 6)."
+  ],
+  [
+   "<kbd>D</kbd> <kbd>F</kbd>",
+   "Tes 2 sorts d'invocateur : {summoners}."
+  ],
+  [
+   "<kbd>B</kbd>",
+   "Retour à la base (8 secondes immobile, ne le fais pas devant un ennemi)."
+  ],
+  [
+   "<kbd>P</kbd>",
+   "La boutique (seulement quand tu es dans ta base)."
+  ],
+  [
+   "<kbd>Espace</kbd>",
+   "Recentrer la caméra sur toi. Garde-le enfoncé si tu es perdu."
+  ],
+  [
+   "<kbd>Tab</kbd>",
+   "Tableau des scores : niveaux de chacun, objets, et heures de retour des monstres."
+  ],
+  [
+   "<kbd>4</kbd>",
+   "Poser une <b>balise</b> (ward) : un petit œil qui te donne la vue sur une zone."
+  ],
+  [
+   "<kbd>1</kbd> <kbd>2</kbd>…",
+   "Utiliser un objet (par exemple boire une potion)."
+  ],
+  [
+   "<kbd>Alt</kbd> + clic",
+   "Faire un signal (ping) sur la carte pour prévenir ton équipe."
+  ]
+ ],
+ "keysTip": "<b>Astuce :</b> dans les paramètres du jeu, cherche l'option d'affichage des timers de la jungle et mets-la en mode le plus détaillé. Tu verras directement sur la mini-carte quand les monstres et les objectifs reviennent.",
+ "timersIntro": "Le chrono de la partie est en haut à droite de ton écran. Pas besoin de tout apprendre d'un coup : retiens d'abord les lignes surlignées, ce sont les plus importantes pour ton rôle.",
+ "shopCommon": "<b>Le plus simple pour débuter :</b> utilise l'onglet <b>« Recommandé »</b> de la boutique. Le jeu te propose automatiquement de bons objets pour {champ}. Achète dans l'ordre affiché et tu ne te tromperas pas.",
+ "shopTip": "<b>Toujours :</b> rachète des potions si tu en as utilisé, et une balise de contrôle (petit œil rose) quand tu as de l'or en trop.",
+ "runesCommon": "<b>Les runes</b> (choisies avant la partie) : prends la page recommandée par le jeu pour {champ} {role}. Tu les comprendras plus tard.",
+ "tips": {
+  "learn": [
+   "Pour apprendre sans stress",
+   [
+    "Joue d'abord contre des <b>bots</b> (Coop vs IA) pour apprendre tes sorts et ton rôle tranquillement.",
+    "Lance l'<b>outil d'entraînement</b> (Practice Tool, menu « Jouer ») pour tester tes sorts et tes combos sans pression.",
+    "Garde <b>un seul champion</b> ({champ}) pendant un moment. Tu progresses bien plus vite.",
+    "À chaque partie, concentre-toi sur <b>une seule chose</b> (par exemple : « ce soir, je regarde la mini-carte toutes les 5 secondes »).",
+    "Tu perdras beaucoup au début, c'est normal. Les classées (ranked) ne s'ouvrent qu'au niveau 30, tu as le temps."
+   ]
+  ],
+  "mind": [
+   "Le bon état d'esprit",
+   [
+    "Si des joueurs t'insultent, coupe le chat : tape <b>/mute all</b> dans la fenêtre de discussion. Ça change tout.",
+    "Ne réponds jamais aux critiques en partie. Concentre-toi sur ton jeu.",
+    "Tu ne peux pas tout faire seul. Joue avec ton équipe : 5 joueurs ensemble battent 5 joueurs chacun de leur côté.",
+    "Une partie perdue n'est pas grave. Une partie où tu as appris un truc, c'est une victoire.",
+    "Fais des pauses. Après 2 défaites d'affilée, arrête-toi un moment."
+   ]
+  ]
+ },
+ "footer": "Guide non officiel, inspiré du style du client League of Legends. League of Legends est un jeu de Riot Games. Données des champions, sorts et objets : Data Dragon (Riot Games). Rôles : Meraki Analytics.",
+ "lexique": [
+  [
+   "Le jeu",
+   "Faille de l'invocateur",
+   "Summoner's Rift",
+   "La carte classique en 5 contre 5, celle sur laquelle tu joues."
+  ],
+  [
+   "Le jeu",
+   "Nexus",
+   "",
+   "Le gros cristal au fond de chaque base. Le détruire = gagner la partie."
+  ],
+  [
+   "Le jeu",
+   "Tour",
+   "tourelle, turret",
+   "Bâtiment qui défend une ligne et tape très fort. Il y en a 3 par ligne, plus 2 devant le Nexus."
+  ],
+  [
+   "Le jeu",
+   "Inhibiteur",
+   "inhib",
+   "Bâtiment au bout de chaque ligne, dans la base. Détruit, il fait apparaître des super sbires chez l'ennemi. Il réapparaît après quelques minutes."
+  ],
+  [
+   "Le jeu",
+   "Sbires",
+   "minions, creeps",
+   "Les petits soldats qui avancent tout seuls dans les lignes."
+  ],
+  [
+   "Le jeu",
+   "Super sbire",
+   "super minion",
+   "Gros sbire très résistant qui apparaît quand un inhibiteur adverse est détruit."
+  ],
+  [
+   "Le jeu",
+   "Vague",
+   "wave",
+   "Un groupe de sbires qui arrive en même temps dans une ligne."
+  ],
+  [
+   "Le jeu",
+   "Ligne",
+   "lane",
+   "Un des trois chemins : top (haut), mid (milieu), bot (bas)."
+  ],
+  [
+   "Le jeu",
+   "Jungle",
+   "jgl",
+   "La zone entre les lignes, avec les monstres neutres. Et aussi ton rôle."
+  ],
+  [
+   "Le jeu",
+   "Rivière",
+   "river",
+   "Le cours d'eau en diagonale qui sépare les deux moitiés de la carte."
+  ],
+  [
+   "Le jeu",
+   "Fontaine",
+   "fountain",
+   "Le point de départ dans ta base, qui te soigne et tue les ennemis qui s'approchent."
+  ],
+  [
+   "Le jeu",
+   "Buisson",
+   "brush, bush",
+   "Zone d'herbe haute : on ne te voit pas quand tu es dedans (sauf avec une balise)."
+  ],
+  [
+   "Le jeu",
+   "Brouillard de guerre",
+   "fog",
+   "Les zones de la carte que ton équipe ne voit pas."
+  ],
+  [
+   "Le jeu",
+   "Mini-carte",
+   "minimap",
+   "La petite carte en bas à droite de l'écran."
+  ],
+  [
+   "Le jeu",
+   "Champion",
+   "champ",
+   "Le personnage que tu joues. Toi, c'est {champ}."
+  ],
+  [
+   "Le jeu",
+   "Invocateur",
+   "summoner",
+   "Toi, le joueur. Ton pseudo s'appelle ton nom d'invocateur."
+  ],
+  [
+   "Le jeu",
+   "PV",
+   "HP, vie",
+   "Points de vie. À zéro, tu meurs."
+  ],
+  [
+   "Le jeu",
+   "Mana",
+   "MP",
+   "L'énergie bleue qui sert à lancer tes sorts."
+  ],
+  [
+   "Le jeu",
+   "XP",
+   "expérience",
+   "Ce qui te fait monter de niveau (max 18)."
+  ],
+  [
+   "Le jeu",
+   "Or",
+   "gold, PO",
+   "La monnaie pour acheter des objets."
+  ],
+  [
+   "Le jeu",
+   "Respawn",
+   "réapparition",
+   "Quand tu réapparais dans ta base après une mort. Le temps d'attente s'appelle le death timer."
+  ],
+  [
+   "Le jeu",
+   "Cooldown",
+   "CD, recharge",
+   "Le temps d'attente avant de pouvoir réutiliser un sort."
+  ],
+  [
+   "Le jeu",
+   "Runes",
+   "",
+   "Petits bonus choisis avant la partie."
+  ],
+  [
+   "Le jeu",
+   "Sorts d'invocateur",
+   "summs",
+   "Les 2 sorts sur D et F (Flash, Châtiment, Embrasement, Téléportation…)."
+  ],
+  [
+   "Le jeu",
+   "Patch",
+   "",
+   "Mise à jour du jeu, environ toutes les deux semaines."
+  ],
+  [
+   "Le jeu",
+   "Méta",
+   "meta",
+   "Les champions et stratégies les plus forts du moment."
+  ],
+  [
+   "Le jeu",
+   "Normale, Classée, ARAM, Coop vs IA",
+   "ranked",
+   "Les modes de jeu. Normale : sans enjeu. Classée : compte pour ton rang. ARAM : une seule ligne, champions au hasard. Coop vs IA : contre des bots."
+  ],
+  [
+   "Le jeu",
+   "Rang",
+   "elo, tier",
+   "Ton niveau en classée : Fer, Bronze, Argent, Or, Platine, Émeraude, Diamant, Maître, Grand Maître, Challenger."
+  ],
+  [
+   "Le jeu",
+   "LP",
+   "League Points",
+   "Les points que tu gagnes ou perds à chaque partie classée."
+  ],
+  [
+   "Le jeu",
+   "Remake",
+   "",
+   "Annuler une partie au début quand un joueur ne s'est jamais connecté."
+  ],
+  [
+   "Le jeu",
+   "Surrender",
+   "ff, /ff",
+   "Voter pour abandonner la partie (possible à partir de 15 minutes, ou plus tôt à l'unanimité)."
+  ],
+  [
+   "Le jeu",
+   "Plaques",
+   "plates, tower plating",
+   "Les 5 couches de blindage des tours extérieures. Chaque plaque cassée donne de l'or. Elles disparaissent à 14:00."
+  ],
+  [
+   "Rôles",
+   "Top",
+   "toplaner",
+   "Le joueur de la ligne du haut. Souvent un combattant solide."
+  ],
+  [
+   "Rôles",
+   "Jungler",
+   "jgl, jungle",
+   "Le joueur qui farme la jungle et aide les lignes."
+  ],
+  [
+   "Rôles",
+   "Mid",
+   "midlaner",
+   "Le joueur de la ligne du milieu. Souvent un mage ou un assassin."
+  ],
+  [
+   "Rôles",
+   "ADC",
+   "AD carry, bot, marksman",
+   "Le tireur de la ligne du bas. Fragile mais fait énormément de dégâts en fin de partie."
+  ],
+  [
+   "Rôles",
+   "Support",
+   "supp, sup",
+   "Accompagne l'ADC. Protège, soigne, pose des balises."
+  ],
+  [
+   "Rôles",
+   "Botlane",
+   "bot",
+   "Le duo du bas : ADC et support."
+  ],
+  [
+   "Rôles",
+   "Carry",
+   "",
+   "Le joueur qui fait gagner son équipe grâce à ses dégâts. « Carry » une partie = la faire gagner."
+  ],
+  [
+   "Rôles",
+   "Tank",
+   "",
+   "Champion très résistant qui encaisse les coups pour l'équipe."
+  ],
+  [
+   "Rôles",
+   "Bruiser",
+   "combattant, fighter",
+   "Mélange de dégâts et de résistance. Garen ou Trundle en sont."
+  ],
+  [
+   "Rôles",
+   "Assassin",
+   "",
+   "Champion qui tue très vite une cible fragile puis s'enfuit."
+  ],
+  [
+   "Rôles",
+   "Mage",
+   "AP",
+   "Champion qui fait des dégâts avec ses sorts."
+  ],
+  [
+   "Rôles",
+   "Enchanteur",
+   "enchanter",
+   "Support qui soigne et protège ses alliés."
+  ],
+  [
+   "Rôles",
+   "Hypercarry",
+   "",
+   "Champion qui devient énorme en fin de partie avec ses objets : l’équipe entière joue pour le protéger."
+  ],
+  [
+   "Jungle",
+   "Camp",
+   "",
+   "Un groupe de monstres neutres dans la jungle."
+  ],
+  [
+   "Jungle",
+   "Buff",
+   "red, blue",
+   "Les deux camps spéciaux : le Red (brûlure et ralentissement) et le Blue (mana et recharge plus rapide)."
+  ],
+  [
+   "Jungle",
+   "Clear",
+   "full clear",
+   "Tuer un camp / tuer tous les camps de sa jungle d'affilée."
+  ],
+  [
+   "Jungle",
+   "Pathing",
+   "chemin",
+   "L'ordre dans lequel tu fais tes camps."
+  ],
+  [
+   "Jungle",
+   "Leash",
+   "",
+   "Quand un allié tape ton premier camp avec toi au début, pour t'aider."
+  ],
+  [
+   "Jungle",
+   "Smite",
+   "Châtiment",
+   "Le sort qui fait de gros dégâts aux monstres."
+  ],
+  [
+   "Jungle",
+   "Familier",
+   "pet, compagnon",
+   "L'animal que tu achètes au début. Il grandit pendant la partie et renforce ton Châtiment."
+  ],
+  [
+   "Jungle",
+   "Gank",
+   "",
+   "Aller surprendre un ennemi dans une ligne pour aider ton allié."
+  ],
+  [
+   "Jungle",
+   "Contre-gank",
+   "counter gank",
+   "Arriver pendant le gank du jungler adverse pour le punir."
+  ],
+  [
+   "Jungle",
+   "Invade",
+   "invasion",
+   "Aller dans la jungle ennemie pour voler ses camps ou le surprendre."
+  ],
+  [
+   "Jungle",
+   "Counter-jungle",
+   "",
+   "Voler régulièrement les camps du jungler adverse."
+  ],
+  [
+   "Jungle",
+   "Crabe",
+   "scuttle, Carapateur",
+   "Le monstre de la rivière. Donne de la vue et de la vitesse."
+  ],
+  [
+   "Jungle",
+   "Drake",
+   "Dragon, drag",
+   "Le gros monstre de la rivière du bas. Chaque Dragon donne un bonus permanent à l'équipe."
+  ],
+  [
+   "Jungle",
+   "Âme du Dragon",
+   "soul",
+   "Bonus très fort obtenu après 4 Dragons tués par la même équipe."
+  ],
+  [
+   "Jungle",
+   "Dragon ancestral",
+   "Elder",
+   "Dragon qui apparaît après l'Âme. Donne un bonus énorme qui peut finir la partie."
+  ],
+  [
+   "Jungle",
+   "Larves du Néant",
+   "grubs, voidgrubs",
+   "Petits monstres en haut. Bonus contre les tours."
+  ],
+  [
+   "Jungle",
+   "Héraut",
+   "Herald, Rift",
+   "Monstre qu'on invoque ensuite pour qu'il fonce sur une tour."
+  ],
+  [
+   "Jungle",
+   "Baron",
+   "Nash, Nashor",
+   "Le plus gros monstre. Donne un bonus puissant à toute l'équipe pour pousser."
+  ],
+  [
+   "Jungle",
+   "Steal",
+   "vol, voler",
+   "Prendre un objectif à l'ennemi au dernier moment, souvent avec le Châtiment."
+  ],
+  [
+   "Jungle",
+   "Timer",
+   "",
+   "L'heure de réapparition d'un camp ou d'un objectif."
+  ],
+  [
+   "Jungle",
+   "Track",
+   "tracking",
+   "Deviner où se trouve le jungler adverse."
+  ],
+  [
+   "Jungle",
+   "Objectif",
+   "obj",
+   "Dragon, Larves, Héraut, Baron, et aussi les tours."
+  ],
+  [
+   "Combat",
+   "AA",
+   "auto, auto-attaque",
+   "L'attaque de base, le coup normal du clic droit."
+  ],
+  [
+   "Combat",
+   "Sort",
+   "spell, skill",
+   "Une compétence sur A, Z, E ou R."
+  ],
+  [
+   "Combat",
+   "Ult",
+   "ulti, R",
+   "Le sort ultime, le plus puissant, sur R."
+  ],
+  [
+   "Combat",
+   "Skillshot",
+   "",
+   "Un sort qu'il faut viser et qui peut rater."
+  ],
+  [
+   "Combat",
+   "CC",
+   "crowd control, contrôle",
+   "Tout ce qui gêne un ennemi : ralentissement (slow), étourdissement (stun), immobilisation (root), projection (knock-up), silence."
+  ],
+  [
+   "Combat",
+   "Slow",
+   "ralentissement",
+   "L'ennemi se déplace moins vite."
+  ],
+  [
+   "Combat",
+   "Stun",
+   "étourdissement",
+   "L'ennemi ne peut plus rien faire pendant un moment."
+  ],
+  [
+   "Combat",
+   "Root",
+   "snare, immobilisation",
+   "L'ennemi ne peut plus bouger mais peut attaquer."
+  ],
+  [
+   "Combat",
+   "Knock-up",
+   "projection",
+   "L'ennemi est projeté en l'air et ne peut rien faire pendant ce temps."
+  ],
+  [
+   "Combat",
+   "Burst",
+   "",
+   "Faire beaucoup de dégâts en très peu de temps."
+  ],
+  [
+   "Combat",
+   "Poke",
+   "",
+   "Faire des dégâts de loin, petit à petit, sans s'engager."
+  ],
+  [
+   "Combat",
+   "Sustain",
+   "",
+   "Capacité à récupérer de la vie et à tenir longtemps."
+  ],
+  [
+   "Combat",
+   "Kite",
+   "",
+   "Taper en reculant, pour garder ses distances ou attirer un monstre."
+  ],
+  [
+   "Combat",
+   "Trade",
+   "échange",
+   "Petit échange de coups entre deux joueurs."
+  ],
+  [
+   "Combat",
+   "All-in",
+   "",
+   "Tout donner pour tuer l'ennemi, sans retenue."
+  ],
+  [
+   "Combat",
+   "Engage",
+   "engager",
+   "Lancer le combat."
+  ],
+  [
+   "Combat",
+   "Disengage",
+   "désengager",
+   "Sortir d'un combat ou empêcher l'ennemi de l'engager."
+  ],
+  [
+   "Combat",
+   "Dive",
+   "plonger",
+   "Aller tuer un ennemi sous sa propre tour."
+  ],
+  [
+   "Combat",
+   "Peel",
+   "",
+   "Protéger un allié (souvent l'ADC) en repoussant ceux qui l'attaquent."
+  ],
+  [
+   "Combat",
+   "Focus",
+   "",
+   "Taper tous ensemble la même cible."
+  ],
+  [
+   "Combat",
+   "Combo",
+   "",
+   "Enchaînement de sorts dans un ordre précis."
+  ],
+  [
+   "Combat",
+   "Shield",
+   "bouclier",
+   "Une protection temporaire qui absorbe des dégâts."
+  ],
+  [
+   "Combat",
+   "Teamfight",
+   "TF",
+   "Grand combat entre plusieurs joueurs des deux équipes."
+  ],
+  [
+   "Combat",
+   "Skirmish",
+   "escarmouche",
+   "Petit combat à 2 ou 3 contre 2 ou 3."
+  ],
+  [
+   "Combat",
+   "1v1",
+   "duel",
+   "Combat à un contre un."
+  ],
+  [
+   "Combat",
+   "Flank",
+   "",
+   "Arriver par le côté ou par derrière dans un combat."
+  ],
+  [
+   "Combat",
+   "Outplay",
+   "",
+   "Gagner un combat qu'on aurait dû perdre grâce à une belle action."
+  ],
+  [
+   "Combat",
+   "Kill",
+   "frag",
+   "Tuer un champion ennemi."
+  ],
+  [
+   "Combat",
+   "Assist",
+   "assistance",
+   "Avoir aidé à tuer un ennemi sans donner le dernier coup."
+  ],
+  [
+   "Combat",
+   "KDA",
+   "",
+   "Tes stats : Kills / Deaths (morts) / Assists."
+  ],
+  [
+   "Combat",
+   "First blood",
+   "FB",
+   "Le premier kill de la partie. Donne un bonus d'or."
+  ],
+  [
+   "Combat",
+   "Shutdown",
+   "",
+   "Prime en or pour avoir tué un ennemi qui avait fait plusieurs kills."
+  ],
+  [
+   "Combat",
+   "Ace",
+   "",
+   "Toute l'équipe adverse est morte en même temps."
+  ],
+  [
+   "Combat",
+   "Double, triple, quadra, penta",
+   "",
+   "2, 3, 4 ou 5 kills enchaînés par le même joueur."
+  ],
+  [
+   "Combat",
+   "Execute",
+   "",
+   "Mort causée par une tour, un sbire ou un monstre, sans qu'un champion ennemi donne le dernier coup."
+  ],
+  [
+   "Combat",
+   "Animation cancel",
+   "cancel",
+   "Lancer une action pendant l’animation d’une autre pour l’écourter ou enchaîner plus vite."
+  ],
+  [
+   "Combat",
+   "Pick",
+   "",
+   "Tuer un ennemi isolé juste avant un combat : son équipe se retrouve à 4 contre 5."
+  ],
+  [
+   "Combat",
+   "Frontline",
+   "",
+   "Les champions de devant (tanks, bruisers) qui encaissent les coups pendant un combat."
+  ],
+  [
+   "Combat",
+   "Backline",
+   "",
+   "Les champions de derrière (ADC, mages), fragiles, qui font le plus de dégâts."
+  ],
+  [
+   "Stratégie",
+   "Macro",
+   "",
+   "La stratégie globale : où aller sur la carte, quel objectif prendre."
+  ],
+  [
+   "Stratégie",
+   "Micro",
+   "",
+   "La maîtrise de ton champion : visée, déplacements, combos."
+  ],
+  [
+   "Stratégie",
+   "Prio",
+   "priorité",
+   "Une ligne « a la prio » quand ses sbires poussent vers la tour ennemie : ton allié peut alors bouger pour t'aider."
+  ],
+  [
+   "Stratégie",
+   "Farm",
+   "farmer",
+   "Récolter de l’or et de l’XP en tuant des sbires ou des monstres."
+  ],
+  [
+   "Stratégie",
+   "Push",
+   "pousser",
+   "Tuer les sbires vite pour amener la vague vers la tour ennemie."
+  ],
+  [
+   "Stratégie",
+   "Freeze",
+   "",
+   "Garder la vague immobile juste devant ta tour en ne tuant que le dernier coup des sbires : l’ennemi doit s’avancer pour farmer et s’expose."
+  ],
+  [
+   "Stratégie",
+   "Split push",
+   "split",
+   "Pousser seul une ligne loin de son équipe pour casser des tours."
+  ],
+  [
+   "Stratégie",
+   "Rotate",
+   "rotation",
+   "Changer de ligne ou de zone pour aider ailleurs."
+  ],
+  [
+   "Stratégie",
+   "Group",
+   "regrouper",
+   "Toute l'équipe se rassemble, souvent au milieu en fin de partie."
+  ],
+  [
+   "Stratégie",
+   "Siege",
+   "siège",
+   "Rester devant une tour ennemie et l'abîmer petit à petit."
+  ],
+  [
+   "Stratégie",
+   "Back",
+   "recall, base",
+   "Rentrer à la base avec B."
+  ],
+  [
+   "Stratégie",
+   "Reset",
+   "",
+   "Rentrer à la base pour se soigner et acheter, puis repartir."
+  ],
+  [
+   "Stratégie",
+   "Tempo",
+   "",
+   "Avoir de l'avance dans le timing : être le premier sur place."
+  ],
+  [
+   "Stratégie",
+   "Snowball",
+   "effet boule de neige",
+   "Utiliser une avance pour en prendre encore plus, et ainsi de suite."
+  ],
+  [
+   "Stratégie",
+   "Throw",
+   "",
+   "Perdre bêtement une partie qu'on était en train de gagner."
+  ],
+  [
+   "Stratégie",
+   "Comeback",
+   "",
+   "Revenir dans une partie qu'on était en train de perdre."
+  ],
+  [
+   "Stratégie",
+   "Early, mid, late game",
+   "",
+   "Début de partie (0 à 14 min), milieu (14 à 25 min), fin (après 25 min)."
+  ],
+  [
+   "Stratégie",
+   "Power spike",
+   "",
+   "Moment où ton champion devient soudain plus fort (niveau 6, un objet terminé…)."
+  ],
+  [
+   "Stratégie",
+   "Scaling",
+   "scale",
+   "Un champion qui « scale » devient très fort en fin de partie."
+  ],
+  [
+   "Stratégie",
+   "Lead",
+   "avance",
+   "Avoir plus d'or, de niveaux ou de kills que l'adversaire."
+  ],
+  [
+   "Stratégie",
+   "Bait",
+   "appât",
+   "Attirer l'ennemi dans un piège."
+  ],
+  [
+   "Stratégie",
+   "Last hit",
+   "dernier coup, farmer",
+   "Donner le tout dernier coup à un sbire : c'est seulement comme ça que tu gagnes son or."
+  ],
+  [
+   "Stratégie",
+   "Niveau 2",
+   "lvl 2",
+   "Le premier gros moment d'une ligne : le premier qui passe niveau 2 (vers la fin de la 2e vague) peut attaquer l'autre."
+  ],
+  [
+   "Stratégie",
+   "Roam",
+   "roaming",
+   "Quitter ta ligne un moment pour aller aider une autre ligne, puis revenir."
+  ],
+  [
+   "Stratégie",
+   "Zoner",
+   "zone",
+   "Empêcher l'ennemi de s'approcher de ses sbires en le menaçant."
+  ],
+  [
+   "Stratégie",
+   "Tower dive",
+   "dive",
+   "Voir « Dive » : attaquer un ennemi sous sa tour. À éviter quand tu débutes."
+  ],
+  [
+   "Stratégie",
+   "Wave management",
+   "gestion de vague",
+   "Contrôler où se trouve la vague (près de ta tour, au milieu, chez l’ennemi) en choisissant quand et combien de sbires tu tues."
+  ],
+  [
+   "Stratégie",
+   "Slow push",
+   "",
+   "Ne tuer que quelques sbires ennemis pour que ta vague grossisse lentement, puis arrive en gros paquet sur la tour ennemie."
+  ],
+  [
+   "Stratégie",
+   "Hard push",
+   "fast push",
+   "Tuer la vague ennemie le plus vite possible, sorts compris, pour l’envoyer tout de suite sur la tour ennemie."
+  ],
+  [
+   "Stratégie",
+   "Crash",
+   "crasher",
+   "Le moment où ta vague arrive sur la tour ennemie et s’y fait tuer. Juste après, la vague revient vers toi : c’est le bon moment pour rentrer ou bouger."
+  ],
+  [
+   "Stratégie",
+   "Crossmap",
+   "",
+   "Jouer à l’opposé de l’ennemi sur la carte : s’il prend quelque chose en haut, tu prends autre chose en bas."
+  ],
+  [
+   "Stratégie",
+   "Win condition",
+   "wincon",
+   "Ce qui fait gagner ton champion ou ton équipe : la situation à créer à tout prix."
+  ],
+  [
+   "Stratégie",
+   "Matchup",
+   "",
+   "Ton duel contre le champion d’en face. Un matchup « difficile » demande de jouer prudemment."
+  ],
+  [
+   "Stratégie",
+   "Counter",
+   "contre",
+   "Champion naturellement fort contre un autre grâce à son kit."
+  ],
+  [
+   "Stratégie",
+   "Lane bully",
+   "",
+   "Champion très fort en ligne en début de partie, qui malmène son adversaire et prend l’avantage tôt."
+  ],
+  [
+   "Stratégie",
+   "Waveclear",
+   "clear de vague",
+   "La capacité à tuer une vague de sbires très vite, souvent avec des sorts de zone."
+  ],
+  [
+   "Vision",
+   "Ward",
+   "balise",
+   "Objet qui donne la vue sur une zone (touche 4)."
+  ],
+  [
+   "Vision",
+   "Balise de contrôle",
+   "pink, control ward",
+   "Balise rose qu'on achète, qui révèle les balises ennemies et reste sur place."
+  ],
+  [
+   "Vision",
+   "Trinket",
+   "babiole",
+   "Ton objet gratuit de vision, sur la touche 4."
+  ],
+  [
+   "Vision",
+   "Deward",
+   "sweep",
+   "Détruire les balises ennemies."
+  ],
+  [
+   "Vision",
+   "Vision",
+   "",
+   "Ce que ton équipe peut voir sur la carte. Plus tu en as, moins tu te fais surprendre."
+  ],
+  [
+   "Objets et stats",
+   "Build",
+   "stuff",
+   "La liste d'objets que tu achètes pendant la partie."
+  ],
+  [
+   "Objets et stats",
+   "Item",
+   "objet",
+   "Ce que tu achètes à la boutique."
+  ],
+  [
+   "Objets et stats",
+   "Starter",
+   "",
+   "L'objet de départ (le familier pour un jungler, un objet de Doran pour un laner, l'objet de support pour un support)."
+  ],
+  [
+   "Objets et stats",
+   "Composant",
+   "",
+   "Petit objet qui sert à fabriquer un gros objet."
+  ],
+  [
+   "Objets et stats",
+   "Pots",
+   "potions",
+   "Les potions de soin."
+  ],
+  [
+   "Objets et stats",
+   "AD",
+   "dégâts d'attaque",
+   "La puissance de tes attaques physiques."
+  ],
+  [
+   "Objets et stats",
+   "AP",
+   "puissance",
+   "La puissance des sorts magiques."
+  ],
+  [
+   "Objets et stats",
+   "Armure",
+   "armor",
+   "Réduit les dégâts physiques reçus."
+  ],
+  [
+   "Objets et stats",
+   "RM",
+   "MR, résistance magique",
+   "Réduit les dégâts magiques reçus."
+  ],
+  [
+   "Objets et stats",
+   "AS",
+   "vitesse d'attaque",
+   "Le nombre d'attaques par seconde."
+  ],
+  [
+   "Objets et stats",
+   "Crit",
+   "coup critique",
+   "Attaque qui fait des dégâts doublés (ou plus)."
+  ],
+  [
+   "Objets et stats",
+   "Vol de vie",
+   "lifesteal",
+   "Tu te soignes d'une partie des dégâts que tu fais avec tes attaques."
+  ],
+  [
+   "Objets et stats",
+   "Omnivampirisme",
+   "omnivamp",
+   "Comme le vol de vie, mais avec tous tes dégâts."
+  ],
+  [
+   "Objets et stats",
+   "Hâte",
+   "haste, CDR",
+   "Réduit le temps de recharge de tes sorts."
+  ],
+  [
+   "Objets et stats",
+   "Létalité, pénétration",
+   "lethality, pen",
+   "Ignore une partie de l'armure ou de la résistance de l'ennemi."
+  ],
+  [
+   "Objets et stats",
+   "MS",
+   "vitesse de déplacement",
+   "La vitesse à laquelle tu cours."
+  ],
+  [
+   "Objets et stats",
+   "Anti-heal",
+   "blessure grave",
+   "Réduit les soins de l'ennemi."
+  ],
+  [
+   "Chat et argot",
+   "gg",
+   "good game",
+   "« Bien joué » en fin de partie. gg wp = good game, well played."
+  ],
+  [
+   "Chat et argot",
+   "Ping",
+   "",
+   "Signal sur la carte (Alt + clic) : danger, en route, aide…"
+  ],
+  [
+   "Chat et argot",
+   "?",
+   "ping point d'interrogation",
+   "Souvent utilisé pour se moquer. Ignore-le."
+  ],
+  [
+   "Chat et argot",
+   "AFK",
+   "away from keyboard",
+   "Un joueur absent, qui ne joue plus."
+  ],
+  [
+   "Chat et argot",
+   "Feed",
+   "feeder",
+   "Mourir beaucoup, ce qui rend l'ennemi plus fort."
+  ],
+  [
+   "Chat et argot",
+   "Int",
+   "inting",
+   "Mourir exprès ou jouer volontairement mal."
+  ],
+  [
+   "Chat et argot",
+   "Tilt",
+   "tilté",
+   "Être énervé et mal jouer à cause de ça."
+  ],
+  [
+   "Chat et argot",
+   "Mute",
+   "/mute all",
+   "Couper le chat d'un ou de tous les joueurs."
+  ],
+  [
+   "Chat et argot",
+   "Report",
+   "signaler",
+   "Signaler un joueur toxique en fin de partie."
+  ],
+  [
+   "Chat et argot",
+   "Toxique",
+   "toxic",
+   "Joueur qui insulte ou démoralise les autres."
+  ],
+  [
+   "Chat et argot",
+   "Main",
+   "",
+   "Ton champion ou rôle préféré. « Je main {champ} »."
+  ],
+  [
+   "Chat et argot",
+   "OTP",
+   "one trick pony",
+   "Joueur qui ne joue qu'un seul champion."
+  ],
+  [
+   "Chat et argot",
+   "Smurf",
+   "",
+   "Joueur expérimenté qui joue sur un nouveau compte, contre des débutants."
+  ],
+  [
+   "Chat et argot",
+   "Jungle gap",
+   "gap",
+   "Moquerie qui veut dire « notre jungler est moins bon que le leur ». Ne le prends pas mal."
+  ],
+  [
+   "Chat et argot",
+   "KS",
+   "kill steal",
+   "Donner le dernier coup sur un ennemi qu'un allié avait presque tué."
+  ],
+  [
+   "Chat et argot",
+   "CS",
+   "creep score",
+   "Le nombre de sbires et de monstres tués."
+  ],
+  [
+   "Chat et argot",
+   "Noob",
+   "newbie",
+   "Débutant. Tout le monde l'a été."
+  ],
+  [
+   "Chat et argot",
+   "ez",
+   "easy",
+   "« Facile », souvent dit pour provoquer. Ignore."
+  ],
+  [
+   "Chat et argot",
+   "np",
+   "no problem",
+   "« Pas de souci »."
+  ],
+  [
+   "Chat et argot",
+   "omw",
+   "on my way",
+   "« J'arrive »."
+  ],
+  [
+   "Chat et argot",
+   "mia",
+   "missing, ss",
+   "L'adversaire de ligne a disparu : attention, il arrive peut-être."
+  ],
+  [
+   "Chat et argot",
+   "b",
+   "back",
+   "« Rentre à la base » ou « je rentre »."
+  ],
+  [
+   "Chat et argot",
+   "Cheese",
+   "",
+   "Stratégie surprise inhabituelle."
+  ]
+ ],
+ "summonerWhen": {
+  "SummonerFlash": "Saut éclair (Flash) : te téléporte un peu plus loin, même à travers un mur fin. Garde-le pour <b>fuir</b> quand tu vas mourir. Il revient au bout de 5 minutes.",
+  "SummonerSmite": "Châtiment : gros dégâts directs sur un monstre. Garde-le pour la fin des gros monstres (Dragon, Baron), quand ils ont presque plus de vie.",
+  "SummonerTeleport": "Téléportation : après quelques secondes d'attente, tu apparais sur une tour alliée. Pour revenir vite dans ta ligne après un retour à la base.",
+  "SummonerDot": "Embrasement : brûle un ennemi et réduit ses soins. Sur un ennemi presque mort qui s'enfuit.",
+  "SummonerHeal": "Soins : te soigne, toi et l'allié le plus proche, et vous fait courir plus vite. Quand tu vas mourir dans un combat.",
+  "SummonerExhaust": "Fatigue : l'ennemi touché est ralenti et fait moins de dégâts. Sur l'assassin qui fonce sur ton ADC.",
+  "SummonerBarrier": "Barrière : un bouclier pendant 2 secondes. Quand tu vas mourir.",
+  "SummonerHaste": "Fantôme : tu cours beaucoup plus vite quelques secondes. Pour rattraper ou fuir.",
+  "SummonerBoost": "Purge : enlève les étourdissements et ralentissements sur toi."
+ },
+ "outnumberedGeneric": {
+  "title": "Quand tu es en infériorité",
+  "intro": "À 1 contre 2, presque tous les champions perdent, surtout avec moins de niveaux que les ennemis. Le meilleur moyen de gagner ce combat, c'est de <b>ne pas le faire</b>. (Conseils détaillés pour {champ} pas encore rédigés : voici les règles qui marchent pour tout le monde.)",
+  "avoid": [
+   "Regarde la <b>mini-carte</b> avant d'avancer seul. Si tu ne vois pas plusieurs ennemis, ils sont peut-être cachés près de toi.",
+   "En fin de partie, <b>reste avec ton équipe</b>.",
+   "Pose des balises (<kbd>4</kbd>) pour voir arriver les ennemis."
+  ],
+  "late": [
+   "Utilise tes sorts qui ralentissent, bloquent ou font courir plus vite pour <b>fuir</b> vers ta tour ou tes alliés.",
+   "Saut éclair (Flash) si tu vas mourir : c'est fait pour ça.",
+   "Fuir n'est pas une honte. Un mort, ça donne de l'or à l'ennemi et du temps pour prendre un objectif."
+  ],
+  "teamfight": "Ne rentre pas en premier tout seul. Reste avec ton équipe et tape l'ennemi le plus proche que tu peux toucher sans risque."
+ },
+ "summonerKw": {
+  "SummonerFlash": [
+   "Fuir ou finir un kill",
+   "Flash : escape ou engage"
+  ],
+  "SummonerSmite": [
+   "Châtiment : fin du monstre",
+   "Smite : sécurise les objectifs"
+  ],
+  "SummonerTeleport": [
+   "Retour rapide en ligne",
+   "TP : objectifs et flanks"
+  ],
+  "SummonerDot": [
+   "Finis un ennemi blessé",
+   "Ignite : kill et anti-soin"
+  ],
+  "SummonerHeal": [
+   "Soigne-toi et ton allié",
+   "Heal : survie et vitesse"
+  ],
+  "SummonerExhaust": [
+   "Sur l’ennemi qui plonge",
+   "Exhaust : coupe le burst"
+  ],
+  "SummonerBarrier": [
+   "Bouclier quand tu exploses",
+   "Barrier contre le burst"
+  ],
+  "SummonerHaste": [
+   "Cours plus vite",
+   "Ghost : poursuite ou fuite"
+  ],
+  "SummonerBoost": [
+   "Enlève un étourdissement",
+   "Cleanse : retire le CC"
+  ]
+ }
+}

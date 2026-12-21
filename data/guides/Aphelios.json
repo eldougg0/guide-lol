@@ -1,0 +1,79 @@
+{
+ "id": "Aphelios",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Aphelios, l'arme des Lunaris",
+ "roles": {
+  "adc": {
+   "intro": "Aphelios est un tireur qui porte <b>deux armes à la fois</b>, parmi cinq. Chaque arme change ses attaques et son sort <kbd>A</kbd>. C'est un des champions les plus compliqués du jeu : prends ton temps.",
+   "spells": {
+    "P": {
+     "simple": "Tu as 5 armes. Tu en portes deux : une en main, une en réserve. Chaque arme a des munitions : quand elles sont vides, l'arme est remplacée par la suivante dans la file. Tu ne montes pas tes sorts comme les autres : à certains niveaux, le jeu te propose un bonus à choisir.",
+     "when": "Regarde en bas de l'écran quelle arme tu as en main et laquelle arrive. Choisis tes bonus : dégâts d'attaque d'abord, puis vitesse d'attaque.",
+     "short": "2 armes sur 5, qui tournent."
+    },
+    "A": {
+     "simple": "Le sort de ton arme en main. Fusil (vert) : tir lointain qui marque. Faux (rouge) : tu te soignes. Gravitationnel (violet) : immobilise les ennemis marqués. Lance-flammes (bleu) : tir en cône. Chakram (blanc) : pose une tourelle.",
+     "when": "Fusil pour taper de loin, violet pour immobiliser, bleu pour les vagues de sbires, blanc pour défendre une zone. Lis l'icône du sort avant de l'utiliser.",
+     "short": "Dépend de ton arme en main."
+    },
+    "Z": {
+     "simple": "Tu échanges ton arme en main avec celle en réserve.",
+     "when": "Pour choisir l'arme adaptée : par exemple le violet pour attraper un ennemi, puis le rouge pour te soigner.",
+     "short": "Change d'arme."
+    },
+    "E": {
+     "simple": "Ce n'est pas un sort : la case montre l'arme qui arrivera ensuite.",
+     "when": "Regarde-la pour savoir quelle arme tu auras après celle-ci.",
+     "short": "Montre la prochaine arme."
+    },
+    "R": {
+     "simple": "Tu tires une lune qui explose sur le premier champion touché et autour de lui, avec l'effet de ton arme en main.",
+     "when": "En combat sur plusieurs ennemis groupés, avec la bonne arme (bleu pour des dégâts sur tous, violet pour ralentir, rouge pour te soigner).",
+     "short": "Explosion avec l'effet de ton arme."
+    }
+   },
+   "order": "",
+   "orderText": "Aphelios ne choisit pas l'ordre de ses sorts : ils montent tout seuls. À certains niveaux, le jeu te propose un bonus : prends les <b>dégâts d'attaque</b> d'abord, puis la <b>vitesse d'attaque</b>. Son <kbd>R</kbd> s'améliore aux niveaux 6, 11 et 16.",
+   "hero": "Attention : Aphelios est l'un des champions les plus difficiles. Si c'est ton premier tireur, essaie d'abord Ashe, Miss Fortune ou Caitlyn.",
+   "planNotes": {
+    "1": "Au début, regarde bien quelle arme tu as. Récolte tes sbires, et utilise le fusil (vert) pour taper l'ennemi de loin.",
+    "7": "Tu n'as aucun saut pour fuir : reste toujours derrière ton équipe."
+   },
+   "combo": "Arme violette en main + arme qui marque → <kbd>A</kbd> pour immobiliser → change d'arme (<kbd>Z</kbd>) pour la plus forte → attaques. En combat : <kbd>R</kbd> sur les ennemis groupés.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3032,
+     3031,
+     3085
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3033,
+     3026
+    ],
+    "text": "Des objets de <b>dégâts</b> et de <b>coups critiques</b> : <b>Flèches des Yun Tal</b>, <b>Lame d'infini</b>, puis <b>Ouragan de Runaan</b>."
+   },
+   "runes": "Tempo mortel ou Attaque soutenue : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Aphelios n'a <b>aucun saut</b> pour fuir. Sa seule défense : ses armes et son placement.",
+    "avoid": [
+     "Reste derrière tes sbires et ton support.",
+     "En fin de partie, ne pars jamais seul."
+    ],
+    "late": [
+     "Arme violette : immobilise l'ennemi qui te poursuit. Arme rouge : soigne-toi en tapant.",
+     "Flash (<kbd>D</kbd>/<kbd>F</kbd>) et Soins si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe et tape le plus proche. <kbd>R</kbd> sur plusieurs ennemis groupés avec ton arme la plus utile."
+   }
+  }
+ }
+}

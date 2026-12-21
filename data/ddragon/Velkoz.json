@@ -1,0 +1,56 @@
+{
+ "id": "Velkoz",
+ "key": "161",
+ "name": "Vel'Koz",
+ "title": "Œil du Néant",
+ "tags": [
+  "Mage",
+  "Support"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Velkoz_0.jpg",
+ "loading": "img/loading/Velkoz_0.jpg",
+ "passive": {
+  "name": "Décomposition organique",
+  "desc": "Les compétences de Vel'Koz appliquent des effets Décomposition organique aux ennemis touchés. À 3 effets cumulés, l'ennemi subit une explosion de dégâts bruts.",
+  "img": "img/passive/VelKoz_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "VelkozQ",
+   "name": "Fission du plasma",
+   "desc": "Vel'Koz tire un projectile de plasma qui se divise en deux quand il touche un ennemi ou quand la compétence est réactivée. Le projectile ralentit et blesse à l'impact.",
+   "cooldown": "7",
+   "cost": "40/45/50/55/60",
+   "img": "img/spell/VelkozQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "VelkozW",
+   "name": "Ouverture de faille",
+   "desc": "Vel'Koz ouvre une faille vers le Néant, infligeant des dégâts initiaux. Après un court délai, la faille explose et inflige des dégâts secondaires.",
+   "cooldown": "1.5",
+   "cost": "50/55/60/65/70",
+   "img": "img/spell/VelkozW.png"
+  },
+  {
+   "key": "E",
+   "id": "VelkozE",
+   "name": "Dislocation tectonique",
+   "desc": "Vel'Koz provoque une explosion dans une zone, projetant les ennemis dans les airs et repoussant légèrement les ennemis proches.",
+   "cooldown": "12/11.5/11/10.5/10",
+   "cost": "50/55/60/65/70",
+   "img": "img/spell/VelkozE.png"
+  },
+  {
+   "key": "R",
+   "id": "VelkozR",
+   "name": "Désintégrateur de formes de vie",
+   "desc": "Vel'Koz tire un rayon canalisé qui suit le curseur pendant 2.5 sec et inflige des dégâts magiques. Les champions ennemis qui sont des sujets d'étude (affectés par Décomposition organique) subissent à la place des dégâts bruts.",
+   "cooldown": "100/90/80",
+   "cost": "100",
+   "img": "img/spell/VelkozR.png"
+  }
+ ]
+}

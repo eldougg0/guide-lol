@@ -1,0 +1,85 @@
+{
+ "id": "Vi",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Vi, la cogneuse de Piltover",
+ "roles": {
+  "jungle": {
+   "intro": "Vi est une bagarreuse de Piltover avec des <b>gants géants</b>. Elle <b>charge</b> un coup de poing qui la propulse et repousse l'ennemi, brise l'armure en tapant, et son ultime fonce sur un ennemi choisi pour le <b>projeter en l'air</b> : rien ne peut l'arrêter.",
+   "spells": {
+    "P": {
+     "simple": "Tu as un bouclier qui se charge avec le temps. Il s'active quand tu touches un ennemi avec un sort.",
+     "when": "Automatique.",
+     "short": "Auto : bouclier."
+    },
+    "A": {
+     "simple": "Maintiens pour charger, puis relâche : tu fonces en avant et repousses les ennemis touchés.",
+     "when": "Pour aller sur l'ennemi ou passer un petit mur.",
+     "short": "Coup de poing chargé."
+    },
+    "Z": {
+     "simple": "Ton 3e coup sur la même cible brise son armure et te fait taper plus vite.",
+     "when": "Automatique : tape 3 fois la même cible.",
+     "short": "3e coup brise l'armure."
+    },
+    "E": {
+     "simple": "Ta prochaine attaque traverse et blesse les ennemis derrière. 2 charges.",
+     "when": "Sur les camps de plusieurs monstres, et sur l'ennemi.",
+     "short": "Attaque qui traverse."
+    },
+    "R": {
+     "simple": "Tu fonces sur un ennemi choisi et le <b>projettes en l'air</b>. Rien ne peut t'arrêter, et tu repousses ceux sur ton chemin.",
+     "when": "Sur le tireur ou le mage ennemi.",
+     "short": "Projette l'ennemi choisi."
+    }
+   },
+   "order": "AEZAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Vi est simple et très forte en gank.",
+   "mapNotes": {
+    "1": "<kbd>A</kbd> chargé, puis <kbd>E</kbd> et attaques.",
+    "3": "<kbd>E</kbd> sur le groupe.",
+    "7": "<kbd>A</kbd> pour aller vite au crabe."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>A</kbd>, <kbd>E</kbd>, attaques.",
+    "4": "Au niveau 6, ton <kbd>R</kbd> fait des ganks presque imparables."
+   },
+   "combo": "<kbd>A</kbd> chargé (repoussé) → <kbd>E</kbd> → attaques. Au niveau 6 : <kbd>R</kbd> → <kbd>E</kbd> → <kbd>A</kbd>.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3071,
+     3053,
+     6333
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3742,
+     6694
+    ],
+    "text": "Des objets de <b>dégâts</b> et de résistance : <b>Couperet noir</b>, <b>Gage de Sterak</b>, <b>Danse de la mort</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Vi est solide, mais seule contre plusieurs elle meurt.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "En fin de partie, reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>A</kbd> chargé pour foncer loin ou passer un mur.",
+     "Flash si besoin."
+    ],
+    "teamfight": "Attends ton équipe, puis <kbd>R</kbd> sur le tireur ennemi."
+   }
+  }
+ }
+}

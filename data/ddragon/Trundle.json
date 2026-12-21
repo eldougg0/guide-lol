@@ -1,0 +1,56 @@
+{
+ "id": "Trundle",
+ "key": "48",
+ "name": "Trundle",
+ "title": "Roi des trolls",
+ "tags": [
+  "Fighter",
+  "Tank"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Trundle_0.jpg",
+ "loading": "img/loading/Trundle_0.jpg",
+ "passive": {
+  "name": "Tribut du roi",
+  "desc": "Quand une unité ennemie meurt près de Trundle, il récupère un pourcentage des PV max de celle-ci.",
+  "img": "img/passive/Trundle_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "TrundleTrollSmash",
+   "name": "Morsure",
+   "desc": "Trundle mord un ennemi, lui infligeant des dégâts, le ralentissant un court instant et drainant ses dégâts d'attaque.",
+   "cooldown": "3.5",
+   "cost": "20",
+   "img": "img/spell/TrundleTrollSmash.png"
+  },
+  {
+   "key": "Z",
+   "id": "trundledesecrate",
+   "name": "Royaume gelé",
+   "desc": "Trundle s'approprie la zone cible, augmentant sa vitesse d'attaque, sa vitesse de déplacement et les soins qu'il reçoit de toutes les sources.",
+   "cooldown": "18/17/16/15/14",
+   "cost": "40",
+   "img": "img/spell/trundledesecrate.png"
+  },
+  {
+   "key": "E",
+   "id": "TrundleCircle",
+   "name": "Montagne de glace",
+   "desc": "Trundle crée une montagne de glace sur la zone cible, ce qui bloque le passage et ralentit les unités ennemies proches.",
+   "cooldown": "21/19.5/18/16.5/15",
+   "cost": "75",
+   "img": "img/spell/TrundleCircle.png"
+  },
+  {
+   "key": "R",
+   "id": "TrundlePain",
+   "name": "Soumission",
+   "desc": "Trundle vole immédiatement un pourcentage des PV, de l'armure et de la résistance magique de sa cible. Ensuite, le nombre de PV, de points d'armure et de résistance magique volés double en 4 sec.",
+   "cooldown": "120/100/80",
+   "cost": "100",
+   "img": "img/spell/TrundlePain.png"
+  }
+ ]
+}

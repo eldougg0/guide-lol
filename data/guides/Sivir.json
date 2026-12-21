@@ -1,0 +1,78 @@
+{
+ "id": "Sivir",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Sivir, la maîtresse de guerre",
+ "roles": {
+  "adc": {
+   "intro": "Sivir est une mercenaire avec une lame en forme de croix. Elle lance sa lame comme un <b>boomerang</b>, ses attaques <b>rebondissent</b>, elle peut <b>bloquer un sort</b>, et son ultime fait courir toute son équipe plus vite.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu attaques un champion, tu cours plus vite un instant.",
+     "when": "Automatique.",
+     "short": "Auto : vitesse."
+    },
+    "A": {
+     "simple": "Ta lame part et revient comme un boomerang.",
+     "when": "Sur l'ennemi : il est touché à l'aller et au retour.",
+     "short": "Boomerang."
+    },
+    "Z": {
+     "simple": "Tes prochaines attaques <b>rebondissent</b> sur les ennemis proches.",
+     "when": "Pour tuer une vague très vite.",
+     "short": "Attaques qui rebondissent."
+    },
+    "E": {
+     "simple": "Une barrière qui <b>bloque un sort</b> ennemi. Si elle en bloque un, tu récupères de la vie.",
+     "when": "Juste au moment où un sort dangereux arrive sur toi.",
+     "short": "Bloque un sort."
+    },
+    "R": {
+     "simple": "Toi et tes alliés autour courez beaucoup plus vite.",
+     "when": "Pour arriver sur un combat ou fuir tous ensemble.",
+     "short": "Équipe plus rapide."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Sivir est une tireuse simple.",
+   "planNotes": {
+    "1": "Tue les vagues avec <kbd>Z</kbd> et tape l'ennemi avec <kbd>A</kbd>."
+   },
+   "combo": "<kbd>A</kbd> (boomerang) → <kbd>Z</kbd> → attaques. <kbd>E</kbd> contre le sort ennemi.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3508,
+     3031,
+     3085
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3036,
+     3026
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Faux spectrale</b>, <b>Lame d'infini</b>, <b>Ouragan de Runaan</b>."
+   },
+   "runes": "Attaque soutenue ou Tempo mortel : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Sivir n'a pas de saut, mais elle peut bloquer un sort.",
+    "avoid": [
+     "Reste derrière ton support.",
+     "Garde <kbd>E</kbd> pour le sort dangereux."
+    ],
+    "late": [
+     "<kbd>E</kbd> contre le contrôle.",
+     "<kbd>R</kbd> pour courir plus vite."
+    ],
+    "teamfight": "Reste derrière. <kbd>R</kbd> pour faire foncer ton équipe, puis tape le plus proche."
+   }
+  }
+ }
+}

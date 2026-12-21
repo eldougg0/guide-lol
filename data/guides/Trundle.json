@@ -1,0 +1,101 @@
+{
+ "id": "Trundle",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Trundle, le roi des trolls",
+ "roles": {
+  "jungle": {
+   "intro": "Trundle est un troll avec une massue. Il est simple : il tape, il se soigne, et il bloque les ennemis avec une montagne de glace.",
+   "hero": "Bonne nouvelle, tu as choisi un champion simple et solide.",
+   "spells": {
+    "P": {"simple": "Rien à faire, c'est automatique : quand un monstre ou un ennemi meurt près de toi, tu récupères de la vie.", "when": "C'est pour ça que tu tiens bien dans la jungle.", "short": "Auto : tu te soignes quand un monstre meurt près de toi."},
+    "A": {"simple": "Ta prochaine attaque fait plus de dégâts, ralentit un peu la cible et te rend plus fort quelques secondes.", "when": "Tout le temps. Tape une fois le monstre, puis appuie sur <kbd>A</kbd> : tu tapes deux fois très vite. Dès qu'il est rechargé, recommence.", "short": "Tape, puis A. Dès qu'il est rechargé."},
+    "Z": {"simple": "Tu poses une flaque de glace par terre. Dedans, tu tapes plus vite, tu cours plus vite et tu te soignes mieux.", "when": "Sur <b>chaque camp</b>, avant de taper, et reste dedans. Aussi pour courir plus vite vers un allié.", "short": "Par terre sur chaque camp, reste dedans."},
+    "E": {"simple": "Tu fais sortir une montagne de glace du sol. Elle bloque le chemin et ralentit les ennemis autour.", "when": "Pour empêcher un ennemi de s'enfuir. Vise <b>derrière lui</b> (du côté de sa tour), pas sur toi. Il se fera pousser vers toi.", "short": "Derrière l'ennemi qui fuit."},
+    "R": {"simple": "Tu voles de la vie et de la résistance à un champion ennemi. Lui devient faible, toi tu deviens très solide.", "when": "Dans un combat, sur l'ennemi <b>le plus gros et le plus résistant</b>. Pas sur un petit ennemi fragile.", "short": "Sur l'ennemi le plus gros."}
+   },
+   "summonersWhen": {
+    "SummonerSmite": "Au début, sur ton premier buff pour aller plus vite. Ensuite, garde-le pour le crabe et les gros monstres (Dragon…). Utilise-le quand la vie du monstre est presque finie, pour être sûr que l'ennemi ne te le vole pas."
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "mapNotes": {
+    "1": "Pose ta glace (<kbd>Z</kbd>) sous le monstre avant de taper.",
+    "3": "Pose ta glace au milieu du groupe.",
+    "6": "Reste dans ta glace : elle te soigne.",
+    "7": "Il court partout : ralentis-le avec ta montagne de glace (<kbd>E</kbd>)."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>Z</kbd> par terre, tu tapes, <kbd>A</kbd>, tu restes dans ta glace."
+   },
+   "combo": "Arrive avec <kbd>Z</kbd> pour courir vite, pose la montagne <kbd>E</kbd> <b>derrière</b> l'ennemi, puis tape avec <kbd>A</kbd>. Dès le niveau 6, ajoute <kbd>R</kbd> s'il est solide.",
+   "build": {
+    "start": [1101, 2003],
+    "core": [3078, 3053, 3065],
+    "boots": [3047, 3111],
+    "extra": [3075, 3143],
+    "text": "D'abord un objet qui fait des dégâts (la <b>Force de la trinité</b>), ensuite des objets qui te rendent <b>résistant</b> (beaucoup de vie et d'armure), parce que Trundle doit rester en vie au milieu du combat. Le familier : prends celui que le jeu te propose."
+   },
+   "runes": "Conquérant (arbre Précision), comme dans la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Trundle est très fort en <b>1 contre 1</b>, mais à 1 contre 2 il perd presque toujours, surtout s'il a moins de niveaux qu'eux. Le meilleur moyen de gagner ce combat, c'est de <b>ne pas le faire</b>.",
+    "avoid": [
+     "Regarde la <b>mini-carte</b> (en bas à droite) avant d'avancer seul. Si tu ne vois pas plusieurs ennemis, ils sont peut-être cachés près de toi.",
+     "En fin de partie, <b>reste avec ton équipe</b>. Ne pars pas seul dans la jungle ennemie.",
+     "Pose des balises (<kbd>4</kbd>) pour voir arriver les ennemis."
+    ],
+    "late": [
+     "Pose la <b>montagne de glace</b> (<kbd>E</kbd>) entre toi et eux, puis <b>fuis</b>. Si tu as Flash (<kbd>D</kbd>/<kbd>F</kbd>), c'est le moment de l'utiliser.",
+     "Si tu dois vraiment te battre : <kbd>R</kbd> sur le plus gros des deux, <kbd>Z</kbd> par terre, et reste dedans.",
+     "Fuir n'est pas une honte. Un mort, ça leur donne de l'or et du temps pour prendre un objectif."
+    ],
+    "teamfight": "Ne rentre pas en premier tout seul. Attends que le combat commence, puis <kbd>R</kbd> sur leur ennemi le plus résistant, et utilise la montagne pour empêcher un ennemi de fuir."
+   }
+  },
+  "top": {
+   "intro": "Trundle est un troll avec une massue. Au top, c'est un duelliste solide : il tape, il se soigne, et il gagne presque tous les longs combats à 1 contre 1.",
+   "hero": "Bonne nouvelle, tu as choisi un champion simple et solide.",
+   "spells": {
+    "P": {"simple": "Rien à faire, c'est automatique : quand un sbire ou un ennemi meurt près de toi, tu récupères de la vie.", "when": "Reste près des sbires qui meurent : tu restes en forme dans ta ligne sans rentrer à la base.", "short": "Auto : soin quand un sbire meurt près de toi."},
+    "A": {"simple": "Ta prochaine attaque fait plus de dégâts, ralentit un peu la cible et te rend plus fort quelques secondes (en affaiblissant l'ennemi).", "when": "Pour un <b>petit échange</b> : avance, tape l'ennemi, <kbd>A</kbd>, puis recule. Aussi pour donner le dernier coup à un sbire difficile.", "short": "Échange : tape, A, recule."},
+    "Z": {"simple": "Tu poses une flaque de glace par terre. Dedans, tu tapes plus vite, tu cours plus vite et tu te soignes mieux.", "when": "Quand tu te bats vraiment contre l'ennemi : pose-la <b>sous vous deux</b> et reste dedans. Aussi pour fuir plus vite.", "short": "Sous vous deux pendant un vrai combat."},
+    "E": {"simple": "Tu fais sortir une montagne de glace du sol. Elle bloque le chemin et ralentit les ennemis autour.", "when": "Quand l'ennemi s'enfuit vers sa tour : pose-la <b>derrière lui</b>. Ou entre vous deux pour fuir un gank.", "short": "Derrière l'ennemi qui fuit."},
+    "R": {"simple": "Tu voles de la vie et de la résistance à un champion ennemi. Lui devient faible, toi tu deviens très solide.", "when": "Dans un duel au top, dès qu'il est prêt : sur ton adversaire. En combat d'équipe : sur l'ennemi <b>le plus résistant</b>.", "short": "Duel : sur ton adversaire."}
+   },
+   "summonersWhen": {
+    "SummonerTeleport": "Après un retour à la base, pour revenir vite dans ta ligne. Plus tard, pour rejoindre un combat au Dragon ou au Baron."
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Trundle est fort dès le niveau 1 contre beaucoup de champions : si l'ennemi s'approche, tape-le avec <kbd>A</kbd>.",
+    "5": "Avec ton <kbd>R</kbd>, tu gagnes presque tous les duels : si ton adversaire a moins de vie que toi, attaque."
+   },
+   "combo": "Avance avec <kbd>Z</kbd> sous vous deux, tape avec <kbd>A</kbd>, et quand il fuit, montagne <kbd>E</kbd> derrière lui. Dès le niveau 6, commence par <kbd>R</kbd> sur lui.",
+   "build": {
+    "start": [1055, 2003],
+    "core": [3078, 3053, 3065],
+    "boots": [3047, 3111],
+    "extra": [3075, 3143],
+    "text": "D'abord la <b>Force de la trinité</b> pour les dégâts, ensuite des objets qui te rendent <b>résistant</b>. Bottes : coques en acier contre les ennemis qui tapent avec des attaques, Mercure contre les mages et les contrôles."
+   },
+   "runes": "Conquérant (arbre Précision), comme dans la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Au top, le danger, c'est le <b>jungler ennemi</b> qui vient aider ton adversaire. À 1 contre 2, même Trundle perd. Le mieux : <b>ne pas te faire prendre</b>.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45, et regarde la mini-carte souvent.",
+     "Ne pousse pas ta vague jusqu'à la tour ennemie si tu ne sais pas où est le jungler ennemi.",
+     "Si ton adversaire recule soudain sans raison, il attend peut-être son jungler."
+    ],
+    "late": [
+     "Pose la <b>montagne de glace</b> (<kbd>E</kbd>) entre toi et eux, puis cours vers ta tour avec <kbd>Z</kbd>.",
+     "Flash (<kbd>D</kbd>/<kbd>F</kbd>) si tu vas mourir.",
+     "Si tu dois te battre sous ta tour : <kbd>R</kbd> sur le plus solide, <kbd>Z</kbd> par terre, et laisse ta tour taper avec toi."
+    ],
+    "teamfight": "Ne rentre pas en premier tout seul. <kbd>R</kbd> sur leur ennemi le plus résistant, puis tape ce qui est près de toi. Ta montagne empêche un ennemi blessé de fuir."
+   }
+  }
+ }
+}

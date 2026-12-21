@@ -1,0 +1,146 @@
+{
+ "id": "Rumble",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Rumble, la menace mécanique",
+ "roles": {
+  "top": {
+   "intro": "Rumble est un petit yordle dans un robot. Il lance du <b>feu</b> devant lui, et son ultime pose une <b>traînée de flammes</b> qui ralentit. Attention à la <b>chaleur</b> : s'il surchauffe, il ne peut plus lancer de sorts.",
+   "spells": {
+    "P": {
+     "simple": "Tes sorts font monter ta <b>chaleur</b>. Au-dessus de 50, ils sont plus forts. À 100, tu <b>surchauffes</b> : plus de sorts pendant quelques secondes, mais tes attaques brûlent.",
+     "when": "Reste entre 50 et 100 sans dépasser.",
+     "short": "Chaleur : 50 = fort, 100 = bloqué."
+    },
+    "A": {
+     "simple": "Un lance-flammes devant toi pendant quelques secondes.",
+     "when": "Sur l'ennemi et la vague, en le suivant.",
+     "short": "Lance-flammes."
+    },
+    "Z": {
+     "simple": "Un bouclier et tu cours plus vite.",
+     "when": "Pour encaisser un sort ou fuir. Aussi pour monter ta chaleur.",
+     "short": "Bouclier + vitesse."
+    },
+    "E": {
+     "simple": "Un harpon qui blesse et ralentit. 2 charges.",
+     "when": "Sur l'ennemi qui fuit, deux fois.",
+     "short": "Harpon qui ralentit."
+    },
+    "R": {
+     "simple": "Une ligne de roquettes qui laisse une traînée de feu : les ennemis dessus sont blessés et ralentis.",
+     "when": "Clique à un endroit, glisse vers un autre : sur plusieurs ennemis groupés.",
+     "short": "Traînée de feu."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ennemi avec <kbd>A</kbd> en gardant ta chaleur sous 100."
+   },
+   "combo": "<kbd>E</kbd> (ralenti) → <kbd>A</kbd> → <kbd>Z</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6653,
+     3116,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Tourment de Liandry</b>, <b>Sceptre de Rylai</b>."
+   },
+   "runes": "Comète arcanique ou Conquérant : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Rumble est fragile quand il surchauffe.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour courir plus vite.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "<kbd>R</kbd> sur les ennemis groupés."
+   }
+  },
+  "mid": {
+   "intro": "Rumble est un petit yordle dans un robot. Au mid, il brûle l'ennemi avec son lance-flammes.",
+   "spells": {
+    "P": {
+     "simple": "Tes sorts font monter ta <b>chaleur</b>. Au-dessus de 50, ils sont plus forts. À 100, tu <b>surchauffes</b> : plus de sorts pendant quelques secondes, mais tes attaques brûlent.",
+     "when": "Reste entre 50 et 100 sans dépasser.",
+     "short": "Chaleur : 50 = fort, 100 = bloqué."
+    },
+    "A": {
+     "simple": "Un lance-flammes devant toi pendant quelques secondes.",
+     "when": "Sur l'ennemi et la vague, en le suivant.",
+     "short": "Lance-flammes."
+    },
+    "Z": {
+     "simple": "Un bouclier et tu cours plus vite.",
+     "when": "Pour encaisser un sort ou fuir. Aussi pour monter ta chaleur.",
+     "short": "Bouclier + vitesse."
+    },
+    "E": {
+     "simple": "Un harpon qui blesse et ralentit. 2 charges.",
+     "when": "Sur l'ennemi qui fuit, deux fois.",
+     "short": "Harpon qui ralentit."
+    },
+    "R": {
+     "simple": "Une ligne de roquettes qui laisse une traînée de feu : les ennemis dessus sont blessés et ralentis.",
+     "when": "Clique à un endroit, glisse vers un autre : sur plusieurs ennemis groupés.",
+     "short": "Traînée de feu."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ennemi avec <kbd>A</kbd>."
+   },
+   "combo": "<kbd>E</kbd> → <kbd>A</kbd> → <kbd>Z</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6653,
+     3116,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Tourment de Liandry</b>, <b>Sceptre de Rylai</b>."
+   },
+   "runes": "Comète arcanique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Rumble est fragile quand il surchauffe.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Garde ta chaleur sous 100."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour courir.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "<kbd>R</kbd> sur les ennemis groupés."
+   }
+  }
+ }
+}

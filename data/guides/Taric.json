@@ -1,0 +1,149 @@
+{
+ "id": "Taric",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Taric, le bouclier de Valoran",
+ "roles": {
+  "support": {
+   "intro": "Taric est un chevalier des étoiles. Il se <b>lie</b> à un allié : ses sorts partent alors aussi de cet allié. Il soigne, donne de l'armure, <b>étourdit</b> avec un rayon, et son ultime rend son équipe <b>invincible</b> quelques secondes.",
+   "spells": {
+    "P": {
+     "simple": "Après un sort, tes 2 prochaines attaques sont rapides, font plus de dégâts et réduisent le délai de tes sorts.",
+     "when": "Alterne : sort, 2 attaques, sort, 2 attaques.",
+     "short": "Sort, puis 2 attaques."
+    },
+    "A": {
+     "simple": "Tu soignes les alliés autour (plus fort si tu as accumulé des charges en tapant).",
+     "when": "Après un échange, quand ton ADC a perdu de la vie.",
+     "short": "Soin."
+    },
+    "Z": {
+     "simple": "Tu te lies à un allié : il gagne de l'armure et un bouclier, et tes sorts partent aussi de lui.",
+     "when": "Sur ton ADC au début de la partie, et garde le lien.",
+     "short": "Lien avec un allié."
+    },
+    "E": {
+     "simple": "Un rayon de lumière qui <b>étourdit</b> après un court délai. Il part aussi de ton allié lié.",
+     "when": "Sur l'ennemi au contact. Vise en avance : il y a un délai.",
+     "short": "Rayon qui étourdit."
+    },
+    "R": {
+     "simple": "Après 2,5 secondes, toi et tes alliés autour devenez <b>invincibles</b> quelques secondes.",
+     "when": "Au début d'un gros combat. Attention au délai : lance-le en avance.",
+     "short": "Équipe invincible."
+    }
+   },
+   "order": "EZAEEREAEARAAZZRZZ",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Lie-toi à ton ADC avec <kbd>Z</kbd> : ton <kbd>E</kbd> partira aussi de lui.",
+    "6": "Au niveau 6, lance <kbd>R</kbd> au début du combat : ton équipe ne peut plus mourir quelques secondes."
+   },
+   "combo": "<kbd>Z</kbd> sur ton ADC → <kbd>E</kbd> (étourdi) → 2 attaques → <kbd>A</kbd>.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     3190,
+     3109,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3050,
+     4401
+    ],
+    "text": "Ton objet de support, puis des objets de <b>tank</b> : <b>Iron Solari</b>, <b>Vœu du chevalier</b>."
+   },
+   "runes": "Gardien ou Poigne de l'immortel : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Taric est solide et peut rendre son équipe invincible.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste près de ton ADC."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur le poursuivant.",
+     "<kbd>R</kbd> si vous allez mourir (attention au délai)."
+    ],
+    "teamfight": "Lance <kbd>R</kbd> au début, puis <kbd>E</kbd> sur les ennemis qui foncent."
+   }
+  },
+  "mid": {
+   "intro": "Taric est un chevalier des étoiles. Au mid, il est solide et sert surtout à protéger son équipe avec son ultime.",
+   "spells": {
+    "P": {
+     "simple": "Après un sort, tes 2 prochaines attaques sont rapides, font plus de dégâts et réduisent le délai de tes sorts.",
+     "when": "Alterne : sort, 2 attaques, sort, 2 attaques.",
+     "short": "Sort, puis 2 attaques."
+    },
+    "A": {
+     "simple": "Tu soignes les alliés autour (plus fort si tu as accumulé des charges en tapant).",
+     "when": "Après un échange, quand ton ADC a perdu de la vie.",
+     "short": "Soin."
+    },
+    "Z": {
+     "simple": "Tu te lies à un allié : il gagne de l'armure et un bouclier, et tes sorts partent aussi de lui.",
+     "when": "Sur ton ADC au début de la partie, et garde le lien.",
+     "short": "Lien avec un allié."
+    },
+    "E": {
+     "simple": "Un rayon de lumière qui <b>étourdit</b> après un court délai. Il part aussi de ton allié lié.",
+     "when": "Sur l'ennemi au contact. Vise en avance : il y a un délai.",
+     "short": "Rayon qui étourdit."
+    },
+    "R": {
+     "simple": "Après 2,5 secondes, toi et tes alliés autour devenez <b>invincibles</b> quelques secondes.",
+     "when": "Au début d'un gros combat. Attention au délai : lance-le en avance.",
+     "short": "Équipe invincible."
+    }
+   },
+   "order": "EZAEEREAEARAAZZRZZ",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tape l'ennemi quand il vient récolter, avec <kbd>E</kbd> puis 2 attaques."
+   },
+   "combo": "<kbd>E</kbd> (étourdi) → 2 attaques → <kbd>A</kbd>.",
+   "build": {
+    "start": [
+     1054,
+     2003
+    ],
+    "core": [
+     3190,
+     3109,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3050,
+     4401
+    ],
+    "text": "Des objets de <b>tank</b> : <b>Iron Solari</b>, <b>Vœu du chevalier</b>."
+   },
+   "runes": "Gardien : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Taric est solide.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Reste prudent."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur le poursuivant.",
+     "<kbd>R</kbd> si tu vas mourir."
+    ],
+    "teamfight": "<kbd>R</kbd> au début du combat."
+   }
+  }
+ }
+}

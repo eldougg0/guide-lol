@@ -1,0 +1,56 @@
+{
+ "id": "Kaisa",
+ "key": "145",
+ "name": "Kai'Sa",
+ "title": "Fille du Néant",
+ "tags": [
+  "Marksman",
+  "Mage"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Kaisa_0.jpg",
+ "loading": "img/loading/Kaisa_0.jpg",
+ "passive": {
+  "name": "Seconde peau",
+  "desc": "Les attaques de base de Kai'Sa appliquent des effets Plasma, infligeant de plus en plus de dégâts magiques supplémentaires. Les effets immobilisants des alliés appliquent aussi des effets Plasma. De plus, les objets achetés par Kai'Sa améliorent ses sorts de base en leur offrant des propriétés plus puissantes.",
+  "img": "img/passive/Kaisa_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "KaisaQ",
+   "name": "Pluie d'Icathia",
+   "desc": "Kai'Sa tire une volée de projectiles qui traquent les cibles proches. Arme vivante : Pluie d'Icathia est améliorée pour tirer davantage de projectiles.",
+   "cooldown": "10/9/8/7/6",
+   "cost": "55",
+   "img": "img/spell/KaisaQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "KaisaW",
+   "name": "Rayon du Néant",
+   "desc": "Kai'Sa tire un projectile à longue portée, marquant les ennemis avec sa compétence passive. Arme vivante : Rayon du Néant est amélioré pour appliquer davantage de marques passives et pour réduire son délai de récupération contre les champions.",
+   "cooldown": "20/18.5/17/15.5/14",
+   "cost": "55/60/65/70/75",
+   "img": "img/spell/KaisaW.png"
+  },
+  {
+   "key": "E",
+   "id": "KaisaE",
+   "name": "Surpresseur",
+   "desc": "Kai'Sa augmente brièvement sa vitesse de déplacement, puis augmente sa vitesse d'attaque. Arme vivante : Surpresseur est amélioré pour octroyer une brève invisibilité.",
+   "cooldown": "16/14.5/13/11.5/10",
+   "cost": "30",
+   "img": "img/spell/KaisaE.png"
+  },
+  {
+   "key": "R",
+   "id": "KaisaR",
+   "name": "Instinct meurtrier",
+   "desc": "Kai'Sa effectue une ruée jusqu'à un champion ennemi.",
+   "cooldown": "130/100/70",
+   "cost": "100",
+   "img": "img/spell/KaisaR.png"
+  }
+ ]
+}

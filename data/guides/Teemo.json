@@ -1,0 +1,223 @@
+{
+ "id": "Teemo",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Teemo, l'éclaireur rapide",
+ "roles": {
+  "top": {
+   "intro": "Teemo est un petit yordle éclaireur. Ses attaques <b>empoisonnent</b>, sa fléchette <b>aveugle</b> (les attaques de l'ennemi ratent), il devient <b>invisible</b> quand il ne bouge pas, et il pose des <b>champignons</b> explosifs invisibles partout.",
+   "spells": {
+    "P": {
+     "simple": "Si tu ne bouges pas un moment, tu deviens <b>invisible</b>. En sortant, tu tapes plus vite.",
+     "when": "Attends dans un buisson que l'ennemi passe.",
+     "short": "Immobile = invisible."
+    },
+    "A": {
+     "simple": "Une fléchette qui <b>aveugle</b> l'ennemi : ses attaques ratent quelques secondes.",
+     "when": "Contre un combattant ou un tireur qui t'attaque.",
+     "short": "Aveugle."
+    },
+    "Z": {
+     "simple": "Tu cours plus vite (passif, perdu si on te tape). Actif : tu cours encore plus vite.",
+     "when": "Pour fuir ou poursuivre.",
+     "short": "Vitesse."
+    },
+    "E": {
+     "simple": "Tes attaques empoisonnent : dégâts en plus pendant quelques secondes.",
+     "when": "Automatique : tape l'ennemi de loin.",
+     "short": "Attaques empoisonnées."
+    },
+    "R": {
+     "simple": "Tu poses un <b>champignon</b> invisible. L'ennemi qui marche dessus est empoisonné et ralenti.",
+     "when": "Dans les buissons, la rivière et les chemins de la jungle ennemie.",
+     "short": "Champignon piège."
+    }
+   },
+   "order": "EAZEEREAEARAAZZRZZ",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Teemo est simple : tu tapes de loin et tu poses des champignons.",
+   "planNotes": {
+    "1": "Tape l'ennemi de loin quand il vient récolter : il ne peut pas te rattraper.",
+    "6": "Pose des champignons dans la rivière et sur les chemins : ils donnent la vue et blessent."
+   },
+   "combo": "<kbd>A</kbd> (aveuglé) → attaques empoisonnées → recule. Pose des champignons derrière toi.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     3115,
+     6653,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> et de vitesse d'attaque : <b>Dent de Nashor</b>, <b>Tourment de Liandry</b>."
+   },
+   "runes": "Attaque soutenue ou Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Teemo est fragile, mais rapide.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Pose des champignons dans la rivière pour voir le jungler arriver."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour courir plus vite.",
+     "<kbd>A</kbd> sur le poursuivant pour qu'il rate ses attaques."
+    ],
+    "teamfight": "Pose des champignons à l'endroit du combat avant qu'il commence, puis tape de loin."
+   }
+  },
+  "jungle": {
+   "intro": "Teemo est un petit yordle éclaireur. En jungle, il empoisonne les camps et pose des champignons partout pour piéger et surveiller l'ennemi.",
+   "spells": {
+    "P": {
+     "simple": "Si tu ne bouges pas un moment, tu deviens <b>invisible</b>. En sortant, tu tapes plus vite.",
+     "when": "Attends dans un buisson que l'ennemi passe.",
+     "short": "Immobile = invisible."
+    },
+    "A": {
+     "simple": "Une fléchette qui <b>aveugle</b> l'ennemi : ses attaques ratent quelques secondes.",
+     "when": "Contre un combattant ou un tireur qui t'attaque.",
+     "short": "Aveugle."
+    },
+    "Z": {
+     "simple": "Tu cours plus vite (passif, perdu si on te tape). Actif : tu cours encore plus vite.",
+     "when": "Pour fuir ou poursuivre.",
+     "short": "Vitesse."
+    },
+    "E": {
+     "simple": "Tes attaques empoisonnent : dégâts en plus pendant quelques secondes.",
+     "when": "Automatique : tape l'ennemi de loin.",
+     "short": "Attaques empoisonnées."
+    },
+    "R": {
+     "simple": "Tu poses un <b>champignon</b> invisible. L'ennemi qui marche dessus est empoisonné et ralenti.",
+     "when": "Dans les buissons, la rivière et les chemins de la jungle ennemie.",
+     "short": "Champignon piège."
+    }
+   },
+   "order": "EAZEEREAEARAAZZRZZ",
+   "orderText": "<kbd>E</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "mapNotes": {
+    "1": "Attaques empoisonnées.",
+    "3": "Attaques sur le gros oiseau d'abord.",
+    "7": "<kbd>A</kbd> sur le crabe, puis attaques."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : attaques empoisonnées.",
+    "4": "Après le niveau 6, pose des champignons dans la jungle ennemie : tu verras le jungler passer."
+   },
+   "combo": "<kbd>A</kbd> (aveuglé) → attaques.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3115,
+     6653,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> et de vitesse d'attaque : <b>Dent de Nashor</b>."
+   },
+   "runes": "Attaque soutenue : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Teemo est fragile.",
+    "avoid": [
+     "Regarde la mini-carte.",
+     "Reste avec ton équipe en fin de partie."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour courir.",
+     "<kbd>A</kbd> sur le poursuivant."
+    ],
+    "teamfight": "Pose des champignons avant le combat."
+   }
+  },
+  "support": {
+   "intro": "Teemo est un petit yordle éclaireur. En support, il aveugle l'ADC ennemi et pose des champignons dans les buissons de la ligne.",
+   "spells": {
+    "P": {
+     "simple": "Si tu ne bouges pas un moment, tu deviens <b>invisible</b>. En sortant, tu tapes plus vite.",
+     "when": "Attends dans un buisson que l'ennemi passe.",
+     "short": "Immobile = invisible."
+    },
+    "A": {
+     "simple": "Une fléchette qui <b>aveugle</b> l'ennemi : ses attaques ratent quelques secondes.",
+     "when": "Contre un combattant ou un tireur qui t'attaque.",
+     "short": "Aveugle."
+    },
+    "Z": {
+     "simple": "Tu cours plus vite (passif, perdu si on te tape). Actif : tu cours encore plus vite.",
+     "when": "Pour fuir ou poursuivre.",
+     "short": "Vitesse."
+    },
+    "E": {
+     "simple": "Tes attaques empoisonnent : dégâts en plus pendant quelques secondes.",
+     "when": "Automatique : tape l'ennemi de loin.",
+     "short": "Attaques empoisonnées."
+    },
+    "R": {
+     "simple": "Tu poses un <b>champignon</b> invisible. L'ennemi qui marche dessus est empoisonné et ralenti.",
+     "when": "Dans les buissons, la rivière et les chemins de la jungle ennemie.",
+     "short": "Champignon piège."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Aveugle l'ADC ennemi avec <kbd>A</kbd> quand il échange avec ton ADC."
+   },
+   "combo": "<kbd>A</kbd> sur l'ADC ennemi (aveuglé) → ton ADC tape.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     6653,
+     3115,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3165
+    ],
+    "text": "Ton objet de support, puis <b>Tourment de Liandry</b>."
+   },
+   "runes": "Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Teemo est fragile.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste près de ton ADC."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour courir.",
+     "<kbd>A</kbd> sur le poursuivant."
+    ],
+    "teamfight": "Pose des champignons avant le combat."
+   }
+  }
+ }
+}

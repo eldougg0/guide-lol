@@ -1,0 +1,56 @@
+{
+ "id": "Nasus",
+ "key": "75",
+ "name": "Nasus",
+ "title": "Gardien des sables",
+ "tags": [
+  "Fighter",
+  "Tank"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Nasus_0.jpg",
+ "loading": "img/loading/Nasus_0.jpg",
+ "passive": {
+  "name": "Mangeur d'âmes",
+  "desc": "Nasus draine l'énergie spirituelle de son adversaire et profite d'un bonus de Vol de vie.",
+  "img": "img/passive/Nasus_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "NasusQ",
+   "name": "Buveuse d'âmes",
+   "desc": "Nasus frappe son ennemi, infligeant des dégâts et augmentant la puissance des prochaines Buveuses d'âmes s'il tue sa cible.",
+   "cooldown": "7.5/6.5/5.5/4.5/3.5",
+   "cost": "20",
+   "img": "img/spell/NasusQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "NasusW",
+   "name": "Flétrissement",
+   "desc": "Nasus fait vieillir un champion ennemi et réduit ses vitesses d'attaque et de déplacement sur la durée.",
+   "cooldown": "15/14/13/12/11",
+   "cost": "80",
+   "img": "img/spell/NasusW.png"
+  },
+  {
+   "key": "E",
+   "id": "NasusE",
+   "name": "Esprit enflammé",
+   "desc": "Nasus libère un esprit enflammé sur une zone, infligeant des dégâts aux ennemis qui s'y trouvent et réduisant leur armure.",
+   "cooldown": "12",
+   "cost": "60/70/80/90/100",
+   "img": "img/spell/NasusE.png"
+  },
+  {
+   "key": "R",
+   "id": "NasusR",
+   "name": "Fureur des sables",
+   "desc": "Nasus libère une puissante tempête de sable. Tant que la tempête fait rage, il a plus de PV, sa portée d'attaque est augmentée, il blesse les ennemis proches, il augmente son armure et sa résistance magique et le délai de récupération de Buveuse d'âmes est réduit.",
+   "cooldown": "120/100/80",
+   "cost": "100",
+   "img": "img/spell/NasusR.png"
+  }
+ ]
+}

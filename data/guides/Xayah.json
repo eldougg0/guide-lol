@@ -1,0 +1,77 @@
+{
+ "id": "Xayah",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Xayah, la rebelle",
+ "roles": {
+  "adc": {
+   "intro": "Xayah est une tireuse qui lance des <b>plumes-lames</b>. Elles restent au sol, et quand elle les <b>rappelle</b>, elles reviennent vers elle : les ennemis traversés par assez de plumes sont <b>immobilisés</b>.",
+   "spells": {
+    "P": {
+     "simple": "Après un sort, tes prochaines attaques traversent les ennemis et laissent des plumes au sol.",
+     "when": "Sort, puis attaques pour poser des plumes.",
+     "short": "Sort = plumes au sol."
+    },
+    "A": {
+     "simple": "Tu lances deux dagues qui laissent des plumes.",
+     "when": "Sur l'ennemi, derrière lui de préférence.",
+     "short": "2 dagues."
+    },
+    "Z": {
+     "simple": "Tu tapes plus vite (et ton support aussi s'il est proche).",
+     "when": "Au début d'un combat.",
+     "short": "Vitesse."
+    },
+    "E": {
+     "simple": "Tu <b>rappelles</b> toutes tes plumes. Les ennemis traversés par 3 plumes sont <b>immobilisés</b>.",
+     "when": "Quand l'ennemi est entre toi et tes plumes.",
+     "short": "Rappelle : immobilise."
+    },
+    "R": {
+     "simple": "Tu sautes en l'air (<b>intouchable</b>) et lances des plumes devant toi.",
+     "when": "Pour esquiver un gros sort, puis <kbd>E</kbd>.",
+     "short": "Intouchable + plumes."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Pose tes plumes derrière l'ADC ennemi, puis rappelle-les."
+   },
+   "combo": "<kbd>A</kbd> → <kbd>Z</kbd> → attaques (plumes derrière l'ennemi) → <kbd>E</kbd> (immobilisé).",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3032,
+     3031,
+     6675
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3036,
+     3026
+    ],
+    "text": "Des objets de <b>coups critiques</b> : <b>Flèches des Yun Tal</b>, <b>Lame d'infini</b>, <b>Tremblelame navori</b>."
+   },
+   "runes": "Attaque soutenue ou Tempo mortel : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Xayah peut devenir intouchable avec son <kbd>R</kbd>.",
+    "avoid": [
+     "Reste derrière ton support.",
+     "Garde <kbd>R</kbd> pour un sort dangereux."
+    ],
+    "late": [
+     "<kbd>R</kbd> pour esquiver, puis <kbd>E</kbd> pour immobiliser.",
+     "Flash et Soins si besoin."
+    ],
+    "teamfight": "Pose des plumes sous les ennemis, puis <kbd>E</kbd> pour en immobiliser plusieurs."
+   }
+  }
+ }
+}

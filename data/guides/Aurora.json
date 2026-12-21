@@ -1,0 +1,147 @@
+{
+ "id": "Aurora",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Aurora, la sorcière d'entre les mondes",
+ "roles": {
+  "mid": {
+   "intro": "Aurora est une sorcière qui passe dans le monde des esprits. Elle bondit beaucoup, devient invisible un instant, et piège les ennemis dans une zone qui les ramène vers le centre.",
+   "spells": {
+    "P": {
+     "simple": "Tes sorts et attaques arrachent des esprits aux ennemis. Ils te suivent et te soignent.",
+     "when": "Automatique : en touchant souvent l'ennemi, tu récupères de la vie dans ta ligne.",
+     "short": "Auto : esprits qui te soignent."
+    },
+    "A": {
+     "simple": "Tu lances un maléfice en ligne droite. Rappuie ensuite pour ramener les maléfices vers toi : ils font des dégâts au retour.",
+     "when": "Pour taper l'ennemi et les sbires. Rappuie quand l'ennemi est entre toi et le maléfice.",
+     "short": "Maléfice, puis rappelle-le."
+    },
+    "Z": {
+     "simple": "Tu bondis dans une direction et deviens <b>invisible</b> un court instant en courant plus vite.",
+     "when": "Pour esquiver un sort ou fuir. Aussi pour te replacer pendant un combat.",
+     "short": "Bond + invisible : esquive."
+    },
+    "E": {
+     "simple": "Tu envoies une boule de magie qui fait des dégâts et ralentit, et tu fais un bond en arrière.",
+     "when": "Quand un ennemi s'approche : dégâts, ralentissement, et tu t'éloignes.",
+     "short": "Ralentit et te fait reculer."
+    },
+    "R": {
+     "simple": "Tu bondis et libères une onde qui fait des dégâts et ralentit. Elle crée une zone : quand un ennemi essaie d'en sortir par le bord, il est renvoyé de l'autre côté.",
+     "when": "Sur un ennemi (ou plusieurs) pour l'enfermer avec toi et tes alliés. Ou pour fuir en bondissant.",
+     "short": "Zone qui empêche de sortir."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Touche l'ennemi avec ton <kbd>A</kbd> et rappelle-le : tes esprits te soignent.",
+    "6": "Ton <kbd>R</kbd> enferme les ennemis : parfait au Dragon pour garder les ennemis avec ton équipe."
+   },
+   "combo": "<kbd>A</kbd> (maléfice) → <kbd>E</kbd> → rappelle <kbd>A</kbd>. Au niveau 6 : <kbd>R</kbd> sur l'ennemi, <kbd>A</kbd>, <kbd>E</kbd>, rappel de <kbd>A</kbd>, et <kbd>Z</kbd> pour esquiver.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     3118,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> (AP) : <b>Malfaisance</b>, <b>Flamme-ombre</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Électrocution ou Comète arcanique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Aurora est fragile, mais elle a plusieurs bonds pour s'échapper.",
+    "avoid": [
+     "Garde ton <kbd>Z</kbd> pour esquiver le sort le plus dangereux de l'ennemi.",
+     "Balise dans la rivière vers 2:45."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour ralentir et reculer, puis <kbd>Z</kbd> pour disparaître.",
+     "<kbd>R</kbd> en bondissant loin, Flash si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe. <kbd>R</kbd> sur plusieurs ennemis pour les enfermer avec tes alliés."
+   }
+  },
+  "top": {
+   "intro": "Aurora est une sorcière qui passe dans le monde des esprits. Au top, elle tape de loin les combattants au corps à corps et s'échappe avec ses bonds.",
+   "spells": {
+    "P": {
+     "simple": "Tes sorts et attaques arrachent des esprits aux ennemis. Ils te suivent et te soignent.",
+     "when": "Automatique : en touchant souvent l'ennemi, tu récupères de la vie dans ta ligne.",
+     "short": "Auto : esprits qui te soignent."
+    },
+    "A": {
+     "simple": "Tu lances un maléfice en ligne droite. Rappuie ensuite pour ramener les maléfices vers toi : ils font des dégâts au retour.",
+     "when": "Pour taper l'ennemi et les sbires. Rappuie quand l'ennemi est entre toi et le maléfice.",
+     "short": "Maléfice, puis rappelle-le."
+    },
+    "Z": {
+     "simple": "Tu bondis dans une direction et deviens <b>invisible</b> un court instant en courant plus vite.",
+     "when": "Pour esquiver un sort ou fuir. Aussi pour te replacer pendant un combat.",
+     "short": "Bond + invisible : esquive."
+    },
+    "E": {
+     "simple": "Tu envoies une boule de magie qui fait des dégâts et ralentit, et tu fais un bond en arrière.",
+     "when": "Quand un ennemi s'approche : dégâts, ralentissement, et tu t'éloignes.",
+     "short": "Ralentit et te fait reculer."
+    },
+    "R": {
+     "simple": "Tu bondis et libères une onde qui fait des dégâts et ralentit. Elle crée une zone : quand un ennemi essaie d'en sortir par le bord, il est renvoyé de l'autre côté.",
+     "when": "Sur un ennemi (ou plusieurs) pour l'enfermer avec toi et tes alliés. Ou pour fuir en bondissant.",
+     "short": "Zone qui empêche de sortir."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Contre un combattant au corps à corps, garde tes distances et tape-le avec <kbd>A</kbd> quand il vient récolter."
+   },
+   "combo": "<kbd>A</kbd> → <kbd>E</kbd> (tu recules) → rappelle <kbd>A</kbd>. Au niveau 6 : <kbd>R</kbd>, <kbd>A</kbd>, <kbd>E</kbd>, rappel, <kbd>Z</kbd> pour esquiver.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     3118,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> (AP) : <b>Malfaisance</b>, <b>Flamme-ombre</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Conquérant ou Électrocution : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Au top, le danger, c'est le jungler ennemi. Aurora a plusieurs bonds : garde-les pour fuir.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas jusqu'à la tour ennemie sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>E</kbd> puis <kbd>Z</kbd> vers ta tour.",
+     "<kbd>R</kbd> pour bondir loin, Flash si besoin."
+    ],
+    "teamfight": "Reste derrière ton équipe. <kbd>R</kbd> sur plusieurs ennemis pour les enfermer."
+   }
+  }
+ }
+}

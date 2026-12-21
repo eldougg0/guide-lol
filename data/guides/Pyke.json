@@ -1,0 +1,153 @@
+{
+ "id": "Pyke",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Pyke, l'éventreur des abysses",
+ "roles": {
+  "support": {
+   "intro": "Pyke est un pirate noyé revenu pour se venger. Il <b>harponne</b> les ennemis pour les tirer vers lui, devient invisible, et son ultime <b>achève</b> les ennemis presque morts. Il donne l'or de ses kills à son allié.",
+   "spells": {
+    "P": {
+     "simple": "Tu récupères une partie de la vie perdue quand tu n'es pas vu. Tu ne gagnes pas de vie avec les objets.",
+     "when": "Quand tu es blessé, cache-toi un instant.",
+     "short": "Auto : récupère hors vue."
+    },
+    "A": {
+     "simple": "Maintiens pour harponner loin : tu <b>tires</b> l'ennemi vers toi. Appuie vite pour un coup court qui ralentit.",
+     "when": "Sur l'ADC ennemi.",
+     "short": "Harpon qui tire."
+    },
+    "Z": {
+     "simple": "Tu deviens <b>invisible</b> et cours plus vite.",
+     "when": "Pour arriver sans être vu.",
+     "short": "Invisible."
+    },
+    "E": {
+     "simple": "Tu fonces et laisses un fantôme qui revient vers toi : les ennemis traversés sont <b>étourdis</b>.",
+     "when": "Pour étourdir l'ennemi en passant à travers lui.",
+     "short": "Fonce : le fantôme étourdit."
+    },
+    "R": {
+     "simple": "Une croix qui <b>achève</b> les ennemis presque morts, et tu peux la relancer après un kill.",
+     "when": "Sur un ennemi qui a peu de vie (un signe X apparaît sur lui).",
+     "short": "Achève les presque morts."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Pyke est un support difficile, très orienté sur l'attaque.",
+   "planNotes": {
+    "1": "Harponne l'ADC ennemi depuis un buisson quand ton ADC peut taper."
+   },
+   "combo": "<kbd>Z</kbd> (invisible) → <kbd>A</kbd> (harpon) → <kbd>E</kbd> (étourdi) → <kbd>R</kbd> s'il est presque mort.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     3142,
+     3179,
+     6694
+    ],
+    "boots": [
+     3047
+    ],
+    "extra": [
+     3814,
+     3071
+    ],
+    "text": "Ton objet de support, puis des objets de <b>dégâts</b> : <b>Lame spectrale de Youmuu</b>, <b>Glaive de l'ombre</b>."
+   },
+   "runes": "Électrocution (arbre Domination).",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Pyke est fragile mais peut fuir invisible.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Reste près de ton ADC."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour devenir invisible.",
+     "<kbd>E</kbd> pour étourdir le poursuivant."
+    ],
+    "teamfight": "Attends que les ennemis soient blessés, puis <kbd>R</kbd> pour les achever en chaîne."
+   }
+  },
+  "mid": {
+   "intro": "Pyke est un pirate noyé. Au mid, il harponne l'ennemi, l'étourdit, et achève les ennemis presque morts avec son ultime.",
+   "spells": {
+    "P": {
+     "simple": "Tu récupères une partie de la vie perdue quand tu n'es pas vu. Tu ne gagnes pas de vie avec les objets.",
+     "when": "Quand tu es blessé, cache-toi un instant.",
+     "short": "Auto : récupère hors vue."
+    },
+    "A": {
+     "simple": "Maintiens pour harponner loin : tu <b>tires</b> l'ennemi vers toi. Appuie vite pour un coup court qui ralentit.",
+     "when": "Sur l'ADC ennemi.",
+     "short": "Harpon qui tire."
+    },
+    "Z": {
+     "simple": "Tu deviens <b>invisible</b> et cours plus vite.",
+     "when": "Pour arriver sans être vu.",
+     "short": "Invisible."
+    },
+    "E": {
+     "simple": "Tu fonces et laisses un fantôme qui revient vers toi : les ennemis traversés sont <b>étourdis</b>.",
+     "when": "Pour étourdir l'ennemi en passant à travers lui.",
+     "short": "Fonce : le fantôme étourdit."
+    },
+    "R": {
+     "simple": "Une croix qui <b>achève</b> les ennemis presque morts, et tu peux la relancer après un kill.",
+     "when": "Sur un ennemi qui a peu de vie (un signe X apparaît sur lui).",
+     "short": "Achève les presque morts."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Pyke est un champion difficile.",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerDot"
+   ],
+   "planNotes": {
+    "6": "Au niveau 6, va aider les lignes : Pyke achève les ennemis blessés."
+   },
+   "combo": "<kbd>A</kbd> (harpon) → <kbd>E</kbd> (étourdi) → <kbd>R</kbd> s'il est presque mort.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3142,
+     3179,
+     6694
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3814,
+     3071
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Lame spectrale de Youmuu</b>, <b>Glaive de l'ombre</b>, <b>Rancune de Serylda</b>."
+   },
+   "runes": "Électrocution (arbre Domination).",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Pyke est fragile, mais il peut fuir invisible.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Garde <kbd>Z</kbd> pour fuir."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour devenir invisible.",
+     "<kbd>E</kbd> pour étourdir le poursuivant."
+    ],
+    "teamfight": "Attends que les ennemis soient blessés, puis <kbd>R</kbd> en chaîne."
+   }
+  }
+ }
+}

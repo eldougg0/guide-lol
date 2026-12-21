@@ -1,0 +1,85 @@
+{
+ "id": "Sejuani",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Sejuani, la furie hivernale",
+ "roles": {
+  "jungle": {
+   "intro": "Sejuani est une guerrière sur un sanglier. Elle fonce pour <b>projeter</b> les ennemis, les <b>gèle</b> en tapant, et lance un énorme <b>bloc de glace</b> qui étourdit.",
+   "spells": {
+    "P": {
+     "simple": "Hors combat, tu as plus d'armure et de résistance. Quand tu tapes un ennemi gelé (passif), ta prochaine attaque l'étourdit un court instant.",
+     "when": "Automatique.",
+     "short": "Auto : résistance + gel."
+    },
+    "A": {
+     "simple": "Tu fonces : les ennemis touchés sont <b>projetés en l'air</b>.",
+     "when": "Pour commencer un gank.",
+     "short": "Fonce et projette."
+    },
+    "Z": {
+     "simple": "Deux coups de fléau en zone qui ralentissent.",
+     "when": "Sur les camps et en combat.",
+     "short": "Coups en zone."
+    },
+    "E": {
+     "simple": "Sur un ennemi bien gelé (4 marques) : tu l'<b>étourdis</b>.",
+     "when": "Quand l'icône de gel est pleine sur l'ennemi.",
+     "short": "Étourdit un gelé."
+    },
+    "R": {
+     "simple": "Un bloc de glace qui <b>étourdit</b> le premier champion touché (plus longtemps de loin), puis crée une tempête.",
+     "when": "Sur l'ennemi le plus dangereux.",
+     "short": "Bloc qui étourdit."
+    }
+   },
+   "order": "ZAEZZRZAZARAAEEREE",
+   "orderText": "<kbd>Z</kbd> en priorité, puis <kbd>A</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Sejuani est une tank simple et solide.",
+   "mapNotes": {
+    "1": "<kbd>Z</kbd>, attaques.",
+    "3": "<kbd>Z</kbd> sur le groupe.",
+    "7": "<kbd>A</kbd> pour projeter."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>Z</kbd>, attaques.",
+    "4": "En gank : <kbd>A</kbd>, puis <kbd>Z</kbd>, puis <kbd>E</kbd>."
+   },
+   "combo": "<kbd>A</kbd> (projeté) → <kbd>Z</kbd> → <kbd>E</kbd> (étourdi). Au niveau 6 : <kbd>R</kbd> d'abord.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3084,
+     6665,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3065,
+     4401
+    ],
+    "text": "Des objets de <b>tank</b> : <b>Cœuracier</b>, <b>Jak'Sho</b>, <b>Cotte épineuse</b>."
+   },
+   "runes": "Poigne de l'immortel ou Répercussion : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Sejuani est solide.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "En fin de partie, reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>A</kbd> pour foncer loin.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "<kbd>R</kbd> sur l'ennemi le plus dangereux, puis <kbd>A</kbd> au milieu."
+   }
+  }
+ }
+}

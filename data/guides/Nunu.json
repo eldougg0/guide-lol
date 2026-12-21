@@ -1,0 +1,84 @@
+{
+ "id": "Nunu",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Nunu et Willump, le garçon et son yéti",
+ "roles": {
+  "jungle": {
+   "intro": "Nunu est un petit garçon sur un yéti, Willump. Ils font rouler une <b>énorme boule de neige</b> qui grandit et projette les ennemis en l'air. Ils mordent les monstres pour se soigner, et peuvent <b>prendre le Dragon</b> très vite.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu tapes un monstre ou un champion, toi et un allié proche tapez et courez plus vite.",
+     "when": "Automatique.",
+     "short": "Auto : vitesse en tapant."
+    },
+    "A": {
+     "simple": "Willump mord une cible : énormes dégâts sur un monstre ou un sbire, et tu te soignes.",
+     "when": "Sur les monstres, et pour voler le Dragon ou le Baron (avec Châtiment).",
+     "short": "Morsure : soin + gros dégâts sur monstres."
+    },
+    "Z": {
+     "simple": "Tu fais rouler une boule de neige qui <b>grandit</b>. Si elle touche un ennemi, il est <b>projeté en l'air</b> (plus longtemps si elle est grosse).",
+     "when": "Pour arriver en gank : roule longtemps, puis touche l'ennemi.",
+     "short": "Boule qui grandit et projette."
+    },
+    "E": {
+     "simple": "Tu lances des boules de neige. Si tu en touches assez, les ennemis touchés sont <b>immobilisés</b>.",
+     "when": "Après ta boule de neige.",
+     "short": "Boules qui immobilisent."
+    },
+    "R": {
+     "simple": "Tu crées un blizzard autour de toi qui ralentit, puis explose avec beaucoup de dégâts.",
+     "when": "Quand plusieurs ennemis ne peuvent pas sortir (après ta boule ou dans un couloir).",
+     "short": "Blizzard qui explose."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Nunu est simple et très bon pour prendre les objectifs.",
+   "mapNotes": {
+    "1": "<kbd>A</kbd> pour mordre, puis <kbd>E</kbd>.",
+    "3": "<kbd>E</kbd> sur le groupe.",
+    "7": "<kbd>Z</kbd> pour aller vite au crabe."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>A</kbd>, <kbd>E</kbd>, attaques.",
+    "5": "Avec <kbd>A</kbd> + Châtiment, tu prends le Dragon très vite : regarde-le souvent."
+   },
+   "combo": "<kbd>Z</kbd> (boule qui grandit) → l'ennemi est projeté → <kbd>E</kbd> (immobilisé) → <kbd>R</kbd> si plusieurs ennemis.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     6653,
+     3116,
+     3068
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     4401
+    ],
+    "text": "<b>Tourment de Liandry</b> et <b>Sceptre de Rylai</b>, ou des objets de <b>tank</b> si l'ennemi est fort."
+   },
+   "runes": "Premier coup ou Rush phasique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Nunu peut fuir avec sa boule de neige.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "En fin de partie, reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour rouler loin.",
+     "<kbd>A</kbd> pour te soigner sur un monstre."
+    ],
+    "teamfight": "Roule (<kbd>Z</kbd>) sur un ennemi, <kbd>E</kbd>, puis <kbd>R</kbd> s'ils sont groupés."
+   }
+  }
+ }
+}

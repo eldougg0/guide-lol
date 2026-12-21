@@ -1,0 +1,80 @@
+{
+ "id": "Aatrox",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Aatrox, l'épée des Darkin",
+ "roles": {
+  "top": {
+   "intro": "Aatrox est un démon géant armé d'une épée. Il tape en trois coups larges, et il se soigne énormément pendant les combats. Le secret : toucher avec le <b>bout</b> de l'épée.",
+   "spells": {
+    "P": {
+     "simple": "De temps en temps, ta prochaine attaque devient plus forte (l'épée brille) : elle fait plus de dégâts et te soigne.",
+     "when": "Quand ton épée brille, tape l'ennemi avec une attaque normale : c'est du soin gratuit pendant un échange.",
+     "short": "Épée qui brille = attaque qui soigne."
+    },
+    "A": {
+     "simple": "Ton sort principal, en 3 coups qui s'enchaînent (appuie 3 fois sur <kbd>A</kbd>). Chaque coup frappe une zone devant toi. Les ennemis touchés par le <b>bout</b> de la zone prennent plus de dégâts et sont projetés en l'air.",
+     "when": "Pour les échanges : vise pour que l'ennemi soit au <b>bout</b> de la zone, pas collé à toi. Utilise <kbd>E</kbd> pendant un coup pour mieux viser.",
+     "short": "3 coups, vise avec le bout de l'épée."
+    },
+    "Z": {
+     "simple": "Tu lances une chaîne. L'ennemi touché est ralenti, et s'il ne sort pas de la zone, il est ramené au centre au bout d'un moment.",
+     "when": "Avant ton <kbd>A</kbd> : la chaîne le ralentit, puis il est ramené pile au bout de ton épée.",
+     "short": "Chaîne qui ralentit et ramène."
+    },
+    "E": {
+     "simple": "Un petit saut rapide dans une direction. Il te soigne aussi passivement quand tu fais des dégâts.",
+     "when": "<b>Pendant</b> un coup de <kbd>A</kbd>, pour corriger ta visée et toucher avec le bout. Ou pour esquiver un sort.",
+     "short": "Petit saut pour viser ton A."
+    },
+    "R": {
+     "simple": "Tu deviens énorme pendant quelques secondes : plus de dégâts, plus de soins, et tu cours plus vite. Les sbires ennemis proches ont peur.",
+     "when": "Au début d'un vrai combat, ou pour poursuivre un ennemi qui fuit. Pendant ton <kbd>R</kbd>, tu te soignes beaucoup : reste dans le combat.",
+     "short": "Début du gros combat : tu te soignes énormément."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Entraîne-toi à toucher les sbires avec le <b>bout</b> de ton <kbd>A</kbd> : c'est la compétence la plus importante d'Aatrox.",
+    "5": "Ton <kbd>R</kbd> te soigne énormément : avec lui, tu peux gagner des combats que tu perdrais sans."
+   },
+   "combo": "<kbd>Z</kbd> pour ralentir → <kbd>A</kbd> (coup 1) → <kbd>A</kbd> (coup 2) avec <kbd>E</kbd> pour viser → <kbd>A</kbd> (coup 3). Au niveau 6, commence par <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     6610,
+     3071,
+     3053
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3065,
+     3026
+    ],
+    "text": "Des objets de <b>dégâts d'attaque</b> qui te gardent en vie : le <b>Ciel éventré</b> d'abord, puis le <b>Couperet noir</b> et le <b>Gage de Sterak</b>. Le <b>Visage spirituel</b> augmente encore tes soins."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Aatrox tient longtemps grâce à ses soins, mais il n'a qu'un petit saut pour fuir. Contre 2 ennemis, ne compte pas sur la fuite : <b>évite le piège</b>.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45, et regarde la mini-carte.",
+     "Ne pousse pas jusqu'à la tour ennemie si le jungler ennemi n'est pas visible.",
+     "Les soins des ennemis réduisent les tiens (anti-soin) : méfie-toi s'ils en ont."
+    ],
+    "late": [
+     "<kbd>E</kbd> vers ta tour, puis Flash (<kbd>D</kbd>/<kbd>F</kbd>) si besoin.",
+     "Si tu dois te battre : <kbd>R</kbd>, puis tes 3 <kbd>A</kbd> sur les deux à la fois. Tes soins peuvent te sauver."
+    ],
+    "teamfight": "Entre dans le combat après ton équipe solide. <kbd>R</kbd>, puis vise plusieurs ennemis avec tes <kbd>A</kbd> : plus tu en touches, plus tu te soignes."
+   }
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "Jhin",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Jhin, le virtuose",
+ "roles": {
+  "adc": {
+   "intro": "Jhin est un tireur artiste. Son pistolet n'a que <b>4 balles</b> : la 4e fait un coup critique énorme, puis il doit recharger. Il pose des pièges, et son ultime tire 4 balles de très loin.",
+   "spells": {
+    "P": {
+     "simple": "Tu as 4 balles. La <b>4e</b> fait toujours un coup critique énorme et fait plus mal aux ennemis blessés. Puis tu recharges.",
+     "when": "Garde ta 4e balle pour l'ennemi, pas pour un sbire.",
+     "short": "4e balle = énorme."
+    },
+    "A": {
+     "simple": "Une grenade qui rebondit jusqu'à 4 cibles. Elle fait plus de dégâts après chaque cible qui meurt.",
+     "when": "Sur un sbire presque mort à côté de l'ennemi : elle rebondit sur lui en plus fort.",
+     "short": "Grenade qui rebondit."
+    },
+    "Z": {
+     "simple": "Un tir très long en ligne. S'il touche un ennemi que toi ou tes alliés avez frappé juste avant, il est <b>immobilisé</b>.",
+     "when": "Après une attaque, un piège, ou un contrôle de ton support.",
+     "short": "Tir long : immobilise si marqué."
+    },
+    "E": {
+     "simple": "Tu poses un piège invisible. Quand un ennemi marche dessus, il est ralenti et prend des dégâts.",
+     "when": "Dans les buissons, et sous un ennemi immobilisé.",
+     "short": "Piège invisible."
+    },
+    "R": {
+     "simple": "Tu te poses et tires 4 grandes balles très loin dans un éventail. La 4e fait un coup critique.",
+     "when": "Quand un ennemi blessé fuit loin, ou derrière ton équipe en combat.",
+     "short": "4 grosses balles de loin."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Garde ta 4e balle pour taper l'ADC ennemi.",
+    "5": "Avant le Dragon, pose tes pièges autour de la fosse."
+   },
+   "combo": "Attaque → <kbd>Z</kbd> (immobilisé) → <kbd>E</kbd> sous lui → 4e balle. Au niveau 6 : <kbd>R</kbd> sur un fuyard.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     6676,
+     3094,
+     3031
+    ],
+    "boots": [
+     3009
+    ],
+    "extra": [
+     3036,
+     3026
+    ],
+    "text": "Des objets de <b>dégâts</b> et de <b>coups critiques</b> : <b>Percepteur</b>, <b>Canon ultrarapide</b> (plus de portée), <b>Lame d'infini</b>."
+   },
+   "runes": "Premier coup ou Moisson noire : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Jhin est fragile et n'a aucun saut.",
+    "avoid": [
+     "Reste derrière ton support.",
+     "Pose des pièges devant toi quand tu sens le danger."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour immobiliser le poursuivant que tu as frappé.",
+     "Flash et Soins si tu vas mourir."
+    ],
+    "teamfight": "Reste loin derrière ton équipe. <kbd>Z</kbd> sur les ennemis bloqués, et <kbd>R</kbd> depuis l'arrière."
+   }
+  }
+ }
+}

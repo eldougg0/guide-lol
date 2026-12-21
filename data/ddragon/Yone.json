@@ -1,0 +1,56 @@
+{
+ "id": "Yone",
+ "key": "777",
+ "name": "Yone",
+ "title": "Inoublié",
+ "tags": [
+  "Fighter",
+  "Assassin"
+ ],
+ "partype": "Impulsion",
+ "splash": "img/splash/Yone_0.jpg",
+ "loading": "img/loading/Yone_0.jpg",
+ "passive": {
+  "name": "Voie du chasseur",
+  "desc": "Une attaque de Yone sur deux inflige des dégâts magiques. De plus, ses chances de coup critique sont augmentées.",
+  "img": "img/passive/YonePassive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "YoneQ",
+   "name": "Acier mortel",
+   "desc": "Yone donne un coup d'estoc devant lui, blessant tous les ennemis sur une ligne. À l'impact, cela lui octroie un effet Tempête menaçante pendant quelques secondes. À 2 effets cumulés, Acier mortel permet à Yone de se ruer vers l'avant dans une rafale de vent qui projette les ennemis dans les airs.",
+   "cooldown": "4",
+   "cost": "0",
+   "img": "img/spell/YoneQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "YoneW",
+   "name": "Fendoir spirituel",
+   "desc": "Yone frappe devant lui en blessant tous les ennemis dans une zone conique. Yone obtient un bouclier dont les PV augmentent avec le nombre de champions touchés. Les délais de récupération et d'incantation de Fendoir spirituel sont réduits par la vitesse d'attaque.",
+   "cooldown": "14",
+   "cost": "0",
+   "img": "img/spell/YoneW.png"
+  },
+  {
+   "key": "E",
+   "id": "YoneE",
+   "name": "Libération spirituelle",
+   "desc": "L'esprit de Yone quitte son corps et gagne en vitesse de déplacement. Quand cette compétence prend fin, Yone est renvoyé de force dans son corps et une partie des dégâts qu'il a infligés sous forme d'esprit est répétée.",
+   "cooldown": "22/19/16/13/10",
+   "cost": "0",
+   "img": "img/spell/YoneE.png"
+  },
+  {
+   "key": "R",
+   "id": "YoneR",
+   "name": "Destin scellé",
+   "desc": "Yone se téléporte derrière le dernier champion sur une ligne en donnant un coup si puissant qu'il attire vers lui tous les ennemis touchés.",
+   "cooldown": "120/100/80",
+   "cost": "0",
+   "img": "img/spell/YoneR.png"
+  }
+ ]
+}

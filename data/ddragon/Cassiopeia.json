@@ -1,0 +1,55 @@
+{
+ "id": "Cassiopeia",
+ "key": "69",
+ "name": "Cassiopeia",
+ "title": "Étreinte du serpent",
+ "tags": [
+  "Mage"
+ ],
+ "partype": "Mana",
+ "splash": "img/splash/Cassiopeia_0.jpg",
+ "loading": "img/loading/Cassiopeia_0.jpg",
+ "passive": {
+  "name": "Grâce serpentine",
+  "desc": "Tous les bonus en vitesse de déplacement sont plus efficaces sur Cassiopeia.",
+  "img": "img/passive/Cassiopeia_Passive.png"
+ },
+ "spells": [
+  {
+   "key": "A",
+   "id": "CassiopeiaQ",
+   "name": "Bombe nocive",
+   "desc": "Cassiopeia projette du poison dans une zone après un court délai, augmentant sa vitesse de déplacement si elle touche un champion ennemi.",
+   "cooldown": "3.5",
+   "cost": "50/55/60/65/70",
+   "img": "img/spell/CassiopeiaQ.png"
+  },
+  {
+   "key": "Z",
+   "id": "CassiopeiaW",
+   "name": "Miasmes",
+   "desc": "Cassiopeia génère plusieurs nuages de poison, ralentissant, rendant inertes et blessant légèrement les ennemis qui les traversent. Les ennemis inertes ne peuvent pas utiliser de compétence de déplacement.",
+   "cooldown": "24/22/20/18/16",
+   "cost": "70/75/80/85/90",
+   "img": "img/spell/CassiopeiaW.png"
+  },
+  {
+   "key": "E",
+   "id": "CassiopeiaE",
+   "name": "Morsure fatale",
+   "desc": "Cassiopeia lance une attaque qui inflige plus de dégâts aux cibles empoisonnées et qui lui rend des PV équivalents à un pourcentage des dégâts infligés. Si cette attaque tue sa cible, Cassiopeia regagne du mana.",
+   "cooldown": "0.75",
+   "cost": "45",
+   "img": "img/spell/CassiopeiaE.png"
+  },
+  {
+   "key": "R",
+   "id": "CassiopeiaR",
+   "name": "Regard de la Méduse",
+   "desc": "Les yeux de Cassiopeia déchaînent un tourbillon d'énergie magique qui étourdit les ennemis qui lui font face et ralentit ceux qui lui tournent le dos.",
+   "cooldown": "120/100/80",
+   "cost": "100",
+   "img": "img/spell/CassiopeiaR.png"
+  }
+ ]
+}

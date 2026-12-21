@@ -1,0 +1,151 @@
+{
+ "id": "Ziggs",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Ziggs, l'expert en hexplosifs",
+ "roles": {
+  "mid": {
+   "intro": "Ziggs est un yordle qui adore les <b>bombes</b>. Il lance des bombes qui rebondissent, pose un champ de mines, se repousse avec une charge, et son ultime envoie une <b>méga bombe</b> très loin. Il détruit les tours très vite.",
+   "spells": {
+    "P": {
+     "simple": "Régulièrement, ta prochaine attaque fait des dégâts en plus, encore plus contre les tours.",
+     "when": "Tape les tours avec quand elle est prête.",
+     "short": "Attaque forte."
+    },
+    "A": {
+     "simple": "Une bombe qui rebondit jusqu'à 3 fois.",
+     "when": "Sur l'ennemi et la vague.",
+     "short": "Bombe qui rebondit."
+    },
+    "Z": {
+     "simple": "Une charge qui explose : elle repousse les ennemis (et toi si tu es dedans). Elle détruit les tours très affaiblies.",
+     "when": "Pour fuir en te repoussant, ou finir une tour.",
+     "short": "Repousse."
+    },
+    "E": {
+     "simple": "Des mines qui ralentissent.",
+     "when": "Devant l'ennemi qui fonce, ou sur la vague.",
+     "short": "Mines."
+    },
+    "R": {
+     "simple": "Une méga bombe lancée très loin.",
+     "when": "Sur les ennemis groupés, ou pour achever loin.",
+     "short": "Méga bombe."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Tue les vagues avec <kbd>A</kbd> et <kbd>E</kbd>.",
+    "6": "Pousse les tours : Ziggs les détruit très vite."
+   },
+   "combo": "<kbd>E</kbd> (mines) → <kbd>A</kbd> → <kbd>R</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Écho de Luden</b>, <b>Flamme-ombre</b>."
+   },
+   "runes": "Premier coup ou Comète arcanique : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Ziggs est fragile, mais son <kbd>Z</kbd> le repousse.",
+    "avoid": [
+     "Reste loin.",
+     "Balise dans la rivière vers 2:45."
+    ],
+    "late": [
+     "<kbd>Z</kbd> à tes pieds pour te repousser.",
+     "Flash si besoin."
+    ],
+    "teamfight": "Reste loin et lance tes bombes."
+   }
+  },
+  "adc": {
+   "intro": "Ziggs est un yordle qui adore les bombes. En bas, il tue les vagues et détruit les tours très vite avec son support.",
+   "spells": {
+    "P": {
+     "simple": "Régulièrement, ta prochaine attaque fait des dégâts en plus, encore plus contre les tours.",
+     "when": "Tape les tours avec quand elle est prête.",
+     "short": "Attaque forte."
+    },
+    "A": {
+     "simple": "Une bombe qui rebondit jusqu'à 3 fois.",
+     "when": "Sur l'ennemi et la vague.",
+     "short": "Bombe qui rebondit."
+    },
+    "Z": {
+     "simple": "Une charge qui explose : elle repousse les ennemis (et toi si tu es dedans). Elle détruit les tours très affaiblies.",
+     "when": "Pour fuir en te repoussant, ou finir une tour.",
+     "short": "Repousse."
+    },
+    "E": {
+     "simple": "Des mines qui ralentissent.",
+     "when": "Devant l'ennemi qui fonce, ou sur la vague.",
+     "short": "Mines."
+    },
+    "R": {
+     "simple": "Une méga bombe lancée très loin.",
+     "when": "Sur les ennemis groupés, ou pour achever loin.",
+     "short": "Méga bombe."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerHeal"
+   ],
+   "planNotes": {
+    "1": "Tue les vagues et pousse les tours."
+   },
+   "combo": "<kbd>E</kbd> → <kbd>A</kbd>.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     6655,
+     4645,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b>."
+   },
+   "runes": "Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Ziggs est fragile.",
+    "avoid": [
+     "Reste derrière ton support.",
+     "Ne t'avance pas seul."
+    ],
+    "late": [
+     "<kbd>Z</kbd> pour te repousser.",
+     "Flash et Soins si besoin."
+    ],
+    "teamfight": "Reste loin et lance tes bombes."
+   }
+  }
+ }
+}

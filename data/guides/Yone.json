@@ -1,0 +1,154 @@
+{
+ "id": "Yone",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Yone, l'inoubliable",
+ "roles": {
+  "mid": {
+   "intro": "Yone est un épéiste avec deux épées. Son esprit peut <b>quitter son corps</b> pour attaquer, puis revenir. Son ultime le <b>téléporte</b> derrière les ennemis en les attirant.",
+   "spells": {
+    "P": {
+     "simple": "Une attaque sur deux fait des dégâts magiques. Tu as deux fois plus de chances de coup critique.",
+     "when": "Automatique.",
+     "short": "Auto : critiques doublés."
+    },
+    "A": {
+     "simple": "Un coup d'estoc en ligne. Au 3e coup réussi, tu fonces en avant et <b>projettes</b> les ennemis.",
+     "when": "Sur les sbires pour charger, puis le 3e sur l'ennemi.",
+     "short": "3e coup projette."
+    },
+    "Z": {
+     "simple": "Un coup en éventail devant toi, avec un bouclier qui grandit selon le nombre de champions touchés.",
+     "when": "Sur l'ennemi pour le bouclier.",
+     "short": "Coup + bouclier."
+    },
+    "E": {
+     "simple": "Ton esprit quitte ton corps et court plus vite. À la fin (ou si tu rappuies), il revient à ton corps et l'ennemi reprend une partie des dégâts faits.",
+     "when": "Pour attaquer puis revenir en sécurité.",
+     "short": "Esprit qui revient."
+    },
+    "R": {
+     "simple": "Tu te téléportes derrière le dernier champion touché sur une ligne et <b>attires</b> tous les ennemis touchés vers toi.",
+     "when": "Sur plusieurs ennemis alignés.",
+     "short": "Téléporte + attire."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Yone demande de l'entraînement.",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerDot"
+   ],
+   "planNotes": {
+    "1": "Récolte avec <kbd>A</kbd>."
+   },
+   "combo": "<kbd>E</kbd> → <kbd>A</kbd> (3e coup) → <kbd>Z</kbd> → <kbd>R</kbd> → retour.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3032,
+     3031,
+     6675
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3053,
+     3026
+    ],
+    "text": "Des objets de <b>coups critiques</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Yone est fragile.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Garde <kbd>E</kbd>."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour revenir.",
+     "Flash si besoin."
+    ],
+    "teamfight": "<kbd>R</kbd> sur plusieurs ennemis."
+   }
+  },
+  "top": {
+   "intro": "Yone est un épéiste avec deux épées. Au top, il tape l'ennemi avec son esprit puis revient.",
+   "spells": {
+    "P": {
+     "simple": "Une attaque sur deux fait des dégâts magiques. Tu as deux fois plus de chances de coup critique.",
+     "when": "Automatique.",
+     "short": "Auto : critiques doublés."
+    },
+    "A": {
+     "simple": "Un coup d'estoc en ligne. Au 3e coup réussi, tu fonces en avant et <b>projettes</b> les ennemis.",
+     "when": "Sur les sbires pour charger, puis le 3e sur l'ennemi.",
+     "short": "3e coup projette."
+    },
+    "Z": {
+     "simple": "Un coup en éventail devant toi, avec un bouclier qui grandit selon le nombre de champions touchés.",
+     "when": "Sur l'ennemi pour le bouclier.",
+     "short": "Coup + bouclier."
+    },
+    "E": {
+     "simple": "Ton esprit quitte ton corps et court plus vite. À la fin (ou si tu rappuies), il revient à ton corps et l'ennemi reprend une partie des dégâts faits.",
+     "when": "Pour attaquer puis revenir en sécurité.",
+     "short": "Esprit qui revient."
+    },
+    "R": {
+     "simple": "Tu te téléportes derrière le dernier champion touché sur une ligne et <b>attires</b> tous les ennemis touchés vers toi.",
+     "when": "Sur plusieurs ennemis alignés.",
+     "short": "Téléporte + attire."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Yone demande de l'entraînement.",
+   "planNotes": {
+    "1": "Récolte avec <kbd>A</kbd>."
+   },
+   "combo": "<kbd>E</kbd> → <kbd>A</kbd> → <kbd>Z</kbd> → retour.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3032,
+     3031,
+     6675
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3053,
+     3026
+    ],
+    "text": "Des objets de <b>coups critiques</b>."
+   },
+   "runes": "Conquérant (arbre Précision).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Yone est fragile.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour revenir.",
+     "Flash si besoin."
+    ],
+    "teamfight": "<kbd>R</kbd> sur plusieurs ennemis."
+   }
+  }
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "id": "Jayce",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Jayce, le défenseur de demain",
+ "roles": {
+  "top": {
+   "intro": "Jayce change d'arme à tout moment avec <kbd>R</kbd> (dès le niveau 1) : un <b>marteau</b> pour taper de près, ou un <b>canon</b> pour tirer de loin. Chaque forme a ses propres sorts <kbd>A</kbd> <kbd>Z</kbd> <kbd>E</kbd>.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu changes d'arme, tu cours plus vite un instant.",
+     "when": "Change d'arme pour courir plus vite (fuir ou poursuivre).",
+     "short": "Changer = vitesse."
+    },
+    "A": {
+     "simple": "Marteau : tu bondis sur un ennemi et le ralentis. Canon : un orbe qui explose sur le premier ennemi touché.",
+     "when": "Canon pour taper de loin. Marteau pour finir de près.",
+     "short": "Bond / orbe."
+    },
+    "Z": {
+     "simple": "Marteau : un champ électrique te fait faire des dégâts autour de toi. Canon : tu tapes très vite pendant quelques attaques.",
+     "when": "Marteau au corps à corps, canon pour pousser une tour ou taper vite.",
+     "short": "Zone / attaques rapides."
+    },
+    "E": {
+     "simple": "Marteau : tu frappes et <b>repousses</b> un ennemi. Canon : un portail qui fait courir tes alliés plus vite. Si ton orbe passe dedans, il va plus loin et fait plus mal.",
+     "when": "Canon : <kbd>E</kbd> puis <kbd>A</kbd> à travers le portail. Marteau : repousse l'ennemi qui fonce sur toi.",
+     "short": "Repousse / portail."
+    },
+    "R": {
+     "simple": "Tu changes d'arme (marteau ↔ canon). Disponible dès le niveau 1.",
+     "when": "Canon pour taper de loin, puis marteau pour finir.",
+     "short": "Change d'arme."
+    }
+   },
+   "order": "AEZAAAAAZZZZZEEEEE",
+   "orderText": "Jayce n'a pas de points à mettre dans <kbd>R</kbd> : changer d'arme est disponible dès le niveau 1. Ses 3 autres sorts montent jusqu'au rang 6. Monte <kbd>A</kbd> en premier, puis <kbd>Z</kbd>, puis <kbd>E</kbd>.",
+   "hero": "Attention : Jayce demande de l'entraînement, avec 2 formes et 6 sorts.",
+   "planNotes": {
+    "1": "En canon, tape l'ennemi de loin avec ton orbe quand il vient récolter un sbire."
+   },
+   "combo": "Canon : <kbd>E</kbd> + <kbd>A</kbd> (orbe à travers le portail). Puis <kbd>R</kbd> (marteau) → <kbd>A</kbd> (bond) → <kbd>Z</kbd> → <kbd>E</kbd> (repousse).",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3142,
+     6692,
+     6694
+    ],
+    "boots": [
+     3047,
+     3158
+    ],
+    "extra": [
+     3814,
+     3071
+    ],
+    "text": "Des objets de <b>dégâts</b> et de <b>pénétration d'armure</b> : <b>Lame spectrale de Youmuu</b>, <b>Éclipse</b>, <b>Rancune de Serylda</b>."
+   },
+   "runes": "Premier coup ou Conquérant : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Jayce est fort de loin mais assez fragile.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "Marteau : <kbd>E</kbd> pour repousser le poursuivant.",
+     "Change d'arme pour courir plus vite, Flash si besoin."
+    ],
+    "teamfight": "Reste loin en canon et tire avec <kbd>E</kbd> + <kbd>A</kbd>. Passe en marteau seulement pour finir un ennemi blessé."
+   }
+  },
+  "mid": {
+   "intro": "Jayce change d'arme à tout moment : un marteau pour taper de près, ou un canon pour tirer de loin. Au mid, il tape l'ennemi de loin avec son orbe à travers son portail.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu changes d'arme, tu cours plus vite un instant.",
+     "when": "Change d'arme pour courir plus vite (fuir ou poursuivre).",
+     "short": "Changer = vitesse."
+    },
+    "A": {
+     "simple": "Marteau : tu bondis sur un ennemi et le ralentis. Canon : un orbe qui explose sur le premier ennemi touché.",
+     "when": "Canon pour taper de loin. Marteau pour finir de près.",
+     "short": "Bond / orbe."
+    },
+    "Z": {
+     "simple": "Marteau : un champ électrique te fait faire des dégâts autour de toi. Canon : tu tapes très vite pendant quelques attaques.",
+     "when": "Marteau au corps à corps, canon pour pousser une tour ou taper vite.",
+     "short": "Zone / attaques rapides."
+    },
+    "E": {
+     "simple": "Marteau : tu frappes et <b>repousses</b> un ennemi. Canon : un portail qui fait courir tes alliés plus vite. Si ton orbe passe dedans, il va plus loin et fait plus mal.",
+     "when": "Canon : <kbd>E</kbd> puis <kbd>A</kbd> à travers le portail. Marteau : repousse l'ennemi qui fonce sur toi.",
+     "short": "Repousse / portail."
+    },
+    "R": {
+     "simple": "Tu changes d'arme (marteau ↔ canon). Disponible dès le niveau 1.",
+     "when": "Canon pour taper de loin, puis marteau pour finir.",
+     "short": "Change d'arme."
+    }
+   },
+   "order": "AEZAAAAAZZZZZEEEEE",
+   "orderText": "Jayce n'a pas de points à mettre dans <kbd>R</kbd> : changer d'arme est disponible dès le niveau 1. Ses 3 autres sorts montent jusqu'au rang 6. Monte <kbd>A</kbd> en premier, puis <kbd>Z</kbd>, puis <kbd>E</kbd>.",
+   "hero": "Attention : Jayce demande de l'entraînement.",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerTeleport"
+   ],
+   "planNotes": {
+    "1": "Tape l'ennemi de loin avec <kbd>E</kbd> + <kbd>A</kbd> en canon."
+   },
+   "combo": "Canon : <kbd>E</kbd> + <kbd>A</kbd> (orbe à travers le portail). Puis marteau pour finir : <kbd>A</kbd> → <kbd>E</kbd>.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3142,
+     6692,
+     6694
+    ],
+    "boots": [
+     3158
+    ],
+    "extra": [
+     3814,
+     3071
+    ],
+    "text": "Des objets de <b>dégâts</b> : <b>Lame spectrale de Youmuu</b>, <b>Éclipse</b>, <b>Rancune de Serylda</b>."
+   },
+   "runes": "Premier coup (arbre Inspiration).",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Jayce est fragile de près.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Reste loin en canon."
+    ],
+    "late": [
+     "Marteau : <kbd>E</kbd> pour repousser.",
+     "Change d'arme pour courir plus vite, Flash si besoin."
+    ],
+    "teamfight": "Reste loin et tire en canon. Marteau seulement pour finir."
+   }
+  }
+ }
+}

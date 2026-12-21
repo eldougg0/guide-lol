@@ -1,0 +1,79 @@
+{
+ "id": "Chogath",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Cho'Gath, la terreur noire",
+ "roles": {
+  "top": {
+   "intro": "Cho'Gath est un monstre du Néant qui <b>grandit</b> à chaque fois qu'il dévore un ennemi. Il projette les ennemis en l'air, les réduit au silence, et devient énorme et très résistant.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu tues une unité (sbire, monstre), tu récupères de la vie et de la mana.",
+     "when": "Donne le dernier coup aux sbires pour rester en forme dans ta ligne.",
+     "short": "Auto : soin en tuant."
+    },
+    "A": {
+     "simple": "Après un court délai, le sol explose dans une zone : les ennemis sont <b>projetés en l'air</b> puis ralentis.",
+     "when": "Vise là où l'ennemi va marcher (il y a un délai). Aussi pour tuer une vague de sbires.",
+     "short": "Projette après un délai."
+    },
+    "Z": {
+     "simple": "Un cri en éventail : dégâts et <b>silence</b> (l'ennemi ne peut plus lancer de sorts).",
+     "when": "Juste après ton <kbd>A</kbd>, ou pour empêcher l'ennemi de fuir avec un sort.",
+     "short": "Silence en éventail."
+    },
+    "E": {
+     "simple": "Tes prochaines attaques lancent des piques qui blessent et ralentissent les ennemis devant toi.",
+     "when": "En échange, et pour récolter plusieurs sbires d'un coup.",
+     "short": "Attaques qui piquent en ligne."
+    },
+    "R": {
+     "simple": "Tu dévores une cible : gros dégâts bruts. Si elle meurt, tu <b>grandis</b> et gagnes de la vie pour toujours.",
+     "when": "Pour achever un ennemi. Sinon, utilise-le sur un gros sbire ou un monstre pour grandir.",
+     "short": "Dévore : achève et grandis."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Cho'Gath est simple et très solide.",
+   "planNotes": {
+    "5": "Utilise ton <kbd>R</kbd> dès qu'il est prêt sur un gros sbire ou un champion pour grandir. Plus tu en manges, plus tu es solide."
+   },
+   "combo": "<kbd>A</kbd> (projeté) → <kbd>Z</kbd> (silence) → attaques avec <kbd>E</kbd> → <kbd>R</kbd> s'il a peu de vie.",
+   "build": {
+    "start": [
+     1054,
+     2003
+    ],
+    "core": [
+     3084,
+     3083,
+     3075
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3065,
+     6665
+    ],
+    "text": "Des objets de <b>tank</b> avec beaucoup de vie : <b>Cœuracier</b> (tu grossis encore), <b>Armure de Warmog</b>, <b>Cotte épineuse</b>."
+   },
+   "runes": "Poigne de l'immortel (arbre Volonté).",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Cho'Gath est très solide, mais lent et sans saut.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin si le jungler ennemi n'est pas visible."
+    ],
+    "late": [
+     "<kbd>A</kbd> sous les poursuivants, puis <kbd>Z</kbd> pour qu'ils ne lancent pas leurs sorts.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Sois devant ton équipe : <kbd>A</kbd> sous plusieurs ennemis, <kbd>Z</kbd>, et <kbd>R</kbd> pour achever."
+   }
+  }
+ }
+}

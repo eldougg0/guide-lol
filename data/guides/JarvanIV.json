@@ -1,0 +1,85 @@
+{
+ "id": "JarvanIV",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Jarvan IV, l'exemple de Demacia",
+ "roles": {
+  "jungle": {
+   "intro": "Jarvan IV est un prince en armure. Il plante un étendard, fonce dessus avec sa lance pour <b>projeter les ennemis en l'air</b>, et peut enfermer un ennemi dans une arène de pierre.",
+   "spells": {
+    "P": {
+     "simple": "Ta première attaque sur un ennemi fait des dégâts selon sa vie (pas trop souvent sur la même cible).",
+     "when": "Automatique.",
+     "short": "Auto : 1re attaque forte."
+    },
+    "A": {
+     "simple": "Tu frappes en ligne avec ta lance et réduis l'armure des ennemis. Si tu vises ton étendard, tu fonces dessus et <b>projettes en l'air</b> les ennemis sur ton passage.",
+     "when": "<kbd>E</kbd> puis <kbd>A</kbd> sur l'étendard : c'est ta combo principale.",
+     "short": "Lance ; sur l'étendard = fonce."
+    },
+    "Z": {
+     "simple": "Un bouclier qui grandit avec le nombre d'ennemis autour, et ralentit les ennemis proches.",
+     "when": "En combat, quand des ennemis sont autour de toi.",
+     "short": "Bouclier + ralenti."
+    },
+    "E": {
+     "simple": "Tu plantes ton étendard : dégâts, et toi et tes alliés autour tapez plus vite.",
+     "when": "Plante-le derrière l'ennemi, puis <kbd>A</kbd> dessus.",
+     "short": "Étendard."
+    },
+    "R": {
+     "simple": "Tu sautes sur un ennemi et fais apparaître une arène de pierre autour de lui : il ne peut pas sortir (sauf s'il saute).",
+     "when": "Sur un ennemi fragile pour l'enfermer avec ton équipe. Attention : tu peux aussi enfermer tes alliés dehors.",
+     "short": "Enferme dans une arène."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Jarvan IV est simple et très fort en gank.",
+   "mapNotes": {
+    "1": "<kbd>E</kbd> puis <kbd>A</kbd>, et attaques.",
+    "3": "<kbd>E</kbd> + <kbd>A</kbd> au milieu du groupe.",
+    "7": "<kbd>E</kbd> + <kbd>A</kbd> pour projeter le crabe."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>E</kbd> + <kbd>A</kbd>, attaques.",
+    "4": "Jarvan est très fort en gank dès le niveau 3 : <kbd>E</kbd> derrière l'ennemi, puis <kbd>A</kbd> dessus."
+   },
+   "combo": "<kbd>E</kbd> (étendard) derrière l'ennemi → <kbd>A</kbd> sur l'étendard (projeté) → attaques. Au niveau 6 : <kbd>R</kbd> pour l'enfermer.",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     3071,
+     3053,
+     6333
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3742,
+     3143
+    ],
+    "text": "Des objets de <b>dégâts</b> et de résistance : <b>Couperet noir</b>, <b>Gage de Sterak</b>, <b>Danse de la mort</b>."
+   },
+   "runes": "Conquérant ou Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Jarvan peut fuir avec sa combo <kbd>E</kbd> + <kbd>A</kbd>, même à travers certains murs.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "En fin de partie, reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>E</kbd> + <kbd>A</kbd> loin des ennemis, ou à travers un mur.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "<kbd>E</kbd> + <kbd>A</kbd> sur plusieurs ennemis pour les projeter, puis <kbd>R</kbd> sur le plus fragile."
+   }
+  }
+ }
+}

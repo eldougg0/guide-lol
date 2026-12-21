@@ -1,0 +1,149 @@
+{
+ "id": "Camille",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Camille, l'ombre d'acier",
+ "roles": {
+  "top": {
+   "intro": "Camille est une agente aux jambes en lames. Elle s'accroche aux murs avec un grappin, bondit sur ses ennemis et les enferme dans une zone dont ils ne peuvent pas sortir.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu attaques un champion, tu gagnes un bouclier contre son type de dégâts.",
+     "when": "Automatique : commence un combat par une attaque pour avoir ton bouclier.",
+     "short": "Auto : bouclier en tapant."
+    },
+    "A": {
+     "simple": "Ta prochaine attaque fait plus de dégâts et te fait courir plus vite. Si tu attends un peu avant de relancer, la 2e attaque fait des dégâts bruts (ils ignorent l'armure).",
+     "when": "Tape avec <kbd>A</kbd>, attends que l'icône brille, puis relance <kbd>A</kbd> : gros dégâts.",
+     "short": "Deux coups : attends pour le 2e."
+    },
+    "Z": {
+     "simple": "Après un court délai, tu frappes en éventail. Les ennemis au <b>bord</b> de l'éventail sont ralentis et te soignent.",
+     "when": "Recule un peu pour que l'ennemi soit au bord de l'éventail.",
+     "short": "Éventail : vise avec le bord."
+    },
+    "E": {
+     "simple": "Tu lances un grappin sur un <b>mur</b>, tu t'y accroches, puis tu bondis. Le premier ennemi touché est <b>étourdi</b>.",
+     "when": "Pour attaquer depuis un mur ou pour fuir. Il faut viser un mur !",
+     "short": "Grappin sur un mur, bond qui étourdit."
+    },
+    "R": {
+     "simple": "Tu bondis sur un ennemi et l'enfermes dans une zone. Il ne peut pas en sortir, et les autres ennemis sont repoussés.",
+     "when": "Pour isoler un ennemi fragile ou ton adversaire dans un duel.",
+     "short": "Enferme un ennemi avec toi."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Camille demande de l'entraînement, surtout pour son grappin.",
+   "planNotes": {
+    "1": "Récolte tes sbires avec <kbd>A</kbd> : il te rend aussi plus rapide."
+   },
+   "combo": "<kbd>E</kbd> sur un mur → bond (étourdi) → <kbd>A</kbd> → <kbd>Z</kbd> avec le bord → <kbd>A</kbd> (2e coup). Au niveau 6, ajoute <kbd>R</kbd> pour l'enfermer.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3078,
+     6610,
+     3053
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3071,
+     3026
+    ],
+    "text": "Des objets de <b>dégâts</b> et de résistance : <b>Force de la trinité</b> d'abord, puis <b>Ciel éventré</b> et <b>Gage de Sterak</b>."
+   },
+   "runes": "Poigne de l'immortel ou Conquérant : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Camille est très forte en duel. À 2 contre 1, son grappin est son seul moyen de fuir.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin si le jungler ennemi n'est pas visible."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur un mur loin des ennemis pour t'enfuir.",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Attends que les ennemis utilisent leurs contrôles. Puis <kbd>E</kbd> depuis un mur sur un ennemi fragile, et <kbd>R</kbd> pour l'isoler."
+   }
+  },
+  "support": {
+   "intro": "Camille est une agente aux jambes en lames. En support, elle bondit sur l'ADC ennemi depuis un mur pour l'étourdir, et l'enferme avec son ultime.",
+   "spells": {
+    "P": {
+     "simple": "Quand tu attaques un champion, tu gagnes un bouclier contre son type de dégâts.",
+     "when": "Automatique : commence un combat par une attaque pour avoir ton bouclier.",
+     "short": "Auto : bouclier en tapant."
+    },
+    "A": {
+     "simple": "Ta prochaine attaque fait plus de dégâts et te fait courir plus vite. Si tu attends un peu avant de relancer, la 2e attaque fait des dégâts bruts (ils ignorent l'armure).",
+     "when": "Tape avec <kbd>A</kbd>, attends que l'icône brille, puis relance <kbd>A</kbd> : gros dégâts.",
+     "short": "Deux coups : attends pour le 2e."
+    },
+    "Z": {
+     "simple": "Après un court délai, tu frappes en éventail. Les ennemis au <b>bord</b> de l'éventail sont ralentis et te soignent.",
+     "when": "Recule un peu pour que l'ennemi soit au bord de l'éventail.",
+     "short": "Éventail : vise avec le bord."
+    },
+    "E": {
+     "simple": "Tu lances un grappin sur un <b>mur</b>, tu t'y accroches, puis tu bondis. Le premier ennemi touché est <b>étourdi</b>.",
+     "when": "Pour attaquer depuis un mur ou pour fuir. Il faut viser un mur !",
+     "short": "Grappin sur un mur, bond qui étourdit."
+    },
+    "R": {
+     "simple": "Tu bondis sur un ennemi et l'enfermes dans une zone. Il ne peut pas en sortir, et les autres ennemis sont repoussés.",
+     "when": "Pour isoler un ennemi fragile ou ton adversaire dans un duel.",
+     "short": "Enferme un ennemi avec toi."
+    }
+   },
+   "order": "AEZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "planNotes": {
+    "1": "Ne tape pas les sbires : laisse-les à ton ADC. Menace l'ADC ennemi depuis les buissons."
+   },
+   "combo": "<kbd>E</kbd> sur un mur → bond sur l'ADC ennemi (étourdi) → <kbd>A</kbd> → <kbd>Z</kbd>. Ton ADC tape pendant ce temps.",
+   "build": {
+    "start": [
+     3865,
+     2003
+    ],
+    "core": [
+     3078,
+     3053,
+     3071
+    ],
+    "boots": [
+     3047,
+     3111
+    ],
+    "extra": [
+     3190,
+     3026
+    ],
+    "text": "Ton objet de support, puis des objets de <b>dégâts</b> et de résistance : <b>Force de la trinité</b>, <b>Gage de Sterak</b>."
+   },
+   "runes": "Poigne de l'immortel ou Répercussion : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ton ADC et toi êtes en danger",
+    "intro": "Camille peut fuir avec son grappin, mais ton ADC non. Avant de foncer, vérifie qu'il peut suivre.",
+    "avoid": [
+     "Balise dans la rivière vers 2:15.",
+     "Ne bondis pas si ton ADC est loin."
+    ],
+    "late": [
+     "<kbd>E</kbd> sur l'ennemi qui poursuit ton ADC pour l'étourdir.",
+     "<kbd>R</kbd> pour enfermer le plus dangereux loin de ton ADC."
+    ],
+    "teamfight": "Attends ton équipe. <kbd>R</kbd> sur l'ADC ennemi pour l'isoler de son équipe."
+   }
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "Tryndamere",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Tryndamere, le roi barbare",
+ "roles": {
+  "top": {
+   "intro": "Tryndamere est un roi barbare. Il gagne de la <b>fureur</b> en tapant (plus de coups critiques), se soigne avec sa fureur, et son ultime l'empêche de <b>mourir</b> pendant 5 secondes.",
+   "spells": {
+    "P": {
+     "simple": "Chaque attaque te donne de la fureur, qui augmente tes chances de coup critique.",
+     "when": "Tape les sbires pour garder ta fureur.",
+     "short": "Fureur = critiques."
+    },
+    "A": {
+     "simple": "Passif : plus de dégâts quand ta vie baisse. Actif : tu dépenses ta fureur pour te <b>soigner</b>.",
+     "when": "Quand ta vie baisse et ta fureur est pleine.",
+     "short": "Soin avec la fureur."
+    },
+    "Z": {
+     "simple": "Un cri : les ennemis tapent moins fort. Ceux qui te tournent le dos sont ralentis.",
+     "when": "Sur un ennemi qui s'enfuit.",
+     "short": "Cri qui ralentit."
+    },
+    "E": {
+     "simple": "Tu fonces en tournant ton épée. Les coups critiques réduisent son délai.",
+     "when": "Pour aller sur l'ennemi ou fuir.",
+     "short": "Fonce en tournant."
+    },
+    "R": {
+     "simple": "Pendant 5 secondes, tu ne peux pas <b>mourir</b> (ta vie ne descend pas sous 1).",
+     "when": "Quand tu vas mourir. Puis <kbd>A</kbd> à la fin pour te soigner.",
+     "short": "Ne meurt pas 5 s."
+    }
+   },
+   "order": "EAZAARAEAEREEZZRZZ",
+   "orderText": "<kbd>E</kbd> au niveau 1, puis <kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Tryndamere est simple : il tape fort et refuse de mourir.",
+   "planNotes": {
+    "7": "En fin de partie, pousse ta ligne du haut seul : Tryndamere détruit les tours vite."
+   },
+   "combo": "<kbd>E</kbd> sur l'ennemi → <kbd>Z</kbd> (ralenti) → attaques. Si tu vas mourir : <kbd>R</kbd>, puis <kbd>A</kbd> à la fin.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     6676,
+     3031,
+     3046
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3036,
+     3026
+    ],
+    "text": "Des objets de <b>coups critiques</b> : <b>Percepteur</b>, <b>Lame d'infini</b>, <b>Danseur fantôme</b>."
+   },
+   "runes": "Conquérant ou Tempo mortel : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Tryndamere ne peut pas mourir pendant son <kbd>R</kbd>, mais après, il est fragile.",
+    "avoid": [
+     "Balise dans la rivière vers 2:45.",
+     "Ne pousse pas loin sans savoir où est le jungler."
+    ],
+    "late": [
+     "<kbd>E</kbd> loin.",
+     "<kbd>R</kbd> si tu vas mourir, puis <kbd>A</kbd>."
+    ],
+    "teamfight": "Attends que les ennemis utilisent leurs contrôles, puis fonce sur le tireur ennemi."
+   }
+  }
+ }
+}

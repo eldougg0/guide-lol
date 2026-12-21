@@ -1,0 +1,83 @@
+{
+ "id": "Lillia",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Lillia, la fleur timide",
+ "roles": {
+  "jungle": {
+   "intro": "Lillia est une biche-fée timide. Elle court de plus en plus vite en touchant avec ses sorts, fait des dégâts qui brûlent, et son ultime <b>endort</b> tous les ennemis qu'elle a touchés.",
+   "spells": {
+    "P": {
+     "simple": "Tes sorts laissent une poussière qui brûle selon la vie de la cible, et te soignent si c'est un monstre ou un champion.",
+     "when": "Touche avec tous tes sorts.",
+     "short": "Sorts qui brûlent."
+    },
+    "A": {
+     "simple": "Tu fais tourner ta branche : dégâts autour de toi, plus forts sur le <b>bord</b>. Passif : chaque sort qui touche te fait courir plus vite.",
+     "when": "Spamme-le : vise avec le bord.",
+     "short": "Tourne : vise avec le bord."
+    },
+    "Z": {
+     "simple": "Un gros coup sur une zone après un court délai. Le <b>centre</b> fait beaucoup plus de dégâts.",
+     "when": "Sur les camps, et sur l'ennemi ralenti.",
+     "short": "Gros coup au centre."
+    },
+    "E": {
+     "simple": "Une graine qui roule jusqu'à toucher un ennemi, puis le <b>ralentit</b> et lui donne la vue.",
+     "when": "Pour ralentir l'ennemi de loin, même par-dessus un mur.",
+     "short": "Graine qui ralentit."
+    },
+    "R": {
+     "simple": "Tous les ennemis marqués par ta poussière deviennent somnolents, puis s'<b>endorment</b>. Les frapper les réveille avec plus de dégâts.",
+     "when": "Quand plusieurs ennemis ont ta poussière : ils dorment tous.",
+     "short": "Endort les ennemis touchés."
+    }
+   },
+   "order": "AZEAARAZAZRZZEEREE",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>Z</kbd>, puis <kbd>E</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "mapNotes": {
+    "1": "<kbd>Z</kbd> au centre, puis <kbd>A</kbd>.",
+    "3": "<kbd>A</kbd> avec le bord sur le groupe.",
+    "7": "<kbd>E</kbd> pour ralentir le crabe."
+   },
+   "planNotes": {
+    "1": "Sur chaque camp : <kbd>Z</kbd>, <kbd>A</kbd>, <kbd>E</kbd>. Lillia tue ses camps très vite.",
+    "4": "Lillia court très vite : va aider les lignes et repars avant que les ennemis te rattrapent."
+   },
+   "combo": "<kbd>E</kbd> (ralenti) → <kbd>A</kbd> → <kbd>Z</kbd> au centre. Au niveau 6 : touche plusieurs ennemis, puis <kbd>R</kbd> (ils dorment).",
+   "build": {
+    "start": [
+     1101,
+     2003
+    ],
+    "core": [
+     6653,
+     3116,
+     3089
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3157,
+     3135
+    ],
+    "text": "Des objets de <b>puissance</b> : <b>Tourment de Liandry</b>, <b>Sceptre de Rylai</b>, <b>Coiffe de Rabadon</b>."
+   },
+   "runes": "Conquérant ou Premier coup : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand ils sont 2 contre toi",
+    "intro": "Lillia est fragile mais très rapide.",
+    "avoid": [
+     "Regarde la mini-carte avant d'aller chez l'ennemi.",
+     "En fin de partie, reste avec ton équipe."
+    ],
+    "late": [
+     "<kbd>A</kbd> en courant pour aller encore plus vite.",
+     "<kbd>R</kbd> pour endormir les poursuivants touchés."
+    ],
+    "teamfight": "Tourne autour du combat en touchant tout le monde avec <kbd>A</kbd> et <kbd>E</kbd>, puis <kbd>R</kbd> pour les endormir."
+   }
+  }
+ }
+}

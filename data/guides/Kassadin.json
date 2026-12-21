@@ -1,0 +1,83 @@
+{
+ "id": "Kassadin",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Kassadin, le chasseur du Néant",
+ "roles": {
+  "mid": {
+   "intro": "Kassadin est un chasseur du Néant. Il est <b>très faible au début</b>, mais devient monstrueux en fin de partie : il se <b>téléporte</b> partout avec son ultime.",
+   "spells": {
+    "P": {
+     "simple": "Tu prends moins de dégâts magiques et tu traverses les unités.",
+     "when": "Kassadin est fort contre les mages.",
+     "short": "Auto : résiste à la magie."
+    },
+    "A": {
+     "simple": "Un orbe sur un ennemi : dégâts, et tu gagnes un bouclier contre la magie. Il interrompt certains sorts.",
+     "when": "Sur l'ennemi pour échanger, ou sur un sbire que tu ne peux pas taper.",
+     "short": "Orbe + bouclier."
+    },
+    "Z": {
+     "simple": "Passif : tes attaques font des dégâts magiques en plus. Actif : ta prochaine attaque fait plus de dégâts et te rend de la mana.",
+     "when": "Sur les sbires pour récupérer de la mana.",
+     "short": "Attaque renforcée + mana."
+    },
+    "E": {
+     "simple": "Une onde en éventail qui ralentit. Elle se recharge plus vite quand des sorts sont lancés autour de toi.",
+     "when": "Après ton <kbd>R</kbd>, pour ralentir l'ennemi.",
+     "short": "Onde qui ralentit."
+    },
+    "R": {
+     "simple": "Tu te <b>téléportes</b> un peu plus loin. Chaque téléportation rapprochée coûte plus de mana et fait plus de dégâts.",
+     "when": "Pour sauter sur un ennemi ou t'enfuir. En fin de partie, enchaîne plusieurs téléportations.",
+     "short": "Téléportation."
+    }
+   },
+   "order": "AZEAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Attention : Kassadin est très faible avant le niveau 6. Joue prudemment, il sera très fort plus tard.",
+   "summoners": [
+    "SummonerFlash",
+    "SummonerTeleport"
+   ],
+   "planNotes": {
+    "1": "Avant le niveau 6, récolte prudemment, même sous ta tour. Ne te bats pas.",
+    "7": "En fin de partie, Kassadin est très fort : téléporte-toi sur les ennemis fragiles."
+   },
+   "combo": "<kbd>R</kbd> (sur lui) → <kbd>E</kbd> (ralenti) → <kbd>A</kbd> → <kbd>Z</kbd> → attaques.",
+   "build": {
+    "start": [
+     1056,
+     2003
+    ],
+    "core": [
+     3003,
+     3100,
+     3157
+    ],
+    "boots": [
+     3020
+    ],
+    "extra": [
+     3089,
+     3135
+    ],
+    "text": "La <b>Larme</b> puis <b>Bâton de l'archange</b> (beaucoup de mana), puis <b>Fléau de liche</b> et <b>Sablier de Zhonya</b>."
+   },
+   "runes": "Conquérant ou Électrocution : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on te saute dessus",
+    "intro": "Kassadin est fragile au début, mais son <kbd>R</kbd> le fait fuir partout.",
+    "avoid": [
+     "Ne te bats pas avant le niveau 6.",
+     "Balise dans la rivière vers 2:45."
+    ],
+    "late": [
+     "<kbd>R</kbd> loin des ennemis (même par-dessus un mur).",
+     "Flash si tu vas mourir."
+    ],
+    "teamfight": "Attends que les ennemis utilisent leurs contrôles. Puis <kbd>R</kbd> sur l'ennemi le plus fragile, tue-le, et <kbd>R</kbd> pour repartir."
+   }
+  }
+ }
+}

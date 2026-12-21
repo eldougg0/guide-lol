@@ -1,0 +1,79 @@
+{
+ "id": "Caitlyn",
+ "patch": "26.24",
+ "updated": "2026-12-20",
+ "tagline": "Caitlyn, le shérif de Piltover",
+ "roles": {
+  "adc": {
+   "intro": "Caitlyn est une tireuse d'élite avec un très long fusil. Elle tire de plus loin que presque tous les autres tireurs, pose des pièges, et peut achever un ennemi à l'autre bout de l'écran.",
+   "spells": {
+    "P": {
+     "simple": "Toutes les quelques attaques (plus vite depuis un buisson), ton tir devient un <b>tir à la tête</b> qui fait beaucoup de dégâts. Les ennemis pris dans ton piège ou ton filet en reçoivent un tout de suite.",
+     "when": "Tape l'ADC ennemi quand ton tir à la tête est prêt (le compteur sous ta barre de vie).",
+     "short": "Tir à la tête : gros dégâts."
+    },
+    "A": {
+     "simple": "Un tir très long en ligne droite, qui traverse les ennemis.",
+     "when": "Sur une vague de sbires, ou sur l'ennemi quand il est bloqué (piège, filet, contrôle de ton support).",
+     "short": "Tir lointain en ligne."
+    },
+    "Z": {
+     "simple": "Tu poses un <b>piège</b> au sol. L'ennemi qui marche dessus est bloqué sur place, et ta prochaine attaque sur lui est un tir à la tête.",
+     "when": "Pose des pièges dans les buissons et devant toi quand tu défends ta tour. Juste sous un ennemi étourdi par ton support : il est piégé à coup sûr.",
+     "short": "Piège qui bloque."
+    },
+    "E": {
+     "simple": "Tu tires un filet : tu sautes en arrière, et l'ennemi touché est ralenti. Il prend un tir à la tête.",
+     "when": "Pour <b>fuir</b> quand un ennemi te fonce dessus. Ou combo : <kbd>E</kbd> puis tir à la tête.",
+     "short": "Saut en arrière + ralenti."
+    },
+    "R": {
+     "simple": "Après une courte visée, tu tires une balle sur un champion très loin. Un autre ennemi peut se mettre devant pour la bloquer.",
+     "when": "Pour <b>achever</b> un ennemi presque mort qui s'enfuit hors de portée. Pas au milieu d'un combat.",
+     "short": "Achève un fuyard de très loin."
+    }
+   },
+   "order": "AZEAARAEAEREEZZRZZ",
+   "orderText": "<kbd>A</kbd> en priorité, puis <kbd>E</kbd>, puis <kbd>Z</kbd>, et <kbd>R</kbd> dès que possible (niveaux 6, 11, 16).",
+   "hero": "Bonne nouvelle, Caitlyn est une tireuse simple et très forte en début de partie.",
+   "planNotes": {
+    "1": "Tu tires plus loin que presque tous les ADC : tape l'ADC ennemi dès qu'il s'approche des sbires.",
+    "5": "Avant le Dragon, pose des pièges autour de la fosse."
+   },
+   "combo": "<kbd>E</kbd> (filet) sur l'ennemi → tir à la tête → <kbd>A</kbd>. Ou <kbd>Z</kbd> (piège) sous un ennemi étourdi par ton support → tir à la tête.",
+   "build": {
+    "start": [
+     1055,
+     2003
+    ],
+    "core": [
+     3032,
+     3031,
+     3033
+    ],
+    "boots": [
+     3006
+    ],
+    "extra": [
+     3036,
+     3026
+    ],
+    "text": "Des objets de <b>dégâts</b> et de <b>coups critiques</b> : <b>Flèches des Yun Tal</b>, <b>Lame d'infini</b>, puis <b>Rappel mortel</b>."
+   },
+   "runes": "Attaque soutenue (arbre Précision) : prends la page recommandée.",
+   "outnumbered": {
+    "title": "Quand on fonce sur toi",
+    "intro": "Caitlyn est fragile, mais elle a un saut en arrière (<kbd>E</kbd>) et une longue portée.",
+    "avoid": [
+     "Reste derrière tes sbires et ton support.",
+     "Pose des pièges devant toi quand tu sens le danger."
+    ],
+    "late": [
+     "<kbd>E</kbd> pour sauter en arrière, puis tape en reculant.",
+     "Pièges (<kbd>Z</kbd>) sur ton chemin, Flash et Soins si tu vas mourir."
+    ],
+    "teamfight": "Reste derrière ton équipe et tape le plus proche. Pose tes pièges sous les ennemis bloqués par tes alliés."
+   }
+  }
+ }
+}
