@@ -4,7 +4,7 @@
   'use strict';
   const $ = id => document.getElementById(id);
   const ROLE_LABEL = { top: 'Top', jungle: 'Jungle', mid: 'Mid', adc: 'ADC', support: 'Support' };
-  const ROLE_NAV = { top: 'Le top', jungle: 'La jungle', mid: 'Le mid', adc: "L'ADC", support: 'Le support' };
+  const ROLE_NAV = { top: 'Top', jungle: 'Jungle', mid: 'Mid', adc: 'ADC', support: 'Support' };
   const ROLE_ICON = { top: 'top', jungle: 'jungle', mid: 'middle', adc: 'bottom', support: 'utility' };
   const ROLES = ['top', 'jungle', 'mid', 'adc', 'support'];
   const REGION = { freljord: 'Freljord', ionia: 'Ionia', shurima: 'Shurima', noxus: 'Noxus', 'mount-targon': 'Mont Targon', void: 'Le Néant', zaun: 'Zaun', piltover: 'Piltover', 'bandle-city': 'Bandle', 'shadow-isles': 'Îles obscures', demacia: 'Demacia', bilgewater: 'Bilgewater', ixtal: 'Ixtal', unaffiliated: 'Runeterra' };
@@ -436,31 +436,30 @@
       },
       synergies: () => frame('synergies', `Synergies de ${name}`, `<div class="syn">${v.synergy.map(([id, x]) => { const c = S.champs.find(z => z.id === id); return `<div class="syn-c"><img src="${c?.img}" alt=""><div><b>${esc(c?.name || id)}</b><p>${R(x)}</p></div></div>`; }).join('')}</div>`, 'Équipe'),
       combat: () => frame('combat', 'Teamfight et placement', `<p class="ident">${R(v.teamfight)}</p>`, 'Teamfight'),
-      erreurs: () => v
-        ? frame('erreurs', `Les erreurs typiques sur ${name}`, `<div id="causes">${v.mistakes[L].map(([a, c]) => `<div class="cause"><h3>${R(a)}</h3><p>${R(c)}</p></div>`).join('')}</div>
-          ${adv ? '' : `<details class="more"><summary>${tpl.mistakes.title}</summary><p>${tpl.mistakes.intro}</p><div class="causes2">${tpl.mistakes.list.map(([a, c]) => `<div class="cause"><h3>${a}</h3><p>${c}</p></div>`).join('')}</div></details>`}`, 'À éviter')
-        : frame('erreurs', tpl.mistakes.title, `<p>${tpl.mistakes.intro}</p><div id="causes">${tpl.mistakes.list.map(([a, c]) => `<div class="cause"><h3>${a}</h3><p>${c}</p></div>`).join('')}</div>`, 'À éviter'),
+      erreurs: () => frame('erreurs', `Les erreurs typiques sur ${name}`, `<div id="causes">${v.mistakes[L].map(([a, c]) => `<div class="cause"><h3>${R(a)}</h3><p>${R(c)}</p></div>`).join('')}</div>`, 'À éviter'),
       ennemi: () => frame('ennemi', adv ? `Ce que l'ennemi joue contre ${name}` : 'Ce que l\'ennemi va essayer de te faire', `<div class="vs">${v.enemy[L].map(([a, x]) => `<div class="vs-r"><div class="vs-a"><span class="vs-l">${adv ? 'Leur plan' : 'L\'ennemi'}</span>${R(a)}</div><div class="vs-b"><span class="vs-l">${adv ? 'Ta réponse' : 'Ta parade'}</span>${R(x)}</div></div>`).join('')}</div>`, 'Face à toi'),
-      inferiorite: () => frame('inferiorite', T(outnumbered.title), `<p>${T(outnumbered.intro)}</p><div class="cols3"><div><h3>Pour éviter le piège</h3><ul>${outnumbered.avoid.map(x => `<li>${T(x)}</li>`).join('')}</ul></div><div><h3>Si c'est trop tard</h3><ul>${outnumbered.late.map(x => `<li>${T(x)}</li>`).join('')}</ul></div><div><h3>Dans un grand combat à 5 contre 5</h3><p>${T(outnumbered.teamfight)}</p></div></div>`, 'Infériorité'),
-      conseils: () => frame('conseils', 'Conseils pour tes premières semaines', `<div class="tips">${col(tp.learn[0], tp.learn[1])}${col('Les bons réflexes', tpl.reflexes)}${col('Les erreurs classiques de débutant', tpl.classic)}${col(tp.mind[0], tp.mind[1])}</div>`, 'Mental'),
+      conseils: () => frame('conseils', 'Conseils pour progresser', `<p>Des conseils pour tous les ${ROLE_LABEL[role]}, à lire à tête reposée, entre deux parties.</p>
+        <div class="tipsec"><h3 class="tipsec-h">${tpl.mistakes.title}</h3><p>${tpl.mistakes.intro}</p><div class="causes">${tpl.mistakes.list.map(([a, c]) => `<div class="cause"><h3>${a}</h3><p>${c}</p></div>`).join('')}</div></div>
+        <div class="tipsec"><h3 class="tipsec-h">${T(outnumbered.title)}</h3><p>${T(outnumbered.intro)}</p><div class="cols3"><div><h3>Pour éviter le piège</h3><ul>${outnumbered.avoid.map(x => `<li>${T(x)}</li>`).join('')}</ul></div><div><h3>Si c'est trop tard</h3><ul>${outnumbered.late.map(x => `<li>${T(x)}</li>`).join('')}</ul></div><div><h3>Dans un grand combat à 5 contre 5</h3><p>${T(outnumbered.teamfight)}</p></div></div></div>
+        <div class="tipsec"><h3 class="tipsec-h">Tes premières semaines</h3><div class="tips">${col(tp.learn[0], tp.learn[1])}${col('Les bons réflexes', tpl.reflexes)}${col('Les erreurs classiques de débutant', tpl.classic)}${col(tp.mind[0], tp.mind[1])}</div></div>
+        <div class="tipsec"><h3 class="tipsec-h">Encore plus de conseils</h3><div class="tips">${tp.more.map(([t, l]) => col(t, l)).join('')}</div></div>`, 'Conseils'),
       lexique: () => frame('lexique', 'Le lexique de LoL', `<p>Les joueurs parlent en abrégé et souvent en anglais. Voici tous les mots que tu vas croiser en partie, dans le chat ou dans les guides. Tape un mot pour le retrouver, ou filtre par thème.</p>
         <div class="lexbar"><label class="pk-search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13l4.5 4.5" stroke="currentColor" stroke-width="2"/></svg><input id="lexq" type="search" placeholder="Chercher un mot (ex : gank, CC, prio…)" aria-label="Chercher dans le lexique"></label><span id="lexcount"></span></div>
         <div class="chips" id="chips" role="group" aria-label="Thèmes"></div><div id="lexout"></div>`, 'Vocabulaire')
     };
-    const NAV = { bases: 'Bases', role: ROLE_NAV[role], qui: 'Identité', carte: 'Carte', heures: 'Timers', sorts: 'Sorts', partie: 'Ta partie', plan: 'Plan', achats: adv ? 'Builds' : 'Boutique', matchups: 'Matchups', synergies: 'Synergies', combat: 'Teamfight', erreurs: 'Erreurs', ennemi: "L'ennemi", inferiorite: 'Infériorité', conseils: 'Conseils', lexique: 'Lexique' };
+    const NAV = { bases: 'Bases', role: ROLE_NAV[role], qui: 'Identité', carte: 'Carte', heures: 'Timers', sorts: 'Sorts', partie: 'Partie', plan: 'Plan', achats: adv ? 'Builds' : 'Boutique', matchups: 'Matchups', synergies: 'Synergies', combat: 'Teamfight', erreurs: 'Erreurs', ennemi: 'Ennemi', conseils: 'Conseils', lexique: 'Lexique' };
     const ORDER = adv
       ? (v ? ['qui', 'sorts', 'plan', 'carte', 'matchups', 'synergies', 'achats', 'combat', 'erreurs', 'ennemi', 'heures', 'lexique']
-        : ['advnote', 'role', 'carte', 'heures', 'sorts', 'partie', 'achats', 'erreurs', 'inferiorite', 'lexique'])
-      : (v ? ['intro', 'bases', 'touches', 'role', 'qui', 'carte', 'heures', 'sorts', 'partie', 'achats', 'erreurs', 'ennemi', 'inferiorite', 'conseils', 'lexique']
-        : ['intro', 'bases', 'touches', 'role', 'carte', 'heures', 'sorts', 'partie', 'achats', 'erreurs', 'inferiorite', 'conseils', 'lexique']);
-    // Onglets : on garde la barre courte (les sections secondaires restent accessibles en défilant)
-    const HIDE_NAV = new Set(v && !adv ? ['inferiorite', 'conseils'] : []);
-    $('navlinks').innerHTML = ORDER.filter(id => NAV[id] && !HIDE_NAV.has(id)).map(id => `<a href="#${id}" data-sec="${id}">${NAV[id]}</a>`).join('');
+        : ['advnote', 'role', 'carte', 'heures', 'sorts', 'partie', 'achats', 'conseils', 'lexique'])
+      : (v ? ['intro', 'bases', 'touches', 'role', 'qui', 'carte', 'heures', 'sorts', 'partie', 'achats', 'erreurs', 'ennemi', 'conseils', 'lexique']
+        : ['intro', 'bases', 'touches', 'role', 'carte', 'heures', 'sorts', 'partie', 'achats', 'conseils', 'lexique']);
+    $('navlinks').innerHTML = ORDER.filter(id => NAV[id]).map(id => `<a href="#${id}" data-sec="${id}">${NAV[id]}</a>`).join('');
     $('guide').innerHTML = ORDER.map(id => SEC[id]()).join('');
     bindSideButtons($('guide'));
     drawMaps();
     setupLexique();
     setupScrollSpy();
+    navOverflow();
     if (document.body.classList.contains('compact')) renderCompact();
   }
 
@@ -517,6 +516,23 @@
     document.querySelectorAll('[data-side]').forEach(b => b.setAttribute('aria-pressed', b.dataset.side === S.side));
   }
 
+  /* ---------- Barre d'onglets trop longue : fondu sur les bords et défilement à la molette ---------- */
+  function navOverflow() {
+    const n = $('navlinks');
+    const upd = () => {
+      const o = n.scrollWidth > n.clientWidth + 1;
+      n.classList.toggle('ovf-r', o && n.scrollLeft + n.clientWidth < n.scrollWidth - 2);
+      n.classList.toggle('ovf-l', o && n.scrollLeft > 2);
+    };
+    if (!n.dataset.bound) {
+      n.dataset.bound = '1';
+      n.addEventListener('scroll', upd, { passive: true });
+      addEventListener('resize', upd);
+      n.addEventListener('wheel', e => { if (n.scrollWidth > n.clientWidth && Math.abs(e.deltaY) > Math.abs(e.deltaX)) { n.scrollLeft += e.deltaY; e.preventDefault(); } }, { passive: false });
+    }
+    upd();
+  }
+
   /* ---------- Onglet actif selon la section visible ---------- */
   let spy;
   function setupScrollSpy() {
@@ -528,6 +544,11 @@
       let best = null, bh = 0;
       vis.forEach((hgt, id) => { if (hgt > bh) { bh = hgt; best = id; } });
       Object.entries(links).forEach(([id, a]) => a.toggleAttribute('aria-current', id === best));
+      const nav = $('navlinks'), a = links[best];
+      if (a && nav.scrollWidth > nav.clientWidth) {
+        const l = a.offsetLeft - nav.offsetLeft, r = l + a.offsetWidth;
+        if (l < nav.scrollLeft || r > nav.scrollLeft + nav.clientWidth) nav.scrollTo({ left: l - nav.clientWidth / 2 + a.offsetWidth / 2, behavior: reduceMotion.matches ? 'auto' : 'smooth' });
+      }
     }, { rootMargin: '-80px 0px -40% 0px', threshold: [0, .1, .25, .5, .75, 1] });
     document.querySelectorAll('#guide section[id]').forEach(s => spy.observe(s));
   }

@@ -95,6 +95,44 @@
     "Une partie perdue n'est pas grave. Une partie où tu as appris un truc, c'est une victoire.",
     "Fais des pauses. Après 2 défaites d'affilée, arrête-toi un moment."
    ]
+  ],
+  "more": [
+   [
+    "Parler avec ton équipe sans taper",
+    [
+     "<kbd>Alt</kbd> + clic sur la carte ou sur un ennemi : un <b>ping</b> prévient tes alliés en une seconde.",
+     "Garde <kbd>Alt</kbd> + clic enfoncé et glisse la souris : une roue de pings s'ouvre (danger, en route, ennemi disparu…).",
+     "Un ping vaut mieux qu'une phrase : pendant que tu écris, tu ne joues pas.",
+     "Ne spamme pas les pings sur un allié : ça l'énerve et il joue moins bien."
+    ]
+   ],
+   [
+    "Gérer ton or et tes retours",
+    [
+     "Rentre (<kbd>B</kbd>) quand tu as assez d'or pour un <b>composant</b> de ton prochain objet, pas avec 2 000 or en poche.",
+     "Ne rentre pas au milieu d'une vague de sbires : pousse-la d'abord, sinon tu perds son or et son XP.",
+     "À chaque retour, pense aux <b>potions</b> et à une <b>balise de contrôle</b> si tu as de la place.",
+     "Les bottes sont un bon achat pas cher quand il te manque un peu d'or pour un composant."
+    ]
+   ],
+   [
+    "Voir sans être vu",
+    [
+     "Ce que tu ne vois pas sur la carte (le <b>brouillard</b>) peut cacher un ennemi. Méfie-toi des zones sombres.",
+     "Un buisson cache un champion : avant d'y entrer seul, tape-le avec un sort ou pose une balise (<kbd>4</kbd>).",
+     "Dès que plusieurs ennemis disparaissent en même temps, recule : ils préparent sûrement quelque chose.",
+     "Appuie sur <kbd>Espace</kbd> pour recentrer la caméra sur toi si tu te perds."
+    ]
+   ],
+   [
+    "Progresser partie après partie",
+    [
+     "Après une partie, regarde ton <b>nombre de sbires</b> (CS) et ton <b>nombre de morts</b>. Ce sont les deux chiffres les plus utiles au début.",
+     "Pour chaque mort, demande-toi : « est-ce que je voyais l'ennemi arriver ? ». Souvent, la réponse est non.",
+     "Regarde de temps en temps un <b>replay</b> de ta partie (dans ton historique) : tu vois tes erreurs bien plus clairement.",
+     "Joue quelques parties de suite avec le même rôle : tu retiens mieux les timers et les réflexes."
+    ]
+   ]
   ]
  },
  "footer": "Guide non officiel, inspiré du style du client League of Legends. League of Legends est un jeu de Riot Games. Données des champions, sorts et objets : Data Dragon (Riot Games). Rôles : Meraki Analytics.",
@@ -1234,7 +1272,7 @@
   "SummonerBoost": "Purge : enlève les étourdissements et ralentissements sur toi."
  },
  "outnumberedGeneric": {
-  "title": "Quand tu es en infériorité",
+  "title": "Quand ils sont 2 contre toi",
   "intro": "À 1 contre 2, presque tous les champions perdent, surtout avec moins de niveaux que les ennemis. Le meilleur moyen de gagner ce combat, c'est de <b>ne pas le faire</b>. (Conseils détaillés pour {champ} pas encore rédigés : voici les règles qui marchent pour tout le monde.)",
   "avoid": [
    "Regarde la <b>mini-carte</b> avant d'avancer seul. Si tu ne vois pas plusieurs ennemis, ils sont peut-être cachés près de toi.",

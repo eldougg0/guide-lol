@@ -305,7 +305,7 @@ ol.leg li.obj{grid-template-columns:40px minmax(0,1fr)}
 .slot-name{font-size:12px;line-height:1.2;text-align:center;color:var(--txt2)}
 
 /* Erreurs, infériorité, conseils */
-#causes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0 36px}
+#causes,.causes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0 36px}
 .cause{display:grid;gap:4px;padding:14px 0;border-bottom:1px solid #1E2328}
 .cause h3{margin:0;font-size:14.5px;color:#f07c8c;letter-spacing:.05em}
 .cause p{margin:0;color:var(--txt2)}
@@ -594,8 +594,11 @@ div.ibig{cursor:default}
 
 /* ----- Petits écrans ----- */
 @media(max-width:1700px){.crest-txt{display:none}}
-@media(max-width:1500px){.toptabs a{padding:0 8px;font-size:11px;letter-spacing:.07em}.toptabs a::after{left:8px;right:8px}}
-@media(max-width:1400px){.toptabs{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);padding-right:30px}}
+@media(max-width:1700px){.toptabs a{padding:0 7px;font-size:11px;letter-spacing:.04em}.toptabs a::after{left:7px;right:7px}}
+@media(max-width:1439px){.toptabs a{padding:0 5px;font-size:10.5px;letter-spacing:.02em}.toptabs a::after{left:5px;right:5px}}
+.toptabs.ovf-r{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent)}
+.toptabs.ovf-l{-webkit-mask-image:linear-gradient(90deg,transparent,#000 40px);mask-image:linear-gradient(90deg,transparent,#000 40px)}
+.toptabs.ovf-l.ovf-r{-webkit-mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent)}
 @media(max-width:700px){
  .topbar{height:auto;flex-wrap:wrap;padding:8px}
  .toptabs{order:3;flex-basis:100%;border-left:0;height:42px}
@@ -610,3 +613,6 @@ div.ibig{cursor:default}
  *,*::before,*::after{animation:none!important;transition:none!important}
  .splash img{transform:none}
 }
+.tipsec{margin-top:26px;padding-top:18px;border-top:1px solid var(--gold5)}
+.tipsec:first-of-type{margin-top:14px}
+.tipsec-h{margin:0 0 6px;font:700 17px var(--title);letter-spacing:.06em;color:var(--gold1)}
