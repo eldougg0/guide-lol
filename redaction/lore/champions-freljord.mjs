@@ -481,7 +481,7 @@ export default {
       { id: 'Sejuani', type: 'mentor', phrase: "Il la conseille et la protège ; ils sont devenus une sorte de père et de fille, sans l'avouer." },
       { id: 'Volibear', type: 'ennemi', phrase: "Dans « Silence pour les damnés », il se dresse contre Volibear pour protéger Sejuani." },
       { id: 'Aurora', type: 'allie', phrase: "Il a reconnu la puissance de son compagnon esprit et l'a envoyée chercher les demi-dieux." },
-      { id: 'LeeSin', type: 'allie', hors: true, phrase: "Le moine ionien qui l'a emmené à Hirana ; ils se sont entraînés et aidés l'un l'autre." }
+      { id: 'LeeSin', type: 'allie', phrase: "Le moine ionien qui l'a emmené à Hirana ; ils se sont entraînés et aidés l'un l'autre." }
     ],
     univers: ['LeeSin', 'Sejuani', 'Volibear'],
     flous: [

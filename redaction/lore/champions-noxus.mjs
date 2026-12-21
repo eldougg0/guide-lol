@@ -503,7 +503,8 @@ export default {
       { id: 'Draven', type: 'allie', phrase: "Il l'a recruté au fond des tavernes ; Draven a été essentiel au renversement de Darkwill." },
       { id: 'Vladimir', type: 'rival', phrase: "Vladimir s'oppose publiquement à la Trifarix, et Swain semble commencer à comprendre sa vraie nature." },
       { id: 'Briar', type: 'ennemi', phrase: "La Rose noire a lancé Briar contre sa révolte ; ses gardes l'ont capturée." },
-      { id: 'Sion', type: 'allie', phrase: "Il libère Sion pour écraser Hvardis et les autres régions rebelles." }
+      { id: 'Sion', type: 'allie', phrase: "Il libère Sion pour écraser Hvardis et les autres régions rebelles." },
+      { id: 'Irelia', type: 'ennemi', phrase: "La jeune danseuse ionienne qui l'a frappé au Placidium, tournant de la guerre d'Ionia." }
     ],
     univers: ['Leblanc', 'Darius', 'Katarina', 'Draven', 'Vladimir'],
     flous: [
