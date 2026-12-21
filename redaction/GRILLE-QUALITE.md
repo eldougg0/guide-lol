@@ -38,4 +38,4 @@ Remplace mentalement le nom du champion par un autre champion du même rôle.
 - Chaque nom entre « » est un vrai nom (sort du champion, objet, sort d'invocateur, rune connue).
 - Matchups : 5 + 5 champions différents, qui jouent bien ce rôle.
 - Compact : 3 à 6 mots par ligne, exactement 3 rappels clés par mode.
-- Ressemblance : deux fiches qui partagent trop de groupes de 4 mots (score de Jaccard > 0,12, nom du champion masqué) sont signalées pour réécriture.
+- Ressemblance : deux fiches qui partagent trop de groupes de 4 mots (score de Jaccard > 0,12, nom du champion masqué) sont signalées pour réécriture. Pour un même champion dans deux rôles (même kit), le seuil est 0,30.

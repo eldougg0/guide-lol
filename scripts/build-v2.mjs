@@ -159,16 +159,18 @@ const sim = [];
 for (let i = 0; i < docs.length; i++) for (let j = i + 1; j < docs.length; j++) {
   const a = docs[i].sh, b = docs[j].sh; let inter = 0; for (const x of a) if (b.has(x)) inter++;
   const jac = inter / (a.size + b.size - inter || 1);
-  sim.push([jac, `${docs[i].id}/${docs[i].role}`, `${docs[j].id}/${docs[j].role}`]);
+  sim.push([jac, `${docs[i].id}/${docs[i].role}`, `${docs[j].id}/${docs[j].role}`, docs[i].id === docs[j].id]);
 }
 sim.sort((a, b) => b[0] - a[0]);
-const tooClose = sim.filter(s => s[0] > 0.12);
+// Même champion, rôles différents : le kit est le même, on tolère plus de recoupements (0,30).
+const tooClose = sim.filter(s => s[0] > (s[3] ? 0.30 : 0.12));
 tooClose.forEach(([j, a, b]) => errors.push(`Fiches trop proches : ${a} ↔ ${b} (${j.toFixed(3)})`));
 
 warns.forEach(w => console.log('⚠ ' + w));
 if (errors.length) { errors.forEach(e => console.log('✘ ' + e)); console.log(`\n${errors.length} erreur(s).`); process.exit(1); }
 console.log(`Fiches v2 : ${docs.length} (champion + rôle) dans ${files.length} fichier(s). Aucune erreur.`);
-if (sim.length) console.log(`Ressemblance max : ${sim[0][0].toFixed(3)} (${sim[0][1]} ↔ ${sim[0][2]})`);
+const simX = sim.filter(s => !s[3]);
+if (simX.length) console.log(`Ressemblance max entre champions : ${simX[0][0].toFixed(3)} (${simX[0][1]} ↔ ${simX[0][2]})`);
 if (!CHECK) {
   for (const f of files) {
     const mod = (await import(pathToFileURL(join(SRC, f)).href)).default;
