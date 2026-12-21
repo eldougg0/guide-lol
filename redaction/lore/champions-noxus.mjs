@@ -26,7 +26,8 @@ export default {
     nouvelles: [],
     relations: [
       { id: 'Mel', type: 'famille', phrase: "Sa fille, envoyée à Piltover ; Mel lui reproche ses secrets mais lui écrit encore après sa mort." },
-      { id: 'Leblanc', type: 'ennemi', phrase: "La Rose noire de LeBlanc la pourchassait depuis des années, selon la lettre de Mel." }
+      { id: 'Leblanc', type: 'ennemi', phrase: "La Rose noire de LeBlanc la pourchassait depuis des années, selon la lettre de Mel." },
+      { id: 'Viktor', type: 'ennemi', phrase: "Selon la biographie de Viktor, une garnison noxienne qu'elle commandait a attaqué sa communauté de Zaun." }
     ],
     univers: ['Mel', 'Caitlyn', 'Leblanc'],
     flous: [
@@ -504,7 +505,8 @@ export default {
       { id: 'Vladimir', type: 'rival', phrase: "Vladimir s'oppose publiquement à la Trifarix, et Swain semble commencer à comprendre sa vraie nature." },
       { id: 'Briar', type: 'ennemi', phrase: "La Rose noire a lancé Briar contre sa révolte ; ses gardes l'ont capturée." },
       { id: 'Sion', type: 'allie', phrase: "Il libère Sion pour écraser Hvardis et les autres régions rebelles." },
-      { id: 'Irelia', type: 'ennemi', phrase: "La jeune danseuse ionienne qui l'a frappé au Placidium, tournant de la guerre d'Ionia." }
+      { id: 'Irelia', type: 'ennemi', phrase: "La jeune danseuse ionienne qui l'a frappé au Placidium, tournant de la guerre d'Ionia." },
+      { id: 'Urgot', type: 'ennemi', phrase: "Il a fait éloigner le bourreau Urgot à Zaun, par une fausse mission, pendant qu'il prenait le pouvoir." }
     ],
     univers: ['Leblanc', 'Darius', 'Katarina', 'Draven', 'Vladimir'],
     flous: [

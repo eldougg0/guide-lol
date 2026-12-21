@@ -37,7 +37,7 @@ export default {
     univers: ['MonkeyKing', 'Singed'],
     flous: [
       "Les biographies de Yi et de Wukong ne racontent pas leur rencontre de la même façon : celle de Wukong ajoute un pari et le récit de Yi sur son passé.",
-      "Univers lie Yi à {{Singed}}, mais la biographie de Yi ne nomme pas l'auteur du feu chimique qui a détruit Wuju."
+      "Univers lie Yi à {{Singed}}. La biographie de Singed raconte qu'il a conçu pour Noxus un feu alchimique utilisé en Ionia, mais aucune des deux biographies ne dit que c'est ce feu qui a détruit Wuju."
     ]
   },
 
