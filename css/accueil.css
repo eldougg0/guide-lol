@@ -1,0 +1,61 @@
+/* LoL Anything : page d'accueil et écran de choix du Lore.
+   Ne s'applique qu'en mode accueil (body.accueil-mode) : le reste du projet n'est pas touché. */
+
+body.accueil-mode #hero, body.accueil-mode #guide, body.accueil-mode #compact, body.accueil-mode #lore,
+body.accueil-mode .playbtn, body.accueil-mode .toptabs, body.accueil-mode .topright{display:none !important}
+#accueil[hidden]{display:none}
+
+.ac{position:relative;min-height:calc(100vh - var(--bar));overflow:hidden;isolation:isolate;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:48px 24px 64px}
+.ac.in{animation:acIn .28s ease-out}
+@keyframes acIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* Fond : splash arts en fondu lent, voile sombre, motif hextech et particules */
+.ac-bg{position:absolute;inset:0;z-index:-2;background:var(--bg0)}
+.ac-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity 2.4s ease,transform 12s linear}
+.ac-bg img.on{opacity:.55;transform:scale(1.1)}
+.ac-veil{position:absolute;inset:0;z-index:-1;background:
+  radial-gradient(ellipse 70% 60% at 50% 45%,#010A1366,#010A13ee 75%),
+  linear-gradient(180deg,#010A13cc,#010A1340 30%,#010A1380 70%,#010A13),var(--hexbg)}
+.ac-sparks{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.ac-sparks i{position:absolute;bottom:-10px;width:3px;height:3px;border-radius:50%;background:var(--hex1);box-shadow:0 0 6px var(--hex2),0 0 12px var(--hex2);opacity:0;animation:acSpark 9s linear infinite}
+@keyframes acSpark{0%{opacity:0;transform:translateY(0)}15%{opacity:.8}85%{opacity:.5}100%{opacity:0;transform:translateY(-85vh)}}
+
+/* En-tête : blason et nom */
+.ac-head{text-align:center;margin-bottom:38px}
+.ac-crest{width:92px;height:92px;filter:drop-shadow(0 0 18px #0AC8B955)}
+.ac-title{margin:14px 0 6px;font:700 clamp(34px,5.4vw,64px)/1 var(--title);letter-spacing:.14em;text-transform:uppercase;
+  background:linear-gradient(180deg,var(--gold1) 20%,var(--gold2) 55%,var(--gold4));-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 2px 10px #000c)}
+.ac-sub{margin:0;font:500 15px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold2)}
+.ac-sub::before,.ac-sub::after{content:"";display:inline-block;width:46px;height:1px;margin:0 14px;vertical-align:middle;background:linear-gradient(90deg,transparent,var(--gold3))}
+.ac-sub::after{background:linear-gradient(90deg,var(--gold3),transparent)}
+.ac-back{position:absolute;top:22px;left:24px}
+
+/* Cartes de choix, façon modes de jeu du client */
+.ac-cards{display:grid;grid-template-columns:repeat(2,minmax(0,380px));gap:34px;justify-content:center;width:100%}
+.ac-card{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:440px;padding:26px 26px 28px;color:var(--gold1);text-decoration:none;isolation:isolate;
+  border:2px solid var(--gold4);background:var(--bg0);box-shadow:0 18px 40px #000a;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.ac-card::before{content:"";position:absolute;inset:5px;z-index:1;border:1px solid #C8AA6E55;pointer-events:none;transition:border-color .25s}
+.ac-card .ac-img{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center;filter:saturate(.9) brightness(.75);transition:transform .6s ease,filter .3s}
+.ac-card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#010A1300 25%,#010A13cc 62%,#010A13 92%)}
+.ac-card .ac-kick{font:600 11.5px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--hex2)}
+.ac-card h2{margin:8px 0 10px;font:700 30px/1.1 var(--title);letter-spacing:.06em;text-transform:uppercase;color:var(--gold1)}
+.ac-card p{margin:0;font:400 15.5px/1.5 var(--sans);color:var(--txt2)}
+.ac-card .ac-go{margin-top:20px;align-self:flex-start}
+.ac-card:hover,.ac-card:focus-visible{transform:translateY(-6px);border-color:var(--hex2);outline:none;
+  box-shadow:0 0 0 1px var(--hex2),0 0 28px #0AC8B966,0 22px 48px #000c}
+.ac-card:hover::before,.ac-card:focus-visible::before{border-color:#CDFAFA88}
+.ac-card:hover .ac-img,.ac-card:focus-visible .ac-img{transform:scale(1.05);filter:saturate(1.05) brightness(.9)}
+.ac-card:hover .ac-go,.ac-card:focus-visible .ac-go{color:var(--hex1)}
+
+/* Parcours Lore : la sélection du champion n'a pas besoin du choix du poste */
+body.accueil-lore .pk-roleh, body.accueil-lore .rolepick{display:none}
+
+@media (max-width:820px){.ac-cards{grid-template-columns:minmax(0,420px)}.ac-card{min-height:300px}.ac-back{position:static;margin-bottom:18px}}
+@media (prefers-reduced-motion:reduce){
+  .ac.in{animation:none}
+  .ac-bg img{transition:none;transform:none}
+  .ac-sparks{display:none}
+  .ac-card,.ac-card .ac-img{transition:none}
+  .ac-card:hover,.ac-card:focus-visible{transform:none}
+}

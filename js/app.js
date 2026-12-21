@@ -86,7 +86,7 @@
   }
 
   /* ---------- Sélecteur de champion (façon sélection des champions) ---------- */
-  const PK = { filter: 'all', sel: null, selRole: null, list: [] };
+  const PK = { filter: 'all', sel: null, selRole: null, list: [], hook: null };
   function setupPicker() {
     const dlg = $('picker'), grid = $('pkGrid'), input = $('pkInput');
     $('pickBtn').addEventListener('click', openPicker);
@@ -153,6 +153,7 @@
     document.body.classList.remove('pk-open');
     setTimeout(() => { dlg.hidden = true; }, reduceMotion.matches ? 0 : 180);
     $('pickBtn').focus();
+    const h = PK.hook; PK.hook = null; h?.onClose?.(); // page d'accueil : fermeture sans choix
   }
   function renderGrid() {
     const q = norm($('pkInput').value);
@@ -185,8 +186,9 @@
   }
   function confirmPick() {
     if (!PK.sel) return;
-    const id = PK.sel, role = PK.selRole;
-    closePicker();
+    const id = PK.sel, role = PK.selRole, h = PK.hook;
+    PK.hook = null; closePicker();
+    if (h?.onPick) return h.onPick(id, role); // parcours lancé depuis la page d'accueil
     window.Lore?.leave();
     select(id, role);
   }
@@ -623,6 +625,7 @@
     });
   }
 
-  window.GuideApp = { select: id => select(id, S.role) };
+  window.GuideApp = { select: id => select(id, S.role), pick: (id, role) => select(id, role),
+    openPicker: o => { PK.hook = o || null; openPicker(); }, closePicker: () => { PK.hook = null; if (!$('picker').hidden) closePicker(); } };
   init();
 })();

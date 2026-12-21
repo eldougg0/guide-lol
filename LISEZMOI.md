@@ -4,7 +4,7 @@ Page locale (HTML + CSS + JS, sans framework ni build) : tous les champions, tou
 
 ## Lancer la page
 
-**En un clic :** double-clique sur `lancer.bat` (le guide) ou sur `Lore.bat` (directement le Lore de Runeterra).
+**En un clic :** double-clique sur `lancer.bat` (la page d'accueil : Guides techniques ou Lore) ou sur `Lore.bat` (directement le Lore de Runeterra).
 Le lanceur récupère la dernière version (`git pull`, si possible), démarre le petit serveur local
 dans une fenêtre réduite (ferme-la pour l'arrêter) et ouvre la page dans ton navigateur.
 Astuce : clic droit sur `Lore.bat` → « Envoyer vers » → « Bureau (créer un raccourci) » pour l'avoir sur le bureau.
@@ -47,6 +47,7 @@ index.html                 la page
 css/client.css             style façon client LoL (barre, sélecteur, en-tête, HUD, boutique, carte, mode compact)
 js/map.js                  mini-carte (vraie carte + vraies icônes) et légende
 js/app.js                  moteur : chargement, menus, rendu des sections, mode compact
+js/accueil.js, css/accueil.css  page d'accueil (#accueil) et choix du Lore (#lore-choix)
 serve.mjs, lancer.bat      petit serveur local
 Lore.bat, lore.html        ouverture directe du Lore
 scripts/lancer.ps1         lanceur appelé par les deux .bat
