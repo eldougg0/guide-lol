@@ -122,7 +122,7 @@ export default {
       { slug: 'in-battle-broken', titre: 'Au combat, brisé', auteur: '', resume: "Iula, veuve de Pylas, recueille Atreus blessé dans sa ferme. Entre colère et deuil partagé, elle l'aide à se relever." }
     ],
     relations: [
-      { id: 'Aatrox', type: 'ennemi', hors: true, phrase: "Le Darkin qui a tué la Manifestation de la Guerre, et dont Atreus a tranché le bras." }
+      { id: 'Aatrox', type: 'ennemi', phrase: "Le Darkin qui a tué la Manifestation de la Guerre, et dont Atreus a tranché le bras." }
     ],
     univers: ['Aatrox', 'AurelionSol', 'Leona'],
     flous: [
@@ -217,7 +217,7 @@ export default {
       { slug: 'zoe-color-story', titre: 'Découvrez Zoé', auteur: '', resume: "Zoé plonge à travers un portail vers une boutique de gâteaux, s'amuse dans un village et laisse derrière elle, sans vraiment le remarquer, un nuage de destruction." }
     ],
     relations: [
-      { id: 'AurelionSol', type: 'allie', hors: true, phrase: "Le dragon cosmique qu'elle a juré de protéger, et qui a renoncé à la menacer." }
+      { id: 'AurelionSol', type: 'allie', phrase: "Le dragon cosmique qu'elle a juré de protéger, et qui a renoncé à la menacer." }
     ],
     univers: ['AurelionSol', 'Pantheon'],
     flous: [

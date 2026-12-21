@@ -234,8 +234,8 @@ export default {
       OMBRE
     ],
     relations: [
-      { id: 'Lucian', type: 'ennemi', hors: true, phrase: "Il a tué sa femme Senna ; Lucian l'a traqué et a libéré Senna en brisant la lanterne." },
-      { id: 'Senna', type: 'ennemi', hors: true, phrase: "Il l'a tuée et emprisonnée dans sa lanterne ; c'est la seule âme qui lui ait échappé." }
+      { id: 'Lucian', type: 'ennemi', phrase: "Il a tué sa femme Senna ; Lucian l'a traqué et a libéré Senna en brisant la lanterne." },
+      { id: 'Senna', type: 'ennemi', phrase: "Il l'a tuée et emprisonnée dans sa lanterne ; c'est la seule âme qui lui ait échappé." }
     ],
     univers: ['Hecarim', 'Karthus', 'Lucian', 'Kalista', 'Yorick'],
     flous: [
@@ -302,7 +302,8 @@ export default {
       { id: 'Vex', type: 'allie', phrase: "Alliée un temps, elle l'a abandonné face aux Sentinelles." },
       { id: 'Kalista', type: 'famille', phrase: "Sa nièce et son général favori, qu'il accusa de trahison avant d'être trahie à son tour." },
       { id: 'Hecarim', type: 'allie', phrase: "Le chef de son Ordre de fer, qui exécuta ses ordres impitoyables." },
-      { id: 'Yorick', type: 'ennemi', phrase: "Yorick veut retrouver le « Roi déchu » pour défaire la malédiction des îles." }
+      { id: 'Yorick', type: 'ennemi', phrase: "Yorick veut retrouver le « Roi déchu » pour défaire la malédiction des îles." },
+      { id: 'Senna', type: 'ennemi', phrase: "La Sentinelle de la lumière qui s'est donné pour mission de l'arrêter, selon sa biographie." }
     ],
     univers: ['Hecarim', 'Kalista', 'Senna', 'Thresh', 'Vladimir', 'Yorick'],
     flous: [

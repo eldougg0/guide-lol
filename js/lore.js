@@ -106,7 +106,7 @@
       `<div class="w lo-body">
       ${sec('intro', 'Runeterra en bref', `<p class="lead">${T(acc.intro)}</p>`, 'Introduction')}
       ${sec('carte', 'La carte des régions', `<p>Clique sur une région pour ouvrir sa page. ${(() => { const todo = Object.values(D.idx.regions).filter(r => !r.complete && r.carte); return todo.length ? `Les régions plus pâles arrivent bientôt (${todo.map(r => esc(r.nom)).join(', ')}).` : ''; })()}</p>${mapSVG()}
-        <p class="note">${esc(unaff.nom)} : ${esc(unaff.accroche)} (${unaff.champions.length} champions, page à venir).</p>`, 'Géographie')}
+        <p class="note">${unaff.complete ? `<a href="#/lore/region/unaffiliated">${esc(unaff.nom)}</a>` : esc(unaff.nom)} : ${esc(unaff.accroche)} (${unaff.champions.length} champions${unaff.complete ? '' : ', page à venir'}).</p>`, 'Géographie')}
       ${sec('concepts', 'Les grandes forces du monde', `<div class="concepts">${acc.concepts.map(c => `<article class="concept"><h3>${esc(c.titre)}</h3><p>${T(c)}</p></article>`).join('')}</div>`, 'Comprendre')}
       ${sec('frise', 'Les grandes époques', `<ol class="epochs">${epo.map(e => { const n = D.evt.evenements.filter(x => x.epoque === e.id); return `<li><b>${esc(e.nom)}</b><span>${esc(e.desc)}</span><small>${n.map(x => `<a href="#/lore/chronologie?ev=${x.id}">${esc(x.titre)}</a>`).join(' · ')}</small></li>`; }).join('')}</ol>
         <p><a class="hx" href="#/lore/chronologie"><span>Voir la frise complète</span></a></p>`, 'Chronologie')}
@@ -143,7 +143,7 @@
         <div><h3>Culture</h3><p>${T(r.culture)}</p></div><div><h3>Gouvernement</h3><p>${T(r.gouvernement)}</p></div>
         <div><h3>Croyances</h3><p>${T(r.croyances)}</p></div><div><h3>Rapport à la magie</h3><p>${T(r.magie)}</p></div></div>`, r.nom)}
       ${sec('lieux', 'Géographie et lieux', `<ul class="lieux">${r.lieux.map(lieu).join('')}</ul>`, r.nom)}
-      ${sec('factions', 'Factions', `<div class="fcards">${facs.map(f => `<a class="fcard" href="#/lore/faction/${f.id}"><b>${esc(f.nom)}</b><p>${T(f.qui)}</p><div class="rc-faces">${[...f.membres, ...(f.membresAssocies || [])].map(m => `<img src="${D.idx.noms[m].img}" alt="" title="${esc(D.idx.noms[m].nom)}">`).join('')}</div></a>`).join('')}</div>`, r.nom)}
+      ${sec('factions', 'Factions', facs.length ? `<div class="fcards">${facs.map(f => `<a class="fcard" href="#/lore/faction/${f.id}"><b>${esc(f.nom)}</b><p>${T(f.qui)}</p><div class="rc-faces">${[...f.membres, ...(f.membresAssocies || [])].map(m => `<img src="${D.idx.noms[m].img}" alt="" title="${esc(D.idx.noms[m].nom)}">`).join('')}</div></a>`).join('')}</div>` : '<p class="note">Aucune faction commune : ces champions agissent seuls ou suivent des ordres rattachés à d\'autres régions (voir leurs pages).</p>', r.nom)}
       ${sec('relations', 'Conflits et relations avec les autres régions', `<div class="rrel">${r.relations.map(x => `<div class="rrel-r">${regionChip(x.region)}<p>${T(x)}</p></div>`).join('')}</div>`, r.nom)}
       ${sec('champions', `Les ${ri.champions.length} champions de ${esc(r.nom)}`, `<div class="pgrid">${ri.champions.map(c => {
         const fac = D.idx.champions[c.id]?.faction;
@@ -159,7 +159,7 @@
     Object.values(D.idx.factions).forEach(f => (by[f.region] = by[f.region] || []).push(f));
     return head('Les factions', 'Tribus, ordres, familles et sociétés secrètes.', '#C8AA6E', 'Lore', [[null, 'Factions']]) +
       `<div class="w lo-body">${Object.entries(by).map(([rid, list]) => sec('f-' + rid, esc(regionOf(rid).nom), `<div class="fcards">${list.map(f => `<a class="fcard" style="--rc:${regionOf(rid).couleur}" href="#/lore/faction/${f.id}"><b>${esc(f.nom)}</b><div class="rc-faces">${[...f.membres, ...f.membresAssocies].map(m => `<img src="${D.idx.noms[m].img}" alt="" title="${esc(D.idx.noms[m].nom)}">`).join('')}</div></a>`).join('')}</div>`, regionChip(rid))).join('')}
-      <p class="note">Les factions des autres régions arriveront avec leurs pages.</p>
+      ${Object.values(D.idx.regions).some(r => !r.complete) ? '<p class="note">Les factions des autres régions arriveront avec leurs pages.</p>' : ''}
       ${sources(Object.keys(by).map(rid => [regionOf(rid).url, `Univers : ${regionOf(rid).nom}`]), ' Les factions sont regroupées par nos soins à partir des biographies officielles.')}</div>`;
   }
 
@@ -216,7 +216,7 @@
       <div class="chrono">${epoques.map(e => `<div class="ch-epo"><h3>${esc(e.nom)}</h3><p class="note">${esc(e.desc)}</p><ol>${evenements.filter(x => x.epoque === e.id).map(x => `<li id="ev-${x.id}" class="ev${params.get('ev') === x.id ? ' hl' : ''}">
         <div class="ev-dots">${x.regions.map(rr => `<i style="background:${regionOf(rr).couleur}" title="${esc(regionOf(rr).nom)}"></i>`).join('')}</div>
         <div class="ev-b"><small>${esc(x.quand)}</small><b>${esc(x.titre)}</b><p>${T(x)}</p><div class="ev-meta">${x.regions.map(regionChip).join('')}<span class="ev-faces">${x.champions.map(cc => `<a href="#/lore/champion/${cc}" title="${esc(D.idx.noms[cc].nom)}"><img src="${D.idx.noms[cc].img}" alt="${esc(D.idx.noms[cc].nom)}"></a>`).join('')}</span></div></div></li>`).join('')}</ol></div>`).join('')}</div>`, 'Runeterra')}
-      ${sources([['https://universe.leagueoflegends.com/fr_FR/region/freljord/', 'Univers : Freljord'], ['https://universe.leagueoflegends.com/fr_FR/region/noxus/', 'Univers : Noxus'], ['https://universe.leagueoflegends.com/fr_FR/region/ionia/', 'Univers : Ionia'], ['https://universe.leagueoflegends.com/fr_FR/region/demacia/', 'Univers : Demacia']], ' Les événements sont reconstitués à partir des biographies des champions concernés.')}</div>`;
+      ${sources(Object.values(D.idx.regions).filter(r => r.complete && r.url).map(r => [r.url, `Univers : ${r.nom}`]), ' Les événements sont reconstitués à partir des biographies des champions concernés.')}</div>`;
   }
 
   function pageLexique(params) {

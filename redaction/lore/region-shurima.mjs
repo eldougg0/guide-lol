@@ -74,15 +74,15 @@ export const factions = {
     nom: 'Les Darkin', region: 'shurima',
     qui: {
       deb: "D'anciens dieux-guerriers devenus des tyrans, puis enfermés dans leurs armes.",
-      adv: "Transfigurés déchus après la chute de Shurima ; leur nom signifierait « les Déchus ». Enfermés dans leurs armes, ils cherchent des hôtes. {{Naafiri}} vit dans une meute ; {{Varus}} et le [[rhaast|Rhaast]] de {{Kayn}} sont aussi des Darkin."
+      adv: "Transfigurés déchus après la chute de Shurima ; leur nom signifierait « les Déchus ». Enfermés dans leurs armes, ils cherchent des hôtes. {{Naafiri}} vit dans une meute ; {{Aatrox}} possède ceux qui saisissent son épée ; {{Zaahen}} a combattu ses frères déchus ; {{Varus}} et le [[rhaast|Rhaast]] de {{Kayn}} sont aussi des Darkin."
     },
     buts: {
       deb: "Se libérer et retrouver leur puissance.",
       adv: "Selon « La légende des Darkin », leur pouvoir peut être enfermé mais jamais détruit. Naafiri veut les réunir comme une meute."
     },
-    membres: ['Naafiri'],
+    membres: ['Naafiri', 'Aatrox', 'Zaahen'],
     membresAssocies: ['Varus'],
-    notes: { Naafiri: 'la meute', Varus: 'Darkin lié à deux hôtes' },
+    notes: { Naafiri: 'la meute', Aatrox: "l'Épée des Darkin", Zaahen: 'traque ses frères déchus', Varus: 'Darkin lié à deux hôtes' },
     pnj: ['myisha', 'rhaast'],
     relations: [
       { faction: 'transfigures', texte: "Ils en sont issus." }
@@ -92,15 +92,15 @@ export const factions = {
     nom: 'Les Sentinelles de la lumière', region: 'shurima',
     qui: {
       deb: "Un ordre ancien qui combat la Brume noire venue des Îles obscures. Akshan en fait partie.",
-      adv: "Ordre ancien qui lutte contre les Nuits de l'horreur et la Brume noire. {{Akshan}} y a été formé par [[shadya|Shadya]]."
+      adv: "Ordre ancien qui lutte contre les Nuits de l'horreur et la Brume noire. {{Akshan}} y a été formé par [[shadya|Shadya]] ; {{Senna}}, formée par [[urias|Urias]], y a entraîné {{Lucian}}, le fils de celui-ci."
     },
     buts: {
       deb: "Protéger le monde contre les morts des Îles obscures.",
       adv: "Empêcher la Ruine. Leurs armes anciennes, enterrées à Shurima, ont été volées par des seigneurs de guerre."
     },
-    membres: ['Akshan'],
+    membres: ['Akshan', 'Lucian', 'Senna'],
     membresAssocies: [],
-    notes: { Akshan: 'Sentinelle solitaire' },
+    notes: { Akshan: 'Sentinelle solitaire', Lucian: 'fils d\'Urias', Senna: 'revenue de la lanterne' },
     pnj: ['shadya'],
     relations: []
   },
@@ -151,7 +151,7 @@ export const evenements = [
   { id: 'ascension-freres', avant: 'guerre-darkin', epoque: 'empires', quand: "Il y a des milliers d'années", titre: "L'Ascension de Nasus et Renekton", regions: ['shurima'], champions: ['Nasus', 'Renekton'],
     deb: "Le général Nasus, mourant, est choisi pour devenir un dieu-guerrier. Son frère Renekton le porte jusqu'au soleil sacré : ils sont transformés tous les deux.",
     adv: "Jugé digne de l'[[ascension|Ascension]] par l'Ost de [[setaka|Setaka]], {{Nasus}} est trop faible pour monter jusqu'au [[disque-solaire|Disque solaire]]. {{Renekton}} l'y porte : les deux frères deviennent [[transfigures|Transfigurés]], à tête de chacal et de crocodile." },
-  { id: 'guerre-icathia', apres: 'ascension-freres', epoque: 'empires', quand: "Des siècles avant la chute de Shurima", titre: "La guerre d'Icathia", regions: ['shurima', 'void'], champions: ['Nasus', 'Renekton', 'Varus'],
+  { id: 'guerre-icathia', apres: 'ascension-freres', epoque: 'empires', quand: "Des siècles avant la chute de Shurima", titre: "La guerre d'Icathia", regions: ['shurima', 'void'], champions: ['Nasus', 'Renekton', 'Varus', 'Aatrox', 'Jax', 'Zilean'],
     deb: "La province d'Icathia se révolte contre Shurima et appelle une force terrible, le Néant. Les dieux-guerriers gagnent, mais en sortent brisés.",
     adv: "Les rebelles d'[[icathia|Icathia]] déchaînent le [[neant|Néant]]. Menés par les Transfigurés, dont {{Varus}}, les Shurimiens l'emportent ; mais les horreurs de cette guerre laissent les dieux-guerriers vides et prompts à la colère." },
   { id: 'chute-shurima', apres: 'guerre-icathia', epoque: 'empires', quand: "Il y a environ trois millénaires (selon la biographie de Sivir)", titre: "L'Ascension d'Azir et la chute de Shurima", regions: ['shurima'], champions: ['Azir', 'Xerath', 'Nasus', 'Renekton'],

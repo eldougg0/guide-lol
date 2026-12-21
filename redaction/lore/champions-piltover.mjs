@@ -129,7 +129,8 @@ export default {
       { slug: 'heimerdinger-color-story', titre: 'Extrait du journal du professeur Cecil B. Heimerdinger', auteur: '', resume: "À Bandle, Heimerdinger rate ses tests, mais apprend qu'un jeune yordle a transformé l'un de ses prototypes en tourelle pour chasser un géant. Il envisage de le prendre comme assistant et de partir explorer Runeterra." }
     ],
     relations: [
-      { id: 'Viktor', type: 'mentor', phrase: "Il l'a repéré et en a fait son assistant à l'Académie, selon la biographie de Viktor." }
+      { id: 'Viktor', type: 'mentor', phrase: "Il l'a repéré et en a fait son assistant à l'Académie, selon la biographie de Viktor." },
+      { id: 'Rumble', type: 'rival', phrase: "Ce jeune yordle doué a refusé d'entrer à son académie, qu'il juge « vendue » aux humains." }
     ],
     univers: ['Corki', 'Gnar', 'Ziggs', 'Rumble', 'Veigar'],
     flous: [

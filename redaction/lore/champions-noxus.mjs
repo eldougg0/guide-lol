@@ -335,7 +335,8 @@ export default {
       { slug: 'mordekaiser-color-story', titre: 'Le dernier règne', auteur: 'Michael Yichao', resume: "Mordekaiser achève la dernière tour de son royaume d'outre-tombe et, maître des magies de l'esprit, de la mort et de la vie, décide qu'il est temps de revenir chez les vivants." }
     ],
     relations: [
-      { id: 'Leblanc', type: 'ennemi', phrase: "La « sorcière pâle » de la légende était son proche avant de le trahir et de couper son Bastion de sa source." }
+      { id: 'Leblanc', type: 'ennemi', phrase: "La « sorcière pâle » de la légende était son proche avant de le trahir et de couper son Bastion de sa source." },
+      { id: 'Veigar', type: 'ennemi', phrase: "Il garda prisonnier ce yordle et mit sa magie au service de son empire, selon la biographie de Veigar." }
     ],
     univers: ['Leblanc', 'Veigar', 'Vladimir'],
     flous: [

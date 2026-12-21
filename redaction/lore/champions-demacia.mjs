@@ -412,7 +412,7 @@ export default {
     },
     nouvelles: [],
     relations: [
-      { id: 'Evelynn', type: 'ennemi', hors: true, incertain: true, phrase: "Le démon cornu aux yeux jaunes qui a tué ses parents ressemble à Evelynn, que cite Univers, mais la biographie de Vayne ne la nomme pas." }
+      { id: 'Evelynn', type: 'ennemi', incertain: true, phrase: "Le démon cornu aux yeux jaunes qui a tué ses parents ressemble à Evelynn, que cite Univers, mais la biographie de Vayne ne la nomme pas." }
     ],
     univers: ['Evelynn', 'Shaco', 'Fiddlesticks'],
     flous: [
@@ -474,7 +474,7 @@ export default {
     },
     nouvelles: [],
     relations: [
-      { id: 'Evelynn', type: 'rival', hors: true, phrase: "Ils se connaissent et se sont déjà affrontés : il la neutralise, puis la laisse partir « comme toujours » contre des informations." }
+      { id: 'Evelynn', type: 'rival', phrase: "Ils se connaissent et se sont déjà affrontés : il la neutralise, puis la laisse partir « comme toujours » contre des informations." }
     ],
     univers: ['Vayne', 'Evelynn', 'Morgana'],
     flous: [

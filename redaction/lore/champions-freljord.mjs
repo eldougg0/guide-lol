@@ -445,7 +445,7 @@ export default {
     relations: [
       { id: 'Ashe', type: 'amoureux', phrase: "Son épouse : un mariage politique devenu une affection sincère. Il est son champion." },
       { id: 'Braum', type: 'allie', phrase: "Braum a bloqué sa rage avec son bouclier à Rakelstake ; ils ont fini amis, et Braum l'aurait présenté à Ashe." },
-      { id: 'Aatrox', type: 'ennemi', hors: true, incertain: true, phrase: "La silhouette cornue venue de l'est qui a massacré son clan ; sa biographie ne la nomme pas, mais Univers lie les deux champions." }
+      { id: 'Aatrox', type: 'ennemi', incertain: true, phrase: "La silhouette cornue venue de l'est qui a massacré son clan ; sa biographie ne la nomme pas, mais Univers lie les deux champions." }
     ],
     univers: ['Ashe', 'Braum', 'Aatrox'],
     flous: [

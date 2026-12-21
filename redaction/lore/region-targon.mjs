@@ -90,7 +90,7 @@ export const lexique = {
 };
 
 export const evenements = [
-  { id: 'mort-guerre', apres: 'reveil-azir', epoque: 'recent', quand: 'Ces dernières années', titre: 'La mort de la Manifestation de la Guerre', regions: ['mount-targon'], champions: ['Pantheon'],
+  { id: 'mort-guerre', apres: 'reveil-azir', epoque: 'recent', quand: 'Ces dernières années', titre: 'La mort de la Manifestation de la Guerre', regions: ['mount-targon'], champions: ['Pantheon', 'Aatrox'],
     deb: "Le Darkin Aatrox tue la Manifestation de la Guerre. Son hôte mortel, Atreus, survit et lui tranche le bras.",
     adv: "La Manifestation qui possédait Atreus chasse les [[darkin|Darkin]] ; près de Targon, {{Aatrox}} la transperce. {{Pantheon|Atreus}} se relève, défend des barbares contre le Darkin et lui tranche le bras. Il devient un Pantheon mortel." },
   { id: 'soleil-lune', apres: 'mort-guerre', epoque: 'recent', quand: 'Ces dernières années', titre: 'Le Soleil et la Lune', regions: ['mount-targon'], champions: ['Diana', 'Leona', 'Aphelios'],
