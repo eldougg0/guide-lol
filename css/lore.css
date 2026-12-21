@@ -219,3 +219,8 @@ a.rcard:hover{box-shadow:0 0 18px color-mix(in srgb,var(--rc) 40%,transparent);t
 .lb-go{min-height:42px}
 
 @media(max-width:640px){.lo-head-in{flex-direction:column;align-items:flex-start}.lo-face{width:84px;height:84px}}
+/* Section « Dans la série Arcane » : autre continuité, couleur à part */
+#lo-arcane{border-left:3px solid #C64FD8;background:linear-gradient(90deg,#C64FD812,transparent 60%)}
+#lo-arcane .kicker{color:#D98BE6}
+.rels.arc .rel{--tc:#C64FD8}
+.arc-note{border-left:2px solid #C64FD8;padding-left:10px}

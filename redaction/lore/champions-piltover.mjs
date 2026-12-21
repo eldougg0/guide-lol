@@ -259,7 +259,7 @@ export default {
     ],
     univers: ['Caitlyn', 'Jinx', 'Ekko'],
     flous: [
-      "Les biographies de Vi et de Jinx laissent entendre un lien entre elles (le couffin pour deux bébés, l'obsession de Jinx), sans jamais dire qu'elles sont sœurs. Nous ne l'affirmons donc pas ici.",
+      "Les biographies de Vi et de Jinx laissent entendre un lien entre elles (le couffin pour deux bébés, l'obsession de Jinx), sans jamais dire qu'elles sont sœurs. Dans la série Arcane, elles le sont clairement (voir la section Arcane plus haut) ; nous ne l'ajoutons pas pour autant à la biographie du jeu.",
       "On ne sait pas comment Vi a rejoint les gendarmes."
     ]
   }

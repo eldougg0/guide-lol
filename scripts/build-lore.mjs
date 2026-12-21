@@ -20,7 +20,11 @@ const imp = f => import(pathToFileURL(join(SRC, f)).href);
 // Fichiers sources : monde, factions et lexique communs, puis un fichier par lot de champions
 // (champions-<région>.mjs) et un fichier par région détaillée (region-<id>.mjs).
 const files = (await readdir(SRC)).sort();
-const [monde, fac, lex] = await Promise.all(['monde.mjs', 'factions.mjs', 'lexique.mjs'].map(imp));
+const [monde, fac, lex, arc, bdm] = await Promise.all(['monde.mjs', 'factions.mjs', 'lexique.mjs', 'arcane.mjs', 'bd.mjs'].map(imp));
+// Bandes dessinées officielles du site Univers (bd.mjs), rattachées à chaque champion qui y figure.
+const BD = bdm.default;
+// Section « Dans la série Arcane » : une autre continuité, présentée à part (arcane.mjs).
+const ARC = arc.default, ARC_SRC = arc.sources;
 const champFiles = await Promise.all(files.filter(f => /^champions-.+\.mjs$/.test(f)).map(imp));
 const regionFiles = await Promise.all(files.filter(f => /^region-.+\.mjs$/.test(f)).map(async f => ({ f, m: await imp(f) })));
 const champsAll = JSON.parse(await readFile(join(ROOT, 'data', 'champions.json'), 'utf8'));
@@ -109,6 +113,16 @@ for (const [id, f] of Object.entries(FAC)) {
   for (const x of f.relations || []) { if (!FAC[x.faction]) err(`faction.${id}`, `faction liée inconnue « ${x.faction} »`); checkText(`faction.${id}.relations`, x.texte); }
 }
 
+for (const id of Object.keys(ARC)) if (!CH[id]) err(`arcane.${id}`, 'pas de page Lore pour ce champion');
+
+BD.forEach((x, i) => {
+  const w = `bd[${i}]`;
+  if (!/^[a-z0-9/-]+$/.test(x.chemin || '')) err(w, 'chemin invalide');
+  if (!x.titre) err(w, 'titre manquant');
+  checkDA(`${w}.resume`, x.resume);
+  (x.champions || []).forEach(id => { if (!CH[id]) err(w, `champion sans page Lore « ${id} »`); });
+});
+
 /* ---------- Champions ---------- */
 const relKey = (a, b) => `${a}>${b}`;
 const relMap = new Map();
@@ -126,6 +140,10 @@ for (const [id, c] of Object.entries(CH)) {
   (c.nouvelles || []).forEach((n, i) => { if (!/^[a-z0-9-]+$/.test(n.slug || '')) err(`${w}.nouvelles[${i}]`, 'slug invalide'); if (!n.titre) err(`${w}.nouvelles[${i}]`, 'titre manquant'); checkText(`${w}.nouvelles[${i}].resume`, n.resume); });
   (c.flous || []).forEach((f, i) => checkText(`${w}.flous[${i}]`, f));
   (c.univers || []).forEach(u => { if (!byId[u]) err(w, `champion lié par Univers inconnu « ${u} »`); });
+  if (ARC[id]) {
+    checkDA(`arcane.${id}`, ARC[id]);
+    (ARC[id].liens || []).forEach((l, i) => { if (!byId[l.id]) err(`arcane.${id}.liens[${i}]`, `champion inconnu « ${l.id} »`); checkText(`arcane.${id}.liens[${i}]`, l.phrase); });
+  }
   const seen = new Set();
   for (const r of c.relations || []) {
     if (!TYPES[r.type]) err(w, `type de relation inconnu « ${r.type} »`);
@@ -194,7 +212,9 @@ for (const [id, c] of Object.entries(CH)) {
   const sources = [
     [`${U}/champion/${c.slug}/`, `Biographie officielle de ${byId[id].name} (Univers de League of Legends)`],
     [`https://ddragon.leagueoflegends.com/cdn/${meta.ddragon}/data/fr_FR/champion/${id}.json`, `Data Dragon ${meta.ddragon}, champ « lore » (fr_FR)`],
-    ...(c.nouvelles || []).map(n => [`${U}/story/${n.slug}/`, `Nouvelle « ${n.titre} »${n.auteur ? ', ' + n.auteur : ''} (Univers)`])
+    ...(c.nouvelles || []).map(n => [`${U}/story/${n.slug}/`, `Nouvelle « ${n.titre} »${n.auteur ? ', ' + n.auteur : ''} (Univers)`]),
+    ...(ARC[id] ? ARC_SRC : []),
+    ...BD.filter(x => x.champions.includes(id)).map(x => [`${U}/comic/${x.chemin}/`, `BD « ${x.titre} » (Univers)`])
   ];
   champOut[id] = {
     id, nom: c.nom || byId[id].name, titre: byId[id].title, img: byId[id].img, splash: byId[id].splash,
@@ -203,6 +223,8 @@ for (const [id, c] of Object.entries(CH)) {
     nouvelles: (c.nouvelles || []).map(n => ({ ...n, url: `${U}/story/${n.slug}/` })),
     relations: (c.relations || []).map(r => ({ ...r, cible: champLite(r.id) })),
     cites, flous: c.flous || [], sources,
+    bd: BD.filter(x => x.champions.includes(id)).map(x => ({ id: x.id, titre: x.titre, numeros: x.numeros, resume: x.resume, url: `${U}/comic/${x.chemin}/` })),
+    arcane: ARC[id] ? { deb: ARC[id].deb, adv: ARC[id].adv, liens: (ARC[id].liens || []).map(l => ({ ...l, cible: champLite(l.id) })) } : null,
     universUrl: `${U}/champion/${c.slug}/`
   };
 }

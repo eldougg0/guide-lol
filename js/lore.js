@@ -195,7 +195,7 @@
       head(esc(c.nom), esc(c.titre), r.couleur, 'Champion', [r.complete ? [`#/lore/region/${c.region}`, r.nom] : [null, r.nom], [null, c.nom]], side) +
       `<div class="w lo-body" style="--rc:${r.couleur}">
       <div class="lo-meta">${regionChip(c.region)}${factionChip(c.faction)}</div>
-      <nav class="lo-toc" aria-label="Sur cette page">${[['bref', 'En bref'], ['bio', 'Biographie'], ['relations', 'Relations'], ['nouvelles', 'Nouvelles'], ['plus', 'Aller plus loin']].map(([a, t]) => `<a href="#/lore/champion/${id}?s=${a}">${t}</a>`).join('')}</nav>
+      <nav class="lo-toc" aria-label="Sur cette page">${[['bref', 'En bref'], ['bio', 'Biographie'], ['relations', 'Relations'], ['nouvelles', 'Nouvelles'], ...(c.bd?.length ? [['bd', 'BD']] : []), ...(c.arcane ? [['arcane', 'Arcane']] : []), ['plus', 'Aller plus loin']].map(([a, t]) => `<a href="#/lore/champion/${id}?s=${a}">${t}</a>`).join('')}</nav>
       ${sec('bref', 'En bref', `<p class="lead">${T(c.resume)}</p>`, c.nom)}
       ${c.courte ? `<div class="short panel"><div class="kicker">Histoire courte</div><p>${typeof c.courte === 'string' ? esc(c.courte) : `La biographie officielle de ${esc(c.nom)} est ${id === 'Talon' ? 'très courte' : 'assez courte'}. Voici tout ce qu'elle raconte, puis des pistes pour en savoir plus sur son monde.`}</p>${more}</div>` : ''}
       ${sec('bio', 'Biographie', bio.map(([k, t], i) => `<div class="bio-part"><span class="bio-n">${i + 1}</span><div><h3>${t}</h3><p>${T(c.bio[k])}</p></div></div>`).join(''), c.nom)}
@@ -203,9 +203,12 @@
         (c.cites.length ? `<h3>Aussi cités par Univers, sans plus de détails</h3><p class="note">Le site Univers relie ${esc(c.nom)} à ces champions sans expliquer le lien : nous ne l'inventons pas.</p><div class="pgrid small">${c.cites.map(x => portrait(x.id)).join('')}</div>` : '') +
         `<p><a class="hx sm" href="#/lore/relations?focus=${id}"><span>Voir dans le graphe</span></a></p>`, c.nom)}
       ${sec('nouvelles', 'Nouvelles officielles', c.nouvelles.length ? `<div class="news">${c.nouvelles.map(n => `<article class="nw"><h3>${esc(n.titre)}</h3>${n.auteur ? `<small>${esc(n.auteur)}</small>` : ''}<p>${rich(n.resume)}</p><a class="hx sm" href="${n.url}" target="_blank" rel="noopener"><span>Lire sur Univers</span></a></article>`).join('')}</div>` : `<p>Pas de nouvelle officielle consacrée à ${esc(c.nom)} sur le site Univers pour l'instant. Les liens ci-dessous mènent à son entourage.</p>`, c.nom)}
+      ${c.bd?.length ? sec('bd', 'Bandes dessinées officielles', `<p class="note">Résumés à partir des présentations officielles ; les planches se lisent sur le site Univers. Si une BD ne s'accorde pas avec la biographie, nous le signalons.</p><div class="news">${c.bd.map(n => `<article class="nw"><h3>${esc(n.titre)}</h3><small>${n.numeros > 1 ? n.numeros + ' numéros' : 'Un numéro'}</small><p>${T(n.resume)}</p><a class="hx sm" href="${n.url}" target="_blank" rel="noopener"><span>Lire sur Univers</span></a></article>`).join('')}</div>`, c.nom) : ''}
+      ${c.arcane ? sec('arcane', 'Dans la série Arcane', `<p class="note arc-note">La série animée <i>Arcane</i> (Netflix) raconte sa propre version de l'histoire de Piltover et Zaun. Elle est officielle, mais ne correspond pas toujours aux biographies du jeu : nous la présentons donc à part. <b>Attention, cette partie dévoile des éléments de la série</b> (la fin de la saison 2 n'est pas racontée).</p><p>${T(c.arcane)}</p>` +
+        (c.arcane.liens.length ? `<h3>Ses liens dans la série</h3><ul class="rels arc">${c.arcane.liens.map(x => `<li class="rel">${portrait(x.id)}<div><p>${rich(x.phrase)}</p></div></li>`).join('')}</ul>` : ''), 'Autre continuité') : ''}
       ${flous(c.flous)}
       ${sec('plus', 'Aller plus loin', more, c.nom)}
-      ${sources(c.sources)}
+      ${sources(c.sources, c.arcane ? ' La section Arcane s\'appuie sur la série et sur les textes officiels du site arcane.com.' : '')}
       </div>`;
   }
 

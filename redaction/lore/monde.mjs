@@ -49,6 +49,8 @@ export const accueil = {
   ],
   flous: [
     "Les dates de l'histoire de Runeterra sont rarement données de façon précise : les sources parlent de « milliers d'années » ou d'« une époque reculée ». Notre frise donne donc un ordre, pas des dates exactes.",
+    "La série animée Arcane, officielle elle aussi, raconte sa propre version de l'histoire de Piltover et Zaun, qui ne correspond pas toujours aux biographies du jeu (Vi et Jinx y sont sœurs, Warwick y est Vander…). Nous la présentons à part, dans une section « Dans la série Arcane » sur les pages des champions concernés.",
+    "Les bandes dessinées officielles du site Univers sont résumées sur les pages de leurs héros. Les séries « Gardiens des étoiles » et « K/DA », qui sont des univers alternatifs liés à des skins, ne font pas partie du lore et ne sont pas reprises.",
     "Beaucoup de récits sont des légendes racontées par des peuples ou des factions qui y ont intérêt (les Gardiens du givre ont réécrit l'histoire de Freljord, la Rose noire celle de Noxus). Nous le signalons à chaque fois."
   ]
 };

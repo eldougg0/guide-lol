@@ -94,7 +94,8 @@ export default {
     ],
     univers: ['Jinx', 'Camille', 'Vi', 'Viktor', 'Caitlyn', 'Jayce', 'Janna'],
     flous: [
-      "La biographie ne dit pas qui cherchait les autres fragments du cristal dans le laboratoire détruit."
+      "La biographie ne dit pas qui cherchait les autres fragments du cristal dans le laboratoire détruit.",
+      "La biographie du jeu ne parle pas de {{Jinx}}, même si Univers les relie. Dans la série Arcane, ce sont des amis d'enfance devenus adversaires (voir la section Arcane plus haut)."
     ]
   },
 
@@ -159,7 +160,7 @@ export default {
     ],
     univers: ['Caitlyn', 'Vi', 'Ekko'],
     flous: [
-      "La raison de son obsession pour Vi n'est pas donnée. Les biographies suggèrent un lien sans dire qu'elles sont sœurs.",
+      "La raison de son obsession pour Vi n'est pas donnée. Les biographies du jeu suggèrent un lien sans dire qu'elles sont sœurs. Dans la série Arcane, en revanche, elles sont sœurs (voir la section Arcane plus haut).",
       "Personne, dans les sources utilisées, ne sait d'où viennent ses armes."
     ]
   },
@@ -355,7 +356,7 @@ export default {
     ],
     univers: ['Camille', 'Singed', 'Vayne'],
     flous: [
-      "Ni son ancien nom, ni l'identité de la petite fille, ni celle de l'homme barbu ne sont données dans la biographie.",
+      "Ni son ancien nom, ni l'identité de la petite fille, ni celle de l'homme barbu ne sont données dans la biographie. Dans la série Arcane, Warwick est Vander, le père adoptif de {{Vi}} et de {{Jinx}} : la biographie du jeu ne le confirme pas.",
       "Univers lie Warwick à {{Vayne}} sans explication dans les sources utilisées."
     ]
   },
