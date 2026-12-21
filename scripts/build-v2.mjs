@@ -55,6 +55,7 @@ function checkText(where, s, ctx) {
   for (const m of s.matchAll(/\{i:(\d+)\}/g)) if (!items[m[1]]) errors.push(`${where} : objet ${m[1]} inconnu`);
   for (const m of s.matchAll(/\{c:([A-Za-z]+)\}/g)) if (!CHAMP[m[1]]) errors.push(`${where} : champion ${m[1]} inconnu`);
   for (const m of s.matchAll(/«\s*([^»]+?)\s*»/g)) { const n = norm(m[1]); if (!ctx.names.has(n) && !KNOWN_GLOBAL.has(n) && !ctx.descs.includes(n)) errors.push(`${where} : nom « ${m[1]} » introuvable (sort, objet ou rune)`); }
+  if (/(^|[^\w{:'’-])[QW](?=$|[^\w'’])/.test(s.replace(/<[^>]+>/g, ' '))) errors.push(`${where} : touche Q ou W (clavier QWERTY) : écris A ou Z (AZERTY)`);
   if (ctx.mode === 'deb' && /\[\[/.test(s)) warns.push(`${where} : lien de lexique en mode Débutant (explique plutôt le mot)`);
   if ((s.match(/<b>/g) || []).length !== (s.match(/<\/b>/g) || []).length) errors.push(`${where} : balise <b> mal fermée`);
 }
