@@ -106,3 +106,21 @@ captures/                  captures avant / après la refonte
 Un champion ou un rôle sans guide affiche quand même tout le reste : sorts officiels, carte et partie du rôle, avec un avertissement.
 
 Les modèles de rôle (`data/roles/*.json`) contiennent : explication du rôle, missions, carte (`kind` lane/jungle, points numérotés `stand|bush|ward|tower|retreat` en coordonnées côté bleu sur 100×100), action pour chaque objectif, partie étape par étape, erreurs, réflexes et 5 rappels clés pour le mode compact.
+
+## Lore de Runeterra
+
+Section `#/lore` (ou `Lore.bat`). Sources officielles uniquement, résumées avec nos propres mots, citées en bas de chaque page :
+
+- biographies, régions et nouvelles du site Univers, champ « lore » de Data Dragon (fr_FR) ;
+- bandes dessinées officielles d'Univers (sauf « Gardiens des étoiles » et « K/DA », univers alternatifs) ;
+- série Arcane et textes de arcane.com, présentés à part (autre continuité) ;
+- Legends of Runeterra (Data Dragon de LoR) : carte champion, région, court texte d'ambiance ;
+- lieux de la carte interactive officielle (map.leagueoflegends.com).
+
+```
+redaction/lore/            textes sources (champions-*.mjs, region-*.mjs, arcane.mjs, bd.mjs, lor.mjs, carte.mjs…)
+scripts/build-lore.mjs     vérifie (--check) et génère data/lore/
+data/lore/                 données du Lore (générées)
+img/lor/                   illustrations réduites des cartes Legends of Runeterra
+js/lore.js, css/lore.css   affichage du Lore
+```

@@ -224,3 +224,13 @@ a.rcard:hover{box-shadow:0 0 18px color-mix(in srgb,var(--rc) 40%,transparent);t
 #lo-arcane .kicker{color:#D98BE6}
 .rels.arc .rel{--tc:#C64FD8}
 .arc-note{border-left:2px solid #C64FD8;padding-left:10px}
+/* Legends of Runeterra et lieux de la carte officielle */
+.lor{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:20px;align-items:start}
+.lor-card{width:100%;height:auto;border-radius:10px;box-shadow:0 6px 24px #0008}
+.lor-q{margin:12px 0;padding:10px 14px;border-left:3px solid #C8AA6E;background:#C8AA6E10;font-style:italic}
+.lor-q cite{display:block;margin-top:6px;font-size:12.5px;font-style:normal;color:#A09B8C}
+@media (max-width:640px){.lor{grid-template-columns:1fr}.lor-card{max-width:220px}}
+.mcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin:10px 0}
+.mcard{padding:12px 14px;background:#010A1388;border:1px solid #1E2328;border-top:2px solid var(--rc,#C8AA6E)}
+.mcard p{margin:6px 0;font-size:14.5px}
+.mcard .rc-faces a{display:inline-block}

@@ -7,6 +7,7 @@
 // toutes les régions complètes ont tous leurs champions.
 
 import { mkdir, writeFile, readFile, rm, readdir } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
@@ -20,7 +21,9 @@ const imp = f => import(pathToFileURL(join(SRC, f)).href);
 // Fichiers sources : monde, factions et lexique communs, puis un fichier par lot de champions
 // (champions-<région>.mjs) et un fichier par région détaillée (region-<id>.mjs).
 const files = (await readdir(SRC)).sort();
-const [monde, fac, lex, arc, bdm] = await Promise.all(['monde.mjs', 'factions.mjs', 'lexique.mjs', 'arcane.mjs', 'bd.mjs'].map(imp));
+const [monde, fac, lex, arc, bdm, lorm, carm] = await Promise.all(['monde.mjs', 'factions.mjs', 'lexique.mjs', 'arcane.mjs', 'bd.mjs', 'lor.mjs', 'carte.mjs'].map(imp));
+// Legends of Runeterra (lor.mjs) et lieux de la carte officielle (carte.mjs).
+const LOR = lorm.default, LOR_SRC = lorm.sources, CARTE = carm.default, CARTE_URL = carm.url;
 // Bandes dessinées officielles du site Univers (bd.mjs), rattachées à chaque champion qui y figure.
 const BD = bdm.default;
 // Section « Dans la série Arcane » : une autre continuité, présentée à part (arcane.mjs).
@@ -123,6 +126,20 @@ BD.forEach((x, i) => {
   (x.champions || []).forEach(id => { if (!CH[id]) err(w, `champion sans page Lore « ${id} »`); });
 });
 
+for (const [id, l] of Object.entries(LOR)) {
+  if (!CH[id]) err(`lor.${id}`, 'pas de page Lore pour ce champion');
+  if (!existsSync(join(ROOT, 'img', 'lor', `${l.code}.webp`))) err(`lor.${id}`, `image img/lor/${l.code}.webp manquante`);
+}
+const carteIds = new Set();
+CARTE.forEach((l, i) => {
+  const w = `carte[${i}] ${l.id}`;
+  if (carteIds.has(l.id)) err(w, 'identifiant en double'); carteIds.add(l.id);
+  if (!REG[l.region]?.complete) err(w, `région inconnue ou incomplète « ${l.region} »`);
+  if (!l.nom) err(w, 'nom manquant');
+  checkText(`${w}.texte`, l.texte); if (l.note) checkText(`${w}.note`, l.note);
+  (l.champions || []).forEach(id => { if (!CH[id]) err(w, `champion sans page Lore « ${id} »`); });
+});
+
 /* ---------- Champions ---------- */
 const relKey = (a, b) => `${a}>${b}`;
 const relMap = new Map();
@@ -214,8 +231,13 @@ for (const [id, c] of Object.entries(CH)) {
     [`https://ddragon.leagueoflegends.com/cdn/${meta.ddragon}/data/fr_FR/champion/${id}.json`, `Data Dragon ${meta.ddragon}, champ « lore » (fr_FR)`],
     ...(c.nouvelles || []).map(n => [`${U}/story/${n.slug}/`, `Nouvelle « ${n.titre} »${n.auteur ? ', ' + n.auteur : ''} (Univers)`]),
     ...(ARC[id] ? ARC_SRC : []),
-    ...BD.filter(x => x.champions.includes(id)).map(x => [`${U}/comic/${x.chemin}/`, `BD « ${x.titre} » (Univers)`])
+    ...BD.filter(x => x.champions.includes(id)).map(x => [`${U}/comic/${x.chemin}/`, `BD « ${x.titre} » (Univers)`]),
+    ...(LOR[id] ? LOR_SRC : []),
+    ...(CARTE.some(l => l.champions.includes(id)) ? [[CARTE_URL, 'Carte interactive officielle de Runeterra']] : [])
   ];
+  const lr = LOR[id], rnom = REG[c.region]?.nom || '';
+  const norm = s => s.replace(/^(Le |La |Les |L')/, '').toLowerCase();
+  const lorMeme = lr ? lr.regions.some(x => norm(x) === norm(rnom) || (x === 'Piltover & Zaun' && ['piltover', 'zaun'].includes(c.region))) : true;
   champOut[id] = {
     id, nom: c.nom || byId[id].name, titre: byId[id].title, img: byId[id].img, splash: byId[id].splash,
     region: c.region, faction: c.faction || null, courte: typeof c.courte === 'string' ? c.courte : !!c.courte, slug: c.slug,
@@ -223,6 +245,9 @@ for (const [id, c] of Object.entries(CH)) {
     nouvelles: (c.nouvelles || []).map(n => ({ ...n, url: `${U}/story/${n.slug}/` })),
     relations: (c.relations || []).map(r => ({ ...r, cible: champLite(r.id) })),
     cites, flous: c.flous || [], sources,
+    // Illustration de la carte : copie locale réduite (img/lor/<code>.webp) pour que le guide marche hors ligne.
+    lor: lr ? { ...lr, img: `img/lor/${lr.code}.webp`, ecart: !lorMeme, regionJeu: rnom } : null,
+    lieux: CARTE.filter(l => l.champions.includes(id)).map(l => ({ id: l.id, nom: l.nom, region: l.region })),
     bd: BD.filter(x => x.champions.includes(id)).map(x => ({ id: x.id, titre: x.titre, numeros: x.numeros, resume: x.resume, url: `${U}/comic/${x.chemin}/` })),
     arcane: ARC[id] ? { deb: ARC[id].deb, adv: ARC[id].adv, liens: (ARC[id].liens || []).map(l => ({ ...l, cible: champLite(l.id) })) } : null,
     universUrl: `${U}/champion/${c.slug}/`
@@ -253,7 +278,11 @@ await rm(OUT, { recursive: true, force: true });
 await mkdir(join(OUT, 'champions'), { recursive: true });
 await mkdir(join(OUT, 'factions'), { recursive: true });
 const wj = (p, o) => writeFile(join(OUT, p), JSON.stringify(o));
-const regionsOut = Object.fromEntries(Object.entries(REG).map(([id, r]) => [id, { ...r, id, url: r.univers ? `${U}/region/${r.univers}/` : null }]));
+const regionsOut = Object.fromEntries(Object.entries(REG).map(([id, r]) => {
+  const lc = CARTE.filter(l => l.region === id);
+  return [id, { ...r, id, url: r.univers ? `${U}/region/${r.univers}/` : null, lieuxCarte: lc, carteUrl: CARTE_URL,
+    sources: [...(r.sources || []), ...(lc.length ? [[CARTE_URL, 'Carte interactive officielle de Runeterra']] : [])] }];
+}));
 await Promise.all([
   wj('index.json', index),
   wj('regions.json', regionsOut),
