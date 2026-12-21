@@ -234,7 +234,7 @@ export default {
       mistakes: {
         deb: [
           ["Boîtes loin de ton tireur", "Pose-les entre lui et l'ennemi."],
-          ["Mana vidé au couteau", "Garde-en pour les boîtes."],
+          ["Mana vidé au couteau", "Les boîtes coûtent cher : garde du mana pour elles."],
           ["Avancer seul", "Laisse tes boîtes faire le travail."]
         ],
         adv: [
@@ -250,7 +250,7 @@ export default {
         ],
         adv: [
           ["Ils ont du [[CC]] de zone.", "Zhonya et boîtes en arrière."],
-          ["Ils ont beaucoup de soins.", "Morellonomicon tôt."]
+          ["Ils ont beaucoup de soins.", "Leurs soins annulent tes dégâts : Morellonomicon tôt."]
         ]
       },
       compact: {

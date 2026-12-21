@@ -98,13 +98,13 @@ export default {
       mistakes: {
         deb: [
           ["Charge loin d'un mur", "Écrase-le contre un mur proche."],
-          ["Traîner vers leur équipe", "Ramène vers la tienne."],
+          ["Traîner vers leur équipe", "Tu les sauves : ramène-les vers la tienne."],
           ["Échange trop court", "Garde le contact pour les marques."]
         ],
         adv: [
-          ["Rocher lancé trop tôt", "Garde-le pour finir."],
-          ["R sur un tank", "Vise le carry."],
-          ["Z avant leurs dégâts", "Garde-la pour leur combo."]
+          ["Rocher lancé trop tôt", "Tu perds tes coups renforcés : garde-le pour finir."],
+          ["R sur un tank", "Le tank n'a pas besoin d'être tenu : vise le carry."],
+          ["Z avant leurs dégâts", "Le bouclier part dans le vide : garde-la pour leur combo."]
         ]
       },
       enemy: {
@@ -234,13 +234,13 @@ export default {
       mistakes: {
         deb: [
           ["Gank par la rivière", "Passe à travers le mur de la jungle."],
-          ["Traîner vers leur tour", "Ramène vers la tienne."],
+          ["Traîner vers leur tour", "Tu les sauves : ramène-les vers la tienne."],
           ["Charger loin d'un mur", "Vise le mur de la ligne."]
         ],
         adv: [
-          ["Rocher lancé trop tôt", "Garde-le pour le fuyard."],
-          ["R sur un tank", "Vise le carry."],
-          ["Duel contre un jungler fort", "Joue avec les lignes."]
+          ["Rocher lancé trop tôt", "Tu perds tes coups renforcés : garde-le pour le fuyard."],
+          ["R sur un tank", "Le tank n'a pas besoin d'être tenu : vise le carry."],
+          ["Duel contre un jungler fort", "Il te bat seul à seul : joue avec les lignes."]
         ]
       },
       enemy: {
@@ -249,8 +249,8 @@ export default {
           ["Ils vont envahir ta jungle.", "Balise et aide tes lignes."]
         ],
         adv: [
-          ["Ils ont un spell shield.", "R après leur bouclier."],
-          ["Ils ont des [[invade]].", "Clear côté opposé."]
+          ["Ils ont un spell shield.", "Il bloque ton ultime : R après leur bouclier."],
+          ["Ils ont des [[invade]].", "Ils t'attendent sur tes camps : clear du côté opposé."]
         ]
       },
       compact: {

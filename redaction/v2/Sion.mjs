@@ -98,22 +98,22 @@ export default {
       mistakes: {
         deb: [
           ["Rater les derniers coups", "Chaque kill te donne des PV."],
-          ["Gros coup sur un ennemi libre", "Ralentis-le d'abord."],
+          ["Gros coup sur un ennemi libre", "Il sort de la zone pendant la charge : ralentis-le d'abord."],
           ["Charger seul", "Attends que ton équipe suive."]
         ],
         adv: [
           ["Z sans réactivation", "Fais-le exploser pour les dégâts."],
-          ["Seconde vie vers un carry lointain", "Frappe le plus proche."],
+          ["Seconde vie vers un carry lointain", "Ta seconde vie est courte : frappe le plus proche."],
           ["R dans une tour", "Vise un mur ou un groupe."]
         ]
       },
       enemy: {
         deb: [
-          ["Ils vont échapper à ton gros coup.", "Ralentis-les avant de charger."],
+          ["Ils vont échapper à ton gros coup.", "Ralentis-les avec E avant de charger le coup."],
           ["Ils vont te harceler en ligne.", "Farm à ta tour, tu deviens solide."]
         ],
         adv: [
-          ["Ils ont des dégâts en % PV.", "Armure et combats courts."],
+          ["Ils ont des dégâts en % PV.", "Ta vie ne te protège plus : armure et combats courts."],
           ["Ils ont du [[split push]].", "R pour revenir vite au combat."]
         ]
       },

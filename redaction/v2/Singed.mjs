@@ -104,7 +104,7 @@ export default {
         ],
         adv: [
           ["Proxy sans vision", "Vérifie où est leur jungler."],
-          ["Flip vers leur équipe", "Place-toi avant le E."],
+          ["Flip vers leur équipe", "Tu le jettes dans les siens : place-toi entre lui et son équipe avant le E."],
           ["Combat de face contre du kite", "Utilise la flaque pour bloquer leurs bonds."]
         ]
       },

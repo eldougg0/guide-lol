@@ -357,7 +357,7 @@
       ],
       [
        "Gros coup sur un ennemi libre",
-       "Ralentis-le d'abord."
+       "Il sort de la zone pendant la charge : ralentis-le d'abord."
       ],
       [
        "Charger seul",
@@ -371,7 +371,7 @@
       ],
       [
        "Seconde vie vers un carry lointain",
-       "Frappe le plus proche."
+       "Ta seconde vie est courte : frappe le plus proche."
       ],
       [
        "R dans une tour",
@@ -383,7 +383,7 @@
      "deb": [
       [
        "Ils vont échapper à ton gros coup.",
-       "Ralentis-les avant de charger."
+       "Ralentis-les avec E avant de charger le coup."
       ],
       [
        "Ils vont te harceler en ligne.",
@@ -393,7 +393,7 @@
      "adv": [
       [
        "Ils ont des dégâts en % PV.",
-       "Armure et combats courts."
+       "Ta vie ne te protège plus : armure et combats courts."
       ],
       [
        "Ils ont du [[split push]].",

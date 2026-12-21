@@ -107,9 +107,9 @@ export default {
           ["Laisser les dragons", "Chaque dragon te rend plus solide."]
         ],
         adv: [
-          ["Réactivation dragon sur un tank", "Garde-la pour le carry."],
-          ["Duel contre un jungler fort tôt", "Clear côté opposé, [[scaling]]."],
-          ["R pour fuir vers eux", "Bondis vers ton équipe."]
+          ["Réactivation dragon sur un tank", "Le tank encaisse sans risque : garde-la pour le carry."],
+          ["Duel contre un jungler fort tôt", "Il gagne tôt : clear du côté opposé et joue ton [[scaling]]."],
+          ["R pour fuir vers eux", "Tu atterris au milieu d'eux : bondis vers ton équipe."]
         ]
       },
       enemy: {

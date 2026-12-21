@@ -98,12 +98,12 @@ export default {
       mistakes: {
         deb: [
           ["Ultime trop tard", "Lance-la quand l'allié est à moitié vie."],
-          ["Provocation de trop loin", "Approche-toi avant de foncer."],
+          ["Provocation de trop loin", "Sa portée est courte : approche-toi avant de foncer."],
           ["Oublier la lame", "Laisse-la derrière l'ennemi pour la rappeler."]
         ],
         adv: [
-          ["R qui abandonne ta ligne", "Pousse avant de partir."],
-          ["Z contre des sorts", "Garde-la contre les autos."],
+          ["R qui abandonne ta ligne", "Tu perds la vague et des plaques : pousse avant de partir."],
+          ["Z contre des sorts", "Elle ne bloque pas les sorts : garde-la contre les autos."],
           ["Gros échange sans énergie", "Garde de l'énergie pour E."]
         ]
       },
@@ -228,14 +228,14 @@ export default {
       teamfight: "Reste près de ton carry avec ta lame. Provoque le premier plongeur, bloque leurs attaques avec Z, et garde ton ultime pour sauver le carry ou l'allié qui se fait plonger ailleurs.",
       mistakes: {
         deb: [
-          ["Provoquer sans ton tireur", "Attends qu'il puisse suivre."],
+          ["Provoquer sans ton tireur", "Seul, tu meurs sous leurs coups : attends qu'il puisse suivre."],
           ["Lame loin de l'équipe", "Garde-la près de ton tireur."],
-          ["Ultime en laissant ton tireur seul", "Dis-lui de reculer avant."]
+          ["Ultime en laissant ton tireur seul", "Il reste seul contre deux : dis-lui de reculer avant."]
         ],
         adv: [
           ["Engage contre un spell shield", "Attends le bouclier de leur support."],
           ["R pour une petite escarmouche", "Garde-le pour un vrai combat."],
-          ["Taunt dans les sbires", "Vise une ligne claire."]
+          ["Taunt dans les sbires", "Les sbires prennent la provocation : vise une ligne claire."]
         ]
       },
       enemy: {

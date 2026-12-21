@@ -98,13 +98,13 @@ export default {
       mistakes: {
         deb: [
           ["Bouclier trop tôt", "Attends que le sort arrive."],
-          ["Lame sans retour", "Recule pour qu'elle repasse."],
-          ["R seule", "Utilise-le avec ton équipe."]
+          ["Lame sans retour", "Tu perds la moitié des dégâts : recule pour qu'elle repasse."],
+          ["R seule", "La vitesse sert à tous : utilise-le avec ton équipe."]
         ],
         adv: [
-          ["Z sur une cible seule", "Garde-la pour les groupes."],
-          ["E sur un sort faible", "Garde-le pour le [[CC]]."],
-          ["Avancer sans vision", "Pousse puis recule."]
+          ["Z sur une cible seule", "Les rebonds ont besoin de cibles : garde-la pour les groupes."],
+          ["E sur un sort faible", "Tu n'as plus de protection : garde-le pour le [[CC]]."],
+          ["Avancer sans vision", "Tu n'as qu'une protection : pousse puis recule."]
         ]
       },
       enemy: {
@@ -114,7 +114,7 @@ export default {
         ],
         adv: [
           ["Ils ont un [[engage]] fort.", "E sur le premier [[CC]], R pour fuir."],
-          ["Ils ont des tanks.", "Dominik après Lame d'infini."]
+          ["Ils ont des tanks.", "Leur armure réduit tes tirs : Dominik après Lame d'infini."]
         ]
       },
       compact: {

@@ -376,7 +376,7 @@
       ],
       [
        "Traîner vers leur tour",
-       "Ramène vers la tienne."
+       "Tu les sauves : ramène-les vers la tienne."
       ],
       [
        "Charger loin d'un mur",
@@ -386,15 +386,15 @@
      "adv": [
       [
        "Rocher lancé trop tôt",
-       "Garde-le pour le fuyard."
+       "Tu perds tes coups renforcés : garde-le pour le fuyard."
       ],
       [
        "R sur un tank",
-       "Vise le carry."
+       "Le tank n'a pas besoin d'être tenu : vise le carry."
       ],
       [
        "Duel contre un jungler fort",
-       "Joue avec les lignes."
+       "Il te bat seul à seul : joue avec les lignes."
       ]
      ]
     },
@@ -412,11 +412,11 @@
      "adv": [
       [
        "Ils ont un spell shield.",
-       "R après leur bouclier."
+       "Il bloque ton ultime : R après leur bouclier."
       ],
       [
        "Ils ont des [[invade]].",
-       "Clear côté opposé."
+       "Ils t'attendent sur tes camps : clear du côté opposé."
       ]
      ]
     },
@@ -817,7 +817,7 @@
       ],
       [
        "Traîner vers leur équipe",
-       "Ramène vers la tienne."
+       "Tu les sauves : ramène-les vers la tienne."
       ],
       [
        "Échange trop court",
@@ -827,15 +827,15 @@
      "adv": [
       [
        "Rocher lancé trop tôt",
-       "Garde-le pour finir."
+       "Tu perds tes coups renforcés : garde-le pour finir."
       ],
       [
        "R sur un tank",
-       "Vise le carry."
+       "Le tank n'a pas besoin d'être tenu : vise le carry."
       ],
       [
        "Z avant leurs dégâts",
-       "Garde-la pour leur combo."
+       "Le bouclier part dans le vide : garde-la pour leur combo."
       ]
      ]
     },

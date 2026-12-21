@@ -357,7 +357,7 @@
       ],
       [
        "Provocation de trop loin",
-       "Approche-toi avant de foncer."
+       "Sa portée est courte : approche-toi avant de foncer."
       ],
       [
        "Oublier la lame",
@@ -367,11 +367,11 @@
      "adv": [
       [
        "R qui abandonne ta ligne",
-       "Pousse avant de partir."
+       "Tu perds la vague et des plaques : pousse avant de partir."
       ],
       [
        "Z contre des sorts",
-       "Garde-la contre les autos."
+       "Elle ne bloque pas les sorts : garde-la contre les autos."
       ],
       [
        "Gros échange sans énergie",
@@ -793,7 +793,7 @@
      "deb": [
       [
        "Provoquer sans ton tireur",
-       "Attends qu'il puisse suivre."
+       "Seul, tu meurs sous leurs coups : attends qu'il puisse suivre."
       ],
       [
        "Lame loin de l'équipe",
@@ -801,7 +801,7 @@
       ],
       [
        "Ultime en laissant ton tireur seul",
-       "Dis-lui de reculer avant."
+       "Il reste seul contre deux : dis-lui de reculer avant."
       ]
      ],
      "adv": [
@@ -815,7 +815,7 @@
       ],
       [
        "Taunt dans les sbires",
-       "Vise une ligne claire."
+       "Les sbires prennent la provocation : vise une ligne claire."
       ]
      ]
     },

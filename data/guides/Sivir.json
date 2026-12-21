@@ -355,25 +355,25 @@
       ],
       [
        "Lame sans retour",
-       "Recule pour qu'elle repasse."
+       "Tu perds la moitié des dégâts : recule pour qu'elle repasse."
       ],
       [
        "R seule",
-       "Utilise-le avec ton équipe."
+       "La vitesse sert à tous : utilise-le avec ton équipe."
       ]
      ],
      "adv": [
       [
        "Z sur une cible seule",
-       "Garde-la pour les groupes."
+       "Les rebonds ont besoin de cibles : garde-la pour les groupes."
       ],
       [
        "E sur un sort faible",
-       "Garde-le pour le [[CC]]."
+       "Tu n'as plus de protection : garde-le pour le [[CC]]."
       ],
       [
        "Avancer sans vision",
-       "Pousse puis recule."
+       "Tu n'as qu'une protection : pousse puis recule."
       ]
      ]
     },
@@ -395,7 +395,7 @@
       ],
       [
        "Ils ont des tanks.",
-       "Dominik après Lame d'infini."
+       "Leur armure réduit tes tirs : Dominik après Lame d'infini."
       ]
      ]
     },
