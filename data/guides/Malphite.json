@@ -541,6 +541,375 @@
      "Flash si tu vas mourir."
     ],
     "teamfight": "Attends que les ennemis soient groupés, puis <kbd>R</kbd> au milieu, <kbd>E</kbd> et Zhonya."
+   },
+   "v2": {
+    "identity": {
+     "deb": "Au mid, Malphite joue en <b>magicien</b> : il achète des objets de dégâts magiques. Son éclat <kbd>A</kbd> harcèle de loin et vole la vitesse de l'ennemi. Son ultime <kbd>R</kbd> fonce sur un groupe et le <b>projette en l'air</b> en faisant énormément de dégâts d'un coup.",
+     "adv": "Malphite AP : «Éclat sismique» sert de [[poke]] ciblé contre les mages, et «Force indomptable» devient un [[burst]] de zone capable de tuer la [[backline]] à l'impact. Il reste solide grâce à «Bouclier de granit». Sa [[win condition]] : survivre à la ligne au A, [[roam]] au niveau 6, puis un R qui touche plusieurs carrys en [[teamfight]]."
+    },
+    "spells": {
+     "P": {
+      "deb": [
+       "Un bouclier de pierre absorbe les premiers dégâts. Il revient si personne ne te touche pendant quelques secondes. Recule un peu pour le récupérer.",
+       "Rester au contact du mage : ton bouclier ne revient pas."
+      ],
+      "adv": [
+       "«Bouclier de granit» : [[shield]] selon tes PV max, rechargé hors dégâts. Il absorbe un [[poke]] adverse si tu recules entre deux échanges.",
+       "Échanger sans bouclier : tu perds la ligne au mid."
+      ],
+      "kw": [
+       "Bouclier de pierre",
+       "Revient si épargné"
+      ]
+     },
+     "A": {
+      "deb": [
+       "Tu envoies un éclat sur un ennemi : il prend des dégâts et tu lui voles de la vitesse. Au mid, c'est ton harcèlement principal.",
+       "Le gâcher sur un sbire quand le mage est à portée : tu perds ton harcèlement."
+      ],
+      "adv": [
+       "«Éclat sismique» : ciblé, dégâts magiques, vol de [[MS]]. Avec tes objets AP, il fait vraiment mal : [[poke]] chaque fois que le mage vient [[last hit]].",
+       "A spammé sans mana pour R ensuite : ta charge ne part pas."
+      ],
+      "kw": [
+       "A : éclat ciblé",
+       "Harcèle le mage"
+      ]
+     },
+     "Z": {
+      "deb": [
+       "Tes attaques font des dégâts en cône devant toi pendant quelques secondes. Utile pour tuer la vague.",
+       "L'utiliser contre le mage : il ne reste pas au contact, garde-le pour la vague."
+      ],
+      "adv": [
+       "«Coup de tonnerre» : ondes de choc en cône sur tes autos. Ton [[waveclear]] au mid avec E.",
+       "Z avant que la vague arrive : les ondes sont perdues."
+      ],
+      "kw": [
+       "Z : coups en cône",
+       "Pour la vague"
+      ]
+     },
+     "E": {
+      "deb": [
+       "Tu frappes le sol autour de toi : dégâts, et les ennemis attaquent plus lentement. Après ton ultime, il ajoute des dégâts au groupe projeté.",
+       "Le lancer loin des ennemis : personne n'est touché."
+      ],
+      "adv": [
+       "«Choc au sol» : dégâts selon ton armure et ton AP, réduction d'AS. R → E pour le [[burst]] de zone.",
+       "E avant R : les ennemis ne sont pas encore groupés, lance-le après."
+      ],
+      "kw": [
+       "E : frappe le sol",
+       "Après l'ultime"
+      ]
+     },
+     "R": {
+      "deb": [
+       "Tu fonces très vite sur une zone et tu projettes en l'air tous les ennemis. Au mid, avec tes objets magiques, ça peut tuer leur mage ou leur tireur.",
+       "Le lancer sur un seul tank : vise plusieurs carrys."
+      ],
+      "adv": [
+       "«Force indomptable» : charge imparable, [[knock-up]] de zone, gros dégâts magiques en build AP. R → E → A pour tuer la [[backline]].",
+       "R visible de loin : l'ennemi s'écarte, arrive par le brouillard."
+      ],
+      "kw": [
+       "R : charge et projette",
+       "Gros dégâts AP"
+      ]
+     }
+    },
+    "links": {
+     "deb": "Harcèle avec <kbd>A</kbd>. Tue la vague avec <kbd>Z</kbd> et <kbd>E</kbd>. En combat, <kbd>R</kbd> sur plusieurs ennemis, puis <kbd>E</kbd> et <kbd>A</kbd>.",
+     "adv": "[[Poke]] A au [[last hit]] adverse. [[Teamfight]] : R → E → A → Zhonya."
+    },
+    "combos": [
+     {
+      "n": "Harcèlement",
+      "k": "A",
+      "deb": "Éclat sur le mage.",
+      "adv": "A au [[last hit]] adverse."
+     },
+     {
+      "n": "Burst",
+      "k": "R E A",
+      "deb": "Charge, frappe le sol, éclat.",
+      "adv": "R → E → A."
+     },
+     {
+      "n": "Vague",
+      "k": "Z E",
+      "deb": "Coups en cône et frappe.",
+      "adv": "Z + E sur la vague."
+     }
+    ],
+    "plan": {
+     "deb": [
+      [
+       "Niveaux 1 à 5",
+       "Harcèle à l'éclat et tue la vague."
+      ],
+      [
+       "Niveau 6",
+       "Charge : va aider une autre ligne."
+      ],
+      [
+       "Après 10:00",
+       "Pousse ta vague avant chaque objectif."
+      ],
+      [
+       "Après 14:00",
+       "Attends que leur groupe se resserre, puis charge."
+      ]
+     ],
+     "adv": [
+      [
+       "0 à 6",
+       "[[Poke]] A, [[farm]] avec Z + E."
+      ],
+      [
+       "6 à 14",
+       "[[Roam]] avec R."
+      ],
+      [
+       "14 à 25",
+       "R de groupe."
+      ],
+      [
+       "25+",
+       "R sur la [[backline]], Zhonya."
+      ]
+     ]
+    },
+    "waves": [
+     [
+      "Pour [[roam]]",
+      "Tue la vague avec Z et E, puis pars."
+     ],
+     [
+      "Contre un mage fort",
+      "Laisse la vague près de ta tour, récupère ton bouclier."
+     ],
+     [
+      "Avant un [[objectif]]",
+      "Pousse, puis cache-toi dans le brouillard."
+     ]
+    ],
+    "spikes": {
+     "strong": "Niveau 6, puis après Écho de Luden.",
+     "weak": "Avant le niveau 6 contre les mages qui harcèlent.",
+     "list": [
+      [
+       "Niveau 6",
+       "Charge"
+      ],
+      [
+       "Premier objet",
+       "Gros dégâts",
+       6655
+      ],
+      [
+       "Deux objets",
+       "Intouchable",
+       3157
+      ],
+      [
+       "Trois objets",
+       "Beaucoup d'AP",
+       3089
+      ]
+     ]
+    },
+    "matchups": {
+     "hard": [
+      [
+       "Cassiopeia",
+       "Elle te harcèle et gagne le combat long. Récupère ton bouclier entre ses sorts et attends le niveau 6 pour [[roam]]."
+      ],
+      [
+       "Xerath",
+       "Il te harcèle de très loin sans que tu l'atteignes. Reste derrière tes sbires, pousse avec Z et [[roam]] au niveau 6."
+      ],
+      [
+       "Velkoz",
+       "Ses sorts te harcèlent de loin et cassent ton bouclier. Récupère-le avant chaque vague et charge quand il a lancé."
+      ],
+      [
+       "Anivia",
+       "Son mur coupe ta charge et elle renaît. Charge quand son mur est utilisé, et ne force pas sur son œuf seul."
+      ],
+      [
+       "Ryze",
+       "Il gagne les combats longs avec ses sorts répétés. Échange court à l'éclat, puis recule pour ton bouclier."
+      ]
+     ],
+     "easy": [
+      [
+       "Zed",
+       "Ses dégâts sont physiques et ton armure les réduit : éclat quand il arrive, E pour qu'il tape moins vite."
+      ],
+      [
+       "Yasuo",
+       "Ses attaques ralentissent sous ton E : charge quand son mur est utilisé."
+      ],
+      [
+       "Yone",
+       "Il tape au contact : E réduit sa vitesse d'attaque, charge pendant son retour."
+      ],
+      [
+       "Naafiri",
+       "Physique : ton armure et ton bouclier encaissent sa meute."
+      ],
+      [
+       "Qiyana",
+       "Physique : E réduit ses attaques, charge quand elle a utilisé son ultime."
+      ]
+     ]
+    },
+    "synergy": [
+     [
+      "Yasuo",
+      "Ta charge projette tout le groupe : il enchaîne son ultime."
+     ],
+     [
+      "Orianna",
+      "Sa boule sur toi pendant ta charge : son ultime suit."
+     ],
+     [
+      "MissFortune",
+      "Ta charge immobilise sous sa pluie de balles."
+     ],
+     [
+      "Amumu",
+      "Vos deux ultimes de zone enchaînés."
+     ]
+    ],
+    "builds": [
+     [
+      "Contre des assassins",
+      [
+       3157
+      ],
+      "Sablier de Zhonya : intouchable après ta charge."
+     ],
+     [
+      "Contre de la RM",
+      [
+       3135
+      ],
+      "Bâton du vide : ta charge traverse leur résistance."
+     ],
+     [
+      "Pour finir",
+      [
+       4645
+      ],
+      "Flamme-ombre : plus de dégâts aux cibles basses."
+     ],
+     [
+      "Pour plus de dégâts",
+      [
+       3089
+      ],
+      "Coiffe de Rabadon : ta charge tue la [[backline]]."
+     ]
+    ],
+    "teamfight": "Reste dans le brouillard sur le côté. Quand leurs carrys sont groupés, charge avec R sur eux, frappe le sol avec E, éclat sur le plus bas, puis Zhonya si on te tombe dessus.",
+    "mistakes": {
+     "deb": [
+      [
+       "Charger sur un seul tank",
+       "Ta charge fait des dégâts de zone : vise plusieurs carrys."
+      ],
+      [
+       "Rester au contact du mage",
+       "Ton bouclier ne revient pas : recule entre deux échanges."
+      ],
+      [
+       "Charger de loin en étant vu",
+       "Ils s'écartent : arrive par le brouillard."
+      ]
+     ],
+     "adv": [
+      [
+       "A sans mana pour R",
+       "Garde assez de mana pour ta charge au niveau 6."
+      ],
+      [
+       "E avant R",
+       "Les ennemis ne sont pas groupés : lance E après la charge."
+      ],
+      [
+       "Oublier Zhonya après R",
+       "Tu es au milieu d'eux : active-le juste après ton combo."
+      ]
+     ]
+    },
+    "enemy": {
+     "deb": [
+      [
+       "Ils vont te harceler de loin au début.",
+       "Récupère ton bouclier et tue la vague avec Z et E."
+      ],
+      [
+       "Ils vont s'écarter pour éviter ta charge.",
+       "Arrive par le brouillard ou pendant leur combat."
+      ]
+     ],
+     "adv": [
+      [
+       "Ils ont beaucoup de RM.",
+       "Bâton du vide : ta charge garde ses dégâts."
+      ],
+      [
+       "Ils ont des assassins physiques.",
+       "Ton armure les gêne : E et charge sur eux."
+      ]
+     ]
+    },
+    "compact": {
+     "deb": {
+      "early": [
+       "Harcèle à l'éclat",
+       "Tue la vague",
+       "Récupère ton bouclier"
+      ],
+      "mid": [
+       "Charge : aide ailleurs",
+       "Pousse avant objectif"
+      ],
+      "late": [
+       "Charge sur le groupe",
+       "Puis frappe le sol"
+      ],
+      "keys": [
+       "A : éclat",
+       "E : frappe le sol",
+       "R : charge et projette"
+      ]
+     },
+     "adv": {
+      "early": [
+       "Poke au last hit",
+       "Z plus E sur vague",
+       "Luden en premier"
+      ],
+      "mid": [
+       "Roam au niveau 6",
+       "R par le brouillard"
+      ],
+      "late": [
+       "R sur la backline",
+       "Zhonya après R"
+      ],
+      "keys": [
+       "Bouclier entre trades",
+       "Armure contre AD",
+       "R puis E puis A"
+      ]
+     }
+    },
+    "patch": "26.24"
    }
   },
   "support": {
@@ -610,6 +979,376 @@
      "<kbd>R</kbd> sur les poursuivants pour sauver ton ADC."
     ],
     "teamfight": "Attends que les ennemis soient groupés, puis <kbd>R</kbd> au milieu."
+   },
+   "v2": {
+    "identity": {
+     "deb": "En support, Malphite est un <b>rocher</b> qui protège son tireur et <b>lance les combats</b>. Son bouclier de pierre absorbe les coups, son éclat <kbd>A</kbd> ralentit, et son ultime <kbd>R</kbd> fonce sur les ennemis pour les <b>projeter en l'air</b>.",
+     "adv": "Support tank d'[[engage]] : «Force indomptable» est un [[engage]] imparable et long, «Choc au sol» réduit l'AS des tireurs adverses, ce qui protège ton [[ADC]] contre les équipes AD. Moins d'outils en ligne que les supports à crochet. Sa [[win condition]] : survivre à la ligne, puis R sur le groupe adverse autour des [[objectif]]."
+    },
+    "spells": {
+     "P": {
+      "deb": [
+       "Ton bouclier de pierre absorbe les premiers coups. Il revient si personne ne te touche quelques secondes. Prends les coups à la place de ton tireur.",
+       "Le perdre sur des sbires : il ne sert plus quand l'ennemi engage."
+      ],
+      "adv": [
+       "«Bouclier de granit» : [[shield]] rechargé hors dégâts. Il te permet de te mettre devant ton [[ADC]] pour bloquer un [[poke]].",
+       "Te laisser toucher par les sbires en ligne : le bouclier ne revient pas."
+      ],
+      "kw": [
+       "Bouclier de pierre",
+       "Prends les coups"
+      ]
+     },
+     "A": {
+      "deb": [
+       "Tu envoies un éclat qui ralentit le tireur ennemi et te fait courir plus vite. Utilise-le pour que ton tireur le rattrape.",
+       "Le lancer sans que ton tireur puisse suivre : le ralentissement est perdu."
+      ],
+      "adv": [
+       "«Éclat sismique» : vol de [[MS]] ciblé. [[Trade]] avec ton [[ADC]] ou ralentis un fuyard.",
+       "A sans suite : en build tank, il fait peu de dégâts seul."
+      ],
+      "kw": [
+       "A : éclat ralentit",
+       "Ton tireur suit"
+      ]
+     },
+     "Z": {
+      "deb": [
+       "Tes attaques frappent en cône pendant quelques secondes. En support, sers-t'en peu : ne tue pas les sbires de ton tireur.",
+       "Tuer la vague en ligne : c'est l'or de ton tireur."
+      ],
+      "adv": [
+       "«Coup de tonnerre» : utile en combat ou pour pousser avant un [[roam]], pas en ligne.",
+       "Z en ligne : tu voles le [[farm]]."
+      ],
+      "kw": [
+       "Z : coups en cône",
+       "Pas sur la vague"
+      ]
+     },
+     "E": {
+      "deb": [
+       "Tu frappes le sol : les ennemis autour <b>attaquent plus lentement</b>. Très fort contre les tireurs qui plongent sur vous.",
+       "Le lancer loin des ennemis : la réduction ne touche personne."
+      ],
+      "adv": [
+       "«Choc au sol» : réduction d'AS en zone, contre les tireurs et combattants AD qui plongent.",
+       "E avant qu'ils soient au contact : ils arrivent quand l'effet est fini."
+      ],
+      "kw": [
+       "E : frappe le sol",
+       "Ils tapent moins vite"
+      ]
+     },
+     "R": {
+      "deb": [
+       "Tu fonces sur une zone et projettes en l'air tous les ennemis. Lance-le quand ton tireur peut attaquer derrière toi.",
+       "Le lancer sur un seul ennemi : vise le groupe."
+      ],
+      "adv": [
+       "«Force indomptable» : [[engage]] imparable à longue portée, [[knock-up]] de zone. Coordonne avec ton [[ADC]] et ton jungler.",
+       "R sans que ton équipe suive : tu es seul au milieu."
+      ],
+      "kw": [
+       "R : charge sur le groupe",
+       "Projette en l'air"
+      ]
+     }
+    },
+    "links": {
+     "deb": "Éclat <kbd>A</kbd> sur le tireur ennemi, ton tireur attaque. Si on plonge sur vous, <kbd>E</kbd>. En combat, <kbd>R</kbd> sur le groupe, puis <kbd>E</kbd>.",
+     "adv": "Ligne : A → [[trade]] de l'[[ADC]]. [[Engage]] : R → E. [[Peel]] : E sur le plongeur."
+    },
+    "combos": [
+     {
+      "n": "Échange",
+      "k": "A",
+      "deb": "Éclat, ton tireur attaque.",
+      "adv": "A puis [[trade]] de l'[[ADC]]."
+     },
+     {
+      "n": "Engage",
+      "k": "R E",
+      "deb": "Charge, frappe le sol.",
+      "adv": "R → E."
+     },
+     {
+      "n": "Protection",
+      "k": "E",
+      "deb": "Frappe le sol contre ceux qui plongent.",
+      "adv": "E sur les plongeurs."
+     }
+    ],
+    "plan": {
+     "deb": [
+      [
+       "Niveaux 1 à 5",
+       "Protège ton tireur, ralentis le leur avec l'éclat."
+      ],
+      [
+       "Niveau 6",
+       "Charge : vous pouvez tuer leur ligne."
+      ],
+      [
+       "Après 10:00",
+       "Pose des balises autour du dragon."
+      ],
+      [
+       "Après 14:00",
+       "Charge sur le groupe pour lancer le combat."
+      ]
+     ],
+     "adv": [
+      [
+       "0 à 6",
+       "[[Trade]] A, survie au [[poke]]."
+      ],
+      [
+       "6 à 14",
+       "[[Engage]] R, vision."
+      ],
+      [
+       "14 à 25",
+       "R sur les groupes aux [[objectif]]."
+      ],
+      [
+       "25+",
+       "[[Engage]] ou [[peel]] avec E."
+      ]
+     ]
+    },
+    "waves": [
+     [
+      "En ligne",
+      "Ne tue pas les sbires : laisse l'or à ton tireur."
+     ],
+     [
+      "Après un kill",
+      "Laisse ton tireur pousser."
+     ],
+     [
+      "Avant un [[roam]]",
+      "Pousse avec ton tireur, puis va au mid."
+     ]
+    ],
+    "spikes": {
+     "strong": "Niveau 6, puis après Médaillon de l'Iron Solari.",
+     "weak": "Niveaux 1 à 5 contre les supports qui harcèlent.",
+     "list": [
+      [
+       "Niveau 6",
+       "Charge"
+      ],
+      [
+       "Premier objet",
+       "Bouclier de groupe",
+       3190
+      ],
+      [
+       "Deux objets",
+       "Brûle autour",
+       3068
+      ],
+      [
+       "Trois objets",
+       "Renvoie dégâts",
+       3075
+      ]
+     ]
+    },
+    "matchups": {
+     "hard": [
+      [
+       "Zyra",
+       "Ses plantes te harcèlent et tu ne peux pas la rattraper. Reste derrière les sbires, récupère ton bouclier, et charge au niveau 6."
+      ],
+      [
+       "Brand",
+       "Ses dégâts magiques passent ton armure. Échange peu et attends le niveau 6."
+      ],
+      [
+       "Xerath",
+       "Il te harcèle de très loin. Reste derrière les sbires et charge sur lui au 6."
+      ],
+      [
+       "Janna",
+       "Sa tornade et son ultime repoussent après ta charge. Charge quand son ultime est utilisé."
+      ],
+      [
+       "Morgana",
+       "Son bouclier noir protège de ta charge. Attends qu'il soit utilisé."
+      ]
+     ],
+     "easy": [
+      [
+       "Pyke",
+       "Ses dégâts sont physiques : ton armure et ton bouclier encaissent son combo, éclat quand il sort de l'invisibilité."
+      ],
+      [
+       "Blitzcrank",
+       "Son grappin t'amène vers eux, mais tu es solide : E et éclat, ton tireur suit."
+      ],
+      [
+       "Rakan",
+       "Il doit sauter au contact : E réduit les attaques de son tireur, ta charge le suit à l'atterrissage."
+      ],
+      [
+       "Soraka",
+       "Elle n'a pas de fuite et doit s'approcher pour soigner : charge sur elle au niveau 6."
+      ],
+      [
+       "Yuumi",
+       "Son tireur est seul face à toi : éclat et charge sur lui."
+      ]
+     ]
+    },
+    "synergy": [
+     [
+      "MissFortune",
+      "Ta charge projette le groupe sous sa pluie de balles."
+     ],
+     [
+      "Yasuo",
+      "Ta charge projette plusieurs ennemis : il enchaîne son ultime."
+     ],
+     [
+      "Samira",
+      "Ta charge remplit sa jauge et lui ouvre le combat."
+     ],
+     [
+      "Jhin",
+      "Ta charge immobilise : sa Z et son ultime touchent."
+     ]
+    ],
+    "builds": [
+     [
+      "Contre une équipe AD",
+      [
+       3047,
+       3110
+      ],
+      "Coques en acier et Cœur gelé : leurs attaques font encore moins mal."
+     ],
+     [
+      "Pour protéger ton tireur",
+      [
+       3109
+      ],
+      "Vœu du chevalier : tu prends une partie de ses dégâts."
+     ],
+     [
+      "Contre des soins",
+      [
+       3075
+      ],
+      "Cotte épineuse : renvoie des dégâts et coupe leurs soins."
+     ],
+     [
+      "Pour brûler au contact",
+      [
+       3068
+      ],
+      "Égide solaire : dégâts autour de toi après ta charge."
+     ]
+    ],
+    "teamfight": "Attends que leur équipe se resserre. Charge avec R sur le groupe, E pour les ralentir dans leurs attaques, puis reste entre eux et ton tireur.",
+    "mistakes": {
+     "deb": [
+      [
+       "Tuer les sbires de ton tireur",
+       "C'est son or : ne lance pas Z sur la vague."
+      ],
+      [
+       "Charger sans que ton équipe suive",
+       "Préviens-les : tu es seul au milieu sinon."
+      ],
+      [
+       "Perdre ton bouclier sur des sbires",
+       "Il ne sert plus quand l'ennemi engage : évite les coups inutiles."
+      ]
+     ],
+     "adv": [
+      [
+       "Engager sur un seul ennemi",
+       "Garde R pour plusieurs ennemis autour d'un [[objectif]]."
+      ],
+      [
+       "E avant leur arrivée",
+       "Ils ne sont pas encore au contact : attends qu'ils plongent."
+      ],
+      [
+       "Oublier la vision",
+       "Tes charges marchent mieux depuis le brouillard : pose des [[ward]]."
+      ]
+     ]
+    },
+    "enemy": {
+     "deb": [
+      [
+       "Ils vont vous harceler de loin.",
+       "Récupère ton bouclier et reste derrière les sbires."
+      ],
+      [
+       "Ils vont plonger sur ton tireur.",
+       "Frappe le sol avec E : ils tapent moins vite."
+      ]
+     ],
+     "adv": [
+      [
+       "Ils ont du [[disengage]].",
+       "Charge quand il est utilisé ou depuis le brouillard."
+      ],
+      [
+       "Ils ont des dégâts magiques.",
+       "Ton armure ne les réduit pas : joue plus loin."
+      ]
+     ]
+    },
+    "compact": {
+     "deb": {
+      "early": [
+       "Protège ton tireur",
+       "Éclat sur leur tireur",
+       "Laisse les sbires"
+      ],
+      "mid": [
+       "Charge au niveau 6",
+       "Balises au dragon"
+      ],
+      "late": [
+       "Charge sur le groupe",
+       "Frappe le sol ensuite"
+      ],
+      "keys": [
+       "A : éclat ralentit",
+       "E : moins vite",
+       "R : charge"
+      ]
+     },
+     "adv": {
+      "early": [
+       "Trade avec A",
+       "Bouclier contre poke",
+       "Pas de Z en ligne"
+      ],
+      "mid": [
+       "Solari en premier",
+       "Engage R"
+      ],
+      "late": [
+       "R sur objectifs",
+       "E contre les AD"
+      ],
+      "keys": [
+       "Coordonne ton ADC",
+       "Coques contre AD",
+       "E en peel"
+      ]
+     }
+    },
+    "patch": "26.24"
    }
   }
  },
