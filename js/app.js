@@ -1,4 +1,4 @@
-/* Moteur de la cheat sheet : charge les données JSON et construit le guide champion + rôle,
+/* Moteur de LoL Anything : charge les données JSON et construit le guide champion + rôle,
    avec une interface inspirée du client League of Legends. */
 (() => {
   'use strict';
@@ -358,7 +358,7 @@
     const { dd, tpl, guide } = S;
     const role = S.role, L = S.level, v = V2(), adv = L === 'adv';
     const name = esc(dd.name);
-    document.title = `${dd.name} ${ROLE_LABEL[role]} · cheat sheet LoL`;
+    document.title = `${dd.name} ${ROLE_LABEL[role]} · LoL Anything`;
     renderHero();
     $('badge').innerHTML = `Patch <b>${esc(S.meta.patch)}</b> · données Riot du ${esc(S.meta.updated)} · timers vérifiés le ${esc(S.timers.checked)} · ` +
       (guide ? `guide rédigé pour le patch <b>${esc(S.guideMeta.patch)}</b> (${esc(S.guideMeta.updated)})` : `<span class="warn">guide détaillé pas encore rédigé pour ${name} ${ROLE_LABEL[role]} : contenu de base</span>`) +
@@ -387,7 +387,7 @@
     };
 
     const SEC = {
-      intro: () => `<div class="w intro"><p class="lead">${T(S.common.hero)}${guide?.hero ? ' ' + guide.hero : ''}</p><div class="jobs">${tpl.missions.map(([a, bb], i) => `<div class="job"><span class="job-n">${i + 1}</span><b>${a.replace(/^Mission \d+ : /, '')}</b><span>${bb}</span></div>`).join('')}</div></div>`,
+      intro: () => `<div class="w intro"><div class="jobs">${tpl.missions.map(([a, bb], i) => `<div class="job"><span class="job-n">${i + 1}</span><b>${a.replace(/^Mission \d+ : /, '')}</b><span>${bb}</span></div>`).join('')}</div></div>`,
       advnote: () => `<div class="w intro"><p class="lead warnbox">La fiche <b>avancée</b> de ${name} ${ROLE_LABEL[role]} n'est pas encore rédigée : voici le contenu de base, sans les sections réservées aux débutants.</p></div>`,
       bases: () => frame('bases', 'Les bases de LoL en 2 minutes', `<div class="basics">${S.common.bases.map(([a, bb]) => `<div><h3>${a}</h3><p>${T(bb)}</p></div>`).join('')}</div>`, 'Pour commencer'),
       touches: () => frame('touches', 'Les touches à connaître', `<p>${S.common.keysIntro}</p><ul class="keys">${S.common.keys.map(([a, bb]) => `<li><span>${a}</span><span>${T(bb)}</span></li>`).join('')}</ul><p class="tip">${S.common.keysTip}</p>`, 'Clavier AZERTY'),
@@ -403,8 +403,7 @@
         ${v?.route ? `<p class="champtip">➤ <b>Le chemin de ${name} :</b> ${R(v.route[L])}</p>` : ''}
         <p><b>De quel côté es-tu ?</b> Regarde où est ta base sur la mini-carte : en bas à gauche, tu es côté bleu. En haut à droite, côté rouge.</p>
         <div class="mapgrid"><div>${mapBlock(false)}<p class="note">${tpl.map.note}</p></div>
-        <div><h3 class="legh">${tpl.map.legendTitle}</h3>${legendHTML(false)}</div></div>
-        ${adv ? '' : `<p class="tip">${tpl.map.practice}</p>`}`, 'Mini-carte'),
+        <div><h3 class="legh">${tpl.map.legendTitle}</h3>${legendHTML(false)}</div></div>`, 'Mini-carte'),
       heures: () => frame('heures', 'Les heures à retenir', `<p>${S.common.timersIntro}</p><div class="scroll"><table class="tt stack"><thead><tr><th>Quoi</th><th>Arrive à</th><th>Revient / part</th><th>En clair, pour toi</th></tr></thead><tbody>${S.timers.list.map(t => `<tr${t.hl.includes(role) ? ' class="hl"' : ''}><td data-l="Quoi">${esc(t.name)}</td><td data-l="Arrive à">${esc(t.spawn)}</td><td data-l="Revient">${esc(t.respawn)}</td><td data-l="Pour toi">${timerNote(t.id)}</td></tr>`).join('')}</tbody></table></div><p class="note">Timers vérifiés pour le patch ${esc(S.timers.patch)} (le ${esc(S.timers.checked)}).</p>`, 'Objectifs'),
       sorts: () => frame('sorts', adv ? `Les sorts de ${name} : usage et pièges` : `Les sorts de ${name}, simplement`, `${v ? '' : guide?.intro ? `<p>${guide.intro}</p>` : `<p>Voici les sorts de ${name}, avec leur nom en français.</p>`}
         <p class="note">Passe la souris sur une icône pour voir l'infobulle, comme en jeu.</p>

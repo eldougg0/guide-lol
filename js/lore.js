@@ -63,39 +63,35 @@
       <div class="lo-head-in">${side}<div><div class="kicker">${kicker}</div><h1>${title}</h1>${sub ? `<p class="lo-sub">${sub}</p>` : ''}</div></div></header>`;
 
   /* ---------- Carte de Runeterra (dessin simplifié, fait main) ---------- */
-  const SHAPES = {
-    freljord: 'M120 40 L330 22 L620 30 L700 72 L640 150 L520 168 L420 150 L300 175 L180 150 L108 100Z',
-    demacia: 'M108 152 L180 150 L300 175 L330 240 L300 318 L200 336 L118 290 L88 210Z',
-    noxus: 'M300 175 L420 150 L520 168 L640 150 L705 200 L682 282 L560 302 L500 268 L420 250 L330 240Z',
-    piltover: 'M420 250 L500 268 L484 304 L426 300Z',
-    zaun: 'M426 300 L484 304 L472 348 L430 342Z',
-    ionia: 'M760 150 L862 128 L922 182 L902 250 L832 272 L782 232Z M884 282 L934 270 L944 312 L894 322Z M742 262 L782 256 L788 290 L748 296Z',
-    shurima: 'M300 400 L520 378 L640 392 L700 410 L645 470 L640 555 L470 588 L345 562 L292 482Z',
-    void: 'M645 470 L742 450 L782 520 L702 576 L640 555Z',
-    'mount-targon': 'M178 398 L300 400 L292 482 L330 560 L222 562 L168 482Z',
-    ixtal: 'M330 560 L345 562 L470 588 L446 612 L322 612Z',
-    bilgewater: 'M820 390 L880 378 L902 430 L852 452 L814 430Z M792 452 L822 448 L826 470 L796 474Z',
-    'shadow-isles': 'M910 490 L972 480 L986 540 L930 562Z',
-    'bandle-city': 'M52 560 a38 38 0 1 0 76 0 a38 38 0 1 0 -76 0Z'
+  // Carte officielle de Runeterra (fond tiré de map.leagueoflegends.com, img/lore/runeterra.webp, repère 2048 × 1280).
+  // [x, y, rayon] : position de chaque région, d'après les repères de la carte officielle.
+  const PINS = {
+    freljord: [673, 299, 170], demacia: [596, 517, 125], noxus: [1024, 411, 150], ionia: [1563, 352, 125],
+    piltover: [1218, 650, 42], zaun: [1218, 740, 42], shurima: [1060, 940, 165], 'mount-targon': [784, 968, 95],
+    ixtal: [1330, 900, 80], void: [1294, 1125, 80], bilgewater: [1593, 767, 75], 'shadow-isles': [1724, 977, 80],
+    'bandle-city': [150, 1150, 70]
   };
+  const plainTxt = t => String(t || '').replace(/\[\[[^|\]]+\|([^\]]+)\]\]/g, '$1').replace(/\[\[([^\]]+)\]\]/g, '$1').replace(/\{\{([^|}]+)(?:\|([^}]+))?\}\}/g, (m, id, t2) => t2 || D.idx.noms[id]?.nom || id);
   function mapSVG(small) {
     const regs = D.idx.regions;
-    const g = Object.entries(SHAPES).map(([id, d]) => {
+    const g = Object.entries(PINS).map(([id, [x, y, rad]]) => {
       const r = regs[id]; if (!r) return '';
       const tip = `<b>${esc(r.nom)}</b><p>${esc(r.accroche)}</p><p class="tip-cat">${r.complete ? `${r.champions.length} champions · clique pour ouvrir` : 'Page à venir'}</p>`;
-      const shape = `<path d="${d}" fill="${r.couleur}" fill-opacity="${r.complete ? .34 : .14}" stroke="${r.couleur}" stroke-width="${r.complete ? 2 : 1.2}" ${id === 'bandle-city' ? 'stroke-dasharray="5 4"' : ''}/>`;
-      const lab = r.carte ? `<text x="${r.carte.x}" y="${r.carte.y}" class="mlab${r.complete ? ' on' : ''}" fill="${r.couleur}">${esc(r.nom)}</text>` : '';
+      const zone = `<circle cx="${x}" cy="${y}" r="${rad}" fill="${r.couleur}" fill-opacity=".16" stroke="${r.couleur}" stroke-width="3" ${id === 'bandle-city' ? 'stroke-dasharray="10 8"' : 'stroke-opacity=".75"'}/>`;
+      const lab = `<text x="${x}" y="${y + 12}" class="mlab${r.complete ? ' on' : ''}" fill="${r.couleur}">${esc(r.nom)}</text>`;
       return r.complete
-        ? `<a class="mreg on" href="#/lore/region/${id}" data-tip="${esc(tip)}" aria-label="${esc(r.nom)}">${shape}${lab}</a>`
-        : `<g class="mreg" tabindex="0" data-tip="${esc(tip)}" aria-label="${esc(r.nom)} (page à venir)">${shape}${lab}</g>`;
+        ? `<a class="mreg on" href="#/lore/region/${id}" data-tip="${esc(tip)}" aria-label="${esc(r.nom)}">${zone}${lab}</a>`
+        : `<g class="mreg" tabindex="0" data-tip="${esc(tip)}" aria-label="${esc(r.nom)} (page à venir)">${zone}${lab}</g>`;
     }).join('');
-    return `<svg class="rmap${small ? ' small' : ''}" viewBox="0 0 1000 625" role="img" aria-label="Carte simplifiée de Runeterra">
-      <defs><pattern id="mgrid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#C8AA6E" stroke-opacity=".06"/></pattern>
-      <radialGradient id="msea" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#0A2a3a"/><stop offset="1" stop-color="#010A13"/></radialGradient></defs>
-      <rect width="1000" height="625" fill="url(#msea)"/><rect width="1000" height="625" fill="url(#mgrid)"/>
-      ${g}
-      <text x="90" y="615" class="mnote">hors du monde</text>
-      <text x="985" y="20" text-anchor="end" class="mnote">Carte simplifiée, non officielle</text></svg>`;
+    const lieux = small ? '' : Object.values(D.reg).flatMap(r => (r.lieuxCarte || []).filter(l => l.xy).map(l => {
+      const tip = `<b>${esc(l.nom)}</b><p>${esc(plainTxt(l.texte))}</p><p class="tip-cat">${esc(r.nom)} · clique pour voir le lieu</p>`;
+      return `<a class="mpin" href="#/lore/region/${r.id}?s=lieux" data-tip="${esc(tip)}" aria-label="${esc(l.nom)}"><circle cx="${l.xy[0]}" cy="${l.xy[1]}" r="9"/></a>`;
+    })).join('');
+    return `<svg class="rmap${small ? ' small' : ''}" viewBox="0 0 2048 1280" role="img" aria-label="Carte de Runeterra">
+      <image href="img/lore/runeterra.webp" width="2048" height="1280"/>
+      ${g}${lieux}
+      <text x="150" y="1250" class="mnote">hors du monde</text>
+      <text x="2020" y="40" text-anchor="end" class="mnote">Carte officielle de Runeterra (Riot Games)${small ? '' : ' · points : lieux de la carte'}</text></svg>`;
   }
 
   /* ---------- Pages ---------- */
@@ -127,7 +123,7 @@
         const inner = `<div class="rc-h">${emblem(r.id, 34)}<div><b>${esc(r.nom)}</b><small>${r.champions.length} champions${r.complete ? '' : ' · page à venir'}</small></div></div><p>${esc(r.accroche)}</p><div class="rc-faces">${r.champions.slice(0, 9).map(c => `<img src="${c.img}" alt="" loading="lazy" title="${esc(c.nom)}">`).join('')}</div>`;
         return r.complete ? `<a class="rcard" style="--rc:${r.couleur}" href="#/lore/region/${r.id}">${inner}</a>` : `<div class="rcard soon" style="--rc:${r.couleur}">${inner}</div>`;
       }).join('')}</div><p><a class="hx sm" href="https://map.leagueoflegends.com/fr_FR/" target="_blank" rel="noopener"><span>Carte interactive officielle</span></a></p>`, 'Runeterra')}
-      ${sources(regs.filter(r => r.url).map(r => [r.url, `Univers : ${r.nom}`]), ' La carte est un dessin simplifié pour se repérer, pas une carte officielle : la carte interactive officielle se trouve sur map.leagueoflegends.com (lien ci-dessus).')}</div>`;
+      ${sources(regs.filter(r => r.url).map(r => [r.url, `Univers : ${r.nom}`]), ' Le fond de carte et la position des lieux viennent de la carte interactive officielle (map.leagueoflegends.com) ; les cercles des régions sont placés par nos soins.')}</div>`;
   }
 
   async function pageRegion(id) {
@@ -438,7 +434,7 @@
     $('lore').innerHTML = html;
     current = key;
     const titles = { region: D.reg[id]?.nom, faction: D.idx.factions[id]?.nom, champion: D.idx.champions[id]?.nom, regions: 'Régions', factions: 'Factions', relations: 'Relations', chronologie: 'Chronologie', lexique: 'Lexique' };
-    document.title = `${titles[kind] ? titles[kind] + ' · ' : ''}Lore de Runeterra · cheat sheet LoL`;
+    document.title = `${titles[kind] ? titles[kind] + ' · ' : ''}Lore de Runeterra · LoL Anything`;
     if (kind === 'relations') { G.built = false; buildGraph(); applyGraph(r.params); if (r.params.get('focus')) requestAnimationFrame(() => document.querySelector('.gbar')?.scrollIntoView()); }
     if (kind === 'lexique') bindLexique(r.params);
     const s = r.params.get('s'), ev = r.params.get('ev');

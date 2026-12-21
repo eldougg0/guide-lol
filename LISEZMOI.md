@@ -1,4 +1,4 @@
-# Cheat sheet LoL débutant
+# LoL Anything
 
 Page locale (HTML + CSS + JS, sans framework ni build) : tous les champions, tous les rôles, dans le style du guide Trundle de référence.
 
@@ -122,5 +122,6 @@ redaction/lore/            textes sources (champions-*.mjs, region-*.mjs, arcane
 scripts/build-lore.mjs     vérifie (--check) et génère data/lore/
 data/lore/                 données du Lore (générées)
 img/lor/                   illustrations réduites des cartes Legends of Runeterra
+img/lore/runeterra.webp    fond de la carte officielle de Runeterra (map.leagueoflegends.com)
 js/lore.js, css/lore.css   affichage du Lore
 ```

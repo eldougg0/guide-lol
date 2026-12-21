@@ -1,4 +1,4 @@
-// Petit serveur local sans dépendance pour ouvrir la cheat sheet.
+// Petit serveur local sans dépendance pour ouvrir LoL Anything.
 // Usage : node serve.mjs   puis ouvre http://127.0.0.1:8000
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
@@ -21,4 +21,4 @@ createServer(async (req, res) => {
   } catch {
     res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' }); res.end('Introuvable');
   }
-}).listen(PORT, '127.0.0.1', () => console.log(`Cheat sheet prête : http://127.0.0.1:${PORT}  (Ctrl+C pour arrêter)`));
+}).listen(PORT, '127.0.0.1', () => console.log(`LoL Anything prêt : http://127.0.0.1:${PORT}  (Ctrl+C pour arrêter)`));
