@@ -90,7 +90,8 @@ export default {
     ],
     relations: [
       { id: 'Lux', type: 'famille', phrase: "Sa petite sœur. Il l'aime plus que tout, mais soupçonne qu'elle est une mage et redoute ce que son devoir lui imposerait." },
-      { id: 'JarvanIV', type: 'allie', phrase: "Ami inséparable depuis l'entraînement militaire : Garen admire le prince stratège, qu'il est destiné à servir." }
+      { id: 'JarvanIV', type: 'allie', phrase: "Ami inséparable depuis l'entraînement militaire : Garen admire le prince stratège, qu'il est destiné à servir." },
+      { id: 'Taric', type: 'allie', phrase: "Selon la biographie de Taric, Garen était son ami ; devenu capitaine-épée, il l'a condamné à la Couronne de Pierre pour lui sauver la vie." }
     ],
     univers: ['Lux', 'JarvanIV', 'Quinn'],
     flous: []

@@ -39,10 +39,12 @@ for (const { f, m } of regionFiles) {
   for (const [k, v] of Object.entries(m.lexique || {})) { if (LEX[k]) throw new Error(`${f} : terme ${k} déjà défini`); LEX[k] = v; }
   for (const e of m.evenements || []) {
     // apres : identifiant de l'événement après lequel placer celui-ci (sinon à la fin de son époque)
-    let i = e.apres ? EVT.findIndex(x => x.id === e.apres) + 1 : -1;
-    if (e.apres && i === 0) throw new Error(`${f} : événement ${e.id} placé après un événement inconnu « ${e.apres} »`);
+    // avant : identifiant de l'événement avant lequel le placer
+    const ref = e.apres || e.avant;
+    let i = ref ? EVT.findIndex(x => x.id === ref) + (e.apres ? 1 : 0) : -1;
+    if (ref && EVT.findIndex(x => x.id === ref) < 0) throw new Error(`${f} : événement ${e.id} placé par rapport à un événement inconnu « ${ref} »`);
     if (i < 0) { const last = EVT.map(x => x.epoque).lastIndexOf(e.epoque); i = last >= 0 ? last + 1 : EVT.length; }
-    const { apres, ...ev } = e; EVT.splice(i, 0, ev);
+    const { apres, avant, ...ev } = e; EVT.splice(i, 0, ev);
   }
 }
 // Région effective : celle de la page Lore, sinon celle de data/champions.json (vide = sans région).

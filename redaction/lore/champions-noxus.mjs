@@ -92,7 +92,7 @@ export default {
     relations: [
       { id: 'Katarina', type: 'famille', phrase: "Sa grande sœur, formée par leur père alors qu'elle-même suivait leur mère." },
       { id: 'Leblanc', type: 'allie', phrase: "Initiée à la Rose noire par sa mère, elle veut mettre son nouveau pouvoir au service de la cabale de LeBlanc." },
-      { id: 'Sivir', type: 'ennemi', hors: true, phrase: "Sa guide à Shurima, qu'elle a frappée pour ne pas laisser de témoin." }
+      { id: 'Sivir', type: 'ennemi', phrase: "Sa guide à Shurima, qu'elle a frappée pour ne pas laisser de témoin." }
     ],
     univers: ['Katarina', 'Renekton', 'Nasus', 'Xerath', 'Sivir', 'Azir', 'Talon'],
     flous: [

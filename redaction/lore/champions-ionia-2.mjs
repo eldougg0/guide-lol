@@ -293,7 +293,8 @@ export default {
       SANS_FOURREAU
     ],
     relations: [
-      { id: 'Yone', type: 'famille', phrase: "Son demi-frère, qu'il a tué en duel avant de le retrouver revenu d'entre les morts." }
+      { id: 'Yone', type: 'famille', phrase: "Son demi-frère, qu'il a tué en duel avant de le retrouver revenu d'entre les morts." },
+      { id: 'Taliyah', type: 'mentor', phrase: "La jeune Shurimienne qu'il a formée dans les montagnes d'Ionia." }
     ],
     univers: ['Yone', 'Taliyah', 'Riven'],
     flous: [
