@@ -157,7 +157,7 @@ export default {
       { slug: 'khazix-color-story', titre: 'Adaptation', auteur: '', resume: "Racontée par un chasseur exilé de sa tribu : il traque une « aberration » qui mute pour lui échapper. Elle s'adapte, il devra faire de même pour obtenir son trophée." }
     ],
     relations: [
-      { id: 'Rengar', type: 'rival', hors: true, phrase: "Le seul chasseur qu'il juge son égal, et qu'il rêve de dévorer." }
+      { id: 'Rengar', type: 'rival', phrase: "Le seul chasseur qu'il juge son égal, et qu'il rêve de dévorer." }
     ],
     univers: ['Chogath', 'KogMaw', 'Rengar', 'Velkoz'],
     flous: []

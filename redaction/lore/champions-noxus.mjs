@@ -269,7 +269,8 @@ export default {
       { id: 'Mel', type: 'ennemi', phrase: "Mel se dit désormais impliquée dans la vendetta de la Rose noire contre sa famille, et veut percer les mensonges de « la Manipulatrice »." },
       { id: 'Ambessa', type: 'ennemi', phrase: "La Rose noire a pourchassé Ambessa pendant des années, selon la lettre de Mel." },
       { id: 'Rell', type: 'ennemi', phrase: "L'académie de la Rose noire a torturé Rell ; une « femme pâle » est venue la recruter enfant." },
-      { id: 'Cassiopeia', type: 'allie', phrase: "Cassiopeia est une initiée de la Rose noire, comme sa mère Soreana." }
+      { id: 'Cassiopeia', type: 'allie', phrase: "Cassiopeia est une initiée de la Rose noire, comme sa mère Soreana." },
+      { id: 'Elise', type: 'allie', phrase: "La « Femme Pâle » a admis Elise dans la Rose noire et lui fournit des sacrifices contre les reliques des Îles obscures." }
     ],
     univers: ['Vladimir', 'Mel', 'Mordekaiser'],
     flous: [
@@ -505,6 +506,7 @@ export default {
       { id: 'Vladimir', type: 'rival', phrase: "Vladimir s'oppose publiquement à la Trifarix, et Swain semble commencer à comprendre sa vraie nature." },
       { id: 'Briar', type: 'ennemi', phrase: "La Rose noire a lancé Briar contre sa révolte ; ses gardes l'ont capturée." },
       { id: 'Sion', type: 'allie', phrase: "Il libère Sion pour écraser Hvardis et les autres régions rebelles." },
+      { id: 'Gangplank', type: 'ennemi', phrase: "Le pirate lui a volé le Léviathan, son navire amiral ; on dit que Swain a juré de le faire écarteler." },
       { id: 'Irelia', type: 'ennemi', phrase: "La jeune danseuse ionienne qui l'a frappé au Placidium, tournant de la guerre d'Ionia." },
       { id: 'Urgot', type: 'ennemi', phrase: "Il a fait éloigner le bourreau Urgot à Zaun, par une fausse mission, pendant qu'il prenait le pouvoir." }
     ],

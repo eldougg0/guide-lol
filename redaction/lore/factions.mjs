@@ -144,7 +144,7 @@ export default {
       deb: "Garder le vrai pouvoir à Noxus, en secret, quel que soit le dirigeant.",
       adv: "Servir les intérêts de ceux qui savent domestiquer la magie ancienne, placer ses conseillers auprès du pouvoir et éliminer qui s'y oppose ; aujourd'hui, comploter contre Swain, sur qui elle n'a pas de prise."
     },
-    membres: ['Leblanc', 'Vladimir', 'Cassiopeia'],
+    membres: ['Leblanc', 'Vladimir', 'Cassiopeia', 'Elise'],
     membresAssocies: ['Briar'],
     notes: { Briar: 'créée par la Rose noire, évadée', Cassiopeia: 'initiée par sa mère' },
     pnj: ['soreana', 'cercle-ecarlate'],

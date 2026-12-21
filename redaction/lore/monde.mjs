@@ -37,7 +37,7 @@ export const accueil = {
     {
       id: 'ruine', titre: 'Les Îles obscures et la Brume noire',
       deb: "Il y a plus de mille ans, une catastrophe magique a transformé les Îles bénies en Îles obscures. Une brume noire y draine la vie et les morts y errent pour toujours.",
-      adv: "Il y a plus d'un millénaire, un cataclysme magique déchira la frontière entre le monde physique et le [[royaume-spirituel|royaume spirituel]] sur les Îles bénies, tuant tout ce qui vivait. Depuis, la Brume noire couvre les [[shadow-isles|Îles obscures]] et étend son influence. Ce cataclysme, que beaucoup de joueurs appellent « la Ruine », sera détaillé avec la région des Îles obscures.",
+      adv: "Il y a plus d'un millénaire, un cataclysme magique déchira la frontière entre le monde physique et le [[royaume-spirituel|royaume spirituel]] sur les Îles bénies, tuant tout ce qui vivait. Depuis, la Brume noire couvre les [[shadow-isles|Îles obscures]] et étend son influence. Ce cataclysme, que beaucoup de joueurs appellent « la Ruine », est détaillé sur la page de la région des [[shadow-isles|Îles obscures]].",
       sources: [[`${U}/region/shadow-isles/`, 'Univers : Îles obscures'], [`${U}/champion/viego/`, 'Univers : Viego']]
     },
     {
