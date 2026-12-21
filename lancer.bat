@@ -1,4 +1,1 @@
-@echo off
-cd /d "%~dp0"
-start "" http://127.0.0.1:8000
-node serve.mjs
+@powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0scripts\lancer.ps1"

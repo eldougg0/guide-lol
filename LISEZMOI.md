@@ -4,13 +4,18 @@ Page locale (HTML + CSS + JS, sans framework ni build) : tous les champions, tou
 
 ## Lancer la page
 
-Python n'est pas installé sur ce PC, mais Node l'est. Donc, dans ce dossier :
+**En un clic :** double-clique sur `lancer.bat` (le guide) ou sur `Lore.bat` (directement le Lore de Runeterra).
+Le lanceur récupère la dernière version (`git pull`, si possible), démarre le petit serveur local
+dans une fenêtre réduite (ferme-la pour l'arrêter) et ouvre la page dans ton navigateur.
+Astuce : clic droit sur `Lore.bat` → « Envoyer vers » → « Bureau (créer un raccourci) » pour l'avoir sur le bureau.
+
+À la main, si tu préfères : Python n'est pas installé sur ce PC, mais Node l'est. Donc, dans ce dossier :
 
 ```powershell
 node serve.mjs
 ```
 
-Puis ouvre **http://127.0.0.1:8000** dans ton navigateur. (Ou double-clique sur `lancer.bat`, qui fait les deux.)
+Puis ouvre **http://127.0.0.1:8000** dans ton navigateur.
 Un double-clic sur `index.html` ne suffit pas : le navigateur bloque la lecture des fichiers JSON sans serveur.
 Si tu installes Python un jour, `python -m http.server 8000` marche aussi.
 
@@ -43,6 +48,8 @@ css/client.css             style façon client LoL (barre, sélecteur, en-tête,
 js/map.js                  mini-carte (vraie carte + vraies icônes) et légende
 js/app.js                  moteur : chargement, menus, rendu des sections, mode compact
 serve.mjs, lancer.bat      petit serveur local
+Lore.bat, lore.html        ouverture directe du Lore
+scripts/lancer.ps1         lanceur appelé par les deux .bat
 scripts/update-data.mjs    mise à jour des données
 scripts/build-guides.mjs   vérification (--check) et génération des guides
 scripts/fetch-fonts.mjs    télécharge les polices dans fonts/
