@@ -464,7 +464,7 @@ export default {
     ],
     relations: [
       { id: 'Swain', type: 'allie', phrase: "Le Grand général le libère pour écraser les régions rebelles ; Sion se méfie pourtant des « corbeaux »." },
-      { id: 'JarvanIV', type: 'ennemi', hors: true, phrase: "Sion a tué son ancêtre, le roi Jarvan Ier, à Hvardis." }
+      { id: 'JarvanIV', type: 'ennemi', phrase: "Sion a tué son ancêtre, le roi Jarvan Ier, à Hvardis." }
     ],
     univers: ['Swain', 'JarvanIV', 'Leblanc'],
     flous: [

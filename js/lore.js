@@ -105,7 +105,7 @@
     return head('L\'univers de Runeterra', 'Les histoires, les régions et les liens entre les champions.', '#C8AA6E', 'Lore', []) +
       `<div class="w lo-body">
       ${sec('intro', 'Runeterra en bref', `<p class="lead">${T(acc.intro)}</p>`, 'Introduction')}
-      ${sec('carte', 'La carte des régions', `<p>Clique sur une région pour ouvrir sa page. Les régions en pointillés ou plus pâles arrivent bientôt : cette version de test contient <b>Freljord</b> et <b>Noxus</b>.</p>${mapSVG()}
+      ${sec('carte', 'La carte des régions', `<p>Clique sur une région pour ouvrir sa page. ${(() => { const todo = Object.values(D.idx.regions).filter(r => !r.complete && r.carte); return todo.length ? `Les régions plus pâles arrivent bientôt (${todo.map(r => esc(r.nom)).join(', ')}).` : ''; })()}</p>${mapSVG()}
         <p class="note">${esc(unaff.nom)} : ${esc(unaff.accroche)} (${unaff.champions.length} champions, page à venir).</p>`, 'Géographie')}
       ${sec('concepts', 'Les grandes forces du monde', `<div class="concepts">${acc.concepts.map(c => `<article class="concept"><h3>${esc(c.titre)}</h3><p>${T(c)}</p></article>`).join('')}</div>`, 'Comprendre')}
       ${sec('frise', 'Les grandes époques', `<ol class="epochs">${epo.map(e => { const n = D.evt.evenements.filter(x => x.epoque === e.id); return `<li><b>${esc(e.nom)}</b><span>${esc(e.desc)}</span><small>${n.map(x => `<a href="#/lore/chronologie?ev=${x.id}">${esc(x.titre)}</a>`).join(' · ')}</small></li>`; }).join('')}</ol>
@@ -197,7 +197,7 @@
       <div class="lo-meta">${regionChip(c.region)}${factionChip(c.faction)}</div>
       <nav class="lo-toc" aria-label="Sur cette page">${[['bref', 'En bref'], ['bio', 'Biographie'], ['relations', 'Relations'], ['nouvelles', 'Nouvelles'], ['plus', 'Aller plus loin']].map(([a, t]) => `<a href="#/lore/champion/${id}?s=${a}">${t}</a>`).join('')}</nav>
       ${sec('bref', 'En bref', `<p class="lead">${T(c.resume)}</p>`, c.nom)}
-      ${c.courte ? `<div class="short panel"><div class="kicker">Histoire courte</div><p>La biographie officielle de ${esc(c.nom)} est ${id === 'Talon' ? 'très courte' : 'assez courte'}. Voici tout ce qu'elle raconte, puis des pistes pour en savoir plus sur son monde.</p>${more}</div>` : ''}
+      ${c.courte ? `<div class="short panel"><div class="kicker">Histoire courte</div><p>${typeof c.courte === 'string' ? esc(c.courte) : `La biographie officielle de ${esc(c.nom)} est ${id === 'Talon' ? 'très courte' : 'assez courte'}. Voici tout ce qu'elle raconte, puis des pistes pour en savoir plus sur son monde.`}</p>${more}</div>` : ''}
       ${sec('bio', 'Biographie', bio.map(([k, t], i) => `<div class="bio-part"><span class="bio-n">${i + 1}</span><div><h3>${t}</h3><p>${T(c.bio[k])}</p></div></div>`).join(''), c.nom)}
       ${sec('relations', 'Relations', (rels ? `<ul class="rels">${rels}</ul>` : `<p>Aucune relation n'est décrite clairement dans la biographie de ${esc(c.nom)}.</p>`) +
         (c.cites.length ? `<h3>Aussi cités par Univers, sans plus de détails</h3><p class="note">Le site Univers relie ${esc(c.nom)} à ces champions sans expliquer le lien : nous ne l'inventons pas.</p><div class="pgrid small">${c.cites.map(x => portrait(x.id)).join('')}</div>` : '') +

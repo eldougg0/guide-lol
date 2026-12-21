@@ -6,7 +6,7 @@
 // ni de types incompatibles, aucun lien vers une page qui n'existe pas, factions cohérentes,
 // toutes les régions complètes ont tous leurs champions.
 
-import { mkdir, writeFile, readFile, rm } from 'node:fs/promises';
+import { mkdir, writeFile, readFile, rm, readdir } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
@@ -17,14 +17,36 @@ const CHECK = process.argv.includes('--check');
 const U = 'https://universe.leagueoflegends.com/fr_FR';
 
 const imp = f => import(pathToFileURL(join(SRC, f)).href);
-const [frel, nox, monde, fac, lex] = await Promise.all(['champions-freljord.mjs', 'champions-noxus.mjs', 'monde.mjs', 'factions.mjs', 'lexique.mjs'].map(imp));
+// Fichiers sources : monde, factions et lexique communs, puis un fichier par lot de champions
+// (champions-<région>.mjs) et un fichier par région détaillée (region-<id>.mjs).
+const files = (await readdir(SRC)).sort();
+const [monde, fac, lex] = await Promise.all(['monde.mjs', 'factions.mjs', 'lexique.mjs'].map(imp));
+const champFiles = await Promise.all(files.filter(f => /^champions-.+\.mjs$/.test(f)).map(imp));
+const regionFiles = await Promise.all(files.filter(f => /^region-.+\.mjs$/.test(f)).map(async f => ({ f, m: await imp(f) })));
 const champsAll = JSON.parse(await readFile(join(ROOT, 'data', 'champions.json'), 'utf8'));
 const meta = JSON.parse(await readFile(join(ROOT, 'data', 'meta.json'), 'utf8'));
 const byId = Object.fromEntries(champsAll.map(c => [c.id, c]));
 
-const CH = { ...frel.default, ...nox.default };
-const REG = monde.regions, FAC = fac.default, LEX = lex.default, CATS = lex.categories;
-const EVT = monde.evenements, EPO = monde.epoques, ACC = monde.accueil;
+const CH = {};
+for (const m of champFiles) for (const [id, c] of Object.entries(m.default)) { if (CH[id]) throw new Error(`Champion ${id} défini deux fois`); CH[id] = c; }
+const REG = structuredClone(monde.regions), FAC = { ...fac.default }, LEX = { ...lex.default }, CATS = lex.categories;
+const EVT = [...monde.evenements], EPO = monde.epoques, ACC = monde.accueil;
+for (const { f, m } of regionFiles) {
+  const r = m.region;
+  if (!r?.id || !REG[r.id]) throw new Error(`${f} : région inconnue`);
+  Object.assign(REG[r.id], r); delete REG[r.id].id;
+  for (const [k, v] of Object.entries(m.factions || {})) { if (FAC[k]) throw new Error(`${f} : faction ${k} déjà définie`); FAC[k] = v; }
+  for (const [k, v] of Object.entries(m.lexique || {})) { if (LEX[k]) throw new Error(`${f} : terme ${k} déjà défini`); LEX[k] = v; }
+  for (const e of m.evenements || []) {
+    // apres : identifiant de l'événement après lequel placer celui-ci (sinon à la fin de son époque)
+    let i = e.apres ? EVT.findIndex(x => x.id === e.apres) + 1 : -1;
+    if (e.apres && i === 0) throw new Error(`${f} : événement ${e.id} placé après un événement inconnu « ${e.apres} »`);
+    if (i < 0) { const last = EVT.map(x => x.epoque).lastIndexOf(e.epoque); i = last >= 0 ? last + 1 : EVT.length; }
+    const { apres, ...ev } = e; EVT.splice(i, 0, ev);
+  }
+}
+// Région effective : celle de la page Lore, sinon celle de data/champions.json (vide = sans région).
+const regionOf = id => CH[id]?.region || byId[id]?.region || 'unaffiliated';
 const TYPES = { allie: 'Allié', rival: 'Rival', famille: 'Famille', amoureux: 'Amoureux', mentor: 'Mentor', ennemi: 'Ennemi' };
 const HOSTILE = new Set(['rival', 'ennemi']);
 
@@ -71,7 +93,7 @@ for (const [id, r] of Object.entries(REG)) {
   r.relations.forEach((x, i) => { if (!REG[x.region]) err(`region.${id}.relations[${i}]`, `région inconnue « ${x.region} »`); checkText(`region.${id}.relations[${i}].deb`, x.deb); checkText(`region.${id}.relations[${i}].adv`, x.adv); });
   (r.flous || []).forEach((f, i) => checkText(`region.${id}.flous[${i}]`, f));
   // Tous les champions de la région doivent avoir leur page
-  const want = champsAll.filter(c => c.region === id).map(c => c.id);
+  const want = champsAll.filter(c => regionOf(c.id) === id).map(c => c.id);
   for (const cid of want) if (!CH[cid]) err(`region.${id}`, `le champion ${cid} n'a pas de page Lore`);
 }
 
@@ -93,7 +115,7 @@ for (const [id, c] of Object.entries(CH)) {
   if (!byId[id]) { err(w, 'identifiant absent de data/champions.json'); continue; }
   if (!REG[c.region]) err(w, `région inconnue « ${c.region} »`);
   if (byId[id].region && byId[id].region !== c.region) err(w, `région « ${c.region} » différente de data/champions.json (« ${byId[id].region} »)`);
-  if (!byId[id].region) warn(w, 'région vide dans data/champions.json');
+  if (!byId[id].region && !c.regionSource) err(w, 'région vide dans data/champions.json : indique regionSource (source de la région)');
   if (c.faction && !FAC[c.faction]) err(w, `faction inconnue « ${c.faction} »`);
   if (c.faction && FAC[c.faction] && !FAC[c.faction].membres.includes(id)) err(w, `absent de la liste des membres de ${c.faction}`);
   if (!c.slug) err(w, 'slug Univers manquant');
@@ -162,7 +184,6 @@ for (const [k, r] of relMap) {
   relations.push({ a, b, type: r.type, incertain: !!r.incertain, hors: !CH[b] });
 }
 const lexOut = Object.fromEntries(Object.entries(LEX).map(([id, t]) => [id, { ...t, page: lexPage(id) }]));
-const regionOf = id => CH[id]?.region || byId[id]?.region || 'unaffiliated';
 const champLite = id => !byId[id] ? { id, nom: id, titre: '', img: '', region: 'unaffiliated', page: false } : ({ id, nom: CH[id]?.nom || byId[id].name, titre: byId[id].title, img: byId[id].img, region: regionOf(id), page: !!CH[id] });
 
 const champOut = {};
@@ -175,7 +196,7 @@ for (const [id, c] of Object.entries(CH)) {
   ];
   champOut[id] = {
     id, nom: c.nom || byId[id].name, titre: byId[id].title, img: byId[id].img, splash: byId[id].splash,
-    region: c.region, faction: c.faction || null, courte: !!c.courte, slug: c.slug,
+    region: c.region, faction: c.faction || null, courte: typeof c.courte === 'string' ? c.courte : !!c.courte, slug: c.slug,
     resume: c.resume, bio: c.bio,
     nouvelles: (c.nouvelles || []).map(n => ({ ...n, url: `${U}/story/${n.slug}/` })),
     relations: (c.relations || []).map(r => ({ ...r, cible: champLite(r.id) })),

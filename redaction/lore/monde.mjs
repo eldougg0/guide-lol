@@ -166,7 +166,7 @@ export const regions = {
 export const epoques = [
   { id: 'origines', nom: 'Les temps anciens', desc: "Avant les grands empires mortels." },
   { id: 'empires', nom: "L'âge des empires et des Darkin", desc: "Shurima, les Darkin, les grandes guerres de magie." },
-  { id: 'fondation', nom: 'La naissance de Noxus', desc: "Du Revenant de fer aux tribus noxii." },
+  { id: 'fondation', nom: 'La naissance des nations', desc: "Noxus sur les ruines du Revenant de fer, puis Demacia après les Guerres runiques." },
   { id: 'recent', nom: 'Le siècle dernier', desc: "Les événements qui ont façonné les champions." },
   { id: 'present', nom: "Aujourd'hui", desc: "La situation actuelle." }
 ];
@@ -190,9 +190,9 @@ export const evenements = [
   { id: 'chute-mordekaiser', epoque: 'fondation', quand: 'Il y a plus d\'un millénaire', titre: 'La chute de Mordekaiser et la fondation de Noxus', regions: ['noxus'], champions: ['Mordekaiser', 'Leblanc'],
     deb: "Les tribus noxii, aidées par une trahison, chassent Mordekaiser. Elles s'installent dans sa cité : Noxus est née.",
     adv: "Une alliance de tribus [[noxii|noxii]], aidée par la trahison d'un proche du Revenant (la « sorcière pâle » selon la légende de la Rose noire), sépare son âme de son armure. Les tribus bâtissent leur empire autour du Bastion ; la sorcière leur fait oublier ses secrets." },
-  { id: 'guerres-runiques', epoque: 'fondation', quand: 'Après la fondation de Noxus', titre: 'Les Guerres runiques', regions: ['demacia', 'noxus'], champions: ['Kled'],
+  { id: 'guerres-runiques', epoque: 'fondation', quand: 'Après la fondation de Noxus', titre: 'Les Guerres runiques', regions: ['demacia', 'noxus', 'mount-targon'], champions: ['Kled', 'Kayle', 'Morgana'],
     deb: "De terribles guerres de magie ravagent le monde. Après elles, Demacia se construit comme un refuge contre la magie.",
-    adv: "Le « cauchemar » des [[guerres-runiques|Guerres runiques]] pousse à fonder la Grande cité de [[demacia]]. {{Kled}} s'installe chez les Noxiis à leur suite. Leur déroulé sera détaillé avec Demacia." },
+    adv: "Le « cauchemar » des [[guerres-runiques|Guerres runiques]] pousse à fonder la Grande cité de [[demacia]]. {{Kled}} s'installe chez les Noxiis à leur suite. Pendant ces guerres, les parents de {{Kayle}} et {{Morgana}} gravissent Targon pour sauver leur tribu." },
   { id: 'bataille-drugne', epoque: 'fondation', quand: 'Date inconnue', titre: 'La bataille de Drugne', regions: ['noxus'], champions: ['Kled'],
     deb: "Kled charge seul une horde barbare et redonne courage à un régiment noxien en déroute.",
     adv: "La plus ancienne histoire connue de {{Kled}} : à [[drugne|Drugne]], sa charge permet de tenir jusqu'aux renforts du Bastion. Drugne devient pour des siècles un bastion des campagnes vers [[dalamor|Dalamor]]." },
