@@ -19,6 +19,17 @@ Puis ouvre **http://127.0.0.1:8000** dans ton navigateur.
 Un double-clic sur `index.html` ne suffit pas : le navigateur bloque la lecture des fichiers JSON sans serveur.
 Si tu installes Python un jour, `python -m http.server 8000` marche aussi.
 
+## Sur iPhone
+
+**Partout (même en 4G) :** ouvre **https://eldougg0.github.io/guide-lol/** dans Safari.
+Ce site en ligne se met à jour tout seul quelques minutes après chaque modification envoyée sur GitHub.
+Astuce : bouton Partager → « Sur l'écran d'accueil » pour l'avoir comme une appli.
+
+**À la maison, sans Internet :** double-clique sur `iPhone.bat` sur le PC. La fenêtre affiche une adresse
+du type `http://192.168.1.20:8080` : tape-la dans Safari sur l'iPhone (connecté au même Wi-Fi que le PC).
+La première fois, Windows demande d'autoriser Node.js sur le réseau : coche « Réseaux privés » et accepte.
+Laisse la fenêtre ouverte pendant que tu utilises le guide.
+
 ## Mettre à jour à chaque patch
 
 ```powershell
@@ -49,6 +60,7 @@ js/map.js                  mini-carte (vraie carte + vraies icônes) et légende
 js/app.js                  moteur : chargement, menus, rendu des sections, mode compact
 js/accueil.js, css/accueil.css  page d'accueil (#accueil) et choix du Lore (#lore-choix)
 serve.mjs, lancer.bat      petit serveur local
+iPhone.bat                 serveur pour l'iPhone sur le Wi-Fi de la maison
 Lore.bat, lore.html        ouverture directe du Lore
 scripts/lancer.ps1         lanceur appelé par les deux .bat
 scripts/update-data.mjs    mise à jour des données
