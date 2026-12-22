@@ -616,3 +616,22 @@ div.ibig{cursor:default}
 .tipsec{margin-top:26px;padding-top:18px;border-top:1px solid var(--gold5)}
 .tipsec:first-of-type{margin-top:14px}
 .tipsec-h{margin:0 0 6px;font:700 17px var(--title);letter-spacing:.06em;color:var(--gold1)}
+
+/* ----- Téléphone : barre du haut sur deux lignes, mode compact en une colonne ----- */
+@media(max-width:520px){
+ .topright{order:2;flex:1 1 100%;flex-wrap:wrap;gap:8px;padding:6px 0 0}
+}
+@media(max-width:760px){
+ body.compact{overflow:auto}
+ body.compact .topbar{zoom:1}
+ body.compact #compact{zoom:.6}
+ .hud2{grid-template-columns:minmax(0,1fr);height:auto;padding:12px}
+ .hud2 .z{min-height:auto}
+ .hud2 .board-wrap{flex:none}
+ .hud2 .board{height:auto;width:min(100%,640px);flex:none}
+ .hud2 .keys3,.hud2 .z-right .zh:last-of-type{margin-top:0}
+ .hud2 .queue{grid-template-columns:minmax(0,1fr)}
+ .hud2 .queue:empty{display:none}
+ .hud2 .clockbar{flex-wrap:wrap}
+ body.compact .toptabs{display:none}
+}
